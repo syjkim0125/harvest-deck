@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 95건 / 미결 D96. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 96건 / 미결 D97. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 167건: 검색 문구 확인 139건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 172건: 검색 문구 확인 144건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -230,4 +230,11 @@
 - [D95-IMG03](REFERENCE_GALLERY.md#d95-img03) · `cozy painterly science fiction spaceship interior living quarters crew cute alien companion` — 문구 확인; 원본 미확보.
 - [D95-IMG04](REFERENCE_GALLERY.md#d95-img04) · `beautiful science fiction alien bustling space station marketplace painterly game concept art` — 문구 확인; 원본 미확보.
 - [D95-IMG05](REFERENCE_GALLERY.md#d95-img05) · `epic painterly science fiction spaceship battle colorful energy shields space combat concept art` — 문구 확인; 원본 미확보.
+
+## D96
+- [D96-IMG01](REFERENCE_GALLERY.md#d96-img01) · `painterly science fiction small spaceship leaving orbital station beautiful 2d game concept art` — 문구 확인; 원본 미확보.
+- [D96-IMG02](REFERENCE_GALLERY.md#d96-img02) · `small spaceship discovering mysterious glowing alien artifact floating in colorful space painterly concept art` — 문구 확인; 원본 미확보.
+- [D96-IMG03](REFERENCE_GALLERY.md#d96-img03) · `beautiful painterly isometric alien planet forest landed small spaceship exploration game concept art` — 문구 확인; 원본 미확보.
+- [D96-IMG04](REFERENCE_GALLERY.md#d96-img04) · `adorable round alien creature meeting astronaut in magical alien forest hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D96-IMG05](REFERENCE_GALLERY.md#d96-img05) · `cozy science fiction spaceship interior workshop cute alien crew crafting supplies painterly game concept art` — 문구 확인; 원본 미확보.
 

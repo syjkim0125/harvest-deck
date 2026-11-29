@@ -3840,6 +3840,96 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d95-img05",
       "priority": "normal",
       "displayOrder": 5
+    },
+    {
+      "id": "D96-IMG01",
+      "decisionIds": [
+        "D96"
+      ],
+      "query": "painterly science fiction small spaceship leaving orbital station beautiful 2d game concept art",
+      "purpose": "첫 항해",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d96",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d96-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D96-IMG02",
+      "decisionIds": [
+        "D96"
+      ],
+      "query": "small spaceship discovering mysterious glowing alien artifact floating in colorful space painterly concept art",
+      "purpose": "발견",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d96",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d96-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D96-IMG03",
+      "decisionIds": [
+        "D96"
+      ],
+      "query": "beautiful painterly isometric alien planet forest landed small spaceship exploration game concept art",
+      "purpose": "새 장소",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d96",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d96-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D96-IMG04",
+      "decisionIds": [
+        "D96"
+      ],
+      "query": "adorable round alien creature meeting astronaut in magical alien forest hand painted game concept art",
+      "purpose": "만남",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d96",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d96-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D96-IMG05",
+      "decisionIds": [
+        "D96"
+      ],
+      "query": "cozy science fiction spaceship interior workshop cute alien crew crafting supplies painterly game concept art",
+      "purpose": "제작",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d96",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d96-img05",
+      "priority": "normal",
+      "displayOrder": 5
     }
   ],
   "diagrams": [
@@ -4950,13 +5040,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D96",
-    "approvedThrough": "D95",
-    "pending": "D96",
+    "decisionRange": "D01–D97",
+    "approvedThrough": "D96",
+    "pending": "D97",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 139,
-    "missingChatRenderedImages": 167,
+    "exactVisibleQueries": 144,
+    "missingChatRenderedImages": 172,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",

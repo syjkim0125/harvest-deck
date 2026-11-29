@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 95건 / 미결 D96. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 96건 / 미결 D97. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -537,7 +537,12 @@
 - 대화 이미지: [D95-IMG01](REFERENCE_GALLERY.md#d95-img01) 우주 항해 · [D95-IMG02](REFERENCE_GALLERY.md#d95-img02) 외계 행성 · [D95-IMG03](REFERENCE_GALLERY.md#d95-img03) 함선 내부 · [D95-IMG04](REFERENCE_GALLERY.md#d95-img04) 정거장과 도시 · [D95-IMG05](REFERENCE_GALLERY.md#d95-img05) 전투.
 
 ## D96
-**초반 학습과 자연스러운 온보딩** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d96).
+**C. 실제 플레이 속 자연스러운 학습 + 선택적 맥락 도움·재확인** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d96).
+
+- 대화 이미지: [D96-IMG01](REFERENCE_GALLERY.md#d96-img01) 첫 항해 · [D96-IMG02](REFERENCE_GALLERY.md#d96-img02) 발견 · [D96-IMG03](REFERENCE_GALLERY.md#d96-img03) 새 장소 · [D96-IMG04](REFERENCE_GALLERY.md#d96-img04) 만남 · [D96-IMG05](REFERENCE_GALLERY.md#d96-img05) 제작.
+
+## D97
+**메뉴·인벤토리와 관리 화면** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d97).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
