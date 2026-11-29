@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 113건 / 미결 D114. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 114건 / 미결 D115. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -635,6 +635,7 @@
 **C. 자유로운 직업 해금 및 영구 숙련 보존 + 주 직업·보조 전문화 조합 + 제한적인 고유 능력 활성화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d110).
 
 - 대화 이미지: [D110-IMG01](REFERENCE_GALLERY.md#d110-img01) 초기 파일럿 · [D110-IMG02](REFERENCE_GALLERY.md#d110-img02) 공명자 해금 · [D110-IMG03](REFERENCE_GALLERY.md#d110-img03) 공명자와 파일럿 조합 · [D110-IMG04](REFERENCE_GALLERY.md#d110-img04) 캐릭터 프로필 · [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) 생명의 공명 카드 · [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) 생태 감지 카드 · [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) 긴급 기동 카드.
+- 사용자 제공 원본: [D110-CAP01](REFERENCE_GALLERY.md#d110-cap01). 비공개 Library; 최종 아트 아님.
 
 ## D111
 **C. 공통의 짧은 항해 사건 + 직업·함선별 차별화된 해결 경로 + 자발적인 탐험과 우회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d111).
@@ -652,7 +653,12 @@
 - 대화 이미지: [D113-IMG01](REFERENCE_GALLERY.md#d113-img01) Kenshi 독립 세계 · [D113-IMG02](REFERENCE_GALLERY.md#d113-img02) Bannerlord 세력 전쟁 · [D113-IMG03](REFERENCE_GALLERY.md#d113-img03) Outer Wilds 미스터리 · [D113-IMG04](REFERENCE_GALLERY.md#d113-img04) 사라진 문명 · [D113-IMG05](REFERENCE_GALLERY.md#d113-img05) 은하계 분쟁 · [D113-IMG06](REFERENCE_GALLERY.md#d113-img06) 생태계 사건 · [D113-IMG07](REFERENCE_GALLERY.md#d113-img07) 동료의 과거.
 
 ## D114
-**사건의 결과와 세계의 기억** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d114).
+**C. 실제 세계 상태의 변화 + 사건 중요도에 따른 기억·관계·평판의 차등 지속 + 회복과 새로운 기회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d114).
+
+- 대화 이미지: [D114-IMG01](REFERENCE_GALLERY.md#d114-img01) RDR2 NPC 반응 · [D114-IMG02](REFERENCE_GALLERY.md#d114-img02) RimWorld 기억·관계 · [D114-IMG03](REFERENCE_GALLERY.md#d114-img03) Shadow of War 재조우 · [D114-IMG04](REFERENCE_GALLERY.md#d114-img04) 부상 생명체 구조 · [D114-IMG05](REFERENCE_GALLERY.md#d114-img05) 생명체와 재회 · [D114-IMG06](REFERENCE_GALLERY.md#d114-img06) 신뢰 기반 발견 · [D114-IMG07](REFERENCE_GALLERY.md#d114-img07) 지원 전 정거장 · [D114-IMG08](REFERENCE_GALLERY.md#d114-img08) 지원 후 정거장.
+
+## D115
+**장기 성취와 성장 동기** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d115).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

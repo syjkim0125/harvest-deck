@@ -6581,6 +6581,150 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d113-img07",
       "priority": "normal",
       "displayOrder": 7
+    },
+    {
+      "id": "D114-IMG01",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "Red Dead Redemption 2 Arthur Morgan town NPC interaction Saint Denis gameplay screenshot",
+      "purpose": "RDR2 NPC 반응",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D114-IMG02",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "RimWorld colony character social relationships memories needs gameplay interface",
+      "purpose": "RimWorld 기억·관계",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D114-IMG03",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "Shadow of War nemesis system orc captain character encounter gameplay screenshot",
+      "purpose": "Shadow of War 재조우",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D114-IMG04",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "adorable injured small alien creature rescued by cute astronaut on colorful alien planet hand painted fantasy game art",
+      "purpose": "부상 생명체 구조",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D114-IMG05",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "adorable little alien creature returning to its family glowing mushrooms colorful magical alien forest painterly illustration",
+      "purpose": "생명체와 재회",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D114-IMG06",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "cute alien creatures surrounding chibi astronaut offering mysterious glowing crystal in secret bioluminescent forest hand painted fantasy art",
+      "purpose": "신뢰 기반 발견",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D114-IMG07",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "abandoned damaged small orbital space station dark atmosphere debris painterly science fiction art",
+      "purpose": "지원 전 정거장",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D114-IMG08",
+      "decisionIds": [
+        "D114"
+      ],
+      "query": "thriving cozy colorful orbital trading space station many small spaceships hand painted science fiction art",
+      "purpose": "지원 후 정거장",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d114",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d114-img08",
+      "priority": "normal",
+      "displayOrder": 8
     }
   ],
   "diagrams": [
@@ -7815,13 +7959,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D114",
-    "approvedThrough": "D113",
-    "pending": "D114",
+    "decisionRange": "D01–D115",
+    "approvedThrough": "D114",
+    "pending": "D115",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 281,
-    "missingChatRenderedImages": 309,
+    "exactVisibleQueries": 289,
+    "missingChatRenderedImages": 317,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
@@ -7829,7 +7973,7 @@
     ],
     "screenshot": "Prior attempt did not obtain a saved capture. Direct chat UI screenshot capability not established. D31 capture remains unrecovered.",
     "recoverySearch": "Prior retrieval yielded summaries, not a complete transcript or rendered images.",
-    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분. D112 검색 문구 8건, 실제 표시 이미지 원본 미확보. D113 검색 문구 7건, 실제 표시 이미지 원본 미확보.",
+    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분. D112 검색 문구 8건, 실제 표시 이미지 원본 미확보. D113 검색 문구 7건, 실제 표시 이미지 원본 미확보. D114 검색 문구 8건, 표시 이미지 원본 미확보. 2026-11-29 Git tree로 기존 120 SVG 파일 존재 확인, 46 외부 URL 원격 유효성 전체 재검증 미실시, D110 사용자 JPEG 비공개 Library 실제 파일 270656바이트/컨테이너 SHA256 확인.",
     "latestDownloadAttempt": {
       "date": "2026-11-27",
       "knownUrls": 26,

@@ -1,10 +1,15 @@
 # 참고 이미지 갤러리
 
-> 승인 113건 / 미결 D114. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 114건 / 미결 D115. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 309건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+
+## 사용자 제공 원본 캡처 (1건)
+
+### D110-CAP01
+portrait and role hierarchy, skill bars and active cards; not final art. [D110](DECISION_VISUAL_INDEX.md#d110) · [상세 예시](EXAMPLE_ARCHIVE.md#example-d110). 원본 비공개 Library: `/VOID CARAVAN/Design References/D110-character-profile-user-capture.jpeg`. 사용자 선호, 최종 아트 승인 아님. 공개 재호스팅 금지.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -1260,6 +1265,30 @@ Outer Wilds 미스터리. [D113](DECISION_VISUAL_INDEX.md#d113) · [당시 예�
 
 ### D113-IMG07
 동료의 과거. [D113](DECISION_VISUAL_INDEX.md#d113) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d113) · [검색 기록](CHAT_IMAGE_INDEX.md#d113). 원본/캡처 미확보.
+
+### D114-IMG01
+RDR2 NPC 반응. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG02
+RimWorld 기억·관계. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG03
+Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG04
+부상 생명체 구조. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG05
+생명체와 재회. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG06
+신뢰 기반 발견. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG07
+지원 전 정거장. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
+### D114-IMG08
+지원 후 정거장. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.
