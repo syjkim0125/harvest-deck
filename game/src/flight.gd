@@ -142,6 +142,7 @@ func begin(id: int,p: Vector2) -> void:
 				"echo": say("Recovered • 2 alloy fragments")
 				"trader": say("Merchant: a strange signal east of here.")
 				"courier": say("Courier: safe travels, captain.")
+				"moon": say("Mistwood / walk back to the ship")
 				_: say("Arrival • return whenever you choose")
 			store()
 			return

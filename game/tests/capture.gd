@@ -36,7 +36,7 @@ func run() -> void:
 	for i in range(120):scene._process(1.0/60)
 	scene.end(0)
 	if scene.world.surface.pos.distance_to(Vector2(0,220))<100:err=FAILED
-	scene.world.surface.pos=Vector2(-220,-190)
+	scene.world.surface.pos=Vector2(-155,-220)
 	scene.world.surface.creature=Vector2(-220,-240)
 	for i in range(60):scene._process(1.0/60)
 	scene.queue_redraw()
@@ -46,10 +46,15 @@ func run() -> void:
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
 	if not scene.world.surface.observed:err=FAILED
+	scene.world.surface.pos=Vector2(245,-330)
+	scene._process(0.016)
+	scene.begin(0,scene.action_rect().get_center())
+	scene.end(0)
+	if scene.world.surface.carried!=1:err=FAILED
 	scene.world.surface.pos=Vector2(0,220)
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
-	if scene.world.landed!="":err=FAILED
+	if scene.world.landed!="" or scene.world.cargo!=1:err=FAILED
 	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4)
 	scene.free()
 	quit(0 if err==OK and err2==OK and err3==OK and err4==OK else 1)

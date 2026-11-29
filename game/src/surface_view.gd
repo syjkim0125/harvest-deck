@@ -15,15 +15,15 @@ func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
-	var origin:=proj(Vector2(-450,-720),cam,sz)
+	var origin:=proj(Vector2(-800,-1270),cam,sz)
 	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
-	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(900,876)),false)
+	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
 	var objects:Array[Dictionary]=[]
 	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
 		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
 	for r in MODEL.OBSTACLES:
 		objects.append({"p":Vector2(r.x,r.y),"t":ROCK,"s":Vector2(r.z*2.5,r.z*1.9)})
-	objects.append({"p":MODEL.START+Vector2(-37,22),"t":SHIP,"s":Vector2(150,150)})
+	objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
 	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
 	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(65,65),"luma":true})
 	objects.append({"p":g.pos,"t":CAPTAIN,"s":Vector2(76,76),"hero":true})
@@ -50,7 +50,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("LUMA / move gently",Rect2(grove+Vector2(-90,-85),Vector2(180,22)),13,MINT)
 	if g.crystal_seen and not g.sampled:
 		n.center_txt("PRISM BLOOM",Rect2(crystal+Vector2(-85,-104),Vector2(170,24)),13,GOLD)
-	var ship:=proj(MODEL.START,cam,sz)
+	var ship:=proj(MODEL.START+Vector2(-105,-20),cam,sz)
 	if Rect2(60,140,sz.x-120,sz.y-310).has_point(ship):
 		n.center_txt("YOUR SHIP",Rect2(ship+Vector2(-65,10),Vector2(130,24)),13,GOLD)
 	else:
@@ -72,6 +72,8 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.panel(Rect2(22,142,sz.x-44,37),Color("#193c40",0.92))
 		n.center_txt(n.message,Rect2(22,142,sz.x-44,37),13,WHITE)
 	var action:=g.action()
+	if g.pos.distance_to(MODEL.START)<62 and g.time<12:
+		n.center_txt("Drag to explore the two paths",Rect2(0,sz.y-180,sz.x,25),15,WHITE)
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
 		n.center_txt({"return":"BOARD SHIP / RETURN","observe":"OBSERVE LUMA","sample":"COLLECT PRISM"}[action],n.action_rect(),16,MINT)
