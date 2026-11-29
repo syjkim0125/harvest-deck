@@ -6041,6 +6041,132 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d109-img14",
       "priority": "normal",
       "displayOrder": 14
+    },
+    {
+      "id": "D110-IMG01",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "cute chibi science fiction pilot astronaut adventurer goggles scarf painterly character concept art",
+      "purpose": "초기 파일럿",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D110-IMG02",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "cute chibi sci fi pilot befriending glowing alien pet creature painterly concept art",
+      "purpose": "공명자 해금",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D110-IMG03",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "adorable chibi sci fi space captain with alien creatures mystical glowing technology painterly game character concept art",
+      "purpose": "공명자와 파일럿 조합",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D110-IMG04",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "adorable chibi space captain green eyes little glowing alien companion fantasy sci fi game portrait",
+      "purpose": "캐릭터 프로필",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D110-IMG05",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "fantasy sci fi collectible card art glowing alien creature psychic bond green magical energy",
+      "purpose": "생명의 공명 카드",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D110-IMG06",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "fantasy sci fi collectible card art small alien creature emitting glowing psychic radar waves",
+      "purpose": "생태 감지 카드",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D110-IMG07",
+      "decisionIds": [
+        "D110"
+      ],
+      "query": "fantasy sci fi collectible card art small spaceship performing high speed evasive maneuver blue energy",
+      "purpose": "긴급 기동 카드",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d110",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d110-img07",
+      "priority": "normal",
+      "displayOrder": 7
     }
   ],
   "diagrams": [
@@ -7275,13 +7401,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D110",
-    "approvedThrough": "D109",
-    "pending": "D110",
+    "decisionRange": "D01–D111",
+    "approvedThrough": "D110",
+    "pending": "D111",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 251,
-    "missingChatRenderedImages": 279,
+    "exactVisibleQueries": 258,
+    "missingChatRenderedImages": 286,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
@@ -7289,7 +7415,7 @@
     ],
     "screenshot": "Prior attempt did not obtain a saved capture. Direct chat UI screenshot capability not established. D31 capture remains unrecovered.",
     "recoverySearch": "Prior retrieval yielded summaries, not a complete transcript or rendered images.",
-    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보.",
+    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보.",
     "latestDownloadAttempt": {
       "date": "2026-11-27",
       "knownUrls": 26,

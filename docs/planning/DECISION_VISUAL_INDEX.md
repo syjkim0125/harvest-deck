@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 110건 / 미결 D111. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -632,7 +632,12 @@
 - 대화 이미지: [D109-IMG01](REFERENCE_GALLERY.md#d109-img01) 랑그릿사 서사형 질문 · [D109-IMG02](REFERENCE_GALLERY.md#d109-img02) 배경 선택 · [D109-IMG03](REFERENCE_GALLERY.md#d109-img03) 초기 함선 · [D109-IMG04](REFERENCE_GALLERY.md#d109-img04) 세계관 도입 · [D109-IMG05](REFERENCE_GALLERY.md#d109-img05) 캐릭터 질문 · [D109-IMG06](REFERENCE_GALLERY.md#d109-img06) 함선 추천 · [D109-IMG07](REFERENCE_GALLERY.md#d109-img07) 첫 항해 · [D109-IMG08](REFERENCE_GALLERY.md#d109-img08) 조난 신호 질문 · [D109-IMG09](REFERENCE_GALLERY.md#d109-img09) 공명자 · [D109-IMG10](REFERENCE_GALLERY.md#d109-img10) 공허의 항해자 · [D109-IMG11](REFERENCE_GALLERY.md#d109-img11) 유물 기술자 · [D109-IMG12](REFERENCE_GALLERY.md#d109-img12) NPC 만남 · [D109-IMG13](REFERENCE_GALLERY.md#d109-img13) 숨은 의뢰 · [D109-IMG14](REFERENCE_GALLERY.md#d109-img14) 교감 행동 조건.
 
 ## D110
-**일반·히든 클래스 성장 및 활성화** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d110).
+**C. 자유로운 직업 해금 및 영구 숙련 보존 + 주 직업·보조 전문화 조합 + 제한적인 고유 능력 활성화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d110).
+
+- 대화 이미지: [D110-IMG01](REFERENCE_GALLERY.md#d110-img01) 초기 파일럿 · [D110-IMG02](REFERENCE_GALLERY.md#d110-img02) 공명자 해금 · [D110-IMG03](REFERENCE_GALLERY.md#d110-img03) 공명자와 파일럿 조합 · [D110-IMG04](REFERENCE_GALLERY.md#d110-img04) 캐릭터 프로필 · [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) 생명의 공명 카드 · [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) 생태 감지 카드 · [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) 긴급 기동 카드.
+
+## D111
+**첫 항해의 실제 플레이 흐름** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d111).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

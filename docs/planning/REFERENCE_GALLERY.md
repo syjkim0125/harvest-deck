@@ -1,10 +1,10 @@
 # 참고 이미지 갤러리
 
-> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 110건 / 미결 D111. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 279건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 286건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -21,7 +21,6 @@
 
 ### D36-IMG05
 탐색 전문가 — 폭포·유적 뒤 숨은 우회로 발견; 가림과 환경 단서. [D36](DECISION_VISUAL_INDEX.md#d36) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d36) · [검색 기록](CHAT_IMAGE_INDEX.md#d36). 원본/캡처 미확보. 사용자 선호.
-
 
 ## 현재 기획 참고 이미지
 
@@ -348,7 +347,6 @@ B 측면 단면 비교: 층별 생활·시설 표현; 지상 쿼터뷰 대체 �
 **Dungeons & Dragons: Shadow over Mystara** · [D18](DECISION_VISUAL_INDEX.md#d18)
 
 기각된 벨트스크롤 비교; 활성 참조 금지. Dungeons & Dragons: Shadow over Mystara — 이미지 출처: Bitvint에 게시된 Capcom 원작 게임 화면. [원본 주소](https://bitvint.com/cdn/shop/files/Dungeons_Dragons_Shadow_over_Mystara_1996_Arcade_Gameplay_Capcom_Fighter.png?v=1746455928&width=1000). not downloaded; not verified for public rehosting.
-
 
 ## 다른 대화 예시 이미지 카드
 ### D19-IMG01
@@ -1172,6 +1170,27 @@ NPC 만남. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARC
 
 ### D109-IMG14
 교감 행동 조건. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D110-IMG01
+초기 파일럿. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG02
+공명자 해금. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG03
+공명자와 파일럿 조합. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG04
+캐릭터 프로필. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG05
+생명의 공명 카드. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG06
+생태 감지 카드. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
+
+### D110-IMG07
+긴급 기동 카드. [D110](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110) · [검색 기록](CHAT_IMAGE_INDEX.md#d110). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

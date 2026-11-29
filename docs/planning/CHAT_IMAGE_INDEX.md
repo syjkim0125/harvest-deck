@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 110건 / 미결 D111. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 279건: 검색 문구 확인 251건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 286건: 검색 문구 확인 258건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -366,4 +366,13 @@
 - [D109-IMG12](REFERENCE_GALLERY.md#d109-img12) · `cozy alien spaceport tavern cute science fiction characters painterly indie game environment` — 문구 확인; 원본 미확보.
 - [D109-IMG13](REFERENCE_GALLERY.md#d109-img13) · `mysterious bioluminescent alien forest glowing plants cute creatures painterly fantasy game environment` — 문구 확인; 원본 미확보.
 - [D109-IMG14](REFERENCE_GALLERY.md#d109-img14) · `cute astronaut kneeling befriending magical glowing alien creature painterly game artwork` — 문구 확인; 원본 미확보.
+
+## D110
+- [D110-IMG01](REFERENCE_GALLERY.md#d110-img01) · `cute chibi science fiction pilot astronaut adventurer goggles scarf painterly character concept art` — 문구 확인; 원본 미확보.
+- [D110-IMG02](REFERENCE_GALLERY.md#d110-img02) · `cute chibi sci fi pilot befriending glowing alien pet creature painterly concept art` — 문구 확인; 원본 미확보.
+- [D110-IMG03](REFERENCE_GALLERY.md#d110-img03) · `adorable chibi sci fi space captain with alien creatures mystical glowing technology painterly game character concept art` — 문구 확인; 원본 미확보.
+- [D110-IMG04](REFERENCE_GALLERY.md#d110-img04) · `adorable chibi space captain green eyes little glowing alien companion fantasy sci fi game portrait` — 문구 확인; 원본 미확보.
+- [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) · `fantasy sci fi collectible card art glowing alien creature psychic bond green magical energy` — 문구 확인; 원본 미확보.
+- [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) · `fantasy sci fi collectible card art small alien creature emitting glowing psychic radar waves` — 문구 확인; 원본 미확보.
+- [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) · `fantasy sci fi collectible card art small spaceship performing high speed evasive maneuver blue energy` — 문구 확인; 원본 미확보.
 
