@@ -6,6 +6,8 @@ const MOON = preload("res://art/verdant-moon.svg")
 const PORT = preload("res://art/port.svg")
 const NPC = preload("res://art/freighter.svg")
 const RELAY = preload("res://art/relay.svg")
+const SURFACE_VIEW = preload("res://src/surface_view.gd")
+var ground_view := SURFACE_VIEW.new()
 const INK := Color("#101a2a")
 const WHITE := Color("#e9ecdf")
 const MINT := Color("#a7ebd7")
@@ -122,7 +124,14 @@ func begin(id: int,p: Vector2) -> void:
 	if paused: return
 	resume_audio()
 	if action_rect().has_point(p):
-		if not world.landed.is_empty():
+		if world.landed=="moon":
+			var act:=world.surface.interact()
+			if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
+			elif act=="observe": say("Luma trusts you / species recorded")
+			elif act=="sample": say("Prism sample / bring it to your ship")
+			store()
+			if not act.is_empty(): return
+		elif not world.landed.is_empty():
 			world.launch()
 			say("Undocked • continue your voyage")
 			store()
@@ -133,10 +142,11 @@ func begin(id: int,p: Vector2) -> void:
 				"echo": say("Recovered • 2 alloy fragments")
 				"trader": say("Merchant: a strange signal east of here.")
 				"courier": say("Courier: safe travels, captain.")
+				"moon": say("Mistwood / walk back to the ship")
 				_: say("Arrival • return whenever you choose")
 			store()
 			return
-	if not world.landed.is_empty(): return
+	if world.landed=="port": return
 	finger = id
 	start = p
 	pointer = p
@@ -251,6 +261,10 @@ func edge_hint(id: String,label: String,col: Color) -> void:
 
 func _draw() -> void:
 	var sz := get_viewport_rect().size
+	if world.landed=="moon":
+		ground_view.paint(self,world.surface,sz,world.cargo)
+		if paused: paint_pause(sz)
+		return
 	draw_texture_rect(SKY,Rect2(Vector2.ZERO,sz),false)
 	for s in stars:
 		var p := Vector2(fposmod(s.x-cam.x*0.23,sz.x),fposmod(s.y-cam.y*0.23,sz.y))
@@ -294,10 +308,12 @@ func _draw() -> void:
 		draw_circle(start+steer*36,6,Color("#c0ede0",0.75))
 	paint_hud(sz)
 	if not world.landed.is_empty(): paint_arrival(sz)
-	if paused:
-		panel(Rect2(36,sz.y/2-76,sz.x-72,152),Color("#152438",0.98))
-		center_txt("FLIGHT PAUSED",Rect2(36,sz.y/2-58,sz.x-72,50),25,MINT)
-		center_txt("Tap II to resume",Rect2(36,sz.y/2,sz.x-72,35),15,WHITE)
+	if paused: paint_pause(sz)
+
+func paint_pause(sz: Vector2) -> void:
+	panel(Rect2(36,sz.y/2-76,sz.x-72,152),Color("#152438",0.98))
+	center_txt("PAUSED",Rect2(36,sz.y/2-58,sz.x-72,50),25,MINT)
+	center_txt("Tap pause to resume",Rect2(36,sz.y/2,sz.x-72,35),15,WHITE)
 
 func paint_hud(sz: Vector2) -> void:
 	panel(Rect2(16,18,sz.x-140,66),Color("#0c1b2b",0.94))
@@ -325,8 +341,8 @@ func paint_hud(sz: Vector2) -> void:
 		center_txt("Explore at your own pace",Rect2(0,sz.y-81,sz.x,26),12,MINT)
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
-	txt("FIRST LIGHT   /   M1 PLAYABLE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("FIRST LIGHT   /   M2 SURFACE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
+	txt("v0.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
