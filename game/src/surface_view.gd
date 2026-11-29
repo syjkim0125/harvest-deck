@@ -221,8 +221,8 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			var cycle:Rect2=n.cycle_rect()
 			n.panel(cycle,Color("#35464e"))
 			n.center_txt("CYCLE 1",cycle,12,WHITE)
-		n.panel(n.attack_rect(),Color("#745348") if g.attack_left<=0 else Color("#34454b"))
-		n.center_txt("STRIKE",n.attack_rect(),15,WHITE)
+		n.panel(n.attack_rect(),Color("#745348") if g.attack_left<=0 or (g.attack_resolved and g.attack_left<=g.ATTACK_BUFFER_WINDOW and not g.buffered_attack) else Color("#34454b"))
+		n.center_txt("QUEUED" if g.buffered_attack else "STRIKE",n.attack_rect(),15,MINT if g.buffered_attack else WHITE)
 		n.panel(n.evade_rect(),Color("#28585a") if g.dodge_cd<=0 else Color("#34454b"))
 		n.center_txt("EVADE",n.evade_rect(),15,WHITE)
 	if not g.danger() and g.pos.distance_to(MODEL.START)<62:
@@ -231,4 +231,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.8",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.9",Vector2(sz.x-53,sz.y-19),11,GOLD)
