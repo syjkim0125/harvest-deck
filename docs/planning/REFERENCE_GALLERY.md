@@ -4,7 +4,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 115개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 226건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 242건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -955,6 +955,54 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 
 ### D104-IMG12
 외계 함선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D105-IMG01
+독립 아트 A. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG02
+독립 아트 A. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG03
+색상 변주 B. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG04
+색상 변주 B. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG05
+회화적 생태 C. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG06
+회화적 광물 C. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG07
+회화적 빙하 C. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG08
+발광 숲. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG09
+광물 사막. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG10
+빙하. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG11
+부유 군도. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG12
+문명 산업. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG13
+회화적 깊이. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG14
+빛과 색상. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG15
+생태 개성. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
+
+### D105-IMG16
+랜드마크. [D105](DECISION_VISUAL_INDEX.md#d105) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d105) · [검색 기록](CHAT_IMAGE_INDEX.md#d105). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

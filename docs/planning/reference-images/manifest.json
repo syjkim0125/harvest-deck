@@ -4902,6 +4902,294 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d104-img12",
       "priority": "normal",
       "displayOrder": 12
+    },
+    {
+      "id": "D105-IMG01",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "surreal alien planet psychedelic colorful landscape game concept art",
+      "purpose": "독립 아트 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D105-IMG02",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "dark monochrome biomechanical alien planet landscape science fiction concept art",
+      "purpose": "독립 아트 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D105-IMG03",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "procedural generated alien planet colorful blue forest No Mans Sky landscape",
+      "purpose": "색상 변주 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D105-IMG04",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "procedural generated alien planet red forest No Mans Sky landscape",
+      "purpose": "색상 변주 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D105-IMG05",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful hand painted bioluminescent alien forest fantasy science fiction game environment",
+      "purpose": "회화적 생태 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D105-IMG06",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful hand painted alien crystal desert colorful fantasy science fiction game environment",
+      "purpose": "회화적 광물 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D105-IMG07",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful hand painted frozen alien planet ancient ruins fantasy science fiction game environment",
+      "purpose": "회화적 빙하 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D105-IMG08",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful lush alien forest giant bioluminescent mushrooms turquoise glowing plants tiny cute alien animals hand painted isometric game environment",
+      "purpose": "발광 숲",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D105-IMG09",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful alien desert landscape giant colorful crystal formations ancient alien ruins orange purple sky hand painted fantasy sci fi game environment",
+      "purpose": "광물 사막",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D105-IMG10",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful painterly frozen alien planet landscape turquoise ice caves ancient ruins aurora snow fantasy science fiction game concept art",
+      "purpose": "빙하",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D105-IMG11",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "beautiful floating alien islands waterfalls enormous floating alien whale creatures clouds colorful hand painted fantasy sci fi game environment",
+      "purpose": "부유 군도",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img11",
+      "priority": "normal",
+      "displayOrder": 11
+    },
+    {
+      "id": "D105-IMG12",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "cozy beautiful futuristic alien space station market city colorful lights cute alien inhabitants hand painted isometric game environment",
+      "purpose": "문명 산업",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img12",
+      "priority": "normal",
+      "displayOrder": 12
+    },
+    {
+      "id": "D105-IMG13",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "Vanillaware Odin Sphere Leifthrasir beautiful hand painted forest background gameplay",
+      "purpose": "회화적 깊이",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img13",
+      "priority": "normal",
+      "displayOrder": 13
+    },
+    {
+      "id": "D105-IMG14",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "Hades II beautiful colorful hand painted environments Crossroads gameplay",
+      "purpose": "빛과 색상",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img14",
+      "priority": "normal",
+      "displayOrder": 14
+    },
+    {
+      "id": "D105-IMG15",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "Subnautica glowing alien underwater mushroom forest biome gameplay",
+      "purpose": "생태 개성",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img15",
+      "priority": "normal",
+      "displayOrder": 15
+    },
+    {
+      "id": "D105-IMG16",
+      "decisionIds": [
+        "D105"
+      ],
+      "query": "Zelda Breath of the Wild beautiful landscape distant mountain landmark exploration gameplay",
+      "purpose": "랜드마크",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d105",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d105-img16",
+      "priority": "normal",
+      "displayOrder": 16
     }
   ],
   "diagrams": [
@@ -6072,13 +6360,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D105",
-    "approvedThrough": "D104",
-    "pending": "D105",
+    "decisionRange": "D01–D107",
+    "approvedThrough": "D106",
+    "pending": "D107",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 198,
-    "missingChatRenderedImages": 226,
+    "exactVisibleQueries": 214,
+    "missingChatRenderedImages": 242,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
