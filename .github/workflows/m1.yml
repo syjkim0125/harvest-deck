@@ -40,6 +40,7 @@ jobs:
           godot --headless --script tests/test_feel.gd
           godot --headless --script tests/test_tactics.gd
           godot --headless --script tests/test_rhythm.gd
+          godot --headless --script tests/test_tactical_rhythm.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -93,11 +94,20 @@ jobs:
         with:
           name: cycle02-rhythm-comparison
           path: game/build/rhythm/
+      - name: Render cycle03 action and tactical alternatives
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_tactical_rhythm.gd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle03-tactical-rhythm-comparison
+          path: game/build/tactical-rhythm/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-rhythm-v0.9"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-tactical-rhythm-v0.10"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
