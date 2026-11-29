@@ -103,11 +103,28 @@ jobs:
         with:
           name: cycle03-tactical-rhythm-comparison
           path: game/build/tactical-rhythm/
+      - name: Render cycle04 readability comparison
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: |
+          xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_readability.gd
+          python3 - <<'PY'
+          import json, pathlib
+          p=pathlib.Path("build/readability")
+          assert json.loads((p/"baseline.json").read_text())==json.loads((p/"candidate.json").read_text())
+          assert len(list(p.glob("*.png")))==26
+          print("Cycle04 presentation-only trace parity")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle04-readability-comparison
+          path: game/build/readability/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-tactical-rhythm-v0.10"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-readability-v0.11"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
