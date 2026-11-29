@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {dirname,resolve} from 'node:path';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 function renderVisualViews(m,history){
- const ds=[...history.matchAll(/^\| (D\d{2})( \(미결\))? \| ([^|]+) \|/gm)].map(([,id,pending,title])=>({id,pending:!!pending,title:title.trim()}));
+ const ds=[...history.matchAll(/^\| (D\d{2,})( \(미결\))? \| ([^|]+) \|/gm)].map(([,id,pending,title])=>({id,pending:!!pending,title:title.trim()}));
  const a=x=>x.toLowerCase(),dl=id=>`[${id}](DECISION_VISUAL_INDEX.md#${a(id)})`,gl=e=>`[${e.id}](REFERENCE_GALLERY.md#${a(e.id)})`,sl=e=>`[${e.id}: ${e.purpose}](${e.path.replace(/^docs\/planning\//,"")})`;
  const exact=m.chatExamples.filter(e=>e.sourceEvidence.startsWith("exact query")).length, missing=m.chatExamples.filter(e=>!e.localFile&&!e.url), liked=m.chatExamples.filter(e=>e.priority?.startsWith("user-liked"));
  const head=`> 승인 ${ds.filter(d=>!d.pending).length}건 / 미결 ${ds.filter(d=>d.pending).map(d=>d.id).join(", ")||"없음"}. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.\n\n`;

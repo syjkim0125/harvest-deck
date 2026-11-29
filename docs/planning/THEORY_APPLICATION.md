@@ -110,3 +110,6 @@ NPC의 실제 업무와 전문성 변화 및 생명체 종별 능력·교감 성
 
 ## D48 적용 및 검증 (가설)
 기본 함선 정체성(D32)과 공간/수용 제약이 유지되고, 기능 모듈 선택이 실제 시설 이용과 탐험/경제의 새로운 기회를 제공하는지 확인. 관리 화면과 실제 공간/동료 역할 일치, 설치/교체 실패의 설명 및 모바일 조작 부담을 검증. 모듈 규격·비용·자원 제약 및 실제 플레이 테스트 미실시.
+
+## 2026-11-29 실제 사용자 피드백 기반 검증 보강
+[재미 중심 설계 보강](FUN_FIRST_DESIGN_STUDY.md) — P0 D23/D94/D106 동일 공격 명중·실패 전후 비교 및 단일 접촉 이벤트/연속 프레임, P1 D11/D19/D25/D29/D101 환경 단서→활용 가능한 정보→다른 선택, P2 D42–49/D102 실제 업무 산출·우선순위·기회비용, P3 D28/D50 탐험→본거지 활용→다음 탐험. [Koster 2025](https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/), [Lin et al. 2022](https://arxiv.org/abs/2208.06155), [Nintendo GDC](https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions), [Subnautica GDC](https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann), [MINTROCKET PR](https://pressmintrocket.oopy.io/dave_the_diver), Bugbyte 공식 업데이트. 이미지에서 움직임/실제 인과 추정 금지. 인간 재미 평가 실패를 기록, 기존 연구 및 D 승인 유지. 구체 실험 값은 후보.

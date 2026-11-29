@@ -1,10 +1,10 @@
 # 참고 이미지 갤러리
 
-> 승인 99건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 117개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 265건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 265건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -21,6 +21,7 @@
 
 ### D36-IMG05
 탐색 전문가 — 폭포·유적 뒤 숨은 우회로 발견; 가림과 환경 단서. [D36](DECISION_VISUAL_INDEX.md#d36) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d36) · [검색 기록](CHAT_IMAGE_INDEX.md#d36). 원본/캡처 미확보. 사용자 선호.
+
 
 ## 현재 기획 참고 이미지
 
@@ -185,6 +186,62 @@ C 승선·이동 공간 후보: 내부 인물 가독성; 전투 입력 및 UI �
 
 기존 정거장 상업 구역 참고. RPG Site screenshot. [원본 주소](https://images.rpgsite.net/image/da49c9a1/153351/original/The-Outer-Worlds-2_20250608_02.png). not downloaded; not verified for public rehosting.
 
+### REF-39
+**Absolum — contact silhouette** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+![Absolum — contact silhouette](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg)
+
+공격자의 자세, 길게 이어지는 발광 궤적과 충돌 지점 대비. 실제 프레임 타이밍은 미확인. PlayStation 상품 페이지의 공식 홍보 게임 장면. [원본 주소](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg). not downloaded; not verified for public rehosting.
+
+### REF-40
+**Hades II — readable attack area** · [D20](DECISION_VISUAL_INDEX.md#d20) · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+![Hades II — readable attack area](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
+
+쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음. Jeuxvideo 기사 게임 화면, EA 버전. [원본 주소](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png). not downloaded; not verified for public rehosting.
+
+### REF-41
+**Zelda BOTW — landmark and terrain** · [D11](DECISION_VISUAL_INDEX.md#d11) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
+
+![Zelda BOTW — landmark and terrain](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png)
+
+설원 지형과 주황 발광 유적의 대비, 멀리서 목적을 추론하는 시각적 유인. 사당 복제 금지. SUPERJUMP 리뷰 스크린샷. [원본 주소](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png). not downloaded; not verified for public rehosting.
+
+### REF-42
+**Subnautica — glowing cave and scanner** · [D19](DECISION_VISUAL_INDEX.md#d19) · [D24](DECISION_VISUAL_INDEX.md#d24) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
+
+![Subnautica — glowing cave and scanner](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1)
+
+빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님. WayTooManyGames 2018 PC 리뷰 스크린샷. [원본 주소](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1). not downloaded; not verified for public rehosting.
+
+### REF-43
+**Space Haven — jobs and physical facilities** · [D42](DECISION_VISUAL_INDEX.md#d42) · [D43](DECISION_VISUAL_INDEX.md#d43) · [D46](DECISION_VISUAL_INDEX.md#d46) · [D47](DECISION_VISUAL_INDEX.md#d47) · [D49](DECISION_VISUAL_INDEX.md#d49) · [D102](DECISION_VISUAL_INDEX.md#d102)
+
+![Space Haven — jobs and physical facilities](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/)
+
+작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지. Steam 커뮤니티 사용자 가이드 스크린샷. [원본 주소](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/). not downloaded; not verified for public rehosting.
+
+### REF-44
+**DAVE THE DIVER — capture and recovery** · [D26](DECISION_VISUAL_INDEX.md#d26) · [D27](DECISION_VISUAL_INDEX.md#d27) · [D28](DECISION_VISUAL_INDEX.md#d28) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D50](DECISION_VISUAL_INDEX.md#d50) · [D68](DECISION_VISUAL_INDEX.md#d68)
+
+![DAVE THE DIVER — capture and recovery](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg)
+
+직접 채집 시 조작과 보상의 연결; REF-04 식당 화면과 짝지어 획득→활용→다음 탐험 비교. 강제 낮밤 금지. MHN 기사 게임 화면. [원본 주소](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg). not downloaded; not verified for public rehosting.
+
+### REF-45
+**Chainsaw Juice King — promotional action preview** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D26](DECISION_VISUAL_INDEX.md#d26) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+![Chainsaw Juice King — promotional action preview](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840)
+
+귀여운 실루엣, 절단 결과의 시각적 즉시성 후보. 실제 연속 타격·진동·화면 흔들림은 원본 영상 검증 필요; 과일게임/체인소 시스템 복원 금지. SayGames 공식 홍보 이미지; 합성 홍보물. [원본 주소](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840). not downloaded; not verified for public rehosting.
+
+### REF-46
+**Space Haven — work and character state** · [D38](DECISION_VISUAL_INDEX.md#d38) · [D41](DECISION_VISUAL_INDEX.md#d41) · [D42](DECISION_VISUAL_INDEX.md#d42) · [D44](DECISION_VISUAL_INDEX.md#d44) · [D46](DECISION_VISUAL_INDEX.md#d46) · [D102](DECISION_VISUAL_INDEX.md#d102)
+
+![Space Haven — work and character state](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
+
+시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지. Eneba 비교 기사 게임 스크린샷. [원본 주소](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg). not downloaded; not verified for public rehosting.
+
 ## 후속 검토 후보
 
 ### REF-04
@@ -192,7 +249,7 @@ C 승선·이동 공간 후보: 내부 인물 가독성; 전투 입력 및 UI �
 
 ![DAVE THE DIVER](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg)
 
-귀환과 탐험 보상 후보; 강제 낮밤 루프 제외. DAVE THE DIVER — 이미지 출처: Nintendo 공식 게임 페이지 / MINTROCKET 제공. [원본 주소](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). not downloaded; not verified for public rehosting.
+귀환과 탐험 보상 후보; 강제 낮밤 루프 제외; REF-44와 함께 탐험 획득물→활용→장비 준비 원리 연구. DAVE THE DIVER — 이미지 출처: Nintendo 공식 게임 페이지 / MINTROCKET 제공. [원본 주소](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-09
 **Monster Sanctuary** · [D24](DECISION_VISUAL_INDEX.md#d24) · [D29](DECISION_VISUAL_INDEX.md#d29)
@@ -291,6 +348,7 @@ B 측면 단면 비교: 층별 생활·시설 표현; 지상 쿼터뷰 대체 �
 **Dungeons & Dragons: Shadow over Mystara** · [D18](DECISION_VISUAL_INDEX.md#d18)
 
 기각된 벨트스크롤 비교; 활성 참조 금지. Dungeons & Dragons: Shadow over Mystara — 이미지 출처: Bitvint에 게시된 Capcom 원작 게임 화면. [원본 주소](https://bitvint.com/cdn/shop/files/Dungeons_Dragons_Shadow_over_Mystara_1996_Arcade_Gameplay_Capcom_Fighter.png?v=1746455928&width=1000). not downloaded; not verified for public rehosting.
+
 
 ## 다른 대화 예시 이미지 카드
 ### D19-IMG01
@@ -1080,5 +1138,8 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 - **Subnautica**: [공식/PR](https://unknownworlds.com/en/pages/press) — 공식 미디어 페이지 확인.
 - **Starsector**: [공식/PR](https://www.terminals.io/games/starsector) — 개발사 정보 및 Press Kit 링크 확인.
 - **Space Haven**: [공식/PR](https://bugbyte.fi/press/) — 공식 Press 페이지 검색 결과에 스크린샷 ZIP 안내 확인; 직접 바이너리 미확보.
+- **DAVE THE DIVER**: [공식/PR](https://pressmintrocket.oopy.io/dave_the_diver) — 2026-11-29 공식 PR 설명 확인, 탐험/식당/장비 재투자 연결; 영상 미재생.
+- **Chainsaw Juice King**: [공식/PR](https://say.games/news/chainsaw-juice-king-launch/) — 2026-11-29 공식 소개 검색 확인; 타격 모션 원본 영상 미검증.
+- **Space Haven update notes**: [공식/PR](https://store.steampowered.com/oldnews/?appgroupname=Space+Haven&appids=979110&enddate=1775026800&feed=steam_community_announcements) — 업무 우선순위 AI 변경 공식 기록; 원본 영상 미재생.
 
 공개 재호스팅 권리 확인 후만 파일 추가. [출처 증거](REFERENCE_EVIDENCE.md) · [연구](REFERENCES.md).

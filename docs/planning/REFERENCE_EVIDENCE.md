@@ -64,3 +64,40 @@
 
 ## 2026-11-27 원본 확보 재시도
 [복구 기록](IMAGE_RECOVERY_20261127.md). GitHub API public 확인. 26개 URL의 20개 호스트 전체 DNS 실패 및 REF-26 다운로드 실패. 실제 신규 외부 파일 0개. 기존 59 검색 기록은 정확 원본 미확보. 별도 로컬 복구 도구 추가(네트워크 정상 환경에서 수동 실행).
+
+## 2026-11-29 FUN FIRST 보강 이미지
+실제 이미지 검색 결과에서 표시·URL 확인. 파일 다운로드/재호스팅 권리·정확한 원본 채팅 동일성 미확인. 정지 이미지에서 실제 타이밍/시스템 결과는 판정하지 않는다. [적용 연구](FUN_FIRST_DESIGN_STUDY.md).
+
+### REF-39 — Absolum — contact silhouette
+![Absolum — contact silhouette](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg)
+- [원본 페이지](https://ps.playstation.com/M06wYT9MQa) · [직접 이미지](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg) · PlayStation 상품 페이지의 공식 홍보 게임 장면. 공격자의 자세, 길게 이어지는 발광 궤적과 충돌 지점 대비. 실제 프레임 타이밍은 미확인. 연결 D23, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-40 — Hades II — readable attack area
+![Hades II — readable attack area](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
+- [원본 페이지](https://www.jeuxvideo.com/news/1882761/hades-2-5-choses-que-j-aurais-aime-savoir-avant-de-commencer-a-jouer-a-l-acces-anticipe.htm) · [직접 이미지](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png) · Jeuxvideo 기사 게임 화면, EA 버전. 쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음. 연결 D20, D23, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-41 — Zelda BOTW — landmark and terrain
+![Zelda BOTW — landmark and terrain](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png)
+- [원본 페이지](https://www.superjumpmagazine.com/the-legend-of-zelda-breath-of-the-wild-review/) · [직접 이미지](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png) · SUPERJUMP 리뷰 스크린샷. 설원 지형과 주황 발광 유적의 대비, 멀리서 목적을 추론하는 시각적 유인. 사당 복제 금지. 연결 D11, D19, D25, D29, D101, D105. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-42 — Subnautica — glowing cave and scanner
+![Subnautica — glowing cave and scanner](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1)
+- [원본 페이지](https://waytoomany.games/2018/03/12/review-subnautica-pc/) · [직접 이미지](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1) · WayTooManyGames 2018 PC 리뷰 스크린샷. 빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님. 연결 D19, D24, D25, D29, D101, D105. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-43 — Space Haven — jobs and physical facilities
+![Space Haven — jobs and physical facilities](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/)
+- [원본 페이지](https://steamcommunity.com/sharedfiles/filedetails/?id=2105271294) · [직접 이미지](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/) · Steam 커뮤니티 사용자 가이드 스크린샷. 작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지. 연결 D42, D43, D46, D47, D49, D102. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-44 — DAVE THE DIVER — capture and recovery
+![DAVE THE DIVER — capture and recovery](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg)
+- [원본 페이지](https://www.mhnse.com/news/articleView.html?idxno=153730) · [직접 이미지](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg) · MHN 기사 게임 화면. 직접 채집 시 조작과 보상의 연결; REF-04 식당 화면과 짝지어 획득→활용→다음 탐험 비교. 강제 낮밤 금지. 연결 D26, D27, D28, D29, D50, D68. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-45 — Chainsaw Juice King — promotional action preview
+![Chainsaw Juice King — promotional action preview](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840)
+- [원본 페이지](https://blog.say.games/posts/saygames-reports-300-million-in-idle-arcades-revenue-partners-with-loadcomplete-to-launch-chainsaw-juice-king) · [직접 이미지](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840) · SayGames 공식 홍보 이미지; 합성 홍보물. 귀여운 실루엣, 절단 결과의 시각적 즉시성 후보. 실제 연속 타격·진동·화면 흔들림은 원본 영상 검증 필요; 과일게임/체인소 시스템 복원 금지. 연결 D23, D26, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+### REF-46 — Space Haven — work and character state
+![Space Haven — work and character state](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
+- [원본 페이지](https://www.eneba.com/hub/games/games-like-rimworld/) · [직접 이미지](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg) · Eneba 비교 기사 게임 스크린샷. 시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지. 연결 D38, D41, D42, D44, D46, D102. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
+
+REF-04 동일 이미지 URL(닌텐도 식당 장면) 검색 표시 재확인: [출처](https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/DAVE-THE-DIVER-2439847.html) · [이미지](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). Bugbyte Press 페이지 직접 open 404; Steam 공식 업데이트로 업무 우선순위 보강, 원본 압축 파일 미확보. MINTROCKET 공식 PR 본문 탐험→식당→재투자 확인. Chainsaw Juice King 공식 소개 및 홍보물 확인, 실제 타격 영상 미확인.

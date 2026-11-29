@@ -514,3 +514,16 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 - D107 [정거장 내부 동선](visuals/107-settlement-layout-proposal.svg) — 인라인 도식 재구성, 최종 지도 아님.
 
 - D108 [카드·맥락 손패 비교](visuals/108-contextual-card-proposal.svg) — 이전 예시 재구성, 가상 데이터·최종 UI 아님.
+
+## 2026-11-29 재미 중심 신규 자체 도식 (연구 가설)
+### SVG-FUN-01 — 타격의 시간 구조와 실제 접촉 이벤트
+![타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg)
+연결: [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106). 신규 설명 SVG, 최종 아트/기획 승인 아님.
+
+### SVG-FUN-02 — 환경 단서에서 정보와 다음 선택으로 이어지는 탐험
+![환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg)
+연결: [D11](DECISION_VISUAL_INDEX.md#d11) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105). 신규 설명 SVG, 최종 아트/기획 승인 아님.
+
+### SVG-FUN-03 — 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결
+![승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg)
+연결: [D42](DECISION_VISUAL_INDEX.md#d42) · [D43](DECISION_VISUAL_INDEX.md#d43) · [D44](DECISION_VISUAL_INDEX.md#d44) · [D46](DECISION_VISUAL_INDEX.md#d46) · [D49](DECISION_VISUAL_INDEX.md#d49) · [D50](DECISION_VISUAL_INDEX.md#d50) · [D68](DECISION_VISUAL_INDEX.md#d68) · [D102](DECISION_VISUAL_INDEX.md#d102). 신규 설명 SVG, 최종 아트/기획 승인 아님.

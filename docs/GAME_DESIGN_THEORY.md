@@ -100,3 +100,6 @@ Historical implementation workflow retired. Current gate: GDD decision → examp
 
 ## Zelda exploration research
 See EXP-Z01–06 in [GDD](LIVING_GALAXY_VISION.md#4-탐험-연구-사용자가-젤다를-레퍼런스로-채택-세부-적용은-가설). User video P35fOgNdx_k pending original verification.
+
+## 2026-11-29 보강 인덱스
+v0.6 사용자 재미 평가 실패에 대응한 [P0–P3 상세 실험·근거·이미지](planning/FUN_FIRST_DESIGN_STUDY.md). Lin et al. IEEE GEM 2022 [초록](https://arxiv.org/abs/2208.06155), [Koster 2025](https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/), [MINTROCKET 공식 PR](https://pressmintrocket.oopy.io/dave_the_diver), Bugbyte 업무 우선순위 업데이트와 Nintendo/Subnautica GDC 자료를 연결. 논문 초록/공식 소개/게임 정적 화면 검증과 실제 영상/플레이 실험은 별개.

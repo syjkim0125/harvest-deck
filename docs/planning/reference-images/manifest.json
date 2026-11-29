@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "repositoryVisibility": "public",
   "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분.",
   "entries": [
@@ -71,9 +71,10 @@
         "D28",
         "D29"
       ],
-      "referencePurpose": "귀환과 탐험 보상 후보; 강제 낮밤 루프 제외",
-      "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
-      "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준"
+      "referencePurpose": "귀환과 탐험 보상 후보; 강제 낮밤 루프 제외; REF-44와 함께 탐험 획득물→활용→장비 준비 원리 연구",
+      "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified; 2026-11-29 same URL visible image search result, restaurant screenshot; not recovered chat original",
+      "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
+      "page": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/DAVE-THE-DIVER-2439847.html"
     },
     {
       "id": "REF-05",
@@ -639,6 +640,175 @@
       "referencePurpose": "시설과 동료의 방어 배치 참고; 원작 함정 중심 설계 채택 아님",
       "mappingEvidence": "2026-11-28 web image search returned visible image and URL; substitute for D53-IMG09, not recovered original",
       "exclusions": "비교·분위기 참고만; 원작 IP·UI·아트 복제 금지; 최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-39",
+      "title": "Absolum — contact silhouette",
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg",
+      "page": "https://ps.playstation.com/M06wYT9MQa",
+      "source": "PlayStation 상품 페이지의 공식 홍보 게임 장면",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D23",
+        "D94",
+        "D106"
+      ],
+      "referencePurpose": "공격자의 자세, 길게 이어지는 발광 궤적과 충돌 지점 대비. 실제 프레임 타이밍은 미확인",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-40",
+      "title": "Hades II — readable attack area",
+      "url": "https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png",
+      "page": "https://www.jeuxvideo.com/news/1882761/hades-2-5-choses-que-j-aurais-aime-savoir-avant-de-commencer-a-jouer-a-l-acces-anticipe.htm",
+      "source": "Jeuxvideo 기사 게임 화면, EA 버전",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D20",
+        "D23",
+        "D94",
+        "D106"
+      ],
+      "referencePurpose": "쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-41",
+      "title": "Zelda BOTW — landmark and terrain",
+      "url": "https://www.superjumpmagazine.com/content/images/2022/02/image-18.png",
+      "page": "https://www.superjumpmagazine.com/the-legend-of-zelda-breath-of-the-wild-review/",
+      "source": "SUPERJUMP 리뷰 스크린샷",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D11",
+        "D19",
+        "D25",
+        "D29",
+        "D101",
+        "D105"
+      ],
+      "referencePurpose": "설원 지형과 주황 발광 유적의 대비, 멀리서 목적을 추론하는 시각적 유인. 사당 복제 금지",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-42",
+      "title": "Subnautica — glowing cave and scanner",
+      "url": "https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1",
+      "page": "https://waytoomany.games/2018/03/12/review-subnautica-pc/",
+      "source": "WayTooManyGames 2018 PC 리뷰 스크린샷",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D19",
+        "D24",
+        "D25",
+        "D29",
+        "D101",
+        "D105"
+      ],
+      "referencePurpose": "빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-43",
+      "title": "Space Haven — jobs and physical facilities",
+      "url": "https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/",
+      "page": "https://steamcommunity.com/sharedfiles/filedetails/?id=2105271294",
+      "source": "Steam 커뮤니티 사용자 가이드 스크린샷",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D42",
+        "D43",
+        "D46",
+        "D47",
+        "D49",
+        "D102"
+      ],
+      "referencePurpose": "작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-44",
+      "title": "DAVE THE DIVER — capture and recovery",
+      "url": "https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg",
+      "page": "https://www.mhnse.com/news/articleView.html?idxno=153730",
+      "source": "MHN 기사 게임 화면",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D26",
+        "D27",
+        "D28",
+        "D29",
+        "D50",
+        "D68"
+      ],
+      "referencePurpose": "직접 채집 시 조작과 보상의 연결; REF-04 식당 화면과 짝지어 획득→활용→다음 탐험 비교. 강제 낮밤 금지",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-45",
+      "title": "Chainsaw Juice King — promotional action preview",
+      "url": "https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840",
+      "page": "https://blog.say.games/posts/saygames-reports-300-million-in-idle-arcades-revenue-partners-with-loadcomplete-to-launch-chainsaw-juice-king",
+      "source": "SayGames 공식 홍보 이미지; 합성 홍보물",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D23",
+        "D26",
+        "D94",
+        "D106"
+      ],
+      "referencePurpose": "귀여운 실루엣, 절단 결과의 시각적 즉시성 후보. 실제 연속 타격·진동·화면 흔들림은 원본 영상 검증 필요; 과일게임/체인소 시스템 복원 금지",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-46",
+      "title": "Space Haven — work and character state",
+      "url": "https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg",
+      "page": "https://www.eneba.com/hub/games/games-like-rimworld/",
+      "source": "Eneba 비교 기사 게임 스크린샷",
+      "status": "active",
+      "role": "supplemental-reference",
+      "bytes": "not downloaded",
+      "license": "not verified for public rehosting",
+      "decisionIds": [
+        "D38",
+        "D41",
+        "D42",
+        "D44",
+        "D46",
+        "D102"
+      ],
+      "referencePurpose": "시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지",
+      "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
+      "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
     }
   ],
   "kits": [
@@ -677,6 +847,21 @@
       "page": "https://bugbyte.fi/press/",
       "archive": null,
       "status": "공식 Press 페이지 검색 결과에 스크린샷 ZIP 안내 확인; 직접 바이너리 미확보"
+    },
+    {
+      "game": "DAVE THE DIVER",
+      "page": "https://pressmintrocket.oopy.io/dave_the_diver",
+      "status": "2026-11-29 공식 PR 설명 확인, 탐험/식당/장비 재투자 연결; 영상 미재생"
+    },
+    {
+      "game": "Chainsaw Juice King",
+      "page": "https://say.games/news/chainsaw-juice-king-launch/",
+      "status": "2026-11-29 공식 소개 검색 확인; 타격 모션 원본 영상 미검증"
+    },
+    {
+      "game": "Space Haven update notes",
+      "page": "https://store.steampowered.com/oldnews/?appgroupname=Space+Haven&appids=979110&enddate=1775026800&feed=steam_community_announcements",
+      "status": "업무 우선순위 AI 변경 공식 기록; 원본 영상 미재생"
     }
   ],
   "schemaVersion": 3,
@@ -6785,6 +6970,50 @@
       "purpose": "상세 수집 카드와 항해·지상·작업별 간편 손패 비교",
       "mappingEvidence": "reconstructed from prior inline interactive card example; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final UI"
+    },
+    {
+      "id": "SVG-FUN-01",
+      "decisionIds": [
+        "D23",
+        "D94",
+        "D106"
+      ],
+      "path": "docs/planning/visuals/fun-first-impact.svg",
+      "purpose": "타격의 시간 구조와 실제 접촉 이벤트",
+      "mappingEvidence": "original explanatory SVG created 2026-11-29 for user feedback research",
+      "status": "local SVG; hypothesis only; not final art, input or system approval"
+    },
+    {
+      "id": "SVG-FUN-02",
+      "decisionIds": [
+        "D11",
+        "D19",
+        "D25",
+        "D29",
+        "D101",
+        "D105"
+      ],
+      "path": "docs/planning/visuals/fun-first-discovery.svg",
+      "purpose": "환경 단서에서 정보와 다음 선택으로 이어지는 탐험",
+      "mappingEvidence": "original explanatory SVG created 2026-11-29 for user feedback research",
+      "status": "local SVG; hypothesis only; not final art, input or system approval"
+    },
+    {
+      "id": "SVG-FUN-03",
+      "decisionIds": [
+        "D42",
+        "D43",
+        "D44",
+        "D46",
+        "D49",
+        "D50",
+        "D68",
+        "D102"
+      ],
+      "path": "docs/planning/visuals/fun-first-crew-loop.svg",
+      "purpose": "승무원 업무 기회비용과 탐험-본거지-다음 항해 연결",
+      "mappingEvidence": "original explanatory SVG created 2026-11-29 for user feedback research",
+      "status": "local SVG; hypothesis only; not final art, input or system approval"
     }
   ],
   "userCapture": {

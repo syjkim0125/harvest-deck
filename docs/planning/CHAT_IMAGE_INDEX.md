@@ -1,6 +1,6 @@
 # 대화 이미지 검색 기록
 
-> 승인 99건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 총 265건: 검색 문구 확인 237건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
@@ -261,4 +261,93 @@
 - [D99-IMG02](REFERENCE_GALLERY.md#d99-img02) · `beautiful hand painted cozy spaceship docked at orbital station science fiction game art` — 문구 확인; 원본 미확보.
 - [D99-IMG03](REFERENCE_GALLERY.md#d99-img03) · `small damaged spaceship drifting in beautiful dark colorful nebula painterly science fiction concept art` — 문구 확인; 원본 미확보.
 - [D99-IMG04](REFERENCE_GALLERY.md#d99-img04) · `beautiful small exploration spaceship green blue nebula planet painterly science fiction game art` — 문구 확인; 원본 미확보.
+
+## D100
+- [D100-IMG01](REFERENCE_GALLERY.md#d100-img01) · `Starsector game exploration campaign map star system ships planets colorful nebula gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D100-IMG02](REFERENCE_GALLERY.md#d100-img02) · `beautiful cinematic close up small sci fi spaceship flying past giant planet hand painted colorful nebula 2D game concept art` — 문구 확인; 원본 미확보.
+- [D100-IMG03](REFERENCE_GALLERY.md#d100-img03) · `beautiful painterly top down 2D spaceship exploration game concept art small player spacecraft colorful cosmic nebula distant giant planets asteroid field` — 문구 확인; 원본 미확보.
+- [D100-IMG04](REFERENCE_GALLERY.md#d100-img04) · `beautiful hand painted space exploration game top down small spaceship illuminated mysterious alien ruins colorful nebula` — 문구 확인; 원본 미확보.
+
+## D102
+- [D102-IMG01](REFERENCE_GALLERY.md#d102-img01) · `Space Haven game detailed spaceship interior rooms crew working top down gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D102-IMG02](REFERENCE_GALLERY.md#d102-img02) · `cozy hand painted 2d isometric spaceship interior cute alien crew living quarters plants bedroom kitchen warm lights game concept art` — 문구 확인; 원본 미확보.
+- [D102-IMG03](REFERENCE_GALLERY.md#d102-img03) · `beautiful hand painted isometric science fiction spaceship cutaway interior modular rooms cozy crew living space workshop greenhouse game concept art` — 문구 확인; 원본 미확보.
+- [D102-IMG04](REFERENCE_GALLERY.md#d102-img04) · `cute stylized alien crew working inside cozy modular spaceship interior isometric 2d game environment` — 문구 확인; 원본 미확보.
+
+## D103
+- [D103-IMG01](REFERENCE_GALLERY.md#d103-img01) · `realistic alien wildlife creature concept art alien planet speculative biology` — 문구 확인; 원본 미확보.
+- [D103-IMG02](REFERENCE_GALLERY.md#d103-img02) · `realistic exotic alien animals science fiction creature design four legs` — 문구 확인; 원본 미확보.
+- [D103-IMG03](REFERENCE_GALLERY.md#d103-img03) · `adorable round baby alien creatures big eyes tiny legs colorful cute game character design` — 문구 확인; 원본 미확보.
+- [D103-IMG04](REFERENCE_GALLERY.md#d103-img04) · `cute chibi alien creature collection hand painted fantasy game monster design` — 문구 확인; 원본 미확보.
+- [D103-IMG05](REFERENCE_GALLERY.md#d103-img05) · `beautiful hand painted cute fantasy alien creature large expressive eyes plant symbiotic animal concept art` — 문구 확인; 원본 미확보.
+- [D103-IMG06](REFERENCE_GALLERY.md#d103-img06) · `adorable alien amphibian creature luminous fins aquatic creature stylized game concept art` — 문구 확인; 원본 미확보.
+- [D103-IMG07](REFERENCE_GALLERY.md#d103-img07) · `stylized intimidating alien forest predator hand painted fantasy game creature concept art` — 문구 확인; 원본 미확보.
+- [D103-IMG08](REFERENCE_GALLERY.md#d103-img08) · `adorable tiny round green alien creature fluffy body sprout on head big expressive eyes hand painted game character` — 문구 확인; 원본 미확보.
+- [D103-IMG09](REFERENCE_GALLERY.md#d103-img09) · `cute alien creature with bioluminescent antennae mushroom growths and minerals on back hand painted fantasy creature design` — 문구 확인; 원본 미확보.
+- [D103-IMG10](REFERENCE_GALLERY.md#d103-img10) · `adorable sturdy alien pack animal with broad back six legs stylized hand painted fantasy game creature` — 문구 확인; 원본 미확보.
+- [D103-IMG11](REFERENCE_GALLERY.md#d103-img11) · `majestic enormous gentle alien whale floating creature bioluminescent fins painterly fantasy sci fi concept art` — 문구 확인; 원본 미확보.
+- [D103-IMG12](REFERENCE_GALLERY.md#d103-img12) · `stylized dangerous alien predator sharp claws armored body glowing eyes hand painted dark fantasy creature game concept art` — 문구 확인; 원본 미확보.
+- [D103-IMG13](REFERENCE_GALLERY.md#d103-img13) · `cute stylized anthropomorphic fox alien spaceship mechanic goggles jumpsuit hand painted game character` — 문구 확인; 원본 미확보.
+- [D103-IMG14](REFERENCE_GALLERY.md#d103-img14) · `cute alien scientist character round head oversized spacesuit hand painted game character concept` — 문구 확인; 원본 미확보.
+- [D103-IMG15](REFERENCE_GALLERY.md#d103-img15) · `adorable small robot companion expressive face retro science fiction hand painted game character` — 문구 확인; 원본 미확보.
+- [D103-IMG16](REFERENCE_GALLERY.md#d103-img16) · `stylized alien merchant character colorful clothes fantasy science fiction hand painted game art` — 문구 확인; 원본 미확보.
+
+## D104
+- [D104-IMG01](REFERENCE_GALLERY.md#d104-img01) · `realistic industrial science fiction spaceship concept art modular cargo vessel` — 문구 확인; 원본 미확보.
+- [D104-IMG02](REFERENCE_GALLERY.md#d104-img02) · `realistic military science fiction frigate spaceship concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG03](REFERENCE_GALLERY.md#d104-img03) · `adorable rounded retro futuristic miniature spaceship cute toy design game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG04](REFERENCE_GALLERY.md#d104-img04) · `cute chibi colorful small spaceship hand painted game asset` — 문구 확인; 원본 미확보.
+- [D104-IMG05](REFERENCE_GALLERY.md#d104-img05) · `beautiful hand painted stylized modular sci fi exploration spaceship rounded cockpit detailed functional engines game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG06](REFERENCE_GALLERY.md#d104-img06) · `stylized modular science fiction cargo spaceship colorful hand painted game concept` — 문구 확인; 원본 미확보.
+- [D104-IMG07](REFERENCE_GALLERY.md#d104-img07) · `stylized armored science fiction combat spaceship hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG08](REFERENCE_GALLERY.md#d104-img08) · `cute stylized small science fiction exploration spaceship large glass cockpit sensor antenna hand painted concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG09](REFERENCE_GALLERY.md#d104-img09) · `stylized cozy modular science fiction freighter spaceship with cargo pods hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG10](REFERENCE_GALLERY.md#d104-img10) · `stylized compact science fiction gunship angular armor visible cannons powerful engines hand painted video game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG11](REFERENCE_GALLERY.md#d104-img11) · `beautiful stylized science fiction mobile colony spaceship greenhouse glass dome habitat modular hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D104-IMG12](REFERENCE_GALLERY.md#d104-img12) · `mysterious alien biomechanical organic spaceship luminous curved hull painterly science fiction concept art` — 문구 확인; 원본 미확보.
+
+## D105
+- [D105-IMG01](REFERENCE_GALLERY.md#d105-img01) · `surreal alien planet psychedelic colorful landscape game concept art` — 문구 확인; 원본 미확보.
+- [D105-IMG02](REFERENCE_GALLERY.md#d105-img02) · `dark monochrome biomechanical alien planet landscape science fiction concept art` — 문구 확인; 원본 미확보.
+- [D105-IMG03](REFERENCE_GALLERY.md#d105-img03) · `procedural generated alien planet colorful blue forest No Mans Sky landscape` — 문구 확인; 원본 미확보.
+- [D105-IMG04](REFERENCE_GALLERY.md#d105-img04) · `procedural generated alien planet red forest No Mans Sky landscape` — 문구 확인; 원본 미확보.
+- [D105-IMG05](REFERENCE_GALLERY.md#d105-img05) · `beautiful hand painted bioluminescent alien forest fantasy science fiction game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG06](REFERENCE_GALLERY.md#d105-img06) · `beautiful hand painted alien crystal desert colorful fantasy science fiction game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG07](REFERENCE_GALLERY.md#d105-img07) · `beautiful hand painted frozen alien planet ancient ruins fantasy science fiction game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG08](REFERENCE_GALLERY.md#d105-img08) · `beautiful lush alien forest giant bioluminescent mushrooms turquoise glowing plants tiny cute alien animals hand painted isometric game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG09](REFERENCE_GALLERY.md#d105-img09) · `beautiful alien desert landscape giant colorful crystal formations ancient alien ruins orange purple sky hand painted fantasy sci fi game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG10](REFERENCE_GALLERY.md#d105-img10) · `beautiful painterly frozen alien planet landscape turquoise ice caves ancient ruins aurora snow fantasy science fiction game concept art` — 문구 확인; 원본 미확보.
+- [D105-IMG11](REFERENCE_GALLERY.md#d105-img11) · `beautiful floating alien islands waterfalls enormous floating alien whale creatures clouds colorful hand painted fantasy sci fi game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG12](REFERENCE_GALLERY.md#d105-img12) · `cozy beautiful futuristic alien space station market city colorful lights cute alien inhabitants hand painted isometric game environment` — 문구 확인; 원본 미확보.
+- [D105-IMG13](REFERENCE_GALLERY.md#d105-img13) · `Vanillaware Odin Sphere Leifthrasir beautiful hand painted forest background gameplay` — 문구 확인; 원본 미확보.
+- [D105-IMG14](REFERENCE_GALLERY.md#d105-img14) · `Hades II beautiful colorful hand painted environments Crossroads gameplay` — 문구 확인; 원본 미확보.
+- [D105-IMG15](REFERENCE_GALLERY.md#d105-img15) · `Subnautica glowing alien underwater mushroom forest biome gameplay` — 문구 확인; 원본 미확보.
+- [D105-IMG16](REFERENCE_GALLERY.md#d105-img16) · `Zelda Breath of the Wild beautiful landscape distant mountain landmark exploration gameplay` — 문구 확인; 원본 미확보.
+
+## D107
+- [D107-IMG01](REFERENCE_GALLERY.md#d107-img01) · `Starsector game space colony station market trade menu interface gameplay` — 문구 확인; 원본 미확보.
+- [D107-IMG02](REFERENCE_GALLERY.md#d107-img02) · `beautiful large bustling alien cyberpunk city isometric RPG game environment hand painted colorful market streets` — 문구 확인; 원본 미확보.
+- [D107-IMG03](REFERENCE_GALLERY.md#d107-img03) · `cozy hand painted isometric sci fi space station marketplace cute alien merchants colorful shops game environment` — 문구 확인; 원본 미확보.
+- [D107-IMG04](REFERENCE_GALLERY.md#d107-img04) · `beautiful hand painted sci fi space station hangar small spaceships mechanics cargo crates isometric game art` — 문구 확인; 원본 미확보.
+- [D107-IMG05](REFERENCE_GALLERY.md#d107-img05) · `beautiful cozy alien marketplace cute alien shopkeepers fruit exotic plants colorful painterly 2d game environment` — 문구 확인; 원본 미확보.
+- [D107-IMG06](REFERENCE_GALLERY.md#d107-img06) · `cute alien mechanics working in cozy science fiction spaceship repair workshop hand painted isometric game art` — 문구 확인; 원본 미확보.
+- [D107-IMG07](REFERENCE_GALLERY.md#d107-img07) · `cozy alien tavern space station cafe adorable alien characters warm light hand painted fantasy sci fi game environment` — 문구 확인; 원본 미확보.
+- [D107-IMG08](REFERENCE_GALLERY.md#d107-img08) · `colorful science fiction alien spaceport cargo logistics workers small robots hand painted isometric game environment` — 문구 확인; 원본 미확보.
+- [D107-IMG09](REFERENCE_GALLERY.md#d107-img09) · `small isolated science fiction trading outpost asteroid hand painted concept art` — 문구 확인; 원본 미확보.
+- [D107-IMG10](REFERENCE_GALLERY.md#d107-img10) · `beautiful medium sized orbital trading space station painterly science fiction game art` — 문구 확인; 원본 미확보.
+- [D107-IMG11](REFERENCE_GALLERY.md#d107-img11) · `magnificent giant orbital space colony city colorful painterly sci fi concept art` — 문구 확인; 원본 미확보.
+
+## D108
+- [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) · `Slay the Spire combat card hand gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) · `Across the Obelisk illustrated card deck combat gameplay` — 문구 확인; 원본 미확보.
+- [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) · `Diablo Immortal mobile gameplay skill ability icons UI` — 문구 확인; 원본 미확보.
+- [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) · `Hades game combat ability icons interface gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) · `One Step From Eden action deckbuilding combat spell cards gameplay` — 문구 확인; 원본 미확보.
+- [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) · `Hand of Fate 2 illustrated fantasy collectible card game interface` — 문구 확인; 원본 미확보.
+- [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) · `beautiful painted fantasy sci fi energy shield protecting small spaceship collectible card illustration turquoise blue` — 문구 확인; 원본 미확보.
+- [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) · `beautiful painted science fiction spaceship powerful glowing orange engine boost speed collectible card illustration` — 문구 확인; 원본 미확보.
+- [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) · `beautiful painted futuristic scanning radar discovering mysterious glowing alien ruins collectible card illustration green teal` — 문구 확인; 원본 미확보.
+- [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) · `beautiful hand painted top down small spaceship space exploration gameplay view colorful nebula asteroid field` — 문구 확인; 원본 미확보.
+- [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) · `beautiful hand painted isometric alien forest action RPG game cute astronaut character alien creatures exploration environment` — 문구 확인; 원본 미확보.
+- [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) · `cozy isometric science fiction spaceship workshop cute alien mechanic working crafting hand painted game environment` — 문구 확인; 원본 미확보.
 

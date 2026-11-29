@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 99건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -62,8 +62,8 @@
 ## D11
 **C. 직접 발견 + 소문·정보 거래·탐지 능력** — 구조 승인.
 
-- 자체 설명 도식: [SVG-04: discovery loop](visuals/04-discovery-loop.svg) · [SVG-11: information](visuals/11-information.svg) · [SVG-15: occlusion detour](visuals/15-occlusion-detour.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-03](REFERENCE_GALLERY.md#ref-03) Assassin’s Creed IV: Black Flag (active) · [REF-07](REFERENCE_GALLERY.md#ref-07) Uncharted Waters Origin (active).
+- 자체 설명 도식: [SVG-04: discovery loop](visuals/04-discovery-loop.svg) · [SVG-11: information](visuals/11-information.svg) · [SVG-15: occlusion detour](visuals/15-occlusion-detour.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-03](REFERENCE_GALLERY.md#ref-03) Assassin’s Creed IV: Black Flag (active) · [REF-07](REFERENCE_GALLERY.md#ref-07) Uncharted Waters Origin (active) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active).
 
 ## D12
 **C. 실시간 조우 + 필요할 때 상세 화면** — 구조 승인.
@@ -110,15 +110,15 @@
 ## D19
 **D. 연결된 탐험 지역 + 일부 절차 생성 공간** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d19).
 
-- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) · [SVG-19: planet regions procedural](visuals/19-planet-regions-procedural.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (active).
+- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) · [SVG-19: planet regions procedural](visuals/19-planet-regions-procedural.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (active) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
 - 대화 이미지: [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) 넓은 지형과 시각 단서 · [D19-IMG02](REFERENCE_GALLERY.md#d19-img02) 연결된 유적·숨은 길 · [D19-IMG03](REFERENCE_GALLERY.md#d19-img03) 일부 절차 생성 분기 비교 · [D19-IMG04](REFERENCE_GALLERY.md#d19-img04) 외계 숲과 유적 연결.
 
 ## D20
 **C. 동일 공간 전투 + 특수 전투 구역** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d20).
 
 - 자체 설명 도식: [SVG-20: ground encounter](visuals/20-ground-encounter.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active).
+- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (active).
 - 대화 이미지: [D20-IMG01](REFERENCE_GALLERY.md#d20-img01) 생태 관찰·동일 공간 조우 · [D20-IMG02](REFERENCE_GALLERY.md#d20-img02) 탐험 중 교전 · [D20-IMG03](REFERENCE_GALLERY.md#d20-img03) 특수 보스 구역.
 
 ## D21
@@ -137,47 +137,48 @@
 ## D23
 **C. 무기·상황별 차등 타격감 + 입력 반응성 유지** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d23).
 
-- 자체 설명 도식: [SVG-23: combat impact timing](visuals/23-combat-impact-timing.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (active) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (active) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (active).
+- 자체 설명 도식: [SVG-23: combat impact timing](visuals/23-combat-impact-timing.svg) · [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (active) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (active) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (active) · [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (active) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (active) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (active).
 
 ## D24
 **C. 개체 시뮬레이션 + 집단 생태계 시뮬레이션** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d24).
 
 - 자체 설명 도식: [SVG-24: ecology simulation](visuals/24-ecology-simulation.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-09](REFERENCE_GALLERY.md#ref-09) Monster Sanctuary (deferred) · [REF-10](REFERENCE_GALLERY.md#ref-10) Cassette Beasts (deferred).
+- 외부 참고(사후 연결): [REF-09](REFERENCE_GALLERY.md#ref-09) Monster Sanctuary (deferred) · [REF-10](REFERENCE_GALLERY.md#ref-10) Cassette Beasts (deferred) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
 - 대화 이미지: [D24-IMG01](REFERENCE_GALLERY.md#d24-img01) 초식 군집 · [D24-IMG02](REFERENCE_GALLERY.md#d24-img02) 포식 행동 · [D24-IMG03](REFERENCE_GALLERY.md#d24-img03) 둥지·번식 · [D24-IMG04](REFERENCE_GALLERY.md#d24-img04) 군집 이동.
 
 ## D25
 **C. 제한된 공통 환경 속성 + 도구 조합** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d25).
 
-- 자체 설명 도식: [SVG-25: systemic environment](visuals/25-systemic-environment.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active).
+- 자체 설명 도식: [SVG-25: systemic environment](visuals/25-systemic-environment.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
 - 대화 이미지: [D25-IMG01](REFERENCE_GALLERY.md#d25-img01) 열·연소 · [D25-IMG02](REFERENCE_GALLERY.md#d25-img02) 전기·전도성 · [D25-IMG03](REFERENCE_GALLERY.md#d25-img03) 무게·물리력 · [D25-IMG04](REFERENCE_GALLERY.md#d25-img04) 은신·가시성.
 
 ## D26
 **C. 일반 채집은 간편하게 + 특수 채집은 직접 액션·도구·동료 활용** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d26).
 
 - 자체 설명 도식: [SVG-26: resource gathering](visuals/26-resource-gathering.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (active).
 - 대화 이미지: [D26-IMG01](REFERENCE_GALLERY.md#d26-img01) 광물 채굴 타격 · [D26-IMG02](REFERENCE_GALLERY.md#d26-img02) 식물 채집 · [D26-IMG03](REFERENCE_GALLERY.md#d26-img03) 잔해 해체 · [D26-IMG04](REFERENCE_GALLERY.md#d26-img04) 동료 운반.
 
 ## D27
 **C. 기본은 가볍게 + 중요한 자원만 운반 리스크** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d27).
 
 - 자체 설명 도식: [SVG-27: resource transport](visuals/27-resource-transport.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-13](REFERENCE_GALLERY.md#ref-13) Moonlighter (deferred) · [REF-15](REFERENCE_GALLERY.md#ref-15) Dome Keeper (deferred).
+- 외부 참고(사후 연결): [REF-13](REFERENCE_GALLERY.md#ref-13) Moonlighter (deferred) · [REF-15](REFERENCE_GALLERY.md#ref-15) Dome Keeper (deferred) · [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active).
 
 ## D28
 **C. 자연스러운 착륙 가능 지점 + 직접 귀환 기본 + 조건부 수송·회수** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d28).
 
 - 자체 설명 도식: [SVG-28: landing return](visuals/28-landing-return.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-04](REFERENCE_GALLERY.md#ref-04) DAVE THE DIVER (deferred) · [REF-15](REFERENCE_GALLERY.md#ref-15) Dome Keeper (deferred).
+- 외부 참고(사후 연결): [REF-04](REFERENCE_GALLERY.md#ref-04) DAVE THE DIVER (deferred) · [REF-15](REFERENCE_GALLERY.md#ref-15) Dome Keeper (deferred) · [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active).
 - 대화 이미지: [D28-IMG01](REFERENCE_GALLERY.md#d28-img01) 미개척 착륙지 · [D28-IMG02](REFERENCE_GALLERY.md#d28-img02) 정착지 우주항 · [D28-IMG03](REFERENCE_GALLERY.md#d28-img03) 유적 근처 착륙 · [D28-IMG04](REFERENCE_GALLERY.md#d28-img04) 조건부 회수.
 
 ## D29
 **C. 자원·정보·관계·세계 변화·새로운 탐험 기회 결합** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d29).
 
-- 자체 설명 도식: [SVG-29: discovery reward loop](visuals/29-discovery-reward-loop.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-04](REFERENCE_GALLERY.md#ref-04) DAVE THE DIVER (deferred) · [REF-09](REFERENCE_GALLERY.md#ref-09) Monster Sanctuary (deferred) · [REF-10](REFERENCE_GALLERY.md#ref-10) Cassette Beasts (deferred) · [REF-11](REFERENCE_GALLERY.md#ref-11) Cult of the Lamb (deferred) · [REF-13](REFERENCE_GALLERY.md#ref-13) Moonlighter (deferred) · [REF-14](REFERENCE_GALLERY.md#ref-14) Overcooked! 2 (deferred) · [REF-16](REFERENCE_GALLERY.md#ref-16) Fallout 4 (deferred) · [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active).
+- 자체 설명 도식: [SVG-29: discovery reward loop](visuals/29-discovery-reward-loop.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-04](REFERENCE_GALLERY.md#ref-04) DAVE THE DIVER (deferred) · [REF-09](REFERENCE_GALLERY.md#ref-09) Monster Sanctuary (deferred) · [REF-10](REFERENCE_GALLERY.md#ref-10) Cassette Beasts (deferred) · [REF-11](REFERENCE_GALLERY.md#ref-11) Cult of the Lamb (deferred) · [REF-13](REFERENCE_GALLERY.md#ref-13) Moonlighter (deferred) · [REF-14](REFERENCE_GALLERY.md#ref-14) Overcooked! 2 (deferred) · [REF-16](REFERENCE_GALLERY.md#ref-16) Fallout 4 (deferred) · [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active) · [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active).
 - 대화 이미지: [D29-IMG01](REFERENCE_GALLERY.md#d29-img01) 환경 발견 자체 · [D29-IMG02](REFERENCE_GALLERY.md#d29-img02) 지식·숨은 길 · [D29-IMG03](REFERENCE_GALLERY.md#d29-img03) 교감·관계 · [D29-IMG04](REFERENCE_GALLERY.md#d29-img04) 정착지 변화.
 
 ## D30
@@ -239,6 +240,7 @@
 **C. 개별 정체성과 자율 행동을 가진 일반 NPC·외계 생명체 동료** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d38).
 
 - 자체 설명 도식: [SVG-38: 정거장 정비공과 외계 생명체의 개별 정체성·역할](visuals/38-companion-identity-proposal.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
 
 ## D39
 **C. 다양한 만남·고용·관계·상황에 따른 상호 합의** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d39).
@@ -254,21 +256,25 @@
 **C. 핵심 관계 상태 + 개별 성격·목표·경험에 따른 변화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d41).
 
 - 자체 설명 도식: [SVG-41: 개체의 성격·목표·환경에 따른 사건별 반응과 관계 변화](visuals/41-companion-relationship-proposal.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
 
 ## D42
 **C. 역할·우선순위 기반 자율 행동 + 상황별 직접 명령** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d42).
 
-- 자체 설명 도식: [SVG-42: 역할·우선순위 기반 자율 행동과 상황별 직접 명령](visuals/42-companion-autonomy-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-42: 역할·우선순위 기반 자율 행동과 상황별 직접 명령](visuals/42-companion-autonomy-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active) · [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
 
 ## D43
 **C. 유연한 역할·활동 장소 배치 + 수용 능력·기회비용** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d43).
 
-- 자체 설명 도식: [SVG-43: 동료의 함선·탐험·독립 임무 배치와 기회비용](visuals/43-companion-deployment-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-43: 동료의 함선·탐험·독립 임무 배치와 기회비용](visuals/43-companion-deployment-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active).
 
 ## D44
 **C. 실제 활동 기반 성장 + NPC 전문화·외계 생명체의 종별 능력 및 교감 성장** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d44).
 
-- 자체 설명 도식: [SVG-44: 일반 NPC 활동 숙련·전문화와 생명체 종별 능력·교감 성장 비교](visuals/44-companion-growth-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-44: 일반 NPC 활동 숙련·전문화와 생명체 종별 능력·교감 성장 비교](visuals/44-companion-growth-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
 
 ## D45
 **C. 부상·갈등·일시적 이별과 회복 기회 중심 + 조건부 영구 이탈·손실** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d45).
@@ -278,13 +284,14 @@
 ## D46
 **C. 실제로 생활하고 탐험하는 함선 내부 + 간편한 관리 화면** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d46).
 
-- 자체 설명 도식: [SVG-46: 생활하는 함선 내부와 간편한 관리 접근의 결합](visuals/46-ship-interior-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-46: 생활하는 함선 내부와 간편한 관리 접근의 결합](visuals/46-ship-interior-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active) · [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
 
 ## D47
 **C. 지상과 연결되는 쿼터뷰 내부 + 필요 시 지붕·벽 가림 해제 및 전체 배치도** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d47).
 
 - 자체 설명 도식: [SVG-47: 탑다운·측면 단면·쿼터뷰 내부 및 관리용 배치도 비교](visuals/47-ship-interior-camera-proposal.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-22](REFERENCE_GALLERY.md#ref-22) FTL — top-down ship interior (deferred) · [REF-23](REFERENCE_GALLERY.md#ref-23) Fallout Shelter — side cutaway (deferred) · [REF-24](REFERENCE_GALLERY.md#ref-24) Space Haven — ship overview (active) · [REF-25](REFERENCE_GALLERY.md#ref-25) Space Haven — living deck (active) · [REF-26](REFERENCE_GALLERY.md#ref-26) Space Haven — boarding (active).
+- 외부 참고(사후 연결): [REF-22](REFERENCE_GALLERY.md#ref-22) FTL — top-down ship interior (deferred) · [REF-23](REFERENCE_GALLERY.md#ref-23) Fallout Shelter — side cutaway (deferred) · [REF-24](REFERENCE_GALLERY.md#ref-24) Space Haven — ship overview (active) · [REF-25](REFERENCE_GALLERY.md#ref-25) Space Haven — living deck (active) · [REF-26](REFERENCE_GALLERY.md#ref-26) Space Haven — boarding (active) · [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active).
 
 ## D48
 **C. 함선별 기본 구조 + 확장·교체 가능한 기능 모듈** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d48).
@@ -295,13 +302,15 @@
 ## D49
 **함선 생활 환경과 생존 관리 범위** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d49).
 
-- 자체 설명 도식: [SVG-49: 평시 자율 생활 관리·탐험 전 준비·위기 상황 대응 비교](visuals/49-ship-life-support-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-49: 평시 자율 생활 관리·탐험 전 준비·위기 상황 대응 비교](visuals/49-ship-life-support-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active).
 - 대화 이미지: [D49-IMG01](REFERENCE_GALLERY.md#d49-img01) A 생활 관리 없음 비교 · [D49-IMG02](REFERENCE_GALLERY.md#d49-img02) B 정밀 생존 비교 · [D49-IMG03](REFERENCE_GALLERY.md#d49-img03) C 생활 공간 · [D49-IMG04](REFERENCE_GALLERY.md#d49-img04) 위기 수리 · [D49-IMG05](REFERENCE_GALLERY.md#d49-img05) 함선 위기 · [D49-IMG06](REFERENCE_GALLERY.md#d49-img06) 습지형 생물 · [D49-IMG07](REFERENCE_GALLERY.md#d49-img07) 소음 민감형 · [D49-IMG08](REFERENCE_GALLERY.md#d49-img08) 광물형 · [D49-IMG09](REFERENCE_GALLERY.md#d49-img09) 부유형.
 
 ## D50
 **함선과 고정 거점의 관계** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d50).
 
-- 자체 설명 도식: [SVG-50: 함선 중심·고정 거점 중심·선택적 거점 비교](visuals/50-mobile-fixed-base-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-50: 함선 중심·고정 거점 중심·선택적 거점 비교](visuals/50-mobile-fixed-base-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active).
 - 대화 이미지: [D50-IMG01](REFERENCE_GALLERY.md#d50-img01) A 함선만 · [D50-IMG02](REFERENCE_GALLERY.md#d50-img02) B 고정 거점 · [D50-IMG03](REFERENCE_GALLERY.md#d50-img03) C 선택적 거점 · [D50-IMG04](REFERENCE_GALLERY.md#d50-img04) 채굴 거점 · [D50-IMG05](REFERENCE_GALLERY.md#d50-img05) 생태 연구 · [D50-IMG06](REFERENCE_GALLERY.md#d50-img06) 상업 거점 · [D50-IMG07](REFERENCE_GALLERY.md#d50-img07) 보급·정비.
 
 ## D51
@@ -396,7 +405,8 @@
 ## D68
 **은하계 경제와 실제 자원 순환의 범위** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d68).
 
-- 자체 설명 도식: [SVG-68: 지역 경제 실제 생산·물류와 상세/집계 시뮬레이션](visuals/68-economy-simulation-proposal.svg) · [SVG-68B: 경제 A/B/C 비교·공급망·거리별 추상화 예시](visuals/68-economy-examples.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-68: 지역 경제 실제 생산·물류와 상세/집계 시뮬레이션](visuals/68-economy-simulation-proposal.svg) · [SVG-68B: 경제 A/B/C 비교·공급망·거리별 추상화 예시](visuals/68-economy-examples.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (active).
 
 ## D69
 **자원 분류와 생산·소비 단계** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d69).
@@ -528,6 +538,8 @@
 ## D94
 **C. 세계 속 시각·청각 피드백 중심 + 필요 시 짧은 명시적 정보·접근성 옵션** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d94).
 
+- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (active) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (active) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (active).
 - 대화 이미지: [D94-IMG01](REFERENCE_GALLERY.md#d94-img01) 공격 예고 · [D94-IMG02](REFERENCE_GALLERY.md#d94-img02) 타격감 · [D94-IMG03](REFERENCE_GALLERY.md#d94-img03) 발견 · [D94-IMG04](REFERENCE_GALLERY.md#d94-img04) 함선 손상 · [D94-IMG05](REFERENCE_GALLERY.md#d94-img05) 동료 감정.
 
 ## D95
@@ -558,4 +570,64 @@
 
 - 자체 설명 도식: [SVG-99: 세계 상태 저장 및 저장 화면 예시](visuals/99-save-resume-proposal.svg). 실제 아트 아님.
 - 대화 이미지: [D99-IMG01](REFERENCE_GALLERY.md#d99-img01) 자동 저장 · [D99-IMG02](REFERENCE_GALLERY.md#d99-img02) 안전 수동 저장 · [D99-IMG03](REFERENCE_GALLERY.md#d99-img03) 패배 지속 · [D99-IMG04](REFERENCE_GALLERY.md#d99-img04) 저장 화면.
+
+## D100
+**C. 직접 조작 가능한 넓은 항해 공간 + 회화적 깊이·맥락별 가변 구도** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d100).
+
+- 자체 설명 도식: [SVG-100: 세로 항해 화면 구도](visuals/100-space-navigation-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D100-IMG01](REFERENCE_GALLERY.md#d100-img01) 전술 지도 · [D100-IMG02](REFERENCE_GALLERY.md#d100-img02) 근접 구도 · [D100-IMG03](REFERENCE_GALLERY.md#d100-img03) 직접 항해 · [D100-IMG04](REFERENCE_GALLERY.md#d100-img04) 발견.
+
+## D101
+**C. 연결된 중형 탐험 구역 + 시야 너머에 대한 호기심을 유도하는 구조** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d101).
+
+- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
+
+## D102
+**C. 실제 이동·생활 공간 + 읽기 쉬운 기능 모듈·맥락별 관리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d102).
+
+- 자체 설명 도식: [SVG-102: 함선 단면과 기능별 생활·작업 공간](visuals/102-ship-interior-proposal.svg) · [SVG-FUN-03: 승무원 업무 기회비용과 탐험-본거지-다음 항해 연결](visuals/fun-first-crew-loop.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-43](REFERENCE_GALLERY.md#ref-43) Space Haven — jobs and physical facilities (active) · [REF-46](REFERENCE_GALLERY.md#ref-46) Space Haven — work and character state (active).
+- 대화 이미지: [D102-IMG01](REFERENCE_GALLERY.md#d102-img01) 시설 배치 · [D102-IMG02](REFERENCE_GALLERY.md#d102-img02) 생활 분위기 · [D102-IMG03](REFERENCE_GALLERY.md#d102-img03) 기능 모듈 단면 · [D102-IMG04](REFERENCE_GALLERY.md#d102-img04) 동료 작업.
+
+## D103
+**C. 귀여운 핵심 실루엣 + 종별 생태·역할·위험도에 따른 다양성** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d103).
+
+- 대화 이미지: [D103-IMG01](REFERENCE_GALLERY.md#d103-img01) 사실적 생태 A · [D103-IMG02](REFERENCE_GALLERY.md#d103-img02) 사실적 외형 A · [D103-IMG03](REFERENCE_GALLERY.md#d103-img03) 유아 도식 B · [D103-IMG04](REFERENCE_GALLERY.md#d103-img04) 귀여운 개체 B · [D103-IMG05](REFERENCE_GALLERY.md#d103-img05) 친근한 생명체 C · [D103-IMG06](REFERENCE_GALLERY.md#d103-img06) 환경 적응 C · [D103-IMG07](REFERENCE_GALLERY.md#d103-img07) 포식자 C · [D103-IMG08](REFERENCE_GALLERY.md#d103-img08) 소형 동료 · [D103-IMG09](REFERENCE_GALLERY.md#d103-img09) 환경 적응형 · [D103-IMG10](REFERENCE_GALLERY.md#d103-img10) 운반 능력 · [D103-IMG11](REFERENCE_GALLERY.md#d103-img11) 거대 생명체 · [D103-IMG12](REFERENCE_GALLERY.md#d103-img12) 위협 실루엣 · [D103-IMG13](REFERENCE_GALLERY.md#d103-img13) 정비 NPC · [D103-IMG14](REFERENCE_GALLERY.md#d103-img14) 과학자 NPC · [D103-IMG15](REFERENCE_GALLERY.md#d103-img15) 기계 동료 · [D103-IMG16](REFERENCE_GALLERY.md#d103-img16) 상인 NPC.
+
+## D104
+**C. 친근한 기본 실루엣 + 역할·세력·기능이 읽히는 모듈형 SF 디자인** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d104).
+
+- 자체 설명 도식: [SVG-104: 기본 함선과 모듈 장착 외형 비교](visuals/104-modular-ship-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D104-IMG01](REFERENCE_GALLERY.md#d104-img01) 산업 SF A · [D104-IMG02](REFERENCE_GALLERY.md#d104-img02) 군용 SF A · [D104-IMG03](REFERENCE_GALLERY.md#d104-img03) 장난감 B · [D104-IMG04](REFERENCE_GALLERY.md#d104-img04) 둥근 함선 B · [D104-IMG05](REFERENCE_GALLERY.md#d104-img05) 모듈 탐험 C · [D104-IMG06](REFERENCE_GALLERY.md#d104-img06) 모듈 화물 C · [D104-IMG07](REFERENCE_GALLERY.md#d104-img07) 장갑 C · [D104-IMG08](REFERENCE_GALLERY.md#d104-img08) 탐험선 · [D104-IMG09](REFERENCE_GALLERY.md#d104-img09) 교역선 · [D104-IMG10](REFERENCE_GALLERY.md#d104-img10) 전투선 · [D104-IMG11](REFERENCE_GALLERY.md#d104-img11) 거주 함선 · [D104-IMG12](REFERENCE_GALLERY.md#d104-img12) 외계 함선.
+
+## D105
+**C. 통일된 회화적 시각 언어 + 지역별 생태·지형·빛·문화에 따른 고유 정체성** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d105).
+
+- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
+- 대화 이미지: [D105-IMG01](REFERENCE_GALLERY.md#d105-img01) 독립 아트 A · [D105-IMG02](REFERENCE_GALLERY.md#d105-img02) 독립 아트 A · [D105-IMG03](REFERENCE_GALLERY.md#d105-img03) 색상 변주 B · [D105-IMG04](REFERENCE_GALLERY.md#d105-img04) 색상 변주 B · [D105-IMG05](REFERENCE_GALLERY.md#d105-img05) 회화적 생태 C · [D105-IMG06](REFERENCE_GALLERY.md#d105-img06) 회화적 광물 C · [D105-IMG07](REFERENCE_GALLERY.md#d105-img07) 회화적 빙하 C · [D105-IMG08](REFERENCE_GALLERY.md#d105-img08) 발광 숲 · [D105-IMG09](REFERENCE_GALLERY.md#d105-img09) 광물 사막 · [D105-IMG10](REFERENCE_GALLERY.md#d105-img10) 빙하 · [D105-IMG11](REFERENCE_GALLERY.md#d105-img11) 부유 군도 · [D105-IMG12](REFERENCE_GALLERY.md#d105-img12) 문명 산업 · [D105-IMG13](REFERENCE_GALLERY.md#d105-img13) 회화적 깊이 · [D105-IMG14](REFERENCE_GALLERY.md#d105-img14) 빛과 색상 · [D105-IMG15](REFERENCE_GALLERY.md#d105-img15) 생태 개성 · [D105-IMG16](REFERENCE_GALLERY.md#d105-img16) 랜드마크.
+
+## D106
+**C. 명확한 정보 전달 + 순간적인 강한 타격 피드백 + 상황별 강약 조절** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d106).
+
+- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (active) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (active) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (active).
+
+## D107
+**C. 실제 생활·교역 공간 + 읽기 쉬운 핵심 동선·간편 관리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d107).
+
+- 자체 설명 도식: [SVG-107: 도킹·시장·정비·생활 구역 연결 및 간편 시설 이용](visuals/107-settlement-layout-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D107-IMG01](REFERENCE_GALLERY.md#d107-img01) 메뉴 A · [D107-IMG02](REFERENCE_GALLERY.md#d107-img02) 대형 도시 B · [D107-IMG03](REFERENCE_GALLERY.md#d107-img03) 시장 C · [D107-IMG04](REFERENCE_GALLERY.md#d107-img04) 격납고 C · [D107-IMG05](REFERENCE_GALLERY.md#d107-img05) 상점 · [D107-IMG06](REFERENCE_GALLERY.md#d107-img06) 정비 · [D107-IMG07](REFERENCE_GALLERY.md#d107-img07) 휴식·교류 · [D107-IMG08](REFERENCE_GALLERY.md#d107-img08) 물류 · [D107-IMG09](REFERENCE_GALLERY.md#d107-img09) 전초기지 · [D107-IMG10](REFERENCE_GALLERY.md#d107-img10) 교역 정거장 · [D107-IMG11](REFERENCE_GALLERY.md#d107-img11) 거주 도시.
+
+## D108
+**C. 카드의 수집·구성 정체성 + 맥락별 간결한 실시간 손패** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d108).
+
+- 자체 설명 도식: [SVG-108: 상세 수집 카드와 항해·지상·작업별 간편 손패 비교](visuals/108-contextual-card-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) 전통 손패 A · [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) 전통 카드 A · [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) 능력 아이콘 B · [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) 능력 아이콘 B · [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) 액션 덱 C · [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) 일러스트 카드 C · [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) 보호막 예시 · [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) 추진 예시 · [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) 탐지 예시 · [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) 항해 손패 · [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) 지상 손패 · [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) 작업 손패.
+
+## D109
+**첫 10분 스토리보드 — 게임 시작과 캐릭터·함선 선택 흐름** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d109).
+
+- 연결 개별 자료 없음; 이전 원문 미확보.
 
