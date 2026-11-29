@@ -60,6 +60,7 @@ var tactic_from:=Vector2.ZERO
 var tactic_to:=Vector2.ZERO
 var tactic_serial:=0
 var tactic_enabled:=true # test-only action-only comparison
+var combat_readability:=true # test-only renderer A/B; no combat rules changed
 
 func card_reason(i:int)->String:
 	if not tactic_enabled or not danger() or hp<=0:return "No threat"
