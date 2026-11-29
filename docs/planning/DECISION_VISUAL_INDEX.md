@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 98건 / 미결 D99. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 99건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -554,7 +554,8 @@
 - 대화 이미지: [D98-IMG01](REFERENCE_GALLERY.md#d98-img01) 항해 실시간 · [D98-IMG02](REFERENCE_GALLERY.md#d98-img02) 안전 관리 · [D98-IMG03](REFERENCE_GALLERY.md#d98-img03) 대화·협상 · [D98-IMG04](REFERENCE_GALLERY.md#d98-img04) 전투 실시간.
 
 ## D99
-**저장·불러오기와 플레이 중단 후 복귀** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d99).
+**C. 안정적인 자동 저장 + 선택적 수동 저장·복구 지점, 세계의 결과 지속** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d99).
 
-- 연결 개별 자료 없음; 이전 원문 미확보.
+- 자체 설명 도식: [SVG-99: 세계 상태 저장 및 저장 화면 예시](visuals/99-save-resume-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D99-IMG01](REFERENCE_GALLERY.md#d99-img01) 자동 저장 · [D99-IMG02](REFERENCE_GALLERY.md#d99-img02) 안전 수동 저장 · [D99-IMG03](REFERENCE_GALLERY.md#d99-img03) 패배 지속 · [D99-IMG04](REFERENCE_GALLERY.md#d99-img04) 저장 화면.
 

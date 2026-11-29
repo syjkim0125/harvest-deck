@@ -4182,6 +4182,78 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d98-img04",
       "priority": "normal",
       "displayOrder": 4
+    },
+    {
+      "id": "D99-IMG01",
+      "decisionIds": [
+        "D99"
+      ],
+      "query": "beautiful painterly small spaceship traveling through colorful nebula peaceful science fiction game concept art",
+      "purpose": "자동 저장",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d99",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d99-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D99-IMG02",
+      "decisionIds": [
+        "D99"
+      ],
+      "query": "beautiful hand painted cozy spaceship docked at orbital station science fiction game art",
+      "purpose": "안전 수동 저장",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d99",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d99-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D99-IMG03",
+      "decisionIds": [
+        "D99"
+      ],
+      "query": "small damaged spaceship drifting in beautiful dark colorful nebula painterly science fiction concept art",
+      "purpose": "패배 지속",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d99",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d99-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D99-IMG04",
+      "decisionIds": [
+        "D99"
+      ],
+      "query": "beautiful small exploration spaceship green blue nebula planet painterly science fiction game art",
+      "purpose": "저장 화면",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d99",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d99-img04",
+      "priority": "normal",
+      "displayOrder": 4
     }
   ],
   "diagrams": [
@@ -5303,6 +5375,16 @@
       "purpose": "실시간·전술 완화·정지 모드 예시",
       "mappingEvidence": "reconstructed from prior interactive time-mode illustration; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final parameters"
+    },
+    {
+      "id": "SVG-99",
+      "decisionIds": [
+        "D99"
+      ],
+      "path": "docs/planning/visuals/99-save-resume-proposal.svg",
+      "purpose": "세계 상태 저장 및 저장 화면 예시",
+      "mappingEvidence": "reconstructed from prior inline world-state diagram and fictional save UI",
+      "status": "local SVG; explanatory only; structure approved, not final UI"
     }
   ],
   "userCapture": {
@@ -5312,13 +5394,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D99",
-    "approvedThrough": "D98",
-    "pending": "D99",
+    "decisionRange": "D01–D100",
+    "approvedThrough": "D99",
+    "pending": "D100",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 158,
-    "missingChatRenderedImages": 186,
+    "exactVisibleQueries": 162,
+    "missingChatRenderedImages": 190,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
