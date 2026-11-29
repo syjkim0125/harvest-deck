@@ -21,6 +21,14 @@ const WHITE:=Color("#f3eee1")
 func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	var v:=p-cam
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
+func footprint(n:Node2D,p:Vector2,r:float,c:Color)->void:
+	var points:=PackedVector2Array()
+	for j in range(33):
+		var angle:=TAU*float(j)/32.0
+		points.append(p+Vector2(cos(angle)*r,sin(angle)*r*0.55))
+	n.draw_colored_polygon(points,Color(0.04,0.09,0.11,0.58))
+	n.draw_polyline(points,c,2.5,true)
+
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
@@ -31,6 +39,16 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
 	var north:=proj(Vector2(-600,-2135),cam,sz)
 	n.draw_texture_rect(HOLLOW,Rect2(north,Vector2(1200,1095)),false)
+	# Ground-plane silhouettes identify the two actual positions even when bodies overlap.
+	if g.combat_readability and g.danger():
+		var feet:=proj(g.pos,cam,sz)
+		var foe:=proj(g.hostile,cam,sz)
+		footprint(n,feet,21.0,MINT)
+		footprint(n,foe,27.0,Color("#ffd19a"))
+		if g.phase=="warn":
+			var progress:=clampf(1.0-g.phase_left/0.65,0.0,1.0)
+			if progress>0.01:
+				n.draw_arc(foe,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffd19a"),3,true)
 	var objects:Array[Dictionary]=[]
 	# Stone cliff physically blocks both sides of the opening.
 	for wall in MODEL.WALLS:
@@ -213,11 +231,15 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				var cr:Rect2=n.card_rect(i)
 				var why:=g.card_reason(i)
 				n.panel(cr,Color("#28585a") if why=="" else Color("#293940"))
-				n.txt(card.to_upper(),cr.position+Vector2(9,23),15,WHITE)
+				n.txt(card.to_upper(),cr.position+Vector2(9,23),17 if g.combat_readability else 15,WHITE)
 				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),14,GOLD)
 				var desc:String={"brace":"Block a charge","advance":"Close the gap","break":"Interrupt"}[card]
 				n.txt(desc,cr.position+Vector2(9,44),11,MINT)
-				n.txt("READY" if why=="" else why,cr.position+Vector2(9,62),10,GOLD if why=="" else Color("#a4adac"))
+				var status_text:String="READY" if why=="" else why
+				if g.combat_readability:
+					status_text={"No threat":"No threat","Low energy":"Low energy","Finish action":"Busy","Incoming strike":"Wait: charge","Opening / distance":"Need gap","Close windup":"Wait: windup","Unavailable":"Unavailable"}.get(why,status_text)
+					if why=="":n.draw_rect(Rect2(cr.position+Vector2(8,cr.size.y-5),Vector2(cr.size.x-16,3)),GOLD)
+				n.txt(status_text,cr.position+Vector2(9,62),13 if g.combat_readability else 10,GOLD if why=="" else Color("#a4adac"))
 			var cycle:Rect2=n.cycle_rect()
 			n.panel(cycle,Color("#35464e"))
 			n.center_txt("CYCLE 1",cycle,12,WHITE)
