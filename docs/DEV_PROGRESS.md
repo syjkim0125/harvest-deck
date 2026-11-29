@@ -56,3 +56,5 @@ Documentation/handoff only in this turn; no gameplay change. Next implement P0b 
 
 ## 2026-11-29 — user requests autonomous combat iteration campaign
 Set up COMBAT_ITERATION_LEDGER.md, count 0/10. Baseline v0.7 verified publicly; no gameplay changes in setup. Latest planning D112 approved D113 pending. Ten actual implementation→self-review→verification cycles before consolidated user review; no failed runs or docs counted. Continue existing scheduled automation and P0b first. Prior scheduled run NOT_RUN, cause not confirmed.
+
+Cycle 01 candidate v0.8 direct action and rotating tactical deck implemented on feature/combat-cycle01-tactics; see COMBAT_ITERATION_LEDGER.md. Verification, critical frame review, publication pending; not counted yet. No GDD changes.

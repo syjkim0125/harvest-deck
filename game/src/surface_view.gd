@@ -121,6 +121,23 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			var reach:=progress*(30.0+float(j%3)*10.0)
 			n.draw_line(p+d*reach,p+d*(reach+9),Color("#ffe0a1" if g.fx=="hit" else "#ffae96",1-progress),2.5,true)
 		n.center_txt("1",Rect2(p+Vector2(-15,-30-progress*22),Vector2(30,20)),20,GOLD)
+	if g.brace_left>0:
+		var p:=proj(g.pos,cam,sz)+Vector2(0,-32)
+		n.draw_arc(p,36,-PI/2,PI*1.5,48,Color("#b2e5df",0.8),3,true)
+	if g.tactic_left>0:
+		var a:=proj(g.tactic_from,cam,sz)+Vector2(0,-28)
+		var b:=proj(g.tactic_to,cam,sz)+Vector2(0,-28)
+		var alpha:=g.tactic_left/0.42
+		match g.tactic_fx:
+			"advance":
+				n.draw_line(a,b,Color("#a9e9d0",alpha*0.55),8,true)
+			"break":
+				n.draw_arc(b,38,0,TAU,32,Color("#efce91",alpha),4,true)
+				n.draw_line(a,b,Color("#efce91",alpha),2,true)
+			"blocked":
+				n.draw_arc(a,42,0,TAU,40,Color("#a9e9d0",alpha),5,true)
+		if g.tactic_fx!="brace":
+			n.center_txt(g.tactic_fx.to_upper(),Rect2(b+Vector2(-70,-105),Vector2(140,24)),16,MINT)
 	if g.danger():
 		var p:=proj(g.hostile,cam,sz)
 		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56,5)),Color("#26363c"))
@@ -185,11 +202,33 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.panel(Rect2(16,186 if n.message_time>0 else 142,112,29),Color("#243c40",0.94))
 		n.txt("SUIT %d / 5"%g.hp,Vector2(24,206 if n.message_time>0 else 162),13,WHITE)
 	if g.danger() and g.hp>0:
+		if g.tactic_enabled:
+			var r:=Rect2(24,sz.y-337,sz.x-48,25)
+			n.panel(r,Color("#132b31",0.93))
+			n.txt("TACTICS  %.1f / 5"%g.tactics.energy,r.position+Vector2(8,17),12,MINT)
+			n.draw_rect(Rect2(r.position+Vector2(155,10),Vector2(r.size.x-166,6)),Color("#48616a"))
+			n.draw_rect(Rect2(r.position+Vector2(155,10),Vector2((r.size.x-166)*g.tactics.energy/5.0,6)),MINT)
+			for i in range(2):
+				var card:String=g.tactics.hand(i)
+				var cr:Rect2=n.card_rect(i)
+				var why:=g.card_reason(i)
+				n.panel(cr,Color("#28585a") if why=="" else Color("#293940"))
+				n.txt(card.to_upper(),cr.position+Vector2(9,23),15,WHITE)
+				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),14,GOLD)
+				var desc:String={"brace":"Block a charge","advance":"Close the gap","break":"Interrupt"}[card]
+				n.txt(desc,cr.position+Vector2(9,44),11,MINT)
+				n.txt("READY" if why=="" else why,cr.position+Vector2(9,62),10,GOLD if why=="" else Color("#a4adac"))
+			var cycle:Rect2=n.cycle_rect()
+			n.panel(cycle,Color("#35464e"))
+			n.center_txt("CYCLE 1",cycle,12,WHITE)
 		n.panel(n.attack_rect(),Color("#745348") if g.attack_left<=0 else Color("#34454b"))
 		n.center_txt("STRIKE",n.attack_rect(),15,WHITE)
 		n.panel(n.evade_rect(),Color("#28585a") if g.dodge_cd<=0 else Color("#34454b"))
 		n.center_txt("EVADE",n.evade_rect(),15,WHITE)
+	if not g.danger() and g.pos.distance_to(MODEL.START)<62:
+		n.panel(n.deck_rect(),Color("#263d48"))
+		n.center_txt("DECK / "+g.tactics.preset.to_upper(),n.deck_rect(),12,MINT)
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.7",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.8",Vector2(sz.x-53,sz.y-19),11,GOLD)
