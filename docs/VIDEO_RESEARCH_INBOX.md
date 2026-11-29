@@ -91,3 +91,6 @@ Source https://youtu.be/-nomd_TO3pg. PENDING_SOURCE_VERIFICATION; vidIQ credit b
 
 ## User video — P35fOgNdx_k
 [P35fOgNdx_k](https://youtu.be/P35fOgNdx_k): PENDING_SOURCE_VERIFICATION. No title, transcript, timestamp or scene claim. Zelda design research based on developer sources in GDD. No vidIQ credit used.
+
+## User video — _srMXMIRVA8 (2026-11-29)
+Source https://youtu.be/_srMXMIRVA8?si=RK2hhX8uIFam7Dl5. User requested review for pixel sprite sheet production before adoption. PENDING_SOURCE_VERIFICATION: direct YouTube access failed, exact ID web search returned no result, vidIQ transcript request rejected for insufficient credits; balance confirmed 0, refill 2026-12-25, no credits charged. No title, method, scene, timestamp or adoption claim. Do not repeat paid calls unless user confirms new credits; no purchase. Independent official-doc-based candidate workflow and A/B acceptance gates: [sprite sheet pipeline review](planning/SPRITE_SHEET_PIPELINE_REVIEW_20261129.md). Keep D109 pending; not a new design decision.
