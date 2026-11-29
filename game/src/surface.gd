@@ -14,13 +14,131 @@ var sampled := false
 var carried := 0
 var creature := GROVE
 var trust := 0.0
+const NEST := Vector2(200,-145)
+var hostile := NEST
+var enemy_hp := 3
+var hp := 5
+var phase := "idle"
+var phase_left := 0.0
+var lock := Vector2.ZERO
+var facing := Vector2.UP
+var strike_dir := Vector2.UP
+var attack_left := 0.0
+var attack_resolved := false
+var dodge_left := 0.0
+var dodge_cd := 0.0
+var dodge_dir := Vector2.ZERO
+var invuln := 0.0
+var hitstop := 0.0
+var fx_left := 0.0
+var fx_pos := Vector2.ZERO
+var fx := ""
+var fx_serial := 0
+var enemy_hit := false
+
+func danger() -> bool:
+	return enemy_hp>0 and (pos.distance_to(hostile)<220 or phase!="idle")
+
+func emit_fx(kind:String, at:Vector2)->void:
+	fx=kind
+	fx_pos=at
+	fx_left=0.32
+	fx_serial+=1
+
+func attack()->bool:
+	if hp<=0 or not danger() or attack_left>0 or dodge_left>0: return false
+	var to_enemy:=hostile-pos
+	strike_dir=to_enemy.normalized() if to_enemy.length()<115 and to_enemy.length()>0.01 else facing
+	facing=strike_dir
+	attack_left=0.36
+	attack_resolved=false
+	return true
+
+func evade(axis:Vector2)->bool:
+	if hp<=0 or not danger() or dodge_cd>0: return false
+	dodge_dir=axis.normalized() if axis.length()>0.1 else (pos-hostile).normalized()
+	if dodge_dir.length()<0.1: dodge_dir=facing
+	dodge_left=0.20
+	dodge_cd=0.85
+	invuln=maxf(invuln,0.25)
+	attack_left=0
+	return true
+
+func clear_path(a:Vector2,b:Vector2)->bool:
+	for r in OBSTACLES:
+		if Geometry2D.get_closest_point_to_segment(Vector2(r.x,r.y),a,b).distance_to(Vector2(r.x,r.y))<r.z: return false
+	return true
+
+func tick_combat(dt:float)->void:
+	dodge_cd=maxf(0,dodge_cd-dt)
+	invuln=maxf(0,invuln-dt)
+	if attack_left>0:
+		attack_left=maxf(0,attack_left-dt)
+		if not attack_resolved and attack_left<=0.24:
+			attack_resolved=true
+			var v:=hostile-pos
+			if enemy_hp>0 and v.length()<92 and (v.length()<18 or strike_dir.dot(v.normalized())>0.35) and clear_path(pos,hostile):
+				enemy_hp-=1
+				hostile=hostile.move_toward(hostile+strike_dir*23,23)
+				phase="stagger" if enemy_hp>0 else "down"
+				phase_left=0.36
+				hitstop=0.065
+				emit_fx("hit",hostile)
+			else: emit_fx("miss",pos+strike_dir*55)
+	if enemy_hp<=0: return
+	if hp<=0 or pos.distance_to(NEST)>320:
+		phase="idle"
+		hostile=hostile.move_toward(NEST,95*dt)
+		return
+	phase_left=maxf(0,phase_left-dt)
+	match phase:
+		"idle":
+			if pos.distance_to(hostile)<145 and clear_path(hostile,pos):
+				if pos.distance_to(hostile)<93:
+					phase="warn"
+					lock=pos
+					phase_left=0.65
+					enemy_hit=false
+				else: hostile=hostile.move_toward(pos,52*dt)
+			else: hostile=hostile.move_toward(NEST,35*dt)
+		"warn":
+			if phase_left<=0:
+				phase="lunge"
+				phase_left=0.23
+		"lunge":
+			var next:=hostile.move_toward(lock,430*dt)
+			if clear_path(hostile,next): hostile=next
+			if not enemy_hit and hostile.distance_to(pos)<32:
+				enemy_hit=true
+				if invuln<=0:
+					hp=maxi(0,hp-1)
+					invuln=0.7
+					emit_fx("hurt",pos)
+					move((pos-hostile).normalized()*22)
+			if phase_left<=0:
+				phase="recover"
+				phase_left=0.65
+		"recover","stagger":
+			if phase_left<=0: phase="idle"
+
 
 func step(dt: float, input: Vector2) -> void:
 	dt=clampf(dt,0,0.1)
 	time+=dt
+	fx_left=maxf(0,fx_left-dt)
+	if hitstop>0:
+		hitstop=maxf(0,hitstop-dt)
+		return
 	var axis:=input.limit_length()
-	moving=axis.length()>0.06
-	if moving: move(axis*160.0*dt)
+	moving=axis.length()>0.06 or dodge_left>0
+	if dodge_left>0:
+		dodge_left=maxf(0,dodge_left-dt)
+		move(dodge_dir*390.0*dt)
+	elif moving:
+		if attack_left<=0: facing=axis.normalized()
+		move(axis*(85.0 if hp<=0 else 160.0)*(0.55 if attack_left>0 else 1.0)*dt)
+	if hp<=0 and pos.distance_to(START)<62: hp=5
+	tick_combat(dt)
 	if pos.distance_to(GROVE)<150: grove_seen=true
 	if pos.distance_to(CRYSTAL)<155: crystal_seen=true
 	var d:=pos.distance_to(creature)
@@ -63,7 +181,7 @@ func interact() -> String:
 	return ""
 
 func snapshot() -> Dictionary:
-	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust}
+	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust,"enemy_hp":enemy_hp,"hp":hp,"ex":hostile.x,"ey":hostile.y}
 
 func restore(d: Dictionary) -> void:
 	pos=Vector2(float(d.get("x",START.x)),float(d.get("y",START.y))).clamp(LIMIT.position,LIMIT.end)
@@ -75,3 +193,11 @@ func restore(d: Dictionary) -> void:
 	carried=clampi(int(d.get("carried",0)),0,1)
 	creature=Vector2(float(d.get("cx",GROVE.x)),float(d.get("cy",GROVE.y)))
 	trust=clampf(float(d.get("trust",0)),0,1.5)
+	enemy_hp=clampi(int(d.get("enemy_hp",3)),0,3)
+	hp=clampi(int(d.get("hp",5)),0,5)
+	hostile=Vector2(float(d.get("ex",NEST.x)),float(d.get("ey",NEST.y))).clamp(LIMIT.position,LIMIT.end)
+	phase="down" if enemy_hp<=0 else "idle"
+	phase_left=0
+	attack_left=0
+	dodge_left=0
+	hitstop=0

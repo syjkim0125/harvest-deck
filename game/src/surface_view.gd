@@ -5,6 +5,8 @@ const ROCK=preload("res://art/veyra-ridge.svg")
 const LUMA=preload("res://art/veyra-luma.svg")
 const PRISM=preload("res://art/veyra-prism.svg")
 const CAPTAIN=preload("res://art/veyra-captain.svg")
+const THORN=preload("res://art/veyra-thornback.svg")
+const BLADE=preload("res://art/veyra-blade.svg")
 const SHIP=preload("res://art/courier.svg")
 const MODEL=preload("res://src/surface.gd")
 const MINT:=Color("#c0eed4")
@@ -15,10 +17,18 @@ func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
+	if g.fx_left>0 and g.fx in ["hit","hurt"]:
+		cam+=Vector2(sin(g.fx_left*130),cos(g.fx_left*102))*minf(3,g.fx_left*16)
 	var origin:=proj(Vector2(-800,-1270),cam,sz)
 	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
 	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
 	var objects:Array[Dictionary]=[]
+	if g.phase=="warn" or g.phase=="lunge":
+		var a:=proj(g.hostile,cam,sz)
+		var b:=proj(g.lock,cam,sz)
+		n.draw_line(a,b,Color("#e5a06b",0.36),36,true)
+		n.draw_arc(b,25,0,TAU,40,Color("#ffd19a"),2,true)
+		n.draw_line(a,b,Color("#ffd19a",0.85),2,true)
 	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
 		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
 	for r in MODEL.OBSTACLES:
@@ -26,6 +36,8 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
 	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
 	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(65,65),"luma":true})
+	if g.enemy_hp>0:
+		objects.append({"p":g.hostile,"t":THORN,"s":Vector2(110,92),"hostile":true})
 	objects.append({"p":g.pos,"t":CAPTAIN,"s":Vector2(76,76),"hero":true})
 	objects.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
 	for o in objects:
@@ -38,8 +50,37 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		if o.get("luma",false):
 			p.y+=sin(g.time*4)*2
 			size.y+=sin(g.time*4)*2
+		if o.get("hostile",false):
+			if g.phase=="warn": size*=Vector2(1.08,0.78)
+			elif g.phase=="lunge": size*=Vector2(1.2,0.9)
+			elif g.phase=="stagger": size*=Vector2(0.94,1.1)
+		if is_hero and g.dodge_left>0: size*=Vector2(1.12,0.8)
 		var occludes:bool=not is_hero and o["p"].y>g.pos.y and p.distance_to(proj(g.pos,cam,sz))<80 and o["t"]==TREE
-		n.draw_texture_rect(o["t"],Rect2(p-Vector2(size.x*0.5,size.y*0.82),size),false,Color(1,1,1,0.37 if occludes else 1.0))
+		var tint:=Color(1,1,1,0.37 if occludes else 1.0)
+		if o.get("hostile",false) and g.phase=="stagger": tint=Color(1.5,1.25,1.05)
+		if is_hero and g.invuln>0 and int(g.invuln*18)%2==0: tint.a=0.65
+		n.draw_texture_rect(o["t"],Rect2(p-Vector2(size.x*0.5,size.y*0.82),size),false,tint)
+	if g.attack_left>0:
+		var p:=proj(g.pos,cam,sz)+Vector2(0,-28)
+		var angle:=Vector2(g.strike_dir.x,g.strike_dir.y*0.73).angle()
+		var sweep:=lerpf(-1.15,1.05,clampf((0.36-g.attack_left)/0.24,0,1))
+		n.draw_set_transform(p,angle+sweep,Vector2.ONE)
+		n.draw_texture_rect(BLADE,Rect2(15,-10,77,29),false)
+		n.draw_set_transform(Vector2.ZERO)
+		if g.attack_resolved:
+			n.draw_arc(p,58,angle-1.1,angle+1.1,20,Color("#c9f3d9",minf(1,g.attack_left*5)),5,true)
+	if g.fx_left>0 and g.fx in ["hit","hurt"]:
+		var p:=proj(g.fx_pos,cam,sz)+Vector2(0,-30)
+		var progress:=1-g.fx_left/0.32
+		for j in range(9):
+			var d:=Vector2.from_angle(j*TAU/9.0)
+			n.draw_line(p+d*progress*42,p+d*(progress*42+10),Color("#ffe0a1" if g.fx=="hit" else "#ffae96",1-progress),3,true)
+		n.center_txt("1",Rect2(p+Vector2(-15,-30-progress*22),Vector2(30,20)),20,GOLD)
+	if g.danger():
+		var p:=proj(g.hostile,cam,sz)
+		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56,5)),Color("#26363c"))
+		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56*g.enemy_hp/3.0,5)),Color("#e5a06b"))
+		if g.phase=="warn": n.center_txt("!",Rect2(p+Vector2(-12,-115),Vector2(24,24)),23,GOLD)
 	for i in range(22):
 		var p:=proj(Vector2(-360+float((i*151)%720),-590+float((i*97)%840)),cam,sz)
 		p+=Vector2(sin(g.time*0.7+i)*8,cos(g.time*0.8+i)*6)
@@ -81,5 +122,15 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("Drag to explore / follow the light",Rect2(0,sz.y-105,sz.x,34),15,WHITE)
 	if g.pos.distance_to(g.creature)<100 and not g.observed and g.trust<0.75:
 		n.center_txt("Stand still. It is watching you.",Rect2(0,sz.y-73,sz.x,24),13,MINT)
+	if g.danger() or g.hp<5:
+		n.panel(Rect2(16,142,112,29),Color("#243c40",0.94))
+		n.txt("SUIT %d / 5"%g.hp,Vector2(24,162),13,WHITE)
+	if g.danger() and g.hp>0:
+		n.panel(n.attack_rect(),Color("#745348") if g.attack_left<=0 else Color("#34454b"))
+		n.center_txt("STRIKE",n.attack_rect(),15,WHITE)
+		n.panel(n.evade_rect(),Color("#28585a") if g.dodge_cd<=0 else Color("#34454b"))
+		n.center_txt("EVADE",n.evade_rect(),15,WHITE)
+	if g.hp<=0:
+		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.3",Vector2(sz.x-53,sz.y-19),11,GOLD)
