@@ -4326,6 +4326,78 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d100-img04",
       "priority": "normal",
       "displayOrder": 4
+    },
+    {
+      "id": "D102-IMG01",
+      "decisionIds": [
+        "D102"
+      ],
+      "query": "Space Haven game detailed spaceship interior rooms crew working top down gameplay screenshot",
+      "purpose": "시설 배치",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d102",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d102-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D102-IMG02",
+      "decisionIds": [
+        "D102"
+      ],
+      "query": "cozy hand painted 2d isometric spaceship interior cute alien crew living quarters plants bedroom kitchen warm lights game concept art",
+      "purpose": "생활 분위기",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d102",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d102-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D102-IMG03",
+      "decisionIds": [
+        "D102"
+      ],
+      "query": "beautiful hand painted isometric science fiction spaceship cutaway interior modular rooms cozy crew living space workshop greenhouse game concept art",
+      "purpose": "기능 모듈 단면",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d102",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d102-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D102-IMG04",
+      "decisionIds": [
+        "D102"
+      ],
+      "query": "cute stylized alien crew working inside cozy modular spaceship interior isometric 2d game environment",
+      "purpose": "동료 작업",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d102",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d102-img04",
+      "priority": "normal",
+      "displayOrder": 4
     }
   ],
   "diagrams": [
@@ -5467,6 +5539,16 @@
       "purpose": "세로 항해 화면 구도",
       "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final art"
+    },
+    {
+      "id": "SVG-102",
+      "decisionIds": [
+        "D102"
+      ],
+      "path": "docs/planning/visuals/102-ship-interior-proposal.svg",
+      "purpose": "함선 단면과 기능별 생활·작업 공간",
+      "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final art"
     }
   ],
   "userCapture": {
@@ -5476,13 +5558,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D102",
-    "approvedThrough": "D101",
-    "pending": "D102",
+    "decisionRange": "D01–D103",
+    "approvedThrough": "D102",
+    "pending": "D103",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 166,
-    "missingChatRenderedImages": 194,
+    "exactVisibleQueries": 170,
+    "missingChatRenderedImages": 198,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
