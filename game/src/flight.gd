@@ -8,6 +8,8 @@ const NPC = preload("res://art/freighter.svg")
 const RELAY = preload("res://art/relay.svg")
 const SURFACE_VIEW = preload("res://src/surface_view.gd")
 var ground_view := SURFACE_VIEW.new()
+const CABIN_VIEW=preload("res://src/cabin_view.gd")
+var cabin_view:=CABIN_VIEW.new()
 const INK := Color("#101a2a")
 const WHITE := Color("#e9ecdf")
 const MINT := Color("#a7ebd7")
@@ -140,19 +142,40 @@ func sound_rect() -> Rect2:
 func resume_audio() -> void:
 	if not test_mode and not muted and not paused and not ambient.playing: ambient.play()
 
+func cabin_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x-118,sz.y-208,94,43)
+
 func context_target() -> String:
+	if world.landed=="ship":
+		var act:=world.cabin.action(world.ship_docked)
+		return "cabin:"+act if not act.is_empty() else ""
 	if world.landed=="moon": return "surface" if not world.surface.action().is_empty() else ""
 	if world.landed=="port": return "launch"
 	return world.nearby()
 
 func perform_action(target: String) -> void:
-	if target=="attack" and world.landed=="moon":
+	if target=="board" and world.board_ship():
+		say("Aboard Courier / walk to the bridge")
+	elif target.begins_with("cabin:") and world.landed=="ship":
+		var act:=target.trim_prefix("cabin:")
+		if act!=world.cabin.action(world.ship_docked): return
+		match act:
+			"helm":
+				if world.launch(): say("Flight control restored")
+			"airlock":
+				if world.disembark(): say("Back on Veyra")
+			"cargo":
+				say("Cargo secured / %d recovered units"%world.cargo)
+			"living":
+				say("Quarters / bunk and life support")
+	elif target=="attack" and world.landed=="moon":
 		world.surface.attack()
 	elif target=="evade" and world.landed=="moon":
 		world.surface.evade(Vector2.ZERO)
 	elif target=="surface" and world.landed=="moon":
 		var act:=world.surface.interact()
-		if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
+		if act=="return" and world.board_ship(): say("Aboard Courier / cargo secured")
 		elif act=="observe": say("Luma trusts you / species recorded")
 		elif act=="sample": say("Prism sample / bring it to your ship")
 		elif act=="survey": say("Survey recorded / ancient star chart")
@@ -187,7 +210,9 @@ func begin(id: int,p: Vector2) -> void:
 	if paused: return
 	resume_audio()
 	pending_action=""
-	if world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and attack_rect().has_point(p):
+	if world.landed.is_empty() and world.can_board() and cabin_rect().has_point(p):
+		pending_action="board"
+	elif world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and attack_rect().has_point(p):
 		pending_action="attack"
 	elif world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and evade_rect().has_point(p):
 		pending_action="evade"
@@ -332,6 +357,10 @@ func edge_hint(id: String,label: String,col: Color) -> void:
 
 func _draw() -> void:
 	var sz := get_viewport_rect().size
+	if world.landed=="ship":
+		cabin_view.paint(self,world,sz)
+		if paused: paint_pause(sz)
+		return
 	if world.landed=="moon":
 		ground_view.paint(self,world.surface,sz,world.cargo)
 		if paused: paint_pause(sz)
@@ -413,10 +442,13 @@ func paint_hud(sz: Vector2) -> void:
 	elif world.landed.is_empty() and world.time<25.0:
 		center_txt("Drag to fly",Rect2(0,sz.y-112,sz.x,36),17,WHITE)
 		center_txt("Explore at your own pace",Rect2(0,sz.y-81,sz.x,26),12,MINT)
+	if world.landed.is_empty() and world.can_board():
+		panel(cabin_rect(),Color("#263c50"))
+		center_txt("CABIN",cabin_rect(),14,MINT)
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
-	txt("FIRST LIGHT   /   M2 SURFACE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.4",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
+	txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
