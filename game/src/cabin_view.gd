@@ -82,7 +82,7 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 	if n.message_time>0:
 		n.panel(Rect2(20,142,sz.x-40,37),Color("#23424b",0.95))
 		n.center_txt(n.message,Rect2(20,142,sz.x-40,37),13,WHITE)
-	var cr:=n.crew_rect()
+	var cr:Rect2=n.crew_rect()
 	n.panel(cr,Color("#203c47"))
 	n.center_txt("CREW",cr,14,MINT)
 	var status:=Rect2(20,sz.y-260,sz.x-40,48)
