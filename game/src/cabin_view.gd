@@ -85,10 +85,11 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 	var cr:Rect2=n.crew_rect()
 	n.panel(cr,Color("#203c47"))
 	n.center_txt("CREW",cr,14,MINT)
-	var status:=Rect2(20,sz.y-260,sz.x-40,48)
-	n.panel(status,Color("#172d3d",0.94))
-	n.txt("MIRA / "+g.crew_status(),status.position+Vector2(12,19),13,WHITE)
-	n.txt("Sorted %d/%d   |   Checks %d"%[g.sorted_cargo,w.cargo,g.service_checks],status.position+Vector2(12,37),12,GOLD)
+	if n.message_time<=0:
+		var status:=Rect2(20,142,sz.x-40,37)
+		n.panel(status,Color("#172d3d",0.94))
+		n.txt("MIRA / "+g.crew_status(),status.position+Vector2(12,24),13,WHITE)
+		n.txt("%d/%d"%[g.sorted_cargo,w.cargo],status.position+Vector2(status.size.x-52,24),13,GOLD)
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
 		var labels:Dictionary={"helm":"LAUNCH / RETURN TO FLIGHT","cargo":"INSPECT CARGO","living":"INSPECT QUARTERS","airlock":"EXIT TO VEYRA"}
@@ -104,7 +105,7 @@ func paint_orders(n:Node2D,w:WORLD,sz:Vector2)->void:
 	n.panel(r,Color("#142837",0.99),16)
 	n.txt("MIRA / ENGINEER",r.position+Vector2(19,30),20,WHITE)
 	n.txt(g.crew_status(),r.position+Vector2(19,55),14,MINT)
-	n.txt("Work experience %d   |   Sorted %d/%d"%[g.work_experience,g.sorted_cargo,w.cargo],r.position+Vector2(19,78),13,GOLD)
+	n.txt("XP %d  |  Sorted %d/%d  |  Checks %d"%[g.work_experience,g.sorted_cargo,w.cargo,g.service_checks],r.position+Vector2(19,78),13,GOLD)
 	n.txt("Next: "+g.crew_order.to_upper(),r.position+Vector2(19,101),13,WHITE)
 	for i in range(3):
 		var task:String=["cargo","systems","rest"][i]
