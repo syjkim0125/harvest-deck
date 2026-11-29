@@ -453,7 +453,9 @@ func _draw() -> void:
 		if paused: paint_pause(sz)
 		return
 	if world.landed=="moon":
-		if test_mode and has_meta("feel_baseline"):
+		if test_mode and has_meta("cycle04_baseline"):
+			get_meta("cycle04_baseline").paint(self,world.surface,sz,world.cargo)
+		elif test_mode and has_meta("feel_baseline"):
 			get_meta("feel_baseline").paint(self,world.surface,sz,world.cargo)
 		else:
 			ground_view.paint(self,world.surface,sz,world.cargo)
@@ -545,7 +547,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.10",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.11",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
