@@ -44,6 +44,13 @@ var fx_pos := Vector2.ZERO
 var fx := ""
 var fx_serial := 0
 var enemy_hit := false
+# Presentation-only contact metadata, not persisted combat rules.
+var fx_dir := Vector2.UP
+var fx_target := NEST
+var attack_serial := 0
+var attack_started := 0.0
+var contact_time := -1.0
+var last_outcome := ""
 
 func region() -> String:
 	return "hollow" if pos.y < -680 else "mistwood"
@@ -69,6 +76,10 @@ func attack()->bool:
 	facing=strike_dir
 	attack_left=0.36
 	attack_resolved=false
+	attack_serial+=1
+	attack_started=time
+	contact_time=-1.0
+	last_outcome=""
 	return true
 
 func evade(axis:Vector2)->bool:
@@ -95,13 +106,22 @@ func tick_combat(dt:float)->void:
 			attack_resolved=true
 			var v:=hostile-pos
 			if enemy_hp>0 and v.length()<92 and (v.length()<18 or strike_dir.dot(v.normalized())>0.35) and clear_path(pos,hostile):
+				var before:=hostile
+				fx_target=before
+				fx_dir=strike_dir
+				contact_time=time
+				last_outcome="hit"
 				enemy_hp-=1
 				hostile=hostile.move_toward(hostile+strike_dir*23,23)
 				phase="stagger" if enemy_hp>0 else "down"
 				phase_left=0.36
 				hitstop=0.065
-				emit_fx("hit",hostile)
-			else: emit_fx("miss",pos+strike_dir*55)
+				emit_fx("hit",before-strike_dir*minf(18.0,v.length()*0.35))
+			else:
+				contact_time=time
+				last_outcome="miss"
+				fx_dir=strike_dir
+				emit_fx("miss",pos+strike_dir*55)
 	if enemy_hp<=0: return
 	if hp<=0 or pos.distance_to(NEST)>320:
 		phase="idle"
@@ -130,6 +150,8 @@ func tick_combat(dt:float)->void:
 				if invuln<=0:
 					hp=maxi(0,hp-1)
 					invuln=0.7
+					fx_dir=(pos-hostile).normalized()
+					fx_target=pos
 					emit_fx("hurt",pos)
 					move((pos-hostile).normalized()*22)
 			if phase_left<=0:

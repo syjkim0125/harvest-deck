@@ -20,6 +20,11 @@ var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
 var crew_panel := false
+# Separate combat pointer preserves the primary movement drag.
+var combat_finger := -1
+var combat_pointer_action := ""
+var reduce_motion := false
+var combat_audio: AudioStreamPlayer
 var combat_serial := 0
 var impact_sound: AudioStreamWAV
 var miss_sound: AudioStreamWAV
@@ -48,6 +53,9 @@ func _ready() -> void:
 		stars.append(Vector3(rng.randf_range(0,1200),rng.randf_range(0,1800),rng.randf_range(0.45,1.8)))
 	audio = AudioStreamPlayer.new()
 	add_child(audio)
+	combat_audio=AudioStreamPlayer.new()
+	add_child(combat_audio)
+	combat_audio.volume_db=-5.0
 	chime = make_sound(false)
 	audio.stream = chime
 	impact_sound=make_combat_sound(0)
@@ -89,12 +97,18 @@ func make_sound(loop: bool) -> AudioStreamWAV:
 
 func make_combat_sound(kind:int)->AudioStreamWAV:
 	var bytes:=PackedByteArray()
-	bytes.resize(6616)
-	for i in range(3308):
+	bytes.resize(8820)
+	for i in range(4410):
 		var t:=float(i)/22050.0
-		var pitch:=120.0 if kind==0 else (580.0 if kind==1 else 75.0)
 		var noise:=sin(i*19.87)*sin(i*7.13)
-		var value:float=(sin(TAU*pitch*t)*(0.6 if kind!=1 else 0.2)+noise*0.32)*exp(-t*26)
+		var value:=0.0
+		if kind==0:
+			# Short sharp transient plus descending body and shell resonance.
+			value=0.38*sin(TAU*(105*t+3.0*(1-exp(-t*35))))*exp(-t*24)+0.28*noise*exp(-t*105)+0.18*sin(TAU*690*t)*exp(-t*54)
+		elif kind==1:
+			value=0.24*noise*exp(-t*20)*minf(1,t*85)+0.10*sin(TAU*310*t)*exp(-t*35)
+		else:
+			value=0.48*sin(TAU*74*t)*exp(-t*29)+0.21*noise*exp(-t*60)
 		bytes.encode_s16(i*2,int(value*14000))
 	var wav:=AudioStreamWAV.new()
 	wav.format=AudioStreamWAV.FORMAT_16_BITS
@@ -112,7 +126,7 @@ func evade_rect()->Rect2:
 
 func _exit_tree() -> void:
 	store()
-	for player in [audio,ambient]:
+	for player in [audio,ambient,combat_audio]:
 		if is_instance_valid(player):
 			player.stop()
 			player.stream = null
@@ -188,7 +202,7 @@ func perform_action(target: String) -> void:
 	elif target=="attack" and world.landed=="moon":
 		world.surface.attack()
 	elif target=="evade" and world.landed=="moon":
-		world.surface.evade(Vector2.ZERO)
+		world.surface.evade(steer)
 	elif target=="surface" and world.landed=="moon":
 		var act:=world.surface.interact()
 		if act=="return" and world.board_ship(): say("Aboard Courier / cargo secured")
@@ -209,7 +223,25 @@ func perform_action(target: String) -> void:
 		say("Move closer to Veyra to land")
 	store()
 
+func motion_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x*0.5-102,sz.y*0.5+20,204,42)
+
 func begin(id: int,p: Vector2) -> void:
+	if paused and motion_rect().has_point(p):
+		reduce_motion=not reduce_motion
+		return
+	if not paused and world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and combat_finger==-1 and id!=finger:
+		var action:=""
+		if attack_rect().has_point(p): action="attack"
+		elif evade_rect().has_point(p): action="evade"
+		if not action.is_empty():
+			combat_finger=id
+			combat_pointer_action=action
+			resume_audio()
+			# Combat responds on press. Contextual landing/boarding still confirms on release.
+			perform_action(action)
+			return
 	if finger != -1: return
 	if pause_rect().has_point(p):
 		paused = not paused
@@ -220,7 +252,9 @@ func begin(id: int,p: Vector2) -> void:
 		return
 	if sound_rect().has_point(p):
 		muted = not muted
-		if muted: ambient.stop()
+		if muted:
+			ambient.stop()
+			combat_audio.stop()
 		else: resume_audio()
 		return
 	if paused: return
@@ -249,6 +283,7 @@ func begin(id: int,p: Vector2) -> void:
 	steer=Vector2.ZERO
 
 func drag(id: int,p: Vector2) -> void:
+	if id==combat_finger: return
 	if finger != id: return
 	pointer=p
 	if not pending_action.is_empty():
@@ -258,6 +293,10 @@ func drag(id: int,p: Vector2) -> void:
 		steer=((p-start)/78.0).limit_length()
 
 func end(id: int,p: Vector2=Vector2.INF) -> void:
+	if id==combat_finger:
+		combat_finger=-1
+		combat_pointer_action=""
+		return
 	if finger!=id: return
 	if p!=Vector2.INF: pointer=p
 	var target:=pending_action if pointer.distance_to(start)<18 else ""
@@ -287,6 +326,8 @@ func _input(event: InputEvent) -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and is_instance_valid(ambient):
 		finger = -1
+		combat_finger=-1
+		combat_pointer_action=""
 		pending_action=""
 		steer = Vector2.ZERO
 		paused = true
@@ -307,8 +348,8 @@ func _process(dt: float) -> void:
 		if world.landed=="moon" and combat_serial!=world.surface.fx_serial:
 			combat_serial=world.surface.fx_serial
 			if not test_mode and not muted:
-				audio.stream=impact_sound if world.surface.fx=="hit" else (miss_sound if world.surface.fx=="miss" else hurt_sound)
-				audio.play()
+				combat_audio.stream=impact_sound if world.surface.fx=="hit" else (miss_sound if world.surface.fx=="miss" else hurt_sound)
+				combat_audio.play()
 		if before != world.discovered.size():
 			say("New discovery • "+("silent relay" if world.discovered.back()=="echo" else "ancient wreck"))
 			store()
@@ -385,7 +426,10 @@ func _draw() -> void:
 		if paused: paint_pause(sz)
 		return
 	if world.landed=="moon":
-		ground_view.paint(self,world.surface,sz,world.cargo)
+		if test_mode and has_meta("feel_baseline"):
+			get_meta("feel_baseline").paint(self,world.surface,sz,world.cargo)
+		else:
+			ground_view.paint(self,world.surface,sz,world.cargo)
 		if paused: paint_pause(sz)
 		return
 	draw_texture_rect(SKY,Rect2(Vector2.ZERO,sz),false)
@@ -437,6 +481,9 @@ func paint_pause(sz: Vector2) -> void:
 	panel(Rect2(36,sz.y/2-76,sz.x-72,152),Color("#152438",0.98))
 	center_txt("PAUSED",Rect2(36,sz.y/2-58,sz.x-72,50),25,MINT)
 	center_txt("Tap pause to resume",Rect2(36,sz.y/2,sz.x-72,35),15,WHITE)
+	panel(motion_rect(),Color("#34545c"))
+	center_txt("REDUCED MOTION: "+("ON" if reduce_motion else "OFF"),motion_rect(),13,WHITE)
+
 
 func paint_hud(sz: Vector2) -> void:
 	panel(Rect2(16,18,sz.x-140,66),Color("#0c1b2b",0.94))
@@ -471,7 +518,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.6",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.7",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)

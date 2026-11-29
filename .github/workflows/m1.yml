@@ -37,6 +37,7 @@ jobs:
           godot --headless --script tests/test_surface.gd
           godot --headless --script tests/test_landing_input.gd
           godot --headless --script tests/test_combat.gd
+          godot --headless --script tests/test_feel.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -50,11 +51,33 @@ jobs:
         with:
           name: first-light-captures
           path: game/build/captures/*.png
+      - name: Render P0 same-scenario sequence
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: |
+          xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_feel.gd
+          python3 - <<'PY'
+          import json, pathlib
+          p=pathlib.Path("build/feel")
+          for scenario in ("hit","miss"):
+              a=json.loads((p/f"baseline-{scenario}.json").read_text())
+              b=json.loads((p/f"candidate-{scenario}.json").read_text())
+              assert a==b, "presentation changed simulated outcome"
+              assert len(a)==36
+              assert len(list(p.glob(f"baseline-{scenario}-*.png")))==18
+              assert len(list(p.glob(f"candidate-{scenario}-*.png")))==18
+          print("P0 identical model traces; 72 rendered comparison frames")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p0-impact-comparison
+          path: game/build/feel/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"courier-crew-v0.6"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0-impact-v0.7"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
