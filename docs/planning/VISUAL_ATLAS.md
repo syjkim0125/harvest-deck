@@ -512,3 +512,5 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 - D104 [함선 모듈 외형 변화](visuals/104-modular-ship-proposal.svg) — 재구성 도식, 최종 아트 아님.
 
 - D107 [정거장 내부 동선](visuals/107-settlement-layout-proposal.svg) — 인라인 도식 재구성, 최종 지도 아님.
+
+- D108 [카드·맥락 손패 비교](visuals/108-contextual-card-proposal.svg) — 이전 예시 재구성, 가상 데이터·최종 UI 아님.

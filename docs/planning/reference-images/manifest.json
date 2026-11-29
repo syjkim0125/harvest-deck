@@ -5388,6 +5388,222 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d107-img11",
       "priority": "normal",
       "displayOrder": 11
+    },
+    {
+      "id": "D108-IMG01",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "Slay the Spire combat card hand gameplay screenshot",
+      "purpose": "전통 손패 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D108-IMG02",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "Across the Obelisk illustrated card deck combat gameplay",
+      "purpose": "전통 카드 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D108-IMG03",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "Diablo Immortal mobile gameplay skill ability icons UI",
+      "purpose": "능력 아이콘 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D108-IMG04",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "Hades game combat ability icons interface gameplay screenshot",
+      "purpose": "능력 아이콘 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D108-IMG05",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "One Step From Eden action deckbuilding combat spell cards gameplay",
+      "purpose": "액션 덱 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D108-IMG06",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "Hand of Fate 2 illustrated fantasy collectible card game interface",
+      "purpose": "일러스트 카드 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D108-IMG07",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "beautiful painted fantasy sci fi energy shield protecting small spaceship collectible card illustration turquoise blue",
+      "purpose": "보호막 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D108-IMG08",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "beautiful painted science fiction spaceship powerful glowing orange engine boost speed collectible card illustration",
+      "purpose": "추진 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D108-IMG09",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "beautiful painted futuristic scanning radar discovering mysterious glowing alien ruins collectible card illustration green teal",
+      "purpose": "탐지 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D108-IMG10",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "beautiful hand painted top down small spaceship space exploration gameplay view colorful nebula asteroid field",
+      "purpose": "항해 손패",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D108-IMG11",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "beautiful hand painted isometric alien forest action RPG game cute astronaut character alien creatures exploration environment",
+      "purpose": "지상 손패",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img11",
+      "priority": "normal",
+      "displayOrder": 11
+    },
+    {
+      "id": "D108-IMG12",
+      "decisionIds": [
+        "D108"
+      ],
+      "query": "cozy isometric science fiction spaceship workshop cute alien mechanic working crafting hand painted game environment",
+      "purpose": "작업 손패",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d108",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d108-img12",
+      "priority": "normal",
+      "displayOrder": 12
     }
   ],
   "diagrams": [
@@ -6559,6 +6775,16 @@
       "purpose": "도킹·시장·정비·생활 구역 연결 및 간편 시설 이용",
       "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final layout"
+    },
+    {
+      "id": "SVG-108",
+      "decisionIds": [
+        "D108"
+      ],
+      "path": "docs/planning/visuals/108-contextual-card-proposal.svg",
+      "purpose": "상세 수집 카드와 항해·지상·작업별 간편 손패 비교",
+      "mappingEvidence": "reconstructed from prior inline interactive card example; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final UI"
     }
   ],
   "userCapture": {
@@ -6568,13 +6794,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D108",
-    "approvedThrough": "D107",
-    "pending": "D108",
+    "decisionRange": "D01–D109",
+    "approvedThrough": "D108",
+    "pending": "D109",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 225,
-    "missingChatRenderedImages": 253,
+    "exactVisibleQueries": 237,
+    "missingChatRenderedImages": 265,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
