@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 96건 / 미결 D97. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 97건 / 미결 D98. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -542,7 +542,13 @@
 - 대화 이미지: [D96-IMG01](REFERENCE_GALLERY.md#d96-img01) 첫 항해 · [D96-IMG02](REFERENCE_GALLERY.md#d96-img02) 발견 · [D96-IMG03](REFERENCE_GALLERY.md#d96-img03) 새 장소 · [D96-IMG04](REFERENCE_GALLERY.md#d96-img04) 만남 · [D96-IMG05](REFERENCE_GALLERY.md#d96-img05) 제작.
 
 ## D97
-**메뉴·인벤토리와 관리 화면** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d97).
+**C. 공통 간편 관리 + 실제 세계와 연결된 맥락별 상세 관리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d97).
+
+- 자체 설명 도식: [SVG-97: 함선·동료·화물·카드·기록 관리 5탭 설명](visuals/97-contextual-management-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) 함선 시설 관리 · [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) 세계관 메뉴 · [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) 아이템 구분 · [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) 화물 공간 · [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) 함선 예시 · [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) 동료 예시 · [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) 정비 동료 예시 · [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) 결정 예시 · [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) 생체 소재 예시 · [D97-IMG10](REFERENCE_GALLERY.md#d97-img10) 합금 예시.
+
+## D98
+**메뉴·대화·관리 중 시간 흐름과 일시정지** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d98).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

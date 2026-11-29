@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 96건 / 미결 D97. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 97건 / 미결 D98. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 172건: 검색 문구 확인 144건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 182건: 검색 문구 확인 154건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -237,4 +237,16 @@
 - [D96-IMG03](REFERENCE_GALLERY.md#d96-img03) · `beautiful painterly isometric alien planet forest landed small spaceship exploration game concept art` — 문구 확인; 원본 미확보.
 - [D96-IMG04](REFERENCE_GALLERY.md#d96-img04) · `adorable round alien creature meeting astronaut in magical alien forest hand painted game concept art` — 문구 확인; 원본 미확보.
 - [D96-IMG05](REFERENCE_GALLERY.md#d96-img05) · `cozy science fiction spaceship interior workshop cute alien crew crafting supplies painterly game concept art` — 문구 확인; 원본 미확보.
+
+## D97
+- [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) · `Space Haven game spaceship interior crew inventory management interface screenshot` — 문구 확인; 원본 미확보.
+- [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) · `Dave the Diver game smartphone management app inventory restaurant interface screenshot` — 문구 확인; 원본 미확보.
+- [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) · `Zelda Tears of the Kingdom inventory materials equipment menu screenshot` — 문구 확인; 원본 미확보.
+- [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) · `Dredge game ship cargo inventory fishing equipment management interface screenshot` — 문구 확인; 원본 미확보.
+- [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) · `cute compact modular science fiction exploration spaceship top down isolated dark navy background hand painted 2d game art` — 문구 확인; 원본 미확보.
+- [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) · `adorable round mint green alien creature companion expressive eyes hand painted game portrait` — 문구 확인; 원본 미확보.
+- [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) · `cute stylized alien fox spaceship mechanic character portrait goggles hand painted game art` — 문구 확인; 원본 미확보.
+- [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) · `blue alien crystal mineral game inventory item icon painted dark background` — 문구 확인; 원본 미확보.
+- [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) · `glowing alien green plant leaf game inventory item icon painted dark background` — 문구 확인; 원본 미확보.
+- [D97-IMG10](REFERENCE_GALLERY.md#d97-img10) · `futuristic metal alloy ingot game inventory item icon painted dark background` — 문구 확인; 원본 미확보.
 

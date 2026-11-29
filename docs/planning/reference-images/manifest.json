@@ -3930,6 +3930,186 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d96-img05",
       "priority": "normal",
       "displayOrder": 5
+    },
+    {
+      "id": "D97-IMG01",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "Space Haven game spaceship interior crew inventory management interface screenshot",
+      "purpose": "함선 시설 관리",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D97-IMG02",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "Dave the Diver game smartphone management app inventory restaurant interface screenshot",
+      "purpose": "세계관 메뉴",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D97-IMG03",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "Zelda Tears of the Kingdom inventory materials equipment menu screenshot",
+      "purpose": "아이템 구분",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D97-IMG04",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "Dredge game ship cargo inventory fishing equipment management interface screenshot",
+      "purpose": "화물 공간",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D97-IMG05",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "cute compact modular science fiction exploration spaceship top down isolated dark navy background hand painted 2d game art",
+      "purpose": "함선 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D97-IMG06",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "adorable round mint green alien creature companion expressive eyes hand painted game portrait",
+      "purpose": "동료 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D97-IMG07",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "cute stylized alien fox spaceship mechanic character portrait goggles hand painted game art",
+      "purpose": "정비 동료 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D97-IMG08",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "blue alien crystal mineral game inventory item icon painted dark background",
+      "purpose": "결정 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D97-IMG09",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "glowing alien green plant leaf game inventory item icon painted dark background",
+      "purpose": "생체 소재 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D97-IMG10",
+      "decisionIds": [
+        "D97"
+      ],
+      "query": "futuristic metal alloy ingot game inventory item icon painted dark background",
+      "purpose": "합금 예시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d97",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d97-img10",
+      "priority": "normal",
+      "displayOrder": 10
     }
   ],
   "diagrams": [
@@ -5031,6 +5211,16 @@
       "purpose": "평온·신호·위험·전투·해소의 환경음/멜로디/긴장음/리듬 레이어 변화",
       "mappingEvidence": "reconstructed from previous interactive audio layer diagram, not actual audio",
       "status": "local SVG; explanatory only; structure approved, not final game art"
+    },
+    {
+      "id": "SVG-97",
+      "decisionIds": [
+        "D97"
+      ],
+      "path": "docs/planning/visuals/97-contextual-management-proposal.svg",
+      "purpose": "함선·동료·화물·카드·기록 관리 5탭 설명",
+      "mappingEvidence": "reconstructed from prior interactive management tabs, not original",
+      "status": "local SVG; explanatory only; structure approved, not final game art"
     }
   ],
   "userCapture": {
@@ -5040,13 +5230,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D97",
-    "approvedThrough": "D96",
-    "pending": "D97",
+    "decisionRange": "D01–D98",
+    "approvedThrough": "D97",
+    "pending": "D98",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 144,
-    "missingChatRenderedImages": 172,
+    "exactVisibleQueries": 154,
+    "missingChatRenderedImages": 182,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",

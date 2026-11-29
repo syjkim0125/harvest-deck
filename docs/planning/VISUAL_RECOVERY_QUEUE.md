@@ -1,8 +1,8 @@
 # 원본 및 캡처 복구 대기
 
-> 승인 96건 / 미결 D97. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 97건 / 미결 D98. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 172건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증.
+**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 182건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증.
 
 ## 대화 이미지 원본
 - [ ] [D19](DECISION_VISUAL_INDEX.md#d19): [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · [D19-IMG02](REFERENCE_GALLERY.md#d19-img02) · [D19-IMG03](REFERENCE_GALLERY.md#d19-img03) · [D19-IMG04](REFERENCE_GALLERY.md#d19-img04).
@@ -36,6 +36,7 @@
 - [ ] [D94](DECISION_VISUAL_INDEX.md#d94): [D94-IMG01](REFERENCE_GALLERY.md#d94-img01) · [D94-IMG02](REFERENCE_GALLERY.md#d94-img02) · [D94-IMG03](REFERENCE_GALLERY.md#d94-img03) · [D94-IMG04](REFERENCE_GALLERY.md#d94-img04) · [D94-IMG05](REFERENCE_GALLERY.md#d94-img05).
 - [ ] [D95](DECISION_VISUAL_INDEX.md#d95): [D95-IMG01](REFERENCE_GALLERY.md#d95-img01) · [D95-IMG02](REFERENCE_GALLERY.md#d95-img02) · [D95-IMG03](REFERENCE_GALLERY.md#d95-img03) · [D95-IMG04](REFERENCE_GALLERY.md#d95-img04) · [D95-IMG05](REFERENCE_GALLERY.md#d95-img05).
 - [ ] [D96](DECISION_VISUAL_INDEX.md#d96): [D96-IMG01](REFERENCE_GALLERY.md#d96-img01) · [D96-IMG02](REFERENCE_GALLERY.md#d96-img02) · [D96-IMG03](REFERENCE_GALLERY.md#d96-img03) · [D96-IMG04](REFERENCE_GALLERY.md#d96-img04) · [D96-IMG05](REFERENCE_GALLERY.md#d96-img05).
+- [ ] [D97](DECISION_VISUAL_INDEX.md#d97): [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) · [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) · [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) · [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) · [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) · [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) · [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) · [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) · [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) · [D97-IMG10](REFERENCE_GALLERY.md#d97-img10).
 
 ## 이전 대화 및 캡처
 - [ ] D01–D18 원문/이미지 목록 — [색인](DECISION_VISUAL_INDEX.md). 개별 연결 없음: D02, D06, D09.
