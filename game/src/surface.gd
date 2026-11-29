@@ -109,7 +109,7 @@ func play_card(i:int)->bool:
 func cycle_card()->bool:
 	# A deliberate paid hand exchange, not a free reroll or resource generator.
 	if not tactic_enabled or not danger() or hp<=0 or tactics.energy<1 or attack_left>0 or dodge_left>0 or hitstop>0:return false
-	var first:=tactics.order.pop_front()
+	var first:String=tactics.order.pop_front()
 	tactics.order.append(first)
 	tactics.energy-=1
 	return true
