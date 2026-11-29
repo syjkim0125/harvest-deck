@@ -51,6 +51,12 @@ var attack_serial := 0
 var attack_started := 0.0
 var contact_time := -1.0
 var last_outcome := ""
+const ATTACK_BUFFER_WINDOW:=0.13
+const CONTACT_GAP:=27.0
+var buffered_attack:=false
+var buffer_consumed:=0
+var buffer_enabled:=true # comparison only
+var separation_enabled:=true # comparison only
 const TACTICS=preload("res://src/tactics.gd")
 var tactics:=TACTICS.new()
 var brace_left:=0.0
@@ -136,7 +142,12 @@ func emit_fx(kind:String, at:Vector2)->void:
 	fx_serial+=1
 
 func attack()->bool:
-	if hp<=0 or not danger() or attack_left>0 or dodge_left>0: return false
+	if hp<=0 or not danger() or dodge_left>0: return false
+	if attack_left>0:
+		if buffer_enabled and attack_resolved and attack_left<=ATTACK_BUFFER_WINDOW and not buffered_attack:
+			buffered_attack=true
+			return true
+		return false
 	var to_enemy:=hostile-pos
 	strike_dir=to_enemy.normalized() if to_enemy.length()<115 and to_enemy.length()>0.01 else facing
 	facing=strike_dir
@@ -156,6 +167,7 @@ func evade(axis:Vector2)->bool:
 	dodge_cd=0.85
 	invuln=maxf(invuln,0.25)
 	attack_left=0
+	buffered_attack=false
 	return true
 
 func clear_path(a:Vector2,b:Vector2)->bool:
@@ -191,8 +203,15 @@ func tick_combat(dt:float)->void:
 				last_outcome="miss"
 				fx_dir=strike_dir
 				emit_fx("miss",pos+strike_dir*55)
-	if enemy_hp<=0: return
+	if attack_left<=0 and buffered_attack:
+		buffered_attack=false
+		if hp>0 and enemy_hp>0 and danger() and dodge_left<=0:
+			if attack(): buffer_consumed+=1
+	if enemy_hp<=0:
+		buffered_attack=false
+		return
 	if hp<=0 or pos.distance_to(NEST)>320:
+		buffered_attack=false
 		phase="idle"
 		hostile=hostile.move_toward(NEST,95*dt)
 		return
@@ -213,6 +232,11 @@ func tick_combat(dt:float)->void:
 				phase_left=0.23
 		"lunge":
 			var next:=hostile.move_toward(lock,430*dt)
+			# Stop the advancing body near the target, without moving the captain or
+			# altering the locked warning endpoint. Damage still tests actual distance.
+			if separation_enabled and next.distance_to(pos)<CONTACT_GAP and hostile.distance_to(pos)>=CONTACT_GAP:
+				var away:=(hostile-pos).normalized()
+				if away.length()>0.1: next=pos+away*CONTACT_GAP
 			if clear_path(hostile,next): hostile=next
 			if not enemy_hit and hostile.distance_to(pos)<32:
 				enemy_hit=true
@@ -341,5 +365,6 @@ func restore(d: Dictionary) -> void:
 	hitstop=0
 	brace_left=0
 	tactic_left=0
+	buffered_attack=false
 	var saved_tactics=d.get("tactics",{})
 	if saved_tactics is Dictionary:tactics.restore(saved_tactics)
