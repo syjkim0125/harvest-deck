@@ -239,8 +239,8 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			tint=MINT
 			duration=0.65 if g.phase=="recover" else 0.36
 			value=g.phase_left/duration
-		if g.tactic_left>0 and g.tactic_fx in ["break","blocked"]:
-			state="BREAK / OPEN" if g.tactic_fx=="break" else "BLOCKED / OPEN"
+		if g.tactic_left>0 and g.tactic_fx in ["break","blocked","evaded"]:
+			state={"break":"BREAK / OPEN","blocked":"BLOCKED / OPEN","evaded":"EVADED / OPEN"}[g.tactic_fx]
 			tint=MINT
 		var sr:=Rect2(hr.position+Vector2(115,2),Vector2(hr.size.x-126,25))
 		n.center_txt(state,sr,17,tint)
@@ -281,4 +281,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.11",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.12",Vector2(sz.x-53,sz.y-19),11,GOLD)

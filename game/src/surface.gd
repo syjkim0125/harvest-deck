@@ -59,6 +59,11 @@ var buffer_enabled:=true # comparison only
 var separation_enabled:=true # comparison only
 var armored_windup_enabled:=true # provisional comparison only
 var resisted_stagger:=0
+# Provisional D59 experiment; only a threatened, resolved dodge earns a bonus.
+var spatial_evade_reward_enabled:=true
+var evade_candidate:=false
+var evade_origin:=Vector2.ZERO
+var evade_rewards:=0
 
 func armored()->bool:
 	return armored_windup_enabled and enemy_hp>0 and phase in ["warn","lunge"]
@@ -113,6 +118,7 @@ func play_card(i:int)->bool:
 			phase="recover"
 			phase_left=0.65
 			enemy_hit=true
+			evade_candidate=false
 			mark_tactic("break",pos,hostile)
 		_:return false
 	return tactics.spend(i)
@@ -168,6 +174,9 @@ func evade(axis:Vector2)->bool:
 	if hp<=0 or not danger() or dodge_cd>0: return false
 	dodge_dir=axis.normalized() if axis.length()>0.1 else (pos-hostile).normalized()
 	if dodge_dir.length()<0.1: dodge_dir=facing
+	if spatial_evade_reward_enabled and tactic_enabled and phase in ["warn","lunge"] and not enemy_hit and pos.distance_to(lock)<32 and hostile.distance_to(lock)<=131 and clear_path(hostile,lock):
+		evade_candidate=true
+		evade_origin=pos
 	dodge_left=0.20
 	dodge_cd=0.85
 	invuln=maxf(invuln,0.25)
@@ -179,6 +188,12 @@ func clear_path(a:Vector2,b:Vector2)->bool:
 	for r in OBSTACLES:
 		if Geometry2D.get_closest_point_to_segment(Vector2(r.x,r.y),a,b).distance_to(Vector2(r.x,r.y))<r.z: return false
 	return true
+
+func reward_evasion()->void:
+	if not tactic_enabled:return
+	tactics.reward()
+	evade_rewards+=1
+	mark_tactic("evaded",pos,lock)
 
 func tick_combat(dt:float)->void:
 	dodge_cd=maxf(0,dodge_cd-dt)
@@ -204,6 +219,7 @@ func tick_combat(dt:float)->void:
 				if enemy_hp<=0:
 					phase="down"
 					phase_left=0.36
+					evade_candidate=false
 				elif armored():
 					resisted_stagger+=1
 				else:
@@ -222,9 +238,11 @@ func tick_combat(dt:float)->void:
 			if attack(): buffer_consumed+=1
 	if enemy_hp<=0:
 		buffered_attack=false
+		evade_candidate=false
 		return
 	if hp<=0 or pos.distance_to(NEST)>320:
 		buffered_attack=false
+		evade_candidate=false
 		phase="idle"
 		hostile=hostile.move_toward(NEST,95*dt)
 		return
@@ -237,6 +255,7 @@ func tick_combat(dt:float)->void:
 					lock=pos
 					phase_left=0.65
 					enemy_hit=false
+					evade_candidate=false
 				else: hostile=hostile.move_toward(pos,52*dt)
 			else: hostile=hostile.move_toward(NEST,35*dt)
 		"warn":
@@ -254,12 +273,15 @@ func tick_combat(dt:float)->void:
 			if not enemy_hit and hostile.distance_to(pos)<32:
 				enemy_hit=true
 				if brace_left>0:
+					evade_candidate=false
 					brace_left=0
 					phase_left=0
 					mark_tactic("blocked",pos,hostile)
 				elif invuln>0 and dodge_left>0:
-					if tactic_enabled:tactics.reward()
+					evade_candidate=false
+					reward_evasion()
 				elif invuln<=0:
+					evade_candidate=false
 					hp=maxi(0,hp-1)
 					invuln=0.7
 					fx_dir=(pos-hostile).normalized()
@@ -267,6 +289,11 @@ func tick_combat(dt:float)->void:
 					emit_fx("hurt",pos)
 					move((pos-hostile).normalized()*22)
 			if phase_left<=0:
+				# A physical dodge that leaves the locked impact area is valid even
+				# without touching the attacker. Require real threat and displacement.
+				if evade_candidate and not enemy_hit and pos.distance_to(lock)>=32 and pos.distance_to(evade_origin)>=32 and hostile.distance_to(lock)<32:
+					reward_evasion()
+				evade_candidate=false
 				phase="recover"
 				phase_left=0.65
 		"recover","stagger":
@@ -379,5 +406,6 @@ func restore(d: Dictionary) -> void:
 	brace_left=0
 	tactic_left=0
 	buffered_attack=false
+	evade_candidate=false
 	var saved_tactics=d.get("tactics",{})
 	if saved_tactics is Dictionary:tactics.restore(saved_tactics)
