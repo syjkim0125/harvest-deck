@@ -1,6 +1,11 @@
 extends RefCounted
 const START := Vector2(0,220)
-const LIMIT := Rect2(-390,-650,780,1020)
+const LIMIT := Rect2(-390,-1410,780,1780)
+const PASSAGE := Vector2(-190,-635)
+const RELIC := Vector2(48,-1100)
+const LUMEN := Vector2(-265,-1215)
+# The ridge has one actual passage. The north region shares world coordinates.
+const WALLS := [Rect2(-410,-680,132,90),Rect2(-102,-680,512,90)]
 const GROVE := Vector2(-220,-240)
 const CRYSTAL := Vector2(245,-330)
 const OBSTACLES := [Vector3(0,-80,72),Vector3(-310,-20,38),Vector3(307,-120,44),Vector3(-75,-420,44)]
@@ -14,6 +19,10 @@ var sampled := false
 var carried := 0
 var creature := GROVE
 var trust := 0.0
+var hollow_seen := false
+var relic_seen := false
+var lumen_taken := false
+var lumen_seen := false
 const NEST := Vector2(200,-145)
 var hostile := NEST
 var enemy_hp := 3
@@ -35,6 +44,14 @@ var fx_pos := Vector2.ZERO
 var fx := ""
 var fx_serial := 0
 var enemy_hit := false
+
+func region() -> String:
+	return "hollow" if pos.y < -680 else "mistwood"
+
+func traversable(p:Vector2)->bool:
+	for wall in WALLS:
+		if wall.grow(12).has_point(p): return false
+	return true
 
 func danger() -> bool:
 	return enemy_hp>0 and (pos.distance_to(hostile)<220 or phase!="idle")
@@ -141,6 +158,8 @@ func step(dt: float, input: Vector2) -> void:
 	tick_combat(dt)
 	if pos.distance_to(GROVE)<150: grove_seen=true
 	if pos.distance_to(CRYSTAL)<155: crystal_seen=true
+	if region()=="hollow": hollow_seen=true
+	if pos.distance_to(LUMEN)<150: lumen_seen=true
 	var d:=pos.distance_to(creature)
 	if d<75 and moving and not observed:
 		creature=creature.move_toward(GROVE+(creature-pos).normalized()*38,35*dt)
@@ -160,10 +179,19 @@ func move(offset: Vector2) -> void:
 			if v.length()<rock.z+10:
 				if v.length()<0.01: v=Vector2.DOWN
 				next=center+v.normalized()*(rock.z+10)
-		pos=next
+		if traversable(next):
+			pos=next
+		else:
+			var slide_x:=Vector2(next.x,pos.y)
+			var slide_y:=Vector2(pos.x,next.y)
+			if traversable(slide_x): pos=slide_x
+			elif traversable(slide_y): pos=slide_y
 
 func action() -> String:
 	if pos.distance_to(START)<62: return "return"
+	if region()=="hollow":
+		if not relic_seen and pos.distance_to(RELIC)<75: return "survey"
+		if lumen_seen and not lumen_taken and pos.distance_to(LUMEN)<58: return "lumen"
 	if grove_seen and not observed and pos.distance_to(creature)<95 and trust>=0.75: return "observe"
 	if crystal_seen and not sampled and pos.distance_to(CRYSTAL)<56: return "sample"
 	return ""
@@ -177,11 +205,18 @@ func interact() -> String:
 			sampled=true
 			carried+=1
 			return "sample"
+		"survey":
+			relic_seen=true
+			return "survey"
+		"lumen":
+			lumen_taken=true
+			carried+=1
+			return "lumen"
 		"return": return "return"
 	return ""
 
 func snapshot() -> Dictionary:
-	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust,"enemy_hp":enemy_hp,"hp":hp,"ex":hostile.x,"ey":hostile.y}
+	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust,"hollow_seen":hollow_seen,"relic_seen":relic_seen,"lumen_seen":lumen_seen,"lumen_taken":lumen_taken,"enemy_hp":enemy_hp,"hp":hp,"ex":hostile.x,"ey":hostile.y}
 
 func restore(d: Dictionary) -> void:
 	pos=Vector2(float(d.get("x",START.x)),float(d.get("y",START.y))).clamp(LIMIT.position,LIMIT.end)
@@ -190,7 +225,12 @@ func restore(d: Dictionary) -> void:
 	crystal_seen=bool(d.get("crystal",false))
 	observed=bool(d.get("observed",false))
 	sampled=bool(d.get("sampled",false))
-	carried=clampi(int(d.get("carried",0)),0,1)
+	carried=clampi(int(d.get("carried",0)),0,2)
+	hollow_seen=bool(d.get("hollow_seen",false))
+	relic_seen=bool(d.get("relic_seen",false))
+	lumen_seen=bool(d.get("lumen_seen",false))
+	lumen_taken=bool(d.get("lumen_taken",false))
+	if not traversable(pos): pos=PASSAGE
 	creature=Vector2(float(d.get("cx",GROVE.x)),float(d.get("cy",GROVE.y)))
 	trust=clampf(float(d.get("trust",0)),0,1.5)
 	enemy_hp=clampi(int(d.get("enemy_hp",3)),0,3)
