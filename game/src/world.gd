@@ -4,6 +4,7 @@ const SURFACE = preload("res://src/surface.gd")
 var surface := SURFACE.new()
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
 const PORT := Vector2(-150, 130)
+const LAND_RADIUS := 150.0
 const MOON := Vector2(153, -145)
 const BEACON := Vector2(193, 267)
 const RUIN := Vector2(-680, -830)
@@ -44,29 +45,28 @@ func site(id: String) -> Vector2:
 		"courier": return Vector2(-540 + sin(time * 0.17) * 230, 290 + cos(time * 0.17) * 140)
 	return Vector2.ZERO
 
+func can_interact(id: String) -> bool:
+	if not landed.is_empty(): return false
+	if id not in ["port","moon","echo","trader","courier"]: return false
+	if id=="echo" and (collected or not discovered.has("echo")): return false
+	if id=="trader" and contacted: return false
+	return position.distance_to(site(id)) <= (LAND_RADIUS if id=="moon" else 100.0)
+
 func nearby() -> String:
-	if not landed.is_empty():
-		return ""
-	var best := 100.0
+	# A moving NPC cannot steal the visible landing action.
+	if can_interact("moon"): return "moon"
+	var best := 101.0
 	var result := ""
-	for id in ["port", "moon", "echo", "ruin", "trader", "courier"]:
-		if id in ["echo", "ruin"] and not discovered.has(id):
-			continue
-		if id == "echo" and collected:
-			continue
-		if id == "trader" and contacted:
-			continue
-		if id == "ruin":
-			continue
+	for id in ["port","echo","trader","courier"]:
+		if not can_interact(id): continue
 		var d := position.distance_to(site(id))
 		if d < best:
-			best = d
-			result = id
+			best=d
+			result=id
 	return result
 
 func interact(id: String) -> bool:
-	if id.is_empty() or id != nearby():
-		return false
+	if not can_interact(id): return false
 	match id:
 		"port", "moon":
 			landed = id

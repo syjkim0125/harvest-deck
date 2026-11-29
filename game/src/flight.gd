@@ -16,6 +16,7 @@ const SAVE := "user://first_light_v1.json"
 var world := MODEL.new()
 var font := ThemeDB.fallback_font
 var finger := -1
+var pending_action := ""
 var start := Vector2.ZERO
 var pointer := Vector2.ZERO
 var steer := Vector2.ZERO
@@ -107,6 +108,30 @@ func sound_rect() -> Rect2:
 func resume_audio() -> void:
 	if not test_mode and not muted and not paused and not ambient.playing: ambient.play()
 
+func context_target() -> String:
+	if world.landed=="moon": return "surface" if not world.surface.action().is_empty() else ""
+	if world.landed=="port": return "launch"
+	return world.nearby()
+
+func perform_action(target: String) -> void:
+	if target=="surface" and world.landed=="moon":
+		var act:=world.surface.interact()
+		if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
+		elif act=="observe": say("Luma trusts you / species recorded")
+		elif act=="sample": say("Prism sample / bring it to your ship")
+	elif target=="launch" and world.landed=="port":
+		if world.launch(): say("Undocked / continue your voyage")
+	elif world.interact(target):
+		match target:
+			"echo": say("Recovered / 2 alloy fragments")
+			"trader": say("Merchant: a strange signal east of here.")
+			"courier": say("Courier: safe travels, captain.")
+			"moon": say("Mistwood / walk back to the ship")
+			_: say("Arrival / return whenever you choose")
+	elif target=="moon":
+		say("Move closer to Veyra to land")
+	store()
+
 func begin(id: int,p: Vector2) -> void:
 	if finger != -1: return
 	if pause_rect().has_point(p):
@@ -123,54 +148,45 @@ func begin(id: int,p: Vector2) -> void:
 		return
 	if paused: return
 	resume_audio()
+	pending_action=""
 	if action_rect().has_point(p):
-		if world.landed=="moon":
-			var act:=world.surface.interact()
-			if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
-			elif act=="observe": say("Luma trusts you / species recorded")
-			elif act=="sample": say("Prism sample / bring it to your ship")
-			store()
-			if not act.is_empty(): return
-		elif not world.landed.is_empty():
-			world.launch()
-			say("Undocked • continue your voyage")
-			store()
-			return
-		var near: String = world.nearby()
-		if world.interact(near):
-			match near:
-				"echo": say("Recovered • 2 alloy fragments")
-				"trader": say("Merchant: a strange signal east of here.")
-				"courier": say("Courier: safe travels, captain.")
-				"moon": say("Mistwood / walk back to the ship")
-				_: say("Arrival • return whenever you choose")
-			store()
-			return
-	if world.landed=="port": return
-	finger = id
-	start = p
-	pointer = p
+		pending_action=context_target()
+	elif world.landed.is_empty() and world.can_interact("moon") and p.distance_to(wp(world.site("moon"))) < 118.0*zoom:
+		pending_action="moon"
+	if world.landed=="port" and pending_action.is_empty(): return
+	finger=id
+	start=p
+	pointer=p
+	steer=Vector2.ZERO
 
 func drag(id: int,p: Vector2) -> void:
-	if finger == id:
-		pointer = p
-		steer = ((p-start)/78.0).limit_length()
+	if finger != id: return
+	pointer=p
+	if not pending_action.is_empty():
+		if p.distance_to(start)<18: return
+		pending_action=""
+	if world.landed!="port":
+		steer=((p-start)/78.0).limit_length()
 
-func end(id: int) -> void:
-	if finger == id:
-		finger = -1
-		steer = Vector2.ZERO
+func end(id: int,p: Vector2=Vector2.INF) -> void:
+	if finger!=id: return
+	if p!=Vector2.INF: pointer=p
+	var target:=pending_action if pointer.distance_to(start)<18 else ""
+	finger=-1
+	steer=Vector2.ZERO
+	pending_action=""
+	if not paused and not target.is_empty(): perform_action(target)
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		if event.pressed: begin(event.index,event.position)
-		else: end(event.index)
+		else: end(event.index,event.position)
 	elif event is InputEventScreenDrag:
 		drag(event.index,event.position)
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.device != InputEvent.DEVICE_ID_EMULATION:
 		if event.pressed: begin(-2,event.position)
-		else: end(-2)
-	elif event is InputEventMouseMotion:
+		else: end(-2,event.position)
+	elif event is InputEventMouseMotion and event.device != InputEvent.DEVICE_ID_EMULATION:
 		drag(-2,event.position)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_E: begin(-3,action_rect().get_center()); end(-3)
@@ -179,6 +195,7 @@ func _input(event: InputEvent) -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and is_instance_valid(ambient):
 		finger = -1
+		pending_action=""
 		steer = Vector2.ZERO
 		paused = true
 		ambient.stop()
@@ -271,8 +288,8 @@ func _draw() -> void:
 		draw_circle(p,s.z,Color("#dbebeb",0.48),true,-1.0,true)
 	# Visible bodies and subtle environmental cues; unknown sites have no map labels.
 	var moon_p := wp(world.site("moon"))
-	ring(moon_p,125*zoom,Color("#92c7c9",0.15))
-	marker("moon","VEYRA","quiet moon",MOON,236,MINT)
+	ring(moon_p,world.LAND_RADIUS*zoom,Color("#a7ebd7",0.68 if world.can_interact("moon") else 0.18))
+	marker("moon","VEYRA","READY TO LAND" if world.can_interact("moon") else "%d m / approach"%int(world.position.distance_to(world.site("moon"))),MOON,236,MINT)
 	marker("port","HALCYON","free station",PORT,105,GOLD)
 	var ep := wp(world.site("echo"))
 	if not world.collected:
@@ -333,16 +350,19 @@ func paint_hud(sz: Vector2) -> void:
 		center_txt(message,Rect2(25,142,sz.x-50,37),14,WHITE)
 	var near: String = world.nearby()
 	if not near.is_empty() and world.landed.is_empty():
-		var label: String = {"port":"DOCK  /  HALCYON","moon":"LAND  /  VEYRA","echo":"RECOVER RELAY","trader":"HAIL MERCHANT","courier":"HAIL COURIER"}[near]
-		panel(action_rect(),Color("#254f55"))
-		center_txt(label,action_rect(),17,MINT)
+		var label: String = {"port":"DOCK  /  HALCYON","moon":"LAND ON VEYRA","echo":"RECOVER RELAY","trader":"HAIL MERCHANT","courier":"HAIL COURIER"}[near]
+		panel(action_rect(),Color("#37796d") if near=="moon" else Color("#254f55"))
+		center_txt(label,action_rect(),18,WHITE)
+		if near=="moon": center_txt("Tap LAND or the planet",Rect2(0,sz.y-177,sz.x,25),13,MINT)
+	elif world.landed.is_empty() and world.position.distance_to(world.site("moon"))<360.0:
+		center_txt("Approach Veyra to land",Rect2(0,sz.y-112,sz.x,36),16,WHITE)
 	elif world.landed.is_empty() and world.time<25.0:
 		center_txt("Drag to fly",Rect2(0,sz.y-112,sz.x,36),17,WHITE)
 		center_txt("Explore at your own pace",Rect2(0,sz.y-81,sz.x,26),12,MINT)
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M2 SURFACE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.2.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
