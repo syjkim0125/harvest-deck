@@ -5190,6 +5190,204 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d105-img16",
       "priority": "normal",
       "displayOrder": 16
+    },
+    {
+      "id": "D107-IMG01",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "Starsector game space colony station market trade menu interface gameplay",
+      "purpose": "메뉴 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D107-IMG02",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "beautiful large bustling alien cyberpunk city isometric RPG game environment hand painted colorful market streets",
+      "purpose": "대형 도시 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D107-IMG03",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "cozy hand painted isometric sci fi space station marketplace cute alien merchants colorful shops game environment",
+      "purpose": "시장 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D107-IMG04",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "beautiful hand painted sci fi space station hangar small spaceships mechanics cargo crates isometric game art",
+      "purpose": "격납고 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D107-IMG05",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "beautiful cozy alien marketplace cute alien shopkeepers fruit exotic plants colorful painterly 2d game environment",
+      "purpose": "상점",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D107-IMG06",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "cute alien mechanics working in cozy science fiction spaceship repair workshop hand painted isometric game art",
+      "purpose": "정비",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D107-IMG07",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "cozy alien tavern space station cafe adorable alien characters warm light hand painted fantasy sci fi game environment",
+      "purpose": "휴식·교류",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D107-IMG08",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "colorful science fiction alien spaceport cargo logistics workers small robots hand painted isometric game environment",
+      "purpose": "물류",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D107-IMG09",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "small isolated science fiction trading outpost asteroid hand painted concept art",
+      "purpose": "전초기지",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D107-IMG10",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "beautiful medium sized orbital trading space station painterly science fiction game art",
+      "purpose": "교역 정거장",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D107-IMG11",
+      "decisionIds": [
+        "D107"
+      ],
+      "query": "magnificent giant orbital space colony city colorful painterly sci fi concept art",
+      "purpose": "거주 도시",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d107",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d107-img11",
+      "priority": "normal",
+      "displayOrder": 11
     }
   ],
   "diagrams": [
@@ -6351,6 +6549,16 @@
       "purpose": "기본 함선과 모듈 장착 외형 비교",
       "mappingEvidence": "reconstructed from prior inline interactive example; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final art"
+    },
+    {
+      "id": "SVG-107",
+      "decisionIds": [
+        "D107"
+      ],
+      "path": "docs/planning/visuals/107-settlement-layout-proposal.svg",
+      "purpose": "도킹·시장·정비·생활 구역 연결 및 간편 시설 이용",
+      "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final layout"
     }
   ],
   "userCapture": {
@@ -6360,13 +6568,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D107",
-    "approvedThrough": "D106",
-    "pending": "D107",
+    "decisionRange": "D01–D108",
+    "approvedThrough": "D107",
+    "pending": "D108",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 214,
-    "missingChatRenderedImages": 242,
+    "exactVisibleQueries": 225,
+    "missingChatRenderedImages": 253,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
