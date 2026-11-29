@@ -4398,6 +4398,294 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d102-img04",
       "priority": "normal",
       "displayOrder": 4
+    },
+    {
+      "id": "D103-IMG01",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "realistic alien wildlife creature concept art alien planet speculative biology",
+      "purpose": "사실적 생태 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D103-IMG02",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "realistic exotic alien animals science fiction creature design four legs",
+      "purpose": "사실적 외형 A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D103-IMG03",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "adorable round baby alien creatures big eyes tiny legs colorful cute game character design",
+      "purpose": "유아 도식 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D103-IMG04",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "cute chibi alien creature collection hand painted fantasy game monster design",
+      "purpose": "귀여운 개체 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D103-IMG05",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "beautiful hand painted cute fantasy alien creature large expressive eyes plant symbiotic animal concept art",
+      "purpose": "친근한 생명체 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D103-IMG06",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "adorable alien amphibian creature luminous fins aquatic creature stylized game concept art",
+      "purpose": "환경 적응 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D103-IMG07",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "stylized intimidating alien forest predator hand painted fantasy game creature concept art",
+      "purpose": "포식자 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D103-IMG08",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "adorable tiny round green alien creature fluffy body sprout on head big expressive eyes hand painted game character",
+      "purpose": "소형 동료",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D103-IMG09",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "cute alien creature with bioluminescent antennae mushroom growths and minerals on back hand painted fantasy creature design",
+      "purpose": "환경 적응형",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D103-IMG10",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "adorable sturdy alien pack animal with broad back six legs stylized hand painted fantasy game creature",
+      "purpose": "운반 능력",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D103-IMG11",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "majestic enormous gentle alien whale floating creature bioluminescent fins painterly fantasy sci fi concept art",
+      "purpose": "거대 생명체",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img11",
+      "priority": "normal",
+      "displayOrder": 11
+    },
+    {
+      "id": "D103-IMG12",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "stylized dangerous alien predator sharp claws armored body glowing eyes hand painted dark fantasy creature game concept art",
+      "purpose": "위협 실루엣",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img12",
+      "priority": "normal",
+      "displayOrder": 12
+    },
+    {
+      "id": "D103-IMG13",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "cute stylized anthropomorphic fox alien spaceship mechanic goggles jumpsuit hand painted game character",
+      "purpose": "정비 NPC",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img13",
+      "priority": "normal",
+      "displayOrder": 13
+    },
+    {
+      "id": "D103-IMG14",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "cute alien scientist character round head oversized spacesuit hand painted game character concept",
+      "purpose": "과학자 NPC",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img14",
+      "priority": "normal",
+      "displayOrder": 14
+    },
+    {
+      "id": "D103-IMG15",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "adorable small robot companion expressive face retro science fiction hand painted game character",
+      "purpose": "기계 동료",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img15",
+      "priority": "normal",
+      "displayOrder": 15
+    },
+    {
+      "id": "D103-IMG16",
+      "decisionIds": [
+        "D103"
+      ],
+      "query": "stylized alien merchant character colorful clothes fantasy science fiction hand painted game art",
+      "purpose": "상인 NPC",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d103",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d103-img16",
+      "priority": "normal",
+      "displayOrder": 16
     }
   ],
   "diagrams": [
@@ -5558,13 +5846,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D103",
-    "approvedThrough": "D102",
-    "pending": "D103",
+    "decisionRange": "D01–D104",
+    "approvedThrough": "D103",
+    "pending": "D104",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 170,
-    "missingChatRenderedImages": 198,
+    "exactVisibleQueries": 186,
+    "missingChatRenderedImages": 214,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",

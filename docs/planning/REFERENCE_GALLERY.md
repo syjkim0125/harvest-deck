@@ -4,7 +4,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 114개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 198건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 214건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -871,6 +871,54 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 
 ### D102-IMG04
 동료 작업. [D102](DECISION_VISUAL_INDEX.md#d102) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d102) · [검색 기록](CHAT_IMAGE_INDEX.md#d102). 원본/캡처 미확보.
+
+### D103-IMG01
+사실적 생태 A. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG02
+사실적 외형 A. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG03
+유아 도식 B. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG04
+귀여운 개체 B. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG05
+친근한 생명체 C. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG06
+환경 적응 C. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG07
+포식자 C. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG08
+소형 동료. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG09
+환경 적응형. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG10
+운반 능력. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG11
+거대 생명체. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG12
+위협 실루엣. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG13
+정비 NPC. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG14
+과학자 NPC. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG15
+기계 동료. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D103-IMG16
+상인 NPC. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.
