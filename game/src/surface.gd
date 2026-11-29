@@ -51,6 +51,72 @@ var attack_serial := 0
 var attack_started := 0.0
 var contact_time := -1.0
 var last_outcome := ""
+const TACTICS=preload("res://src/tactics.gd")
+var tactics:=TACTICS.new()
+var brace_left:=0.0
+var tactic_fx:=""
+var tactic_left:=0.0
+var tactic_from:=Vector2.ZERO
+var tactic_to:=Vector2.ZERO
+var tactic_serial:=0
+var tactic_enabled:=true # test-only action-only comparison
+
+func card_reason(i:int)->String:
+	if not tactic_enabled or not danger() or hp<=0:return "No threat"
+	if not tactics.affordable(i):return "Low energy"
+	if attack_left>0 or dodge_left>0 or hitstop>0:return "Finish action"
+	match tactics.hand(i):
+		"brace":
+			if phase not in ["warn","lunge"] or enemy_hit or brace_left>0:return "Incoming strike"
+		"advance":
+			if phase not in ["recover","stagger"] or pos.distance_to(hostile)<58 or not clear_path(pos,hostile):return "Opening / distance"
+		"break":
+			if phase!="warn" or pos.distance_to(hostile)>90 or not clear_path(pos,hostile):return "Close windup"
+		_:return "Unavailable"
+	return ""
+
+func mark_tactic(kind:String,origin:Vector2,target:Vector2)->void:
+	tactic_fx=kind
+	tactic_left=0.42
+	tactic_from=origin
+	tactic_to=target
+	tactic_serial+=1
+
+func play_card(i:int)->bool:
+	if card_reason(i)!="":return false
+	var card:=tactics.hand(i)
+	var origin:=pos
+	match card:
+		"brace":
+			brace_left=0.75
+			mark_tactic("brace",pos,pos)
+		"advance":
+			var distance:=pos.distance_to(hostile)
+			move((hostile-pos).normalized()*minf(70.0,distance-44.0))
+			if pos.distance_to(origin)<8:
+				pos=origin
+				return false
+			facing=(hostile-pos).normalized()
+			mark_tactic("advance",origin,pos)
+		"break":
+			phase="recover"
+			phase_left=0.65
+			enemy_hit=true
+			mark_tactic("break",pos,hostile)
+		_:return false
+	return tactics.spend(i)
+
+func cycle_card()->bool:
+	# A deliberate paid hand exchange, not a free reroll or resource generator.
+	if not tactic_enabled or not danger() or hp<=0 or tactics.energy<1 or attack_left>0 or dodge_left>0 or hitstop>0:return false
+	var first:=tactics.order.pop_front()
+	tactics.order.append(first)
+	tactics.energy-=1
+	return true
+
+func change_deck()->bool:
+	if danger() or pos.distance_to(START)>62:return false
+	return tactics.configure("pressure" if tactics.preset=="guard" else "guard")
 
 func region() -> String:
 	return "hollow" if pos.y < -680 else "mistwood"
@@ -99,6 +165,8 @@ func clear_path(a:Vector2,b:Vector2)->bool:
 
 func tick_combat(dt:float)->void:
 	dodge_cd=maxf(0,dodge_cd-dt)
+	brace_left=maxf(0,brace_left-dt)
+	if tactic_enabled:tactics.recover(dt)
 	invuln=maxf(0,invuln-dt)
 	if attack_left>0:
 		attack_left=maxf(0,attack_left-dt)
@@ -111,6 +179,7 @@ func tick_combat(dt:float)->void:
 				fx_dir=strike_dir
 				contact_time=time
 				last_outcome="hit"
+				if tactic_enabled:tactics.reward()
 				enemy_hp-=1
 				hostile=hostile.move_toward(hostile+strike_dir*23,23)
 				phase="stagger" if enemy_hp>0 else "down"
@@ -147,7 +216,13 @@ func tick_combat(dt:float)->void:
 			if clear_path(hostile,next): hostile=next
 			if not enemy_hit and hostile.distance_to(pos)<32:
 				enemy_hit=true
-				if invuln<=0:
+				if brace_left>0:
+					brace_left=0
+					phase_left=0
+					mark_tactic("blocked",pos,hostile)
+				elif invuln>0 and dodge_left>0:
+					if tactic_enabled:tactics.reward()
+				elif invuln<=0:
 					hp=maxi(0,hp-1)
 					invuln=0.7
 					fx_dir=(pos-hostile).normalized()
@@ -165,6 +240,7 @@ func step(dt: float, input: Vector2) -> void:
 	dt=clampf(dt,0,0.1)
 	time+=dt
 	fx_left=maxf(0,fx_left-dt)
+	tactic_left=maxf(0,tactic_left-dt)
 	if hitstop>0:
 		hitstop=maxf(0,hitstop-dt)
 		return
@@ -238,7 +314,7 @@ func interact() -> String:
 	return ""
 
 func snapshot() -> Dictionary:
-	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust,"hollow_seen":hollow_seen,"relic_seen":relic_seen,"lumen_seen":lumen_seen,"lumen_taken":lumen_taken,"enemy_hp":enemy_hp,"hp":hp,"ex":hostile.x,"ey":hostile.y}
+	return {"x":pos.x,"y":pos.y,"time":time,"grove":grove_seen,"crystal":crystal_seen,"observed":observed,"sampled":sampled,"carried":carried,"cx":creature.x,"cy":creature.y,"trust":trust,"hollow_seen":hollow_seen,"relic_seen":relic_seen,"lumen_seen":lumen_seen,"lumen_taken":lumen_taken,"enemy_hp":enemy_hp,"hp":hp,"ex":hostile.x,"ey":hostile.y,"tactics":tactics.snapshot()}
 
 func restore(d: Dictionary) -> void:
 	pos=Vector2(float(d.get("x",START.x)),float(d.get("y",START.y))).clamp(LIMIT.position,LIMIT.end)
@@ -263,3 +339,7 @@ func restore(d: Dictionary) -> void:
 	attack_left=0
 	dodge_left=0
 	hitstop=0
+	brace_left=0
+	tactic_left=0
+	var saved_tactics=d.get("tactics",{})
+	if saved_tactics is Dictionary:tactics.restore(saved_tactics)

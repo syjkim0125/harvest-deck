@@ -120,6 +120,18 @@ func attack_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(sz.x-124,sz.y-216,100,58)
 
+func card_rect(i:int)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(24+i*151,sz.y-308,143,76)
+
+func cycle_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x-110,sz.y-308,86,76)
+
+func deck_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x-142,sz.y-216,118,50)
+
 func evade_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(24,sz.y-216,100,58)
@@ -199,6 +211,12 @@ func perform_action(target: String) -> void:
 				say("Cargo secured / %d recovered units"%world.cargo)
 			"living":
 				say("Quarters / bunk and life support")
+	elif target.begins_with("card:") and world.landed=="moon":
+		world.surface.play_card(int(target.trim_prefix("card:")))
+	elif target=="cycle" and world.landed=="moon":
+		world.surface.cycle_card()
+	elif target=="deck" and world.landed=="moon":
+		if world.surface.change_deck():say("Deck / "+world.surface.tactics.preset.to_upper())
 	elif target=="attack" and world.landed=="moon":
 		world.surface.attack()
 	elif target=="evade" and world.landed=="moon":
@@ -235,6 +253,10 @@ func begin(id: int,p: Vector2) -> void:
 		var action:=""
 		if attack_rect().has_point(p): action="attack"
 		elif evade_rect().has_point(p): action="evade"
+		elif world.surface.tactic_enabled:
+			if card_rect(0).has_point(p):action="card:0"
+			elif card_rect(1).has_point(p):action="card:1"
+			elif cycle_rect().has_point(p):action="cycle"
 		if not action.is_empty():
 			combat_finger=id
 			combat_pointer_action=action
@@ -272,6 +294,8 @@ func begin(id: int,p: Vector2) -> void:
 		pending_action="attack"
 	elif world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and evade_rect().has_point(p):
 		pending_action="evade"
+	elif world.landed=="moon" and not world.surface.danger() and world.surface.pos.distance_to(world.surface.START)<62 and deck_rect().has_point(p):
+		pending_action="deck"
 	elif action_rect().has_point(p):
 		pending_action=context_target()
 	elif world.landed.is_empty() and world.can_interact("moon") and p.distance_to(wp(world.site("moon"))) < 118.0*zoom:
@@ -321,6 +345,9 @@ func _input(event: InputEvent) -> void:
 		if not paused and world.landed=="moon":
 			if event.keycode == KEY_SPACE: world.surface.attack()
 			if event.keycode == KEY_SHIFT: world.surface.evade(steer)
+			if event.keycode == KEY_1: world.surface.play_card(0)
+			if event.keycode == KEY_2: world.surface.play_card(1)
+			if event.keycode == KEY_Q: world.surface.cycle_card()
 		if event.keycode == KEY_ESCAPE: begin(-3,pause_rect().get_center())
 
 func _notification(what: int) -> void:
@@ -518,7 +545,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.7",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.8",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
