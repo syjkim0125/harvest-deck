@@ -1,5 +1,9 @@
 extends RefCounted
 const GROUND=preload("res://art/veyra-ground.svg")
+const HOLLOW=preload("res://art/veyra-hollow-ground.svg")
+const ARCH=preload("res://art/veyra-hollow-arch.svg")
+const OBSERVATORY=preload("res://art/veyra-observatory.svg")
+const LANTERN=preload("res://art/veyra-lantern.svg")
 const TREE=preload("res://art/veyra-tree.svg")
 const ROCK=preload("res://art/veyra-ridge.svg")
 const LUMA=preload("res://art/veyra-luma.svg")
@@ -22,7 +26,24 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var origin:=proj(Vector2(-800,-1270),cam,sz)
 	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
 	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
+	var north:=proj(Vector2(-600,-2135),cam,sz)
+	n.draw_texture_rect(HOLLOW,Rect2(north,Vector2(1200,1095)),false)
 	var objects:Array[Dictionary]=[]
+	# Stone cliff physically blocks both sides of the opening.
+	for wall in MODEL.WALLS:
+		var a:=proj(wall.position,cam,sz)
+		var b:=proj(wall.end,cam,sz)
+		n.draw_rect(Rect2(a,b-a),Color("#435766"))
+		n.draw_line(a,Vector2(b.x,a.y),Color("#a0aeb0"),4,true)
+		for j in range(ceili(wall.size.x/74.0)):
+			var x:float=wall.position.x+minf(37+j*74,wall.size.x-20)
+			objects.append({"p":Vector2(x,-610),"t":ROCK,"s":Vector2(99,91)})
+	objects.append({"p":MODEL.PASSAGE,"t":ARCH,"s":Vector2(192,176),"fade":true})
+	objects.append({"p":MODEL.RELIC,"t":OBSERVATORY,"s":Vector2(210,186),"fade":true})
+	for p in [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]:
+		objects.append({"p":p,"t":LANTERN,"s":Vector2(57,69),"fade":true})
+	if not g.lumen_taken:
+		objects.append({"p":MODEL.LUMEN,"t":LANTERN,"s":Vector2(103,124),"fade":true})
 	if g.phase=="warn" or g.phase=="lunge":
 		var a:=proj(g.hostile,cam,sz)
 		var b:=proj(g.lock,cam,sz)
@@ -55,7 +76,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			elif g.phase=="lunge": size*=Vector2(1.2,0.9)
 			elif g.phase=="stagger": size*=Vector2(0.94,1.1)
 		if is_hero and g.dodge_left>0: size*=Vector2(1.12,0.8)
-		var occludes:bool=not is_hero and o["p"].y>g.pos.y and p.distance_to(proj(g.pos,cam,sz))<80 and o["t"]==TREE
+		var hero_screen:=proj(g.pos,cam,sz)+Vector2(0,-28)
+		var bounds:=Rect2(p-Vector2(size.x*0.5,size.y*0.82),size)
+		var occludes:bool=not is_hero and o["p"].y>g.pos.y and bounds.grow(12).has_point(hero_screen) and (o["t"]==TREE or o["t"]==ROCK or o.get("fade",false))
 		var tint:=Color(1,1,1,0.37 if occludes else 1.0)
 		if o.get("hostile",false) and g.phase=="stagger": tint=Color(1.5,1.25,1.05)
 		if is_hero and g.invuln>0 and int(g.invuln*18)%2==0: tint.a=0.65
@@ -85,6 +108,20 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var p:=proj(Vector2(-360+float((i*151)%720),-590+float((i*97)%840)),cam,sz)
 		p+=Vector2(sin(g.time*0.7+i)*8,cos(g.time*0.8+i)*6)
 		n.draw_circle(p,1.3+sin(g.time+i)*0.4,Color("#e8e7b8",0.5))
+	if g.pos.distance_to(MODEL.PASSAGE)<200:
+		var p:=proj(MODEL.PASSAGE,cam,sz)
+		n.center_txt("LANTERN PASS",Rect2(p+Vector2(-90,-151),Vector2(180,24)),13,MINT)
+	if g.region()=="hollow":
+		for i in range(18):
+			var p:=proj(Vector2(-340+float((i*137)%680),-1330+float((i*83)%560)),cam,sz)
+			p+=Vector2(sin(g.time*0.8+i)*10,cos(g.time*0.55+i)*12)
+			n.draw_circle(p,2.1+sin(g.time+i)*0.6,Color("#b7f5d4",0.65))
+		if g.pos.distance_to(MODEL.RELIC)<170:
+			var p:=proj(MODEL.RELIC,cam,sz)
+			n.center_txt("ANCIENT OBSERVATORY" if not g.relic_seen else "SURVEY RECORDED",Rect2(p+Vector2(-110,-165),Vector2(220,24)),13,GOLD)
+		if not g.lumen_taken and g.lumen_seen:
+			var p:=proj(MODEL.LUMEN,cam,sz)
+			n.center_txt("LUMEN POD",Rect2(p+Vector2(-65,-115),Vector2(130,24)),13,MINT)
 	var grove:=proj(MODEL.GROVE,cam,sz)
 	var crystal:=proj(MODEL.CRYSTAL,cam,sz)
 	if g.grove_seen and not g.observed and g.pos.distance_to(g.creature)<115:
@@ -100,7 +137,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("SHIP",Rect2(q-Vector2(40,12),Vector2(80,24)),12,GOLD)
 	n.panel(Rect2(16,18,sz.x-140,66),Color("#132b31",0.94))
 	n.txt("V E Y R A   /   01",Vector2(29,40),12,MINT)
-	n.txt("MISTWOOD",Vector2(29,66),22,WHITE)
+	n.txt("LANTERN HOLLOW" if g.region()=="hollow" else "MISTWOOD",Vector2(29,66),22,WHITE)
 	n.panel(n.sound_rect())
 	n.center_txt("M" if n.muted else "♫",n.sound_rect(),19,WHITE)
 	n.panel(n.pause_rect())
@@ -108,7 +145,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	n.panel(Rect2(16,95,sz.x-32,37),Color("#132b31",0.9))
 	n.txt("CARGO %02d"%cargo,Vector2(29,119),14,GOLD)
 	n.txt("SAMPLE %d"%g.carried,Vector2(sz.x*0.39,119),14,MINT)
-	n.txt("LOG %d"%int(g.observed),Vector2(sz.x-88,119),14,WHITE)
+	n.txt("LOG %d"%(int(g.observed)+int(g.relic_seen)),Vector2(sz.x-88,119),14,WHITE)
 	if n.message_time>0:
 		n.panel(Rect2(22,142,sz.x-44,37),Color("#193c40",0.92))
 		n.center_txt(n.message,Rect2(22,142,sz.x-44,37),13,WHITE)
@@ -117,14 +154,14 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("Drag to explore the two paths",Rect2(0,sz.y-180,sz.x,25),15,WHITE)
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
-		n.center_txt({"return":"BOARD SHIP / RETURN","observe":"OBSERVE LUMA","sample":"COLLECT PRISM"}[action],n.action_rect(),16,MINT)
+		n.center_txt({"return":"BOARD SHIP / RETURN","observe":"OBSERVE LUMA","sample":"COLLECT PRISM","survey":"SURVEY OBSERVATORY","lumen":"COLLECT LUMEN POD"}[action],n.action_rect(),16,MINT)
 	elif g.time<24:
 		n.center_txt("Drag to explore / follow the light",Rect2(0,sz.y-105,sz.x,34),15,WHITE)
 	if g.pos.distance_to(g.creature)<100 and not g.observed and g.trust<0.75:
 		n.center_txt("Stand still. It is watching you.",Rect2(0,sz.y-73,sz.x,24),13,MINT)
 	if g.danger() or g.hp<5:
-		n.panel(Rect2(16,142,112,29),Color("#243c40",0.94))
-		n.txt("SUIT %d / 5"%g.hp,Vector2(24,162),13,WHITE)
+		n.panel(Rect2(16,186 if n.message_time>0 else 142,112,29),Color("#243c40",0.94))
+		n.txt("SUIT %d / 5"%g.hp,Vector2(24,206 if n.message_time>0 else 162),13,WHITE)
 	if g.danger() and g.hp>0:
 		n.panel(n.attack_rect(),Color("#745348") if g.attack_left<=0 else Color("#34454b"))
 		n.center_txt("STRIKE",n.attack_rect(),15,WHITE)
@@ -133,4 +170,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.3",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.4",Vector2(sz.x-53,sz.y-19),11,GOLD)

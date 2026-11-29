@@ -73,6 +73,28 @@ func run() -> void:
 	await process_frame
 	await RenderingServer.frame_post_draw
 	var err6=root.get_texture().get_image().save_png("res://build/captures/veyra-strike.png")
-	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6)
+	scene.world.surface.pos=Vector2(-190,-510)
+	scene.world.surface.phase="idle"
+	scene.world.surface.attack_left=0
+	scene.world.surface.fx_left=0
+	scene.world.surface.hitstop=0
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err7=root.get_texture().get_image().save_png("res://build/captures/veyra-pass.png")
+	scene.begin(0,Vector2(200,420))
+	scene.drag(0,Vector2(200,330))
+	for i in range(155):scene._process(1.0/60)
+	scene.end(0)
+	if scene.world.surface.region()!="hollow" or not scene.world.surface.hollow_seen: err=FAILED
+	scene.world.surface.pos=Vector2(48,-1040)
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err8=root.get_texture().get_image().save_png("res://build/captures/veyra-hollow.png")
+	scene.begin(0,scene.action_rect().get_center())
+	scene.end(0)
+	if not scene.world.surface.relic_seen:err=FAILED
+	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6," ",err7," ",err8)
 	scene.free()
-	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK else 1)
+	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK and err7==OK and err8==OK else 1)

@@ -155,6 +155,8 @@ func perform_action(target: String) -> void:
 		if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
 		elif act=="observe": say("Luma trusts you / species recorded")
 		elif act=="sample": say("Prism sample / bring it to your ship")
+		elif act=="survey": say("Survey recorded / ancient star chart")
+		elif act=="lumen": say("Lumen pod / bring it to your ship")
 	elif target=="launch" and world.landed=="port":
 		if world.launch(): say("Undocked / continue your voyage")
 	elif world.interact(target):
@@ -250,7 +252,11 @@ func _process(dt: float) -> void:
 		if finger == -1:
 			axis = Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		var before: int = world.discovered.size()
+		var knew_hollow:bool=world.surface.hollow_seen
 		world.step(dt,axis)
+		if world.landed=="moon" and not knew_hollow and world.surface.hollow_seen:
+			say("Discovered / Lantern Hollow")
+			store()
 		if world.landed=="moon" and combat_serial!=world.surface.fx_serial:
 			combat_serial=world.surface.fx_serial
 			if not test_mode and not muted:
@@ -410,7 +416,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M2 SURFACE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.3",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.4",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
