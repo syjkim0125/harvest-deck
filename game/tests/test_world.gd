@@ -17,6 +17,10 @@ func _initialize() -> void:
 	check(w.velocity.length()>0 and w.velocity.length()<v,"release coasts then decelerates")
 	for i in range(120): w.step(1.0/60,Vector2.ZERO)
 	check(w.velocity.length()<0.1,"ship stops")
+	w.position=MODEL.MOON+Vector2(145,0)
+	check(w.can_interact("moon") and w.nearby()=="moon","landing at visible approach perimeter")
+	w.position=MODEL.MOON+Vector2(155,0)
+	check(not w.interact("moon"),"no remote landing beyond approach perimeter")
 	w.position=MODEL.MOON
 	w.step(0.02,Vector2.ZERO)
 	check(w.landed.is_empty(),"proximity does not force landing")
