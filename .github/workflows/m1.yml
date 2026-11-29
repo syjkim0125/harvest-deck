@@ -39,6 +39,7 @@ jobs:
           godot --headless --script tests/test_combat.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
+          godot --headless --script tests/test_crew.gd
           godot --headless --quit-after 90
       - name: Render and verify first flight
         env:
@@ -53,7 +54,7 @@ jobs:
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"courier-cabin-v0.5"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"courier-crew-v0.6"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck

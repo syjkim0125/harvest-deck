@@ -19,6 +19,7 @@ var world := MODEL.new()
 var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
+var crew_panel := false
 var combat_serial := 0
 var impact_sound: AudioStreamWAV
 var miss_sound: AudioStreamWAV
@@ -146,6 +147,14 @@ func cabin_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(sz.x-118,sz.y-208,94,43)
 
+func crew_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x-118,sz.y-208,94,43)
+
+func order_rect(i:int)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(43,sz.y*0.26+117+i*46,sz.x-86,39)
+
 func context_target() -> String:
 	if world.landed=="ship":
 		var act:=world.cabin.action(world.ship_docked)
@@ -155,7 +164,14 @@ func context_target() -> String:
 	return world.nearby()
 
 func perform_action(target: String) -> void:
-	if target=="board" and world.board_ship():
+	if target=="crew_menu" and world.landed=="ship":
+		crew_panel=not crew_panel
+	elif target.begins_with("order:") and world.landed=="ship":
+		var task:=target.trim_prefix("order:")
+		if world.cabin.request_crew_task(task,world.cargo):
+			crew_panel=false
+			say("Mira / next task: "+task)
+	elif target=="board" and world.board_ship():
 		say("Aboard Courier / walk to the bridge")
 	elif target.begins_with("cabin:") and world.landed=="ship":
 		var act:=target.trim_prefix("cabin:")
@@ -210,7 +226,13 @@ func begin(id: int,p: Vector2) -> void:
 	if paused: return
 	resume_audio()
 	pending_action=""
-	if world.landed.is_empty() and world.can_board() and cabin_rect().has_point(p):
+	if world.landed=="ship" and crew_panel:
+		for i in range(3):
+			if order_rect(i).has_point(p): pending_action="order:"+["cargo","systems","rest"][i]
+		if pending_action.is_empty(): pending_action="crew_menu"
+	elif world.landed=="ship" and crew_rect().has_point(p):
+		pending_action="crew_menu"
+	elif world.landed.is_empty() and world.can_board() and cabin_rect().has_point(p):
 		pending_action="board"
 	elif world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and attack_rect().has_point(p):
 		pending_action="attack"
@@ -232,7 +254,7 @@ func drag(id: int,p: Vector2) -> void:
 	if not pending_action.is_empty():
 		if p.distance_to(start)<18: return
 		pending_action=""
-	if world.landed!="port":
+	if world.landed!="port" and not crew_panel:
 		steer=((p-start)/78.0).limit_length()
 
 func end(id: int,p: Vector2=Vector2.INF) -> void:
@@ -278,7 +300,7 @@ func _process(dt: float) -> void:
 			axis = Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		var before: int = world.discovered.size()
 		var knew_hollow:bool=world.surface.hollow_seen
-		world.step(dt,axis)
+		world.step(dt,Vector2.ZERO if crew_panel else axis)
 		if world.landed=="moon" and not knew_hollow and world.surface.hollow_seen:
 			say("Discovered / Lantern Hollow")
 			store()
@@ -359,6 +381,7 @@ func _draw() -> void:
 	var sz := get_viewport_rect().size
 	if world.landed=="ship":
 		cabin_view.paint(self,world,sz)
+		if crew_panel: cabin_view.paint_orders(self,world,sz)
 		if paused: paint_pause(sz)
 		return
 	if world.landed=="moon":
@@ -448,7 +471,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.6",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)

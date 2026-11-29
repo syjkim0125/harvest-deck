@@ -6,6 +6,7 @@ const CONSOLE=preload("res://art/courier-console.svg")
 const CRATE=preload("res://art/courier-crate.svg")
 const BUNK=preload("res://art/courier-bunk.svg")
 const PLANT=preload("res://art/courier-planter.svg")
+const ENGINEER=preload("res://art/courier-engineer.svg")
 const CAPTAIN=preload("res://art/veyra-captain.svg")
 const MINT:=Color("#b8e4cf")
 const GOLD:=Color("#e6c58d")
@@ -38,6 +39,7 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 		{"p":Vector2(-121,65),"t":CRATE,"s":Vector2(54,60)},
 		{"p":Vector2(122,-17),"t":PLANT,"s":Vector2(58,70)},
 		{"p":Vector2(123,65),"t":BUNK,"s":Vector2(55,78)},
+		{"p":g.crew_pos,"t":ENGINEER,"s":Vector2(60,60),"crew":true},
 		{"p":g.pos,"t":CAPTAIN,"s":Vector2(64,64),"hero":true}
 	]
 	items.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
@@ -49,7 +51,13 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 		var bounds:=Rect2(q-Vector2(size.x/2,size.y*0.82),size)
 		var alpha:=0.32 if not hero and p.y>g.pos.y and bounds.grow(10).has_point(proj(g.pos,sz)+Vector2(0,-24)) else 1.0
 		if hero and g.moving: p.y+=sin(g.time*20)*2.2
+		if item.get("crew",false) and g.crew_moving: p.y+=sin(g.crew_clock*18)*2.0
 		prop(n,item["t"],p,size,sz,Color(1,1,1,alpha))
+	var crew_screen:=proj(g.crew_pos,sz)
+	n.center_txt("MIRA",Rect2(crew_screen+Vector2(-34,-69),Vector2(68,17)),12,GOLD)
+	if g.crew_stage=="work":
+		var color:=MINT if g.crew_task!="rest" else GOLD
+		n.draw_arc(crew_screen+Vector2(22,-37),8,-PI/2,-PI/2+TAU*(1.0-g.crew_left/3.0),20,color,2.0,true)
 	# Area labels and floor guide lights.
 	for info in [{"p":Vector2(0,-126),"label":"BRIDGE"},{"p":Vector2(-85,83),"label":"CARGO"},{"p":Vector2(85,83),"label":"QUARTERS"},{"p":Vector2(0,240),"label":"AIRLOCK"}]:
 		var p:=proj(info["p"],sz)
@@ -74,6 +82,14 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 	if n.message_time>0:
 		n.panel(Rect2(20,142,sz.x-40,37),Color("#23424b",0.95))
 		n.center_txt(n.message,Rect2(20,142,sz.x-40,37),13,WHITE)
+	var cr:Rect2=n.crew_rect()
+	n.panel(cr,Color("#203c47"))
+	n.center_txt("CREW",cr,14,MINT)
+	if n.message_time<=0:
+		var status:=Rect2(20,142,sz.x-40,37)
+		n.panel(status,Color("#172d3d",0.94))
+		n.txt("MIRA / "+g.crew_status(),status.position+Vector2(12,24),13,WHITE)
+		n.txt("%d/%d"%[g.sorted_cargo,w.cargo],status.position+Vector2(status.size.x-52,24),13,GOLD)
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
 		var labels:Dictionary={"helm":"LAUNCH / RETURN TO FLIGHT","cargo":"INSPECT CARGO","living":"INSPECT QUARTERS","airlock":"EXIT TO VEYRA"}
@@ -81,4 +97,20 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 	else:
 		n.center_txt("Drag to walk / approach a station",Rect2(0,sz.y-115,sz.x,40),15,WHITE)
 	n.txt("FIRST LIGHT / COURIER",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.6",Vector2(sz.x-53,sz.y-19),11,GOLD)
+
+func paint_orders(n:Node2D,w:WORLD,sz:Vector2)->void:
+	var g:=w.cabin
+	var r:=Rect2(24,sz.y*0.26,sz.x-48,300)
+	n.panel(r,Color("#142837",0.99),16)
+	n.txt("MIRA / ENGINEER",r.position+Vector2(19,30),20,WHITE)
+	n.txt(g.crew_status(),r.position+Vector2(19,55),14,MINT)
+	n.txt("XP %d  |  Sorted %d/%d  |  Checks %d"%[g.work_experience,g.sorted_cargo,w.cargo,g.service_checks],r.position+Vector2(19,78),13,GOLD)
+	n.txt("Next: "+g.crew_order.to_upper(),r.position+Vector2(19,101),13,WHITE)
+	for i in range(3):
+		var task:String=["cargo","systems","rest"][i]
+		var button:Rect2=n.order_rect(i)
+		var enabled:bool=task!="cargo" or g.sorted_cargo<w.cargo
+		n.panel(button,Color("#28585a") if enabled else Color("#34434b"))
+		n.center_txt(["SORT CARGO","CHECK SYSTEMS","REST"][i],button,15,WHITE if enabled else Color("#8a9a9a"))
+	n.center_txt("Orders take effect after current work.",Rect2(r.position+Vector2(0,260),Vector2(r.size.x,30)),12,MINT)

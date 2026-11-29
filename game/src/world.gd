@@ -25,6 +25,7 @@ var contacted := false
 func step(delta: float, steer: Vector2) -> void:
 	var dt := clampf(delta, 0.0, 0.1)
 	time += dt
+	cabin.crew_step(dt,cargo)
 	if landed=="moon":
 		surface.step(dt,steer)
 	elif landed=="ship":
@@ -144,5 +145,6 @@ func restore(data: Dictionary) -> bool:
 	if saved_surface is Dictionary: surface.restore(saved_surface)
 	var saved_cabin = data.get("cabin",{})
 	if saved_cabin is Dictionary: cabin.restore(saved_cabin)
+	cabin.sorted_cargo=clampi(cabin.sorted_cargo,0,cargo)
 	ship_docked=landed=="ship" and bool(data.get("ship_docked",false))
 	return true
