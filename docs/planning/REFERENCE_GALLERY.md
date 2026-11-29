@@ -2,6 +2,8 @@
 
 > 승인 114건 / 미결 D115. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
+[재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
+
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
 외부 URL 48개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
