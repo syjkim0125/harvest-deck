@@ -1,5 +1,7 @@
 extends RefCounted
 # Fresh deterministic local star-system simulation; no retired runtime dependency.
+const SURFACE = preload("res://src/surface.gd")
+var surface := SURFACE.new()
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
 const PORT := Vector2(-150, 130)
 const MOON := Vector2(153, -145)
@@ -19,6 +21,8 @@ var contacted := false
 func step(delta: float, steer: Vector2) -> void:
 	var dt := clampf(delta, 0.0, 0.1)
 	time += dt
+	if landed=="moon":
+		surface.step(dt,steer)
 	if landed.is_empty():
 		var desired := steer.limit_length() * 235.0
 		velocity = velocity.move_toward(desired, (470.0 if steer.length() > 0.02 else 240.0) * dt)
@@ -66,6 +70,7 @@ func interact(id: String) -> bool:
 	match id:
 		"port", "moon":
 			landed = id
+			if id=="moon": surface.pos=SURFACE.START
 			velocity = Vector2.ZERO
 		"echo":
 			collected = true
@@ -81,11 +86,15 @@ func interact(id: String) -> bool:
 func launch() -> bool:
 	if landed.is_empty():
 		return false
+	if landed=="moon":
+		if surface.action()!="return": return false
+		cargo+=surface.carried
+		surface.carried=0
 	landed = ""
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted}
+	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot()}
 
 func restore(data: Dictionary) -> bool:
 	if int(data.get("version", 0)) != 1:
@@ -105,4 +114,6 @@ func restore(data: Dictionary) -> bool:
 		landed = ""
 	collected = bool(data.get("collected",false))
 	contacted = bool(data.get("contacted",false))
+	var saved_surface = data.get("surface",{})
+	if saved_surface is Dictionary: surface.restore(saved_surface)
 	return true
