@@ -4686,6 +4686,222 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d103-img16",
       "priority": "normal",
       "displayOrder": 16
+    },
+    {
+      "id": "D104-IMG01",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "realistic industrial science fiction spaceship concept art modular cargo vessel",
+      "purpose": "산업 SF A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D104-IMG02",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "realistic military science fiction frigate spaceship concept art",
+      "purpose": "군용 SF A",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D104-IMG03",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "adorable rounded retro futuristic miniature spaceship cute toy design game concept art",
+      "purpose": "장난감 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D104-IMG04",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "cute chibi colorful small spaceship hand painted game asset",
+      "purpose": "둥근 함선 B",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D104-IMG05",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "beautiful hand painted stylized modular sci fi exploration spaceship rounded cockpit detailed functional engines game concept art",
+      "purpose": "모듈 탐험 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D104-IMG06",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "stylized modular science fiction cargo spaceship colorful hand painted game concept",
+      "purpose": "모듈 화물 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D104-IMG07",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "stylized armored science fiction combat spaceship hand painted game concept art",
+      "purpose": "장갑 C",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D104-IMG08",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "cute stylized small science fiction exploration spaceship large glass cockpit sensor antenna hand painted concept art",
+      "purpose": "탐험선",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D104-IMG09",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "stylized cozy modular science fiction freighter spaceship with cargo pods hand painted game concept art",
+      "purpose": "교역선",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D104-IMG10",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "stylized compact science fiction gunship angular armor visible cannons powerful engines hand painted video game concept art",
+      "purpose": "전투선",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D104-IMG11",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "beautiful stylized science fiction mobile colony spaceship greenhouse glass dome habitat modular hand painted game concept art",
+      "purpose": "거주 함선",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img11",
+      "priority": "normal",
+      "displayOrder": 11
+    },
+    {
+      "id": "D104-IMG12",
+      "decisionIds": [
+        "D104"
+      ],
+      "query": "mysterious alien biomechanical organic spaceship luminous curved hull painterly science fiction concept art",
+      "purpose": "외계 함선",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d104",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d104-img12",
+      "priority": "normal",
+      "displayOrder": 12
     }
   ],
   "diagrams": [
@@ -5837,6 +6053,16 @@
       "purpose": "함선 단면과 기능별 생활·작업 공간",
       "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
       "status": "local SVG; explanatory only; structure approved, not final art"
+    },
+    {
+      "id": "SVG-104",
+      "decisionIds": [
+        "D104"
+      ],
+      "path": "docs/planning/visuals/104-modular-ship-proposal.svg",
+      "purpose": "기본 함선과 모듈 장착 외형 비교",
+      "mappingEvidence": "reconstructed from prior inline interactive example; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final art"
     }
   ],
   "userCapture": {
@@ -5846,13 +6072,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D104",
-    "approvedThrough": "D103",
-    "pending": "D104",
+    "decisionRange": "D01–D105",
+    "approvedThrough": "D104",
+    "pending": "D105",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 186,
-    "missingChatRenderedImages": 214,
+    "exactVisibleQueries": 198,
+    "missingChatRenderedImages": 226,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",

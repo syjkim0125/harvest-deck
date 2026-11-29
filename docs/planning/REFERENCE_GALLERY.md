@@ -2,9 +2,9 @@
 
 > 승인 99건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 114개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 115개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 214건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 226건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -919,6 +919,42 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 
 ### D103-IMG16
 상인 NPC. [D103](DECISION_VISUAL_INDEX.md#d103) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d103) · [검색 기록](CHAT_IMAGE_INDEX.md#d103). 원본/캡처 미확보.
+
+### D104-IMG01
+산업 SF A. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG02
+군용 SF A. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG03
+장난감 B. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG04
+둥근 함선 B. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG05
+모듈 탐험 C. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG06
+모듈 화물 C. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG07
+장갑 C. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG08
+탐험선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG09
+교역선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG10
+전투선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG11
+거주 함선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
+
+### D104-IMG12
+외계 함선. [D104](DECISION_VISUAL_INDEX.md#d104) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d104) · [검색 기록](CHAT_IMAGE_INDEX.md#d104). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

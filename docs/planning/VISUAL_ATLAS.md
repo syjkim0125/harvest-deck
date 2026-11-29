@@ -508,3 +508,5 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 - D100 [항해 화면 구도](visuals/100-space-navigation-proposal.svg) — 인라인 도식 재구성, 최종 아트 아님.
 
 - D102 [함선 내부 구조](visuals/102-ship-interior-proposal.svg) — 인라인 도식 재구성, 최종 방 배치 아님.
+
+- D104 [함선 모듈 외형 변화](visuals/104-modular-ship-proposal.svg) — 재구성 도식, 최종 아트 아님.
