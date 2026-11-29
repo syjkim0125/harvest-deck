@@ -1,4 +1,6 @@
 extends RefCounted
+const RIG=preload("res://src/combat_pose.gd")
+var rig:=RIG.new()
 const GROUND=preload("res://art/veyra-ground.svg")
 const HOLLOW=preload("res://art/veyra-hollow-ground.svg")
 const ARCH=preload("res://art/veyra-hollow-arch.svg")
@@ -21,8 +23,9 @@ func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
-	if g.fx_left>0 and g.fx in ["hit","hurt"]:
-		cam+=Vector2(sin(g.fx_left*130),cos(g.fx_left*102))*minf(3,g.fx_left*16)
+	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
+		var direction:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73).normalized()
+		cam+=direction*sin((1-g.fx_left/0.32)*TAU*2)*minf(3,g.fx_left*16)
 	var origin:=proj(Vector2(-800,-1270),cam,sz)
 	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
 	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
@@ -57,7 +60,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
 	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
 	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(65,65),"luma":true})
-	if g.enemy_hp>0:
+	if g.enemy_hp>0 or (g.fx=="hit" and g.fx_left>0):
 		objects.append({"p":g.hostile,"t":THORN,"s":Vector2(110,92),"hostile":true})
 	objects.append({"p":g.pos,"t":CAPTAIN,"s":Vector2(76,76),"hero":true})
 	objects.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
@@ -65,6 +68,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var p:=proj(o["p"],cam,sz)
 		var is_hero:bool=o.get("hero",false)
 		var size:Vector2=o["s"]
+		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
+			rig.paint(n,g,p)
+			continue
 		if is_hero and g.moving:
 			p.y+=sin(g.time*22)*2.5
 			size.y+=sin(g.time*22)*2
@@ -75,29 +81,45 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			if g.phase=="warn": size*=Vector2(1.08,0.78)
 			elif g.phase=="lunge": size*=Vector2(1.2,0.9)
 			elif g.phase=="stagger": size*=Vector2(0.94,1.1)
+			if g.fx=="hit" and g.fx_left>0:
+				var progress:=1.0-g.fx_left/0.32
+				var recoil:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73)
+				p=proj(g.fx_target,cam,sz)+recoil*23*smoothstep(0.0,0.38,progress)
+				size*=Vector2(1.0-0.16*sin(progress*PI),1.0+0.13*sin(progress*PI))
 		if is_hero and g.dodge_left>0: size*=Vector2(1.12,0.8)
 		var hero_screen:=proj(g.pos,cam,sz)+Vector2(0,-28)
 		var bounds:=Rect2(p-Vector2(size.x*0.5,size.y*0.82),size)
 		var occludes:bool=not is_hero and o["p"].y>g.pos.y and bounds.grow(12).has_point(hero_screen) and (o["t"]==TREE or o["t"]==ROCK or o.get("fade",false))
-		var tint:=Color(1,1,1,0.37 if occludes else 1.0)
+		var enemy_screen:=proj(g.hostile,cam,sz)+Vector2(0,-28)
+		if g.danger() and not is_hero and not o.get("hostile",false) and bounds.grow(12).has_point(enemy_screen) and (o["t"]==TREE or o["t"]==ROCK or o.get("fade",false)):
+			occludes=true
+		var tint:=Color(1,1,1,0.25 if occludes else 1.0)
+		if o.get("hostile",false) and g.enemy_hp==0: tint.a=clampf(g.fx_left/0.22,0,1)
 		if o.get("hostile",false) and g.phase=="stagger": tint=Color(1.5,1.25,1.05)
 		if is_hero and g.invuln>0 and int(g.invuln*18)%2==0: tint.a=0.65
 		n.draw_texture_rect(o["t"],Rect2(p-Vector2(size.x*0.5,size.y*0.82),size),false,tint)
-	if g.attack_left>0:
-		var p:=proj(g.pos,cam,sz)+Vector2(0,-28)
+	if g.attack_left>0 and g.attack_resolved:
+		var p:=proj(g.pos,cam,sz)+Vector2(0,-33)
 		var angle:=Vector2(g.strike_dir.x,g.strike_dir.y*0.73).angle()
-		var sweep:=lerpf(-1.15,1.05,clampf((0.36-g.attack_left)/0.24,0,1))
-		n.draw_set_transform(p,angle+sweep,Vector2.ONE)
-		n.draw_texture_rect(BLADE,Rect2(15,-10,77,29),false)
-		n.draw_set_transform(Vector2.ZERO)
-		if g.attack_resolved:
-			n.draw_arc(p,58,angle-1.1,angle+1.1,20,Color("#c9f3d9",minf(1,g.attack_left*5)),5,true)
+		var sweep:=clampf((0.24-g.attack_left)/0.15,0,1)
+		var alpha:=clampf(g.attack_left/0.24,0,1)
+		n.draw_arc(p,66,angle-0.8,angle+1.2*sweep,28,Color("#7fd5c9",alpha*0.32),12,true)
+		n.draw_arc(p,67,angle-0.65,angle+1.2*sweep,28,Color("#e5ffe2",alpha*0.8),2.6,true)
 	if g.fx_left>0 and g.fx in ["hit","hurt"]:
-		var p:=proj(g.fx_pos,cam,sz)+Vector2(0,-30)
-		var progress:=1-g.fx_left/0.32
-		for j in range(9):
-			var d:=Vector2.from_angle(j*TAU/9.0)
-			n.draw_line(p+d*progress*42,p+d*(progress*42+10),Color("#ffe0a1" if g.fx=="hit" else "#ffae96",1-progress),3,true)
+		var p:=proj(g.fx_pos,cam,sz)+Vector2(0,-31)
+		var progress:=1.0-g.fx_left/0.32
+		var dir:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73).normalized()
+		if dir.length()<0.1: dir=Vector2.RIGHT
+		# Contact spark at pre-knockback position, only when damage really happens.
+		if progress<0.32:
+			var radius:=lerpf(10,24,progress/0.32)
+			n.draw_circle(p,radius,Color("#f5e7b0",(1-progress/0.32)*0.23))
+			n.draw_line(p-dir*14,p+dir*24,Color("#fff4d4",1-progress/0.32),4,true)
+			n.draw_line(p-dir.orthogonal()*9,p+dir.orthogonal()*9,Color("#fff4d4",1-progress/0.32),2,true)
+		for j in range(7):
+			var d:=dir.rotated((float(j)-3.0)*0.36)
+			var reach:=progress*(30.0+float(j%3)*10.0)
+			n.draw_line(p+d*reach,p+d*(reach+9),Color("#ffe0a1" if g.fx=="hit" else "#ffae96",1-progress),2.5,true)
 		n.center_txt("1",Rect2(p+Vector2(-15,-30-progress*22),Vector2(30,20)),20,GOLD)
 	if g.danger():
 		var p:=proj(g.hostile,cam,sz)
@@ -170,4 +192,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.7",Vector2(sz.x-53,sz.y-19),11,GOLD)
