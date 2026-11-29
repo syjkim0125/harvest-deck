@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 110건 / 미결 D111. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 111건 / 미결 D112. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -637,7 +637,12 @@
 - 대화 이미지: [D110-IMG01](REFERENCE_GALLERY.md#d110-img01) 초기 파일럿 · [D110-IMG02](REFERENCE_GALLERY.md#d110-img02) 공명자 해금 · [D110-IMG03](REFERENCE_GALLERY.md#d110-img03) 공명자와 파일럿 조합 · [D110-IMG04](REFERENCE_GALLERY.md#d110-img04) 캐릭터 프로필 · [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) 생명의 공명 카드 · [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) 생태 감지 카드 · [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) 긴급 기동 카드.
 
 ## D111
-**첫 항해의 실제 플레이 흐름** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d111).
+**C. 공통의 짧은 항해 사건 + 직업·함선별 차별화된 해결 경로 + 자발적인 탐험과 우회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d111).
+
+- 대화 이미지: [D111-IMG01](REFERENCE_GALLERY.md#d111-img01) 정거장 출항 · [D111-IMG02](REFERENCE_GALLERY.md#d111-img02) 손상 함선 발견 · [D111-IMG03](REFERENCE_GALLERY.md#d111-img03) 파일럿 해결 · [D111-IMG04](REFERENCE_GALLERY.md#d111-img04) 엔지니어 해결 · [D111-IMG05](REFERENCE_GALLERY.md#d111-img05) 의무관 해결 · [D111-IMG06](REFERENCE_GALLERY.md#d111-img06) 공명자 해결 · [D111-IMG07](REFERENCE_GALLERY.md#d111-img07) 행성 신호 · [D111-IMG08](REFERENCE_GALLERY.md#d111-img08) 자발적 탐험.
+
+## D112
+**첫 항해 이후 목표와 진행 안내** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d112).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

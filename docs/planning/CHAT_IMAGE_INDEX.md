@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 110건 / 미결 D111. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 111건 / 미결 D112. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 286건: 검색 문구 확인 258건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 294건: 검색 문구 확인 266건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -375,4 +375,14 @@
 - [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) · `fantasy sci fi collectible card art glowing alien creature psychic bond green magical energy` — 문구 확인; 원본 미확보.
 - [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) · `fantasy sci fi collectible card art small alien creature emitting glowing psychic radar waves` — 문구 확인; 원본 미확보.
 - [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) · `fantasy sci fi collectible card art small spaceship performing high speed evasive maneuver blue energy` — 문구 확인; 원본 미확보.
+
+## D111
+- [D111-IMG01](REFERENCE_GALLERY.md#d111-img01) · `beautiful hand painted 2D science fiction cozy spaceship hangar small cute spacecraft departure indie game environment` — 문구 확인; 원본 미확보.
+- [D111-IMG02](REFERENCE_GALLERY.md#d111-img02) · `beautiful colorful nebula top down 2D space exploration game mysterious drifting damaged spacecraft asteroid field painterly` — 문구 확인; 원본 미확보.
+- [D111-IMG03](REFERENCE_GALLERY.md#d111-img03) · `cute chibi spaceship pilot goggles scarf navigating asteroid field painterly sci fi illustration` — 문구 확인; 원본 미확보.
+- [D111-IMG04](REFERENCE_GALLERY.md#d111-img04) · `cute chibi science fiction mechanic repairing damaged spaceship machinery painterly illustration` — 문구 확인; 원본 미확보.
+- [D111-IMG05](REFERENCE_GALLERY.md#d111-img05) · `cute chibi space medic treating injured adorable alien astronaut painterly game art` — 문구 확인; 원본 미확보.
+- [D111-IMG06](REFERENCE_GALLERY.md#d111-img06) · `adorable chibi alien whisperer communicating with mysterious glowing alien creature painterly science fiction art` — 문구 확인; 원본 미확보.
+- [D111-IMG07](REFERENCE_GALLERY.md#d111-img07) · `beautiful hand painted alien planet glowing forests floating islands waterfalls seen from space fantasy science fiction game concept art` — 문구 확인; 원본 미확보.
+- [D111-IMG08](REFERENCE_GALLERY.md#d111-img08) · `adorable tiny astronaut exploring mysterious bioluminescent alien forest cute exotic creatures glowing mushrooms painterly isometric RPG game art` — 문구 확인; 원본 미확보.
 
