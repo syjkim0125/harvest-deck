@@ -702,3 +702,8 @@ D114 사건의 결과와 세계의 기억 — A 개인 보상/평판 중심 / B 
 ## D115 장기 성취와 성장 동기 — 미승인
 <a id="example-d115"></a>
 D115 장기 성취와 성장 동기 — A 수치·장비 등급 중심 / B 고정된 업적·수집 완료 중심 / C 세계에서 실제로 축적되는 성취+새로운 행동 가능성+자율 목표(추천). 미결; D33–37/D68–84/D112–114 유지.
+
+### D113 URL-first 레퍼런스 보존 검증 (2026-11-29)
+![Outer Wilds — Nomai statue](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg)
+
+[출처 페이지](https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg) · Alex Beachum · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 변경 없음. 새로운 참고 이미지 REF-47, 기존 D113-IMG03 원본 복구 아님. 직접 다운로드 실패, 정확한 이미지 URL과 출처 확보. 원작 에셋으로 사용 금지.

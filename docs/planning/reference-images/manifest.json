@@ -809,6 +809,22 @@
       "referencePurpose": "시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지",
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님"
+    },
+    {
+      "id": "REF-47",
+      "title": "Outer Wilds — Nomai statue",
+      "source": "Alex Beachum (creator), Wikimedia Commons; https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg",
+      "status": "active",
+      "bytes": "not downloaded; direct download attempt failed 2026-11-29",
+      "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ (source page verified; attribution required; unmodified link)",
+      "decisionIds": [
+        "D113"
+      ],
+      "referencePurpose": "유적의 시각적 단서로 세계관 미스터리를 전달하는 참고. 2026-11-29 URL-first 새 예시",
+      "mappingEvidence": "new exact image search result shown in current conversation; not recovery of prior D113-IMG03",
+      "exclusions": "원작 IP·캐릭터·에셋 복제 금지; 최종 아트 승인 아님"
     }
   ],
   "kits": [

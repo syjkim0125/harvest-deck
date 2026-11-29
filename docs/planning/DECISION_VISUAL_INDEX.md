@@ -650,6 +650,7 @@
 ## D113
 **C. 직접 집필한 세계관·세력별 깊은 서사 + 자율적으로 변화하는 세계 사건 + 플레이어의 선택적 참여와 다양한 해결 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d113).
 
+- 외부 참고(사후 연결): [REF-47](REFERENCE_GALLERY.md#ref-47) Outer Wilds — Nomai statue (active).
 - 대화 이미지: [D113-IMG01](REFERENCE_GALLERY.md#d113-img01) Kenshi 독립 세계 · [D113-IMG02](REFERENCE_GALLERY.md#d113-img02) Bannerlord 세력 전쟁 · [D113-IMG03](REFERENCE_GALLERY.md#d113-img03) Outer Wilds 미스터리 · [D113-IMG04](REFERENCE_GALLERY.md#d113-img04) 사라진 문명 · [D113-IMG05](REFERENCE_GALLERY.md#d113-img05) 은하계 분쟁 · [D113-IMG06](REFERENCE_GALLERY.md#d113-img06) 생태계 사건 · [D113-IMG07](REFERENCE_GALLERY.md#d113-img07) 동료의 과거.
 
 ## D114

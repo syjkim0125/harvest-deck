@@ -4,7 +4,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 47개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -245,6 +245,13 @@ C 승선·이동 공간 후보: 내부 인물 가독성; 전투 입력 및 UI �
 ![Space Haven — work and character state](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
 
 시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지. Eneba 비교 기사 게임 스크린샷. [원본 주소](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg). not downloaded; not verified for public rehosting.
+
+### REF-47
+**Outer Wilds — Nomai statue** · [D113](DECISION_VISUAL_INDEX.md#d113)
+
+![Outer Wilds — Nomai statue](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg)
+
+유적의 시각적 단서로 세계관 미스터리를 전달하는 참고. 2026-11-29 URL-first 새 예시. Alex Beachum (creator), Wikimedia Commons; https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg. [원본 주소](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg). not downloaded; direct download attempt failed 2026-11-29; CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ (source page verified; attribution required; unmodified link).
 
 ## 후속 검토 후보
 
