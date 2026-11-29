@@ -4,7 +4,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 47개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -352,6 +352,13 @@ B 측면 단면 비교: 층별 생활·시설 표현; 지상 쿼터뷰 대체 �
 ![RimWorld — colony defense](https://blog-imgs-171-origin.fc2.com/c/h/i/chiha97/20240922154113_1.jpg)
 
 시설과 동료의 방어 배치 참고; 원작 함정 중심 설계 채택 아님. player blog screenshot. [원본 주소](https://blog-imgs-171-origin.fc2.com/c/h/i/chiha97/20240922154113_1.jpg). not downloaded; not verified for public rehosting.
+
+### REF-48
+**Shadow of War — Nemesis encounter candidate** · [D114](DECISION_VISUAL_INDEX.md#d114)
+
+![Shadow of War — Nemesis encounter candidate](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5)
+
+D114-IMG03의 재검색 후보: 과거 조우가 후속 인물 서사로 연결되는 구조 참고. TheGamer — Middle-Earth: Shadow Of War - Nemesis System Complete Guide; https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/. [원본 주소](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5). URL only; bytes and rendering unverified; not verified for public rehosting.
 
 ## 역사적 자료 — 활성 참조 금지
 

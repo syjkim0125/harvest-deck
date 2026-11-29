@@ -656,6 +656,7 @@
 ## D114
 **C. 실제 세계 상태의 변화 + 사건 중요도에 따른 기억·관계·평판의 차등 지속 + 회복과 새로운 기회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d114).
 
+- 외부 참고(사후 연결): [REF-48](REFERENCE_GALLERY.md#ref-48) Shadow of War — Nemesis encounter candidate (deferred).
 - 대화 이미지: [D114-IMG01](REFERENCE_GALLERY.md#d114-img01) RDR2 NPC 반응 · [D114-IMG02](REFERENCE_GALLERY.md#d114-img02) RimWorld 기억·관계 · [D114-IMG03](REFERENCE_GALLERY.md#d114-img03) Shadow of War 재조우 · [D114-IMG04](REFERENCE_GALLERY.md#d114-img04) 부상 생명체 구조 · [D114-IMG05](REFERENCE_GALLERY.md#d114-img05) 생명체와 재회 · [D114-IMG06](REFERENCE_GALLERY.md#d114-img06) 신뢰 기반 발견 · [D114-IMG07](REFERENCE_GALLERY.md#d114-img07) 지원 전 정거장 · [D114-IMG08](REFERENCE_GALLERY.md#d114-img08) 지원 후 정거장.
 
 ## D115
