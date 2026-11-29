@@ -4254,6 +4254,78 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d99-img04",
       "priority": "normal",
       "displayOrder": 4
+    },
+    {
+      "id": "D100-IMG01",
+      "decisionIds": [
+        "D100"
+      ],
+      "query": "Starsector game exploration campaign map star system ships planets colorful nebula gameplay screenshot",
+      "purpose": "전술 지도",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d100",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d100-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D100-IMG02",
+      "decisionIds": [
+        "D100"
+      ],
+      "query": "beautiful cinematic close up small sci fi spaceship flying past giant planet hand painted colorful nebula 2D game concept art",
+      "purpose": "근접 구도",
+      "role": "alternative-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d100",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d100-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D100-IMG03",
+      "decisionIds": [
+        "D100"
+      ],
+      "query": "beautiful painterly top down 2D spaceship exploration game concept art small player spacecraft colorful cosmic nebula distant giant planets asteroid field",
+      "purpose": "직접 항해",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d100",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d100-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D100-IMG04",
+      "decisionIds": [
+        "D100"
+      ],
+      "query": "beautiful hand painted space exploration game top down small spaceship illuminated mysterious alien ruins colorful nebula",
+      "purpose": "발견",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d100",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d100-img04",
+      "priority": "normal",
+      "displayOrder": 4
     }
   ],
   "diagrams": [
@@ -5385,6 +5457,16 @@
       "purpose": "세계 상태 저장 및 저장 화면 예시",
       "mappingEvidence": "reconstructed from prior inline world-state diagram and fictional save UI",
       "status": "local SVG; explanatory only; structure approved, not final UI"
+    },
+    {
+      "id": "SVG-100",
+      "decisionIds": [
+        "D100"
+      ],
+      "path": "docs/planning/visuals/100-space-navigation-proposal.svg",
+      "purpose": "세로 항해 화면 구도",
+      "mappingEvidence": "reconstructed from prior inline SVG; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final art"
     }
   ],
   "userCapture": {
@@ -5394,13 +5476,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D100",
-    "approvedThrough": "D99",
-    "pending": "D100",
+    "decisionRange": "D01–D102",
+    "approvedThrough": "D101",
+    "pending": "D102",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 162,
-    "missingChatRenderedImages": 190,
+    "exactVisibleQueries": 166,
+    "missingChatRenderedImages": 194,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
