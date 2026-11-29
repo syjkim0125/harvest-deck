@@ -59,6 +59,16 @@ func run() -> void:
 	await process_frame
 	await RenderingServer.frame_post_draw
 	var err9=root.get_texture().get_image().save_png("res://build/captures/courier-interior.png")
+	scene.begin(0,scene.crew_rect().get_center())
+	scene.end(0)
+	if not scene.crew_panel:err=FAILED
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err11=root.get_texture().get_image().save_png("res://build/captures/courier-crew.png")
+	scene.begin(0,scene.order_rect(1).get_center())
+	scene.end(0)
+	if scene.crew_panel or scene.world.cabin.crew_order!="systems":err=FAILED
 	scene.begin(0,Vector2(200,420))
 	scene.drag(0,Vector2(200,330))
 	for i in range(166):scene._process(1.0/60)
@@ -111,6 +121,6 @@ func run() -> void:
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
 	if not scene.world.surface.relic_seen:err=FAILED
-	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6," ",err7," ",err8," ",err9," ",err10)
+	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6," ",err7," ",err8," ",err9," ",err10," ",err11)
 	scene.free()
-	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK and err7==OK and err8==OK and err9==OK and err10==OK else 1)
+	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK and err7==OK and err8==OK and err9==OK and err10==OK and err11==OK else 1)
