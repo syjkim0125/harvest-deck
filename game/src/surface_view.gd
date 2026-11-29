@@ -36,7 +36,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.draw_rect(Rect2(a,b-a),Color("#435766"))
 		n.draw_line(a,Vector2(b.x,a.y),Color("#a0aeb0"),4,true)
 		for j in range(ceili(wall.size.x/74.0)):
-			var x:=wall.position.x+minf(37+j*74,wall.size.x-20)
+			var x:float=wall.position.x+minf(37+j*74,wall.size.x-20)
 			objects.append({"p":Vector2(x,-610),"t":ROCK,"s":Vector2(99,91)})
 	objects.append({"p":MODEL.PASSAGE,"t":ARCH,"s":Vector2(192,176),"fade":true})
 	objects.append({"p":MODEL.RELIC,"t":OBSERVATORY,"s":Vector2(210,186),"fade":true})
