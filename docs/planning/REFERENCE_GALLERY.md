@@ -1,10 +1,10 @@
 # 참고 이미지 갤러리
 
-> 승인 97건 / 미결 D98. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 98건 / 미결 D99. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 110개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 111개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 182건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 38개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 186건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -823,6 +823,18 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 
 ### D97-IMG10
 합금 예시. [D97](DECISION_VISUAL_INDEX.md#d97) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d97) · [검색 기록](CHAT_IMAGE_INDEX.md#d97). 원본/캡처 미확보.
+
+### D98-IMG01
+항해 실시간. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+
+### D98-IMG02
+안전 관리. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+
+### D98-IMG03
+대화·협상. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+
+### D98-IMG04
+전투 실시간. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

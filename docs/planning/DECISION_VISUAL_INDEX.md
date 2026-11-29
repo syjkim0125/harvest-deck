@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 97건 / 미결 D98. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 98건 / 미결 D99. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -548,7 +548,13 @@
 - 대화 이미지: [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) 함선 시설 관리 · [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) 세계관 메뉴 · [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) 아이템 구분 · [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) 화물 공간 · [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) 함선 예시 · [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) 동료 예시 · [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) 정비 동료 예시 · [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) 결정 예시 · [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) 생체 소재 예시 · [D97-IMG10](REFERENCE_GALLERY.md#d97-img10) 합금 예시.
 
 ## D98
-**메뉴·대화·관리 중 시간 흐름과 일시정지** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d98).
+**C. 안전한 관리·대화는 선택적 일시정지 또는 완화 + 위험 상황은 제한된 실시간·전술 완화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d98).
+
+- 자체 설명 도식: [SVG-98: 실시간·전술 완화·정지 모드 예시](visuals/98-time-flow-proposal.svg). 실제 아트 아님.
+- 대화 이미지: [D98-IMG01](REFERENCE_GALLERY.md#d98-img01) 항해 실시간 · [D98-IMG02](REFERENCE_GALLERY.md#d98-img02) 안전 관리 · [D98-IMG03](REFERENCE_GALLERY.md#d98-img03) 대화·협상 · [D98-IMG04](REFERENCE_GALLERY.md#d98-img04) 전투 실시간.
+
+## D99
+**저장·불러오기와 플레이 중단 후 복귀** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d99).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

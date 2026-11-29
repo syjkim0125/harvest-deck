@@ -4110,6 +4110,78 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d97-img10",
       "priority": "normal",
       "displayOrder": 10
+    },
+    {
+      "id": "D98-IMG01",
+      "decisionIds": [
+        "D98"
+      ],
+      "query": "beautiful peaceful painterly science fiction spaceship exploring colorful nebula game concept art",
+      "purpose": "항해 실시간",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d98",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d98-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D98-IMG02",
+      "decisionIds": [
+        "D98"
+      ],
+      "query": "cozy hand painted science fiction spaceship interior crew living room workshop concept art",
+      "purpose": "안전 관리",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d98",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d98-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D98-IMG03",
+      "decisionIds": [
+        "D98"
+      ],
+      "query": "cute stylized alien merchant talking to astronaut in colorful space station shop painterly game concept art",
+      "purpose": "대화·협상",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d98",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d98-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D98-IMG04",
+      "decisionIds": [
+        "D98"
+      ],
+      "query": "Hades II fast paced combat gameplay enemy attack telegraph screenshot",
+      "purpose": "전투 실시간",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d98",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d98-img04",
+      "priority": "normal",
+      "displayOrder": 4
     }
   ],
   "diagrams": [
@@ -5221,6 +5293,16 @@
       "purpose": "함선·동료·화물·카드·기록 관리 5탭 설명",
       "mappingEvidence": "reconstructed from prior interactive management tabs, not original",
       "status": "local SVG; explanatory only; structure approved, not final game art"
+    },
+    {
+      "id": "SVG-98",
+      "decisionIds": [
+        "D98"
+      ],
+      "path": "docs/planning/visuals/98-time-flow-proposal.svg",
+      "purpose": "실시간·전술 완화·정지 모드 예시",
+      "mappingEvidence": "reconstructed from prior interactive time-mode illustration; not exact original",
+      "status": "local SVG; explanatory only; structure approved, not final parameters"
     }
   ],
   "userCapture": {
@@ -5230,13 +5312,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D98",
-    "approvedThrough": "D97",
-    "pending": "D98",
+    "decisionRange": "D01–D99",
+    "approvedThrough": "D98",
+    "pending": "D99",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 154,
-    "missingChatRenderedImages": 182,
+    "exactVisibleQueries": 158,
+    "missingChatRenderedImages": 186,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",

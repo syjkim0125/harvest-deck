@@ -500,3 +500,5 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 - D95 [적응형 음악 레이어](visuals/95-adaptive-audio-proposal.svg) — 기존 인터랙티브 설명 도식 재구성, 실제 음원·믹싱 아님.
 
 - D97 [간편 관리 5탭](visuals/97-contextual-management-proposal.svg) — 인터랙티브 예시의 정적 재구성, 가상 데이터·최종 UI 아님.
+
+- D98 [시간 모드 비교](visuals/98-time-flow-proposal.svg) — 인터랙티브 예시 재구성; 배율 미확정.
