@@ -1,10 +1,10 @@
 # 참고 이미지 갤러리
 
-> 승인 111건 / 미결 D112. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 112건 / 미결 D113. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 294건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 302건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -1215,6 +1215,30 @@ NPC 만남. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARC
 
 ### D111-IMG08
 자발적 탐험. [D111](DECISION_VISUAL_INDEX.md#d111) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d111) · [검색 기록](CHAT_IMAGE_INDEX.md#d111). 원본/캡처 미확보.
+
+### D112-IMG01
+젤다 환경 단서. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG02
+Subnautica 탐험 동기. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG03
+Starsector 세계 정보. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG04
+여행자 소문. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG05
+상인 교역 기회. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG06
+낯선 생명체 발견. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG07
+유물 연구. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
+
+### D112-IMG08
+개인 항해 일지. [D112](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112) · [검색 기록](CHAT_IMAGE_INDEX.md#d112). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

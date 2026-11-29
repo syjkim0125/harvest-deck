@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 111건 / 미결 D112. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 112건 / 미결 D113. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 294건: 검색 문구 확인 266건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 302건: 검색 문구 확인 274건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -385,4 +385,14 @@
 - [D111-IMG06](REFERENCE_GALLERY.md#d111-img06) · `adorable chibi alien whisperer communicating with mysterious glowing alien creature painterly science fiction art` — 문구 확인; 원본 미확보.
 - [D111-IMG07](REFERENCE_GALLERY.md#d111-img07) · `beautiful hand painted alien planet glowing forests floating islands waterfalls seen from space fantasy science fiction game concept art` — 문구 확인; 원본 미확보.
 - [D111-IMG08](REFERENCE_GALLERY.md#d111-img08) · `adorable tiny astronaut exploring mysterious bioluminescent alien forest cute exotic creatures glowing mushrooms painterly isometric RPG game art` — 문구 확인; 원본 미확보.
+
+## D112
+- [D112-IMG01](REFERENCE_GALLERY.md#d112-img01) · `Zelda Breath of the Wild distant mountain landscape exploration gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D112-IMG02](REFERENCE_GALLERY.md#d112-img02) · `Subnautica underwater alien world abandoned structure exploration gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D112-IMG03](REFERENCE_GALLERY.md#d112-img03) · `Starsector campaign intel missions faction events sector map gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D112-IMG04](REFERENCE_GALLERY.md#d112-img04) · `cute mysterious cloaked alien traveler in cozy sci fi tavern hand painted game art` — 문구 확인; 원본 미확보.
+- [D112-IMG05](REFERENCE_GALLERY.md#d112-img05) · `cute chibi alien merchant colorful space station market painterly game illustration` — 문구 확인; 원본 미확보.
+- [D112-IMG06](REFERENCE_GALLERY.md#d112-img06) · `adorable injured glowing alien baby creature in science fiction space station painterly art` — 문구 확인; 원본 미확보.
+- [D112-IMG07](REFERENCE_GALLERY.md#d112-img07) · `cute chibi space engineer ancient mysterious glowing alien artifact hand painted science fiction game art` — 문구 확인; 원본 미확보.
+- [D112-IMG08](REFERENCE_GALLERY.md#d112-img08) · `beautiful hand painted fantasy science fiction galaxy star map ancient parchment glowing planets navigation chart` — 문구 확인; 원본 미확보.
 

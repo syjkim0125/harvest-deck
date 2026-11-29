@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 111건 / 미결 D112. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 112건 / 미결 D113. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -642,7 +642,12 @@
 - 대화 이미지: [D111-IMG01](REFERENCE_GALLERY.md#d111-img01) 정거장 출항 · [D111-IMG02](REFERENCE_GALLERY.md#d111-img02) 손상 함선 발견 · [D111-IMG03](REFERENCE_GALLERY.md#d111-img03) 파일럿 해결 · [D111-IMG04](REFERENCE_GALLERY.md#d111-img04) 엔지니어 해결 · [D111-IMG05](REFERENCE_GALLERY.md#d111-img05) 의무관 해결 · [D111-IMG06](REFERENCE_GALLERY.md#d111-img06) 공명자 해결 · [D111-IMG07](REFERENCE_GALLERY.md#d111-img07) 행성 신호 · [D111-IMG08](REFERENCE_GALLERY.md#d111-img08) 자발적 탐험.
 
 ## D112
-**첫 항해 이후 목표와 진행 안내** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d112).
+**C. 실제 세계의 사건·소문·발견 기반 목표 생성 + 선택적 개인 목표 추적 + 자유로운 모험 진행** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d112).
+
+- 대화 이미지: [D112-IMG01](REFERENCE_GALLERY.md#d112-img01) 젤다 환경 단서 · [D112-IMG02](REFERENCE_GALLERY.md#d112-img02) Subnautica 탐험 동기 · [D112-IMG03](REFERENCE_GALLERY.md#d112-img03) Starsector 세계 정보 · [D112-IMG04](REFERENCE_GALLERY.md#d112-img04) 여행자 소문 · [D112-IMG05](REFERENCE_GALLERY.md#d112-img05) 상인 교역 기회 · [D112-IMG06](REFERENCE_GALLERY.md#d112-img06) 낯선 생명체 발견 · [D112-IMG07](REFERENCE_GALLERY.md#d112-img07) 유물 연구 · [D112-IMG08](REFERENCE_GALLERY.md#d112-img08) 개인 항해 일지.
+
+## D113
+**세계의 큰 사건과 메인 스토리 구조** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d113).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

@@ -6311,6 +6311,150 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d111-img08",
       "priority": "normal",
       "displayOrder": 8
+    },
+    {
+      "id": "D112-IMG01",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "Zelda Breath of the Wild distant mountain landscape exploration gameplay screenshot",
+      "purpose": "젤다 환경 단서",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D112-IMG02",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "Subnautica underwater alien world abandoned structure exploration gameplay screenshot",
+      "purpose": "Subnautica 탐험 동기",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D112-IMG03",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "Starsector campaign intel missions faction events sector map gameplay screenshot",
+      "purpose": "Starsector 세계 정보",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D112-IMG04",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "cute mysterious cloaked alien traveler in cozy sci fi tavern hand painted game art",
+      "purpose": "여행자 소문",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D112-IMG05",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "cute chibi alien merchant colorful space station market painterly game illustration",
+      "purpose": "상인 교역 기회",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D112-IMG06",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "adorable injured glowing alien baby creature in science fiction space station painterly art",
+      "purpose": "낯선 생명체 발견",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D112-IMG07",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "cute chibi space engineer ancient mysterious glowing alien artifact hand painted science fiction game art",
+      "purpose": "유물 연구",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D112-IMG08",
+      "decisionIds": [
+        "D112"
+      ],
+      "query": "beautiful hand painted fantasy science fiction galaxy star map ancient parchment glowing planets navigation chart",
+      "purpose": "개인 항해 일지",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d112",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d112-img08",
+      "priority": "normal",
+      "displayOrder": 8
     }
   ],
   "diagrams": [
@@ -7545,13 +7689,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D112",
-    "approvedThrough": "D111",
-    "pending": "D112",
+    "decisionRange": "D01–D113",
+    "approvedThrough": "D112",
+    "pending": "D113",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 266,
-    "missingChatRenderedImages": 294,
+    "exactVisibleQueries": 274,
+    "missingChatRenderedImages": 302,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
@@ -7559,7 +7703,7 @@
     ],
     "screenshot": "Prior attempt did not obtain a saved capture. Direct chat UI screenshot capability not established. D31 capture remains unrecovered.",
     "recoverySearch": "Prior retrieval yielded summaries, not a complete transcript or rendered images.",
-    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분.",
+    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분. D112 검색 문구 8건, 실제 표시 이미지 원본 미확보.",
     "latestDownloadAttempt": {
       "date": "2026-11-27",
       "knownUrls": 26,
