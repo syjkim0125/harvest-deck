@@ -27,13 +27,15 @@ func _initialize()->void:
 	w.step(0.02,Vector2.ZERO)
 	check(g.interact()=="sample" and g.carried==1 and w.cargo==0,"sample carried, not yet ship cargo")
 	check(g.interact()=="" and g.carried==1,"no duplicate harvest")
-	check(not w.launch(),"no remote departure")
+	check(not w.board_ship() and not w.launch(),"no remote departure")
 	var saved:Dictionary=JSON.parse_string(JSON.stringify(w.snapshot(),"",true,true))
 	var next:=WORLD.new()
 	check(next.restore(saved) and next.landed=="moon" and next.surface.pos.is_equal_approx(g.pos) and next.surface.observed and next.surface.carried==1,"resume exact surface and discoveries")
 	next.surface.pos=G.START
-	check(next.launch() and next.cargo==1 and next.surface.carried==0,"physical return deposits cargo")
+	check(next.board_ship() and next.cargo==1 and next.surface.carried==0,"physical return deposits cargo")
+	next.cabin.pos=WORLD.CABIN.HELM
+	check(next.launch(),"bridge launch")
 	check(next.interact("moon") and next.surface.sampled and next.surface.observed,"revisit retains ecology and discovery")
-	check(next.launch() and next.cargo==1,"no duplicate cargo on second departure")
+	check(next.board_ship() and next.cargo==1,"no duplicate cargo on second boarding")
 	print("M2 SURFACE: %d checks / %d failures"%[checks,fails])
 	quit(1 if fails else 0)

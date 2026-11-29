@@ -154,7 +154,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("Drag to explore the two paths",Rect2(0,sz.y-180,sz.x,25),15,WHITE)
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
-		n.center_txt({"return":"BOARD SHIP / RETURN","observe":"OBSERVE LUMA","sample":"COLLECT PRISM","survey":"SURVEY OBSERVATORY","lumen":"COLLECT LUMEN POD"}[action],n.action_rect(),16,MINT)
+		n.center_txt({"return":"BOARD SHIP","observe":"OBSERVE LUMA","sample":"COLLECT PRISM","survey":"SURVEY OBSERVATORY","lumen":"COLLECT LUMEN POD"}[action],n.action_rect(),16,MINT)
 	elif g.time<24:
 		n.center_txt("Drag to explore / follow the light",Rect2(0,sz.y-105,sz.x,34),15,WHITE)
 	if g.pos.distance_to(g.creature)<100 and not g.observed and g.trust<0.75:
@@ -170,4 +170,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.4",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)

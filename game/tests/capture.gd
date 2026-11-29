@@ -54,7 +54,23 @@ func run() -> void:
 	scene.world.surface.pos=Vector2(0,220)
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
-	if scene.world.landed!="" or scene.world.cargo!=1:err=FAILED
+	if scene.world.landed!="ship" or scene.world.cargo!=1:err=FAILED
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err9=root.get_texture().get_image().save_png("res://build/captures/courier-interior.png")
+	scene.begin(0,Vector2(200,420))
+	scene.drag(0,Vector2(200,330))
+	for i in range(166):scene._process(1.0/60)
+	scene.end(0)
+	if scene.world.cabin.action(true)!="helm":err=FAILED
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err10=root.get_texture().get_image().save_png("res://build/captures/courier-bridge.png")
+	scene.begin(0,scene.action_rect().get_center())
+	scene.end(0)
+	if scene.world.landed!="":err=FAILED
 	scene.world.position=scene.world.MOON
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
@@ -95,6 +111,6 @@ func run() -> void:
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
 	if not scene.world.surface.relic_seen:err=FAILED
-	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6," ",err7," ",err8)
+	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6," ",err7," ",err8," ",err9," ",err10)
 	scene.free()
-	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK and err7==OK and err8==OK else 1)
+	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK and err7==OK and err8==OK and err9==OK and err10==OK else 1)

@@ -2,6 +2,9 @@ extends RefCounted
 # Fresh deterministic local star-system simulation; no retired runtime dependency.
 const SURFACE = preload("res://src/surface.gd")
 var surface := SURFACE.new()
+const CABIN = preload("res://src/cabin.gd")
+var cabin := CABIN.new()
+var ship_docked := false
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
 const PORT := Vector2(-150, 130)
 const LAND_RADIUS := 150.0
@@ -24,6 +27,8 @@ func step(delta: float, steer: Vector2) -> void:
 	time += dt
 	if landed=="moon":
 		surface.step(dt,steer)
+	elif landed=="ship":
+		cabin.step(dt,steer)
 	if landed.is_empty():
 		var desired := steer.limit_length() * 235.0
 		velocity = velocity.move_toward(desired, (470.0 if steer.length() > 0.02 else 240.0) * dt)
@@ -83,18 +88,39 @@ func interact(id: String) -> bool:
 			return false
 	return true
 
-func launch() -> bool:
-	if landed.is_empty():
-		return false
-	if landed=="moon":
-		if surface.action()!="return": return false
+func can_board()->bool:
+	if landed=="moon": return surface.action()=="return"
+	return landed.is_empty() and velocity.length()<25.0
+
+func board_ship()->bool:
+	if not can_board(): return false
+	ship_docked=landed=="moon"
+	if ship_docked:
 		cargo+=surface.carried
 		surface.carried=0
-	landed = ""
+	cabin.pos=CABIN.AIRLOCK if ship_docked else CABIN.HELM
+	velocity=Vector2.ZERO
+	landed="ship"
+	return true
+
+func disembark()->bool:
+	if landed!="ship" or not ship_docked or cabin.action(true)!="airlock": return false
+	landed="moon"
+	surface.pos=SURFACE.START
+	ship_docked=false
+	return true
+
+func launch() -> bool:
+	if landed=="ship":
+		if cabin.action(ship_docked)!="helm": return false
+		ship_docked=false
+	elif landed!="port": return false
+	landed=""
+	velocity=Vector2.ZERO
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot()}
+	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked}
 
 func restore(data: Dictionary) -> bool:
 	if int(data.get("version", 0)) != 1:
@@ -110,10 +136,13 @@ func restore(data: Dictionary) -> bool:
 	cargo = maxi(0,int(data.get("cargo",0)))
 	credits = maxi(0,int(data.get("credits",18)))
 	landed = str(data.get("landed",""))
-	if landed not in ["", "port", "moon"]:
+	if landed not in ["", "port", "moon", "ship"]:
 		landed = ""
 	collected = bool(data.get("collected",false))
 	contacted = bool(data.get("contacted",false))
 	var saved_surface = data.get("surface",{})
 	if saved_surface is Dictionary: surface.restore(saved_surface)
+	var saved_cabin = data.get("cabin",{})
+	if saved_cabin is Dictionary: cabin.restore(saved_cabin)
+	ship_docked=landed=="ship" and bool(data.get("ship_docked",false))
 	return true

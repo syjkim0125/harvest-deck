@@ -29,6 +29,8 @@ func _initialize() -> void:
 	var p: Vector2=w.position
 	w.step(0.1,Vector2.RIGHT)
 	check(w.position==p and w.time>t,"same world advances during arrival")
+	check(w.board_ship() and w.landed=="ship","physical boarding")
+	w.cabin.pos=MODEL.CABIN.HELM
 	check(w.launch() and w.position==p,"return to identical world")
 	w.position=MODEL.BEACON
 	w.step(0.01,Vector2.ZERO)

@@ -1,0 +1,84 @@
+extends RefCounted
+const MODEL=preload("res://src/cabin.gd")
+const WORLD=preload("res://src/world.gd")
+const DECK=preload("res://art/courier-deck.svg")
+const CONSOLE=preload("res://art/courier-console.svg")
+const CRATE=preload("res://art/courier-crate.svg")
+const BUNK=preload("res://art/courier-bunk.svg")
+const PLANT=preload("res://art/courier-planter.svg")
+const CAPTAIN=preload("res://art/veyra-captain.svg")
+const MINT:=Color("#b8e4cf")
+const GOLD:=Color("#e6c58d")
+const WHITE:=Color("#ebeadc")
+func proj(p:Vector2,sz:Vector2)->Vector2:
+	return Vector2(sz.x*0.5,sz.y*0.49)+Vector2(p.x*1.06,p.y*0.91)
+
+func prop(n:Node2D,t:Texture2D,p:Vector2,s:Vector2,sz:Vector2,tint:Color=Color.WHITE)->void:
+	var q:=proj(p,sz)
+	n.draw_texture_rect(t,Rect2(q-Vector2(s.x/2,s.y*0.82),s),false,tint)
+
+func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
+	var g:=w.cabin
+	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#101b2b"))
+	for i in range(75):
+		var p:=Vector2(float((i*137)%480),float((i*193)%854))
+		n.draw_circle(p,0.6+float(i%3)*0.5,Color("#b4d9d2",0.32))
+	var center:=proj(Vector2.ZERO,sz)
+	n.draw_texture_rect(DECK,Rect2(center-Vector2(220,264),Vector2(440,542)),false)
+	# Same geometry as collision model, with open central passage.
+	for wall in MODEL.WALLS:
+		var a:=proj(wall.position,sz)
+		var b:=proj(wall.end,sz)
+		var tint:=Color("#bac5ae",0.35 if g.pos.y<wall.position.y and absf(g.pos.y-wall.position.y)<65 else 0.95)
+		n.draw_rect(Rect2(a-Vector2(0,13),Vector2(b.x-a.x,b.y-a.y+13)),Color("#2c4554",tint.a))
+		n.draw_line(a-Vector2(0,13),Vector2(b.x,a.y-13),tint,4,true)
+	var items:Array[Dictionary]=[
+		{"p":Vector2(0,-214),"t":CONSOLE,"s":Vector2(228,94)},
+		{"p":Vector2(-121,-23),"t":CRATE,"s":Vector2(54,60)},
+		{"p":Vector2(-121,65),"t":CRATE,"s":Vector2(54,60)},
+		{"p":Vector2(122,-17),"t":PLANT,"s":Vector2(58,70)},
+		{"p":Vector2(123,65),"t":BUNK,"s":Vector2(55,78)},
+		{"p":g.pos,"t":CAPTAIN,"s":Vector2(64,64),"hero":true}
+	]
+	items.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
+	for item in items:
+		var p:Vector2=item["p"]
+		var size:Vector2=item["s"]
+		var hero:bool=item.get("hero",false)
+		var q:=proj(p,sz)
+		var bounds:=Rect2(q-Vector2(size.x/2,size.y*0.82),size)
+		var alpha:=0.32 if not hero and p.y>g.pos.y and bounds.grow(10).has_point(proj(g.pos,sz)+Vector2(0,-24)) else 1.0
+		if hero and g.moving: p.y+=sin(g.time*20)*2.2
+		prop(n,item["t"],p,size,sz,Color(1,1,1,alpha))
+	# Area labels and floor guide lights.
+	for info in [{"p":Vector2(0,-126),"label":"BRIDGE"},{"p":Vector2(-85,83),"label":"CARGO"},{"p":Vector2(85,83),"label":"QUARTERS"},{"p":Vector2(0,240),"label":"AIRLOCK"}]:
+		var p:=proj(info["p"],sz)
+		n.center_txt(info["label"],Rect2(p-Vector2(65,11),Vector2(130,22)),11,GOLD)
+	for p in [Vector2(-33,-73),Vector2(33,-73),Vector2(-33,104),Vector2(33,104)]:
+		n.draw_circle(proj(p,sz),3.0+sin(g.time*3)*0.4,MINT)
+	var action:=g.action(w.ship_docked)
+	if not action.is_empty():
+		var spot:Vector2={"helm":MODEL.HELM,"cargo":MODEL.CARGO,"living":MODEL.LIVING,"airlock":MODEL.AIRLOCK}[action]
+		var p:=proj(spot,sz)
+		n.draw_arc(p,25,0,TAU,40,Color("#bcebd2",0.55),1.5,true)
+	n.panel(Rect2(16,18,sz.x-140,66),Color("#142837",0.96))
+	n.txt("C O U R I E R   /   01",Vector2(29,40),12,MINT)
+	n.txt("SHIP INTERIOR",Vector2(29,66),22,WHITE)
+	n.panel(n.sound_rect())
+	n.center_txt("M" if n.muted else "♫",n.sound_rect(),19,WHITE)
+	n.panel(n.pause_rect())
+	n.center_txt("II" if not n.paused else "▶",n.pause_rect(),19,MINT)
+	n.panel(Rect2(16,95,sz.x-32,37),Color("#142837",0.95))
+	n.txt("CARGO %02d"%w.cargo,Vector2(29,119),14,GOLD)
+	n.txt("LANDED / VEYRA" if w.ship_docked else "IN ORBIT",Vector2(sz.x*0.49,119),13,MINT)
+	if n.message_time>0:
+		n.panel(Rect2(20,142,sz.x-40,37),Color("#23424b",0.95))
+		n.center_txt(n.message,Rect2(20,142,sz.x-40,37),13,WHITE)
+	if not action.is_empty():
+		n.panel(n.action_rect(),Color("#28585a"))
+		var labels:Dictionary={"helm":"LAUNCH / RETURN TO FLIGHT","cargo":"INSPECT CARGO","living":"INSPECT QUARTERS","airlock":"EXIT TO VEYRA"}
+		n.center_txt(labels[action],n.action_rect(),15,MINT)
+	else:
+		n.center_txt("Drag to walk / approach a station",Rect2(0,sz.y-115,sz.x,40),15,WHITE)
+	n.txt("FIRST LIGHT / COURIER",Vector2(25,sz.y-19),11,WHITE)
+	n.txt("v0.5",Vector2(sz.x-53,sz.y-19),11,GOLD)
