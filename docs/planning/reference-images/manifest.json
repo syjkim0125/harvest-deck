@@ -6455,6 +6455,132 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d112-img08",
       "priority": "normal",
       "displayOrder": 8
+    },
+    {
+      "id": "D113-IMG01",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "Kenshi game world ruins desert factions settlement gameplay screenshot",
+      "purpose": "Kenshi 독립 세계",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D113-IMG02",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "Mount and Blade II Bannerlord campaign world map kingdoms armies siege gameplay",
+      "purpose": "Bannerlord 세력 전쟁",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D113-IMG03",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "Outer Wilds ancient Nomai ruins mysterious alien planet exploration gameplay screenshot",
+      "purpose": "Outer Wilds 미스터리",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D113-IMG04",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "magnificent ancient alien megastructure ring in deep space colorful nebula hand painted fantasy science fiction concept art",
+      "purpose": "사라진 문명",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D113-IMG05",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "epic science fiction space fleet confrontation above beautiful alien planet hand painted game concept art",
+      "purpose": "은하계 분쟁",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D113-IMG06",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "adorable mysterious tiny alien creatures migrating through glowing colorful alien forest painterly fantasy game environment",
+      "purpose": "생태계 사건",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D113-IMG07",
+      "decisionIds": [
+        "D113"
+      ],
+      "query": "cute chibi space explorers crew sitting together in cozy spaceship living quarters overlooking colorful stars hand painted game illustration",
+      "purpose": "동료의 과거",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d113",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d113-img07",
+      "priority": "normal",
+      "displayOrder": 7
     }
   ],
   "diagrams": [
@@ -7689,13 +7815,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D113",
-    "approvedThrough": "D112",
-    "pending": "D113",
+    "decisionRange": "D01–D114",
+    "approvedThrough": "D113",
+    "pending": "D114",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 274,
-    "missingChatRenderedImages": 302,
+    "exactVisibleQueries": 281,
+    "missingChatRenderedImages": 309,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
@@ -7703,7 +7829,7 @@
     ],
     "screenshot": "Prior attempt did not obtain a saved capture. Direct chat UI screenshot capability not established. D31 capture remains unrecovered.",
     "recoverySearch": "Prior retrieval yielded summaries, not a complete transcript or rendered images.",
-    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분. D112 검색 문구 8건, 실제 표시 이미지 원본 미확보.",
+    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보. D110 정확한 검색 문구 7건; 표시 원본/URL 미확보. D111 검색 문구 8건 원본 미확보; D110 프로필 사용자 캡처 별도 비공개 원본 보존, 개별 이미지 원본과 구분. D112 검색 문구 8건, 실제 표시 이미지 원본 미확보. D113 검색 문구 7건, 실제 표시 이미지 원본 미확보.",
     "latestDownloadAttempt": {
       "date": "2026-11-27",
       "knownUrls": 26,

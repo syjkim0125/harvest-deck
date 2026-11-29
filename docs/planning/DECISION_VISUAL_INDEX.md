@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 112건 / 미결 D113. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 113건 / 미결 D114. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -647,7 +647,12 @@
 - 대화 이미지: [D112-IMG01](REFERENCE_GALLERY.md#d112-img01) 젤다 환경 단서 · [D112-IMG02](REFERENCE_GALLERY.md#d112-img02) Subnautica 탐험 동기 · [D112-IMG03](REFERENCE_GALLERY.md#d112-img03) Starsector 세계 정보 · [D112-IMG04](REFERENCE_GALLERY.md#d112-img04) 여행자 소문 · [D112-IMG05](REFERENCE_GALLERY.md#d112-img05) 상인 교역 기회 · [D112-IMG06](REFERENCE_GALLERY.md#d112-img06) 낯선 생명체 발견 · [D112-IMG07](REFERENCE_GALLERY.md#d112-img07) 유물 연구 · [D112-IMG08](REFERENCE_GALLERY.md#d112-img08) 개인 항해 일지.
 
 ## D113
-**세계의 큰 사건과 메인 스토리 구조** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d113).
+**C. 직접 집필한 세계관·세력별 깊은 서사 + 자율적으로 변화하는 세계 사건 + 플레이어의 선택적 참여와 다양한 해결 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d113).
+
+- 대화 이미지: [D113-IMG01](REFERENCE_GALLERY.md#d113-img01) Kenshi 독립 세계 · [D113-IMG02](REFERENCE_GALLERY.md#d113-img02) Bannerlord 세력 전쟁 · [D113-IMG03](REFERENCE_GALLERY.md#d113-img03) Outer Wilds 미스터리 · [D113-IMG04](REFERENCE_GALLERY.md#d113-img04) 사라진 문명 · [D113-IMG05](REFERENCE_GALLERY.md#d113-img05) 은하계 분쟁 · [D113-IMG06](REFERENCE_GALLERY.md#d113-img06) 생태계 사건 · [D113-IMG07](REFERENCE_GALLERY.md#d113-img07) 동료의 과거.
+
+## D114
+**사건의 결과와 세계의 기억** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d114).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

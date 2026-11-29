@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 112건 / 미결 D113. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 113건 / 미결 D114. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 302건: 검색 문구 확인 274건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 309건: 검색 문구 확인 281건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -395,4 +395,13 @@
 - [D112-IMG06](REFERENCE_GALLERY.md#d112-img06) · `adorable injured glowing alien baby creature in science fiction space station painterly art` — 문구 확인; 원본 미확보.
 - [D112-IMG07](REFERENCE_GALLERY.md#d112-img07) · `cute chibi space engineer ancient mysterious glowing alien artifact hand painted science fiction game art` — 문구 확인; 원본 미확보.
 - [D112-IMG08](REFERENCE_GALLERY.md#d112-img08) · `beautiful hand painted fantasy science fiction galaxy star map ancient parchment glowing planets navigation chart` — 문구 확인; 원본 미확보.
+
+## D113
+- [D113-IMG01](REFERENCE_GALLERY.md#d113-img01) · `Kenshi game world ruins desert factions settlement gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D113-IMG02](REFERENCE_GALLERY.md#d113-img02) · `Mount and Blade II Bannerlord campaign world map kingdoms armies siege gameplay` — 문구 확인; 원본 미확보.
+- [D113-IMG03](REFERENCE_GALLERY.md#d113-img03) · `Outer Wilds ancient Nomai ruins mysterious alien planet exploration gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D113-IMG04](REFERENCE_GALLERY.md#d113-img04) · `magnificent ancient alien megastructure ring in deep space colorful nebula hand painted fantasy science fiction concept art` — 문구 확인; 원본 미확보.
+- [D113-IMG05](REFERENCE_GALLERY.md#d113-img05) · `epic science fiction space fleet confrontation above beautiful alien planet hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D113-IMG06](REFERENCE_GALLERY.md#d113-img06) · `adorable mysterious tiny alien creatures migrating through glowing colorful alien forest painterly fantasy game environment` — 문구 확인; 원본 미확보.
+- [D113-IMG07](REFERENCE_GALLERY.md#d113-img07) · `cute chibi space explorers crew sitting together in cozy spaceship living quarters overlooking colorful stars hand painted game illustration` — 문구 확인; 원본 미확보.
 
