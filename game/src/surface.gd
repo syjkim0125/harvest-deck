@@ -88,7 +88,7 @@ func play_card(i:int)->bool:
 	var origin:=pos
 	match card:
 		"brace":
-			brace_left=0.75
+			brace_left=phase_left+0.28 if phase=="warn" else phase_left+0.05
 			mark_tactic("brace",pos,pos)
 		"advance":
 			var distance:=pos.distance_to(hostile)
