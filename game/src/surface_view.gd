@@ -21,6 +21,14 @@ const WHITE:=Color("#f3eee1")
 func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	var v:=p-cam
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
+func ground_ring(n:Node2D,p:Vector2,r:float,color:Color)->void:
+	var points:=PackedVector2Array()
+	for j in range(41):
+		var a:=TAU*float(j)/40
+		points.append(p+Vector2(cos(a)*r,sin(a)*r*0.58))
+	n.draw_colored_polygon(points,Color("#122b33",0.42))
+	n.draw_polyline(points,color,2.5,true)
+
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
@@ -31,6 +39,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
 	var north:=proj(Vector2(-600,-2135),cam,sz)
 	n.draw_texture_rect(HOLLOW,Rect2(north,Vector2(1200,1095)),false)
+	if g.danger():
+		ground_ring(n,proj(g.pos,cam,sz),22,MINT)
+		ground_ring(n,proj(g.hostile,cam,sz),29,Color("#f5bf86"))
 	var objects:Array[Dictionary]=[]
 	# Stone cliff physically blocks both sides of the opening.
 	for wall in MODEL.WALLS:
@@ -50,9 +61,12 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.phase=="warn" or g.phase=="lunge":
 		var a:=proj(g.hostile,cam,sz)
 		var b:=proj(g.lock,cam,sz)
-		n.draw_line(a,b,Color("#e5a06b",0.36),36,true)
-		n.draw_arc(b,25,0,TAU,40,Color("#ffd19a"),2,true)
-		n.draw_line(a,b,Color("#ffd19a",0.85),2,true)
+		var progress:=clampf(1-g.phase_left/0.65,0,1) if g.phase=="warn" else 1.0
+		n.draw_line(a,b,Color("#e5a06b",0.16+0.22*progress),36,true)
+		ground_ring(n,b,25,Color("#ffd19a"))
+		n.draw_line(a,b,Color("#ffd19a",0.9),2,true)
+		if g.phase=="warn":
+			n.draw_arc(b,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffe2a9"),4,true)
 	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
 		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
 	for r in MODEL.OBSTACLES:
@@ -136,19 +150,15 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				n.draw_line(a,b,Color("#efce91",alpha),2,true)
 			"blocked":
 				n.draw_arc(a,42,0,TAU,40,Color("#a9e9d0",alpha),5,true)
-		if g.tactic_fx!="brace":
-			n.center_txt(g.tactic_fx.to_upper(),Rect2(b+Vector2(-70,-105),Vector2(140,24)),16,MINT)
+		
 	if g.danger():
 		var p:=proj(g.hostile,cam,sz)
-		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56,5)),Color("#26363c"))
-		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56*g.enemy_hp/3.0,5)),Color("#e5a06b"))
+		# Enemy vitality is anchored to the actor; one shared threat/status panel below.
+		n.draw_rect(Rect2(p+Vector2(-31,-88),Vector2(62,9)),Color("#172c35"))
+		for j in range(3):
+			n.draw_rect(Rect2(p+Vector2(-29+j*20,-86),Vector2(18,5)),Color("#e5a06b") if j<g.enemy_hp else Color("#496068"))
 		if g.armored():
-			n.center_txt("CHARGE / ARMORED",Rect2(p+Vector2(-89,-117),Vector2(178,20)),12,GOLD)
-			n.draw_arc(p,36,0,TAU,48,Color("#f2bf82",0.6),2,true)
-		elif g.phase=="warn":
-			n.center_txt("!",Rect2(p+Vector2(-12,-115),Vector2(24,24)),23,GOLD)
-		elif g.phase in ["recover","stagger"]:
-			n.center_txt("OPEN",Rect2(p+Vector2(-50,-110),Vector2(100,20)),13,MINT)
+			n.draw_arc(p,32,0,TAU,40,Color("#f2bf82",0.65),2,true)
 	for i in range(22):
 		var p:=proj(Vector2(-360+float((i*151)%720),-590+float((i*97)%840)),cam,sz)
 		p+=Vector2(sin(g.time*0.7+i)*8,cos(g.time*0.8+i)*6)
@@ -191,7 +201,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	n.txt("CARGO %02d"%cargo,Vector2(29,119),14,GOLD)
 	n.txt("SAMPLE %d"%g.carried,Vector2(sz.x*0.39,119),14,MINT)
 	n.txt("LOG %d"%(int(g.observed)+int(g.relic_seen)),Vector2(sz.x-88,119),14,WHITE)
-	if n.message_time>0:
+	if n.message_time>0 and not g.danger():
 		n.panel(Rect2(22,142,sz.x-44,37),Color("#193c40",0.92))
 		n.center_txt(n.message,Rect2(22,142,sz.x-44,37),13,WHITE)
 	var action:=g.action()
@@ -200,11 +210,43 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
 		n.center_txt({"return":"BOARD SHIP","observe":"OBSERVE LUMA","sample":"COLLECT PRISM","survey":"SURVEY OBSERVATORY","lumen":"COLLECT LUMEN POD"}[action],n.action_rect(),16,MINT)
-	elif g.time<24:
+	elif g.time<24 and not g.danger():
 		n.center_txt("Drag to explore / follow the light",Rect2(0,sz.y-105,sz.x,34),15,WHITE)
 	if g.pos.distance_to(g.creature)<100 and not g.observed and g.trust<0.75:
 		n.center_txt("Stand still. It is watching you.",Rect2(0,sz.y-73,sz.x,24),13,MINT)
-	if g.danger() or g.hp<5:
+	if g.danger():
+		var hr:=Rect2(16,142,sz.x-32,50)
+		n.panel(hr,Color("#172e36",0.96))
+		n.txt("SUIT",hr.position+Vector2(12,19),13,WHITE)
+		for j in range(5):
+			n.draw_rect(Rect2(hr.position+Vector2(12+j*17,28),Vector2(14,8)),MINT if j<g.hp else Color("#53636a"))
+		var state:="WATCH"
+		var tint:=WHITE
+		var duration:=0.0
+		var value:=0.0
+		if g.phase=="warn":
+			state="ARMORED CHARGE" if g.armored() else "CHARGE"
+			tint=GOLD
+			duration=0.65
+			value=1-g.phase_left/duration
+		elif g.phase=="lunge":
+			state="DODGE / BLOCK"
+			tint=GOLD
+			duration=0.23
+			value=1-g.phase_left/duration
+		elif g.phase in ["recover","stagger"]:
+			state="OPEN / STRIKE"
+			tint=MINT
+			duration=0.65 if g.phase=="recover" else 0.36
+			value=g.phase_left/duration
+		if g.tactic_left>0 and g.tactic_fx in ["break","blocked"]:
+			state="BREAK / OPEN" if g.tactic_fx=="break" else "BLOCKED / OPEN"
+			tint=MINT
+		var sr:=Rect2(hr.position+Vector2(115,2),Vector2(hr.size.x-126,25))
+		n.center_txt(state,sr,17,tint)
+		n.draw_rect(Rect2(sr.position+Vector2(5,32),Vector2(sr.size.x-10,5)),Color("#53636a"))
+		n.draw_rect(Rect2(sr.position+Vector2(5,32),Vector2((sr.size.x-10)*clampf(value,0,1),5)),tint)
+	elif g.hp<5:
 		n.panel(Rect2(16,186 if n.message_time>0 else 142,112,29),Color("#243c40",0.94))
 		n.txt("SUIT %d / 5"%g.hp,Vector2(24,206 if n.message_time>0 else 162),13,WHITE)
 	if g.danger() and g.hp>0:
@@ -219,11 +261,13 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				var cr:Rect2=n.card_rect(i)
 				var why:=g.card_reason(i)
 				n.panel(cr,Color("#28585a") if why=="" else Color("#293940"))
-				n.txt(card.to_upper(),cr.position+Vector2(9,23),15,WHITE)
-				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),14,GOLD)
-				var desc:String={"brace":"Block a charge","advance":"Close the gap","break":"Break armor"}[card]
-				n.txt(desc,cr.position+Vector2(9,44),11,MINT)
-				n.txt("READY" if why=="" else why,cr.position+Vector2(9,62),10,GOLD if why=="" else Color("#a4adac"))
+				n.txt(card.to_upper(),cr.position+Vector2(9,23),18,WHITE)
+				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),17,GOLD)
+				var desc:String={"brace":"Block charge","advance":"Close gap","break":"Break armor"}[card]
+				n.txt(desc,cr.position+Vector2(9,44),13,MINT)
+				var label:String={"":"READY","Low energy":"LOW ENERGY","Finish action":"BUSY","Incoming strike":"WAIT: CHARGE","Opening / distance":"NEED GAP","Close windup":"WAIT: WINDUP"}.get(why,why.to_upper())
+				n.txt(label,cr.position+Vector2(9,64),12,GOLD if why=="" else WHITE)
+				if why=="":n.draw_rect(Rect2(cr.position+Vector2(9,cr.size.y-5),Vector2(cr.size.x-18,3)),GOLD)
 			var cycle:Rect2=n.cycle_rect()
 			n.panel(cycle,Color("#35464e"))
 			n.center_txt("CYCLE 1",cycle,12,WHITE)
@@ -237,4 +281,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.10",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.11",Vector2(sz.x-53,sz.y-19),11,GOLD)
