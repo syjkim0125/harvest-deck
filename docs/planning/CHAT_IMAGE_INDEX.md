@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 265건: 검색 문구 확인 237건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 279건: 검색 문구 확인 251건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -350,4 +350,20 @@
 - [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) · `beautiful hand painted top down small spaceship space exploration gameplay view colorful nebula asteroid field` — 문구 확인; 원본 미확보.
 - [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) · `beautiful hand painted isometric alien forest action RPG game cute astronaut character alien creatures exploration environment` — 문구 확인; 원본 미확보.
 - [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) · `cozy isometric science fiction spaceship workshop cute alien mechanic working crafting hand painted game environment` — 문구 확인; 원본 미확보.
+
+## D109
+- [D109-IMG01](REFERENCE_GALLERY.md#d109-img01) · `Langrisser mobile character creation goddess Lushiris personality questions` — 문구 확인; 원본 미확보.
+- [D109-IMG02](REFERENCE_GALLERY.md#d109-img02) · `Mount and Blade Bannerlord character creation family childhood background choices` — 문구 확인; 원본 미확보.
+- [D109-IMG03](REFERENCE_GALLERY.md#d109-img03) · `Starsector new game character creation starting fleet selection` — 문구 확인; 원본 미확보.
+- [D109-IMG04](REFERENCE_GALLERY.md#d109-img04) · `painterly science fiction beautiful deep space nebula small spaceship cinematic indie game concept` — 문구 확인; 원본 미확보.
+- [D109-IMG05](REFERENCE_GALLERY.md#d109-img05) · `cute fantasy science fiction game character creation concept art chibi space explorer portraits` — 문구 확인; 원본 미확보.
+- [D109-IMG06](REFERENCE_GALLERY.md#d109-img06) · `stylized 2D sci fi spaceship selection explorer freighter fighter concept art lineup` — 문구 확인; 원본 미확보.
+- [D109-IMG07](REFERENCE_GALLERY.md#d109-img07) · `painterly cozy science fiction spaceship cockpit overlooking stars indie game environment` — 문구 확인; 원본 미확보.
+- [D109-IMG08](REFERENCE_GALLERY.md#d109-img08) · `cinematic painterly science fiction abandoned spaceship drifting near colorful nebula mysterious distress signal` — 문구 확인; 원본 미확보.
+- [D109-IMG09](REFERENCE_GALLERY.md#d109-img09) · `adorable chibi science fiction mystic alien whisperer explorer with small glowing alien companion painterly game character concept` — 문구 확인; 원본 미확보.
+- [D109-IMG10](REFERENCE_GALLERY.md#d109-img10) · `cute chibi sci fi mysterious cloaked star navigator glowing star map painterly fantasy game character concept` — 문구 확인; 원본 미확보.
+- [D109-IMG11](REFERENCE_GALLERY.md#d109-img11) · `cute chibi science fiction space engineer mechanic with ancient alien robot companion painterly game character concept` — 문구 확인; 원본 미확보.
+- [D109-IMG12](REFERENCE_GALLERY.md#d109-img12) · `cozy alien spaceport tavern cute science fiction characters painterly indie game environment` — 문구 확인; 원본 미확보.
+- [D109-IMG13](REFERENCE_GALLERY.md#d109-img13) · `mysterious bioluminescent alien forest glowing plants cute creatures painterly fantasy game environment` — 문구 확인; 원본 미확보.
+- [D109-IMG14](REFERENCE_GALLERY.md#d109-img14) · `cute astronaut kneeling befriending magical glowing alien creature painterly game artwork` — 문구 확인; 원본 미확보.
 

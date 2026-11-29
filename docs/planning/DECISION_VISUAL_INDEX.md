@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
@@ -627,7 +627,12 @@
 - 대화 이미지: [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) 전통 손패 A · [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) 전통 카드 A · [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) 능력 아이콘 B · [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) 능력 아이콘 B · [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) 액션 덱 C · [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) 일러스트 카드 C · [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) 보호막 예시 · [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) 추진 예시 · [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) 탐지 예시 · [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) 항해 손패 · [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) 지상 손패 · [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) 작업 손패.
 
 ## D109
-**첫 10분 스토리보드 — 게임 시작과 캐릭터·함선 선택 흐름** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d109).
+**C+. 서사형 질문 기반 초기 클래스 + 추천 수락 혜택 + 히든 클래스 및 조건부 NPC 퀘스트 해금** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d109).
+
+- 대화 이미지: [D109-IMG01](REFERENCE_GALLERY.md#d109-img01) 랑그릿사 서사형 질문 · [D109-IMG02](REFERENCE_GALLERY.md#d109-img02) 배경 선택 · [D109-IMG03](REFERENCE_GALLERY.md#d109-img03) 초기 함선 · [D109-IMG04](REFERENCE_GALLERY.md#d109-img04) 세계관 도입 · [D109-IMG05](REFERENCE_GALLERY.md#d109-img05) 캐릭터 질문 · [D109-IMG06](REFERENCE_GALLERY.md#d109-img06) 함선 추천 · [D109-IMG07](REFERENCE_GALLERY.md#d109-img07) 첫 항해 · [D109-IMG08](REFERENCE_GALLERY.md#d109-img08) 조난 신호 질문 · [D109-IMG09](REFERENCE_GALLERY.md#d109-img09) 공명자 · [D109-IMG10](REFERENCE_GALLERY.md#d109-img10) 공허의 항해자 · [D109-IMG11](REFERENCE_GALLERY.md#d109-img11) 유물 기술자 · [D109-IMG12](REFERENCE_GALLERY.md#d109-img12) NPC 만남 · [D109-IMG13](REFERENCE_GALLERY.md#d109-img13) 숨은 의뢰 · [D109-IMG14](REFERENCE_GALLERY.md#d109-img14) 교감 행동 조건.
+
+## D110
+**일반·히든 클래스 성장 및 활성화** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d110).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

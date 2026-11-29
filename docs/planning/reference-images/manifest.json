@@ -5789,6 +5789,258 @@
       "galleryAnchor": "REFERENCE_GALLERY.md#d108-img12",
       "priority": "normal",
       "displayOrder": 12
+    },
+    {
+      "id": "D109-IMG01",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "Langrisser mobile character creation goddess Lushiris personality questions",
+      "purpose": "랑그릿사 서사형 질문",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img01",
+      "priority": "normal",
+      "displayOrder": 1
+    },
+    {
+      "id": "D109-IMG02",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "Mount and Blade Bannerlord character creation family childhood background choices",
+      "purpose": "배경 선택",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img02",
+      "priority": "normal",
+      "displayOrder": 2
+    },
+    {
+      "id": "D109-IMG03",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "Starsector new game character creation starting fleet selection",
+      "purpose": "초기 함선",
+      "role": "comparison-reference",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img03",
+      "priority": "normal",
+      "displayOrder": 3
+    },
+    {
+      "id": "D109-IMG04",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "painterly science fiction beautiful deep space nebula small spaceship cinematic indie game concept",
+      "purpose": "세계관 도입",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img04",
+      "priority": "normal",
+      "displayOrder": 4
+    },
+    {
+      "id": "D109-IMG05",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cute fantasy science fiction game character creation concept art chibi space explorer portraits",
+      "purpose": "캐릭터 질문",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img05",
+      "priority": "normal",
+      "displayOrder": 5
+    },
+    {
+      "id": "D109-IMG06",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "stylized 2D sci fi spaceship selection explorer freighter fighter concept art lineup",
+      "purpose": "함선 추천",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img06",
+      "priority": "normal",
+      "displayOrder": 6
+    },
+    {
+      "id": "D109-IMG07",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "painterly cozy science fiction spaceship cockpit overlooking stars indie game environment",
+      "purpose": "첫 항해",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img07",
+      "priority": "normal",
+      "displayOrder": 7
+    },
+    {
+      "id": "D109-IMG08",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cinematic painterly science fiction abandoned spaceship drifting near colorful nebula mysterious distress signal",
+      "purpose": "조난 신호 질문",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img08",
+      "priority": "normal",
+      "displayOrder": 8
+    },
+    {
+      "id": "D109-IMG09",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "adorable chibi science fiction mystic alien whisperer explorer with small glowing alien companion painterly game character concept",
+      "purpose": "공명자",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img09",
+      "priority": "normal",
+      "displayOrder": 9
+    },
+    {
+      "id": "D109-IMG10",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cute chibi sci fi mysterious cloaked star navigator glowing star map painterly fantasy game character concept",
+      "purpose": "공허의 항해자",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img10",
+      "priority": "normal",
+      "displayOrder": 10
+    },
+    {
+      "id": "D109-IMG11",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cute chibi science fiction space engineer mechanic with ancient alien robot companion painterly game character concept",
+      "purpose": "유물 기술자",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img11",
+      "priority": "normal",
+      "displayOrder": 11
+    },
+    {
+      "id": "D109-IMG12",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cozy alien spaceport tavern cute science fiction characters painterly indie game environment",
+      "purpose": "NPC 만남",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img12",
+      "priority": "normal",
+      "displayOrder": 12
+    },
+    {
+      "id": "D109-IMG13",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "mysterious bioluminescent alien forest glowing plants cute creatures painterly fantasy game environment",
+      "purpose": "숨은 의뢰",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img13",
+      "priority": "normal",
+      "displayOrder": 13
+    },
+    {
+      "id": "D109-IMG14",
+      "decisionIds": [
+        "D109"
+      ],
+      "query": "cute astronaut kneeling befriending magical glowing alien creature painterly game artwork",
+      "purpose": "교감 행동 조건",
+      "role": "selected-example",
+      "sourceEvidence": "exact query preserved from available response record; original rendered image unknown",
+      "url": null,
+      "localFile": null,
+      "status": "reference query only; original rendered image unknown",
+      "bytes": "unavailable",
+      "exampleAnchor": "EXAMPLE_ARCHIVE.md#example-d109",
+      "galleryAnchor": "REFERENCE_GALLERY.md#d109-img14",
+      "priority": "normal",
+      "displayOrder": 14
     }
   ],
   "diagrams": [
@@ -7023,13 +7275,13 @@
     "note": "D31 초기 캐릭터 구성 예시 캡처; 실제 저장 미확인. D36 유적 이미지와 별개."
   },
   "coverage": {
-    "decisionRange": "D01–D109",
-    "approvedThrough": "D108",
-    "pending": "D109",
+    "decisionRange": "D01–D110",
+    "approvedThrough": "D109",
+    "pending": "D110",
     "earlierExactImages": "D01–D18 unavailable; only topic-level historical evidence, not a complete inventory",
     "reconstructedQueries": 28,
-    "exactVisibleQueries": 237,
-    "missingChatRenderedImages": 265,
+    "exactVisibleQueries": 251,
+    "missingChatRenderedImages": 279,
     "missingIndividualVisualDecisions": [
       "D02",
       "D06",
@@ -7037,7 +7289,7 @@
     ],
     "screenshot": "Prior attempt did not obtain a saved capture. Direct chat UI screenshot capability not established. D31 capture remains unrecovered.",
     "recoverySearch": "Prior retrieval yielded summaries, not a complete transcript or rendered images.",
-    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보.",
+    "provenanceNote": "D19–D26 28건 재구성 또는 원문 미검증. D28–D36 31건 응답 기록 검색 문구. 모두 실제 표시 원본 미확보. D48 직전 응답의 정확한 검색 문구 7건 추가; 표시 원본 미확보. D49 검색 문구 9건 추가; 원본 미확보. D50 검색 문구 7건 추가; 원본 미확보. D51 검색 문구 9건 및 새 대체 참고 URL 8건 추가; 이전 표시 원본 미확보. D53 검색 문구 12건(실제 반환 이미지 수 미확인), 새 대체 참고 URL 4건; 과거 원본 미확보. D78 검색 문구 7건 추가; 표시 원본/URL 미확보. D109 정확한 검색 문구 14건; 실제 표시 원본/URL 미확보.",
     "latestDownloadAttempt": {
       "date": "2026-11-27",
       "knownUrls": 26,

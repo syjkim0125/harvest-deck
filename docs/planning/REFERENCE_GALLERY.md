@@ -1,10 +1,10 @@
 # 참고 이미지 갤러리
 
-> 승인 108건 / 미결 D109. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 109건 / 미결 D110. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 265건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 46개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 279건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 선호 시각 예시 (D36)
 ### D36-IMG01
@@ -1130,6 +1130,48 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 
 ### D108-IMG12
 작업 손패. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+
+### D109-IMG01
+랑그릿사 서사형 질문. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG02
+배경 선택. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG03
+초기 함선. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG04
+세계관 도입. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG05
+캐릭터 질문. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG06
+함선 추천. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG07
+첫 항해. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG08
+조난 신호 질문. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG09
+공명자. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG10
+공허의 항해자. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG11
+유물 기술자. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG12
+NPC 만남. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG13
+숨은 의뢰. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
+
+### D109-IMG14
+교감 행동 조건. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.
