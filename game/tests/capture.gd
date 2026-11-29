@@ -55,6 +55,24 @@ func run() -> void:
 	scene.begin(0,scene.action_rect().get_center())
 	scene.end(0)
 	if scene.world.landed!="" or scene.world.cargo!=1:err=FAILED
-	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4)
+	scene.world.position=scene.world.MOON
+	scene.begin(0,scene.action_rect().get_center())
+	scene.end(0)
+	scene.world.surface.pos=Vector2(200,-75)
+	scene.world.surface.hostile=Vector2(200,-145)
+	scene._process(0.016)
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err5=root.get_texture().get_image().save_png("res://build/captures/veyra-warning.png")
+	scene.begin(0,scene.attack_rect().get_center())
+	scene.end(0)
+	for i in range(9):scene._process(1.0/60)
+	if scene.world.surface.enemy_hp!=2:err=FAILED
+	scene.queue_redraw()
+	await process_frame
+	await RenderingServer.frame_post_draw
+	var err6=root.get_texture().get_image().save_png("res://build/captures/veyra-strike.png")
+	print("M1/M2 CAPTURE: ",err," ",err2," ",err3," ",err4," ",err5," ",err6)
 	scene.free()
-	quit(0 if err==OK and err2==OK and err3==OK and err4==OK else 1)
+	quit(0 if err==OK and err2==OK and err3==OK and err4==OK and err5==OK and err6==OK else 1)

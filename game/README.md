@@ -6,3 +6,5 @@ Temporary ship / system names, parameters, art, and initial scenario for user ev
 All textures are original generated SVGs, not copied from reference games. Environmental cues and optional approach follow approved Koster / Zelda exploration / direct voyage principles; source mapping docs/planning/THEORY_APPLICATION.md and REFERENCE_EVIDENCE.md. Audio synthesized locally. 
 
 M2 v0.2: Approach Veyra and select LAND, then drag through Mistwood. West grove: stand still near Luma and explicitly observe. East ridge: collect a prism sample. Walk back to your ship and board to secure cargo and return to orbit. Persistent surface state; no forced combat or automatic recruitment. Initial encounter/parameters/art are reversible studies; combat, deeper connected regions and full crew later.
+
+M2 v0.3 combat study: Thornback inhabits eastern ridge, can be avoided via west or outer paths. STRIKE/EVADE appear near danger; Space/Shift desktop. Evade away from hostile with no direction. Temporary 5 suit pips and 3 enemy pips; at 0 suit health retreat to ship for recovery, no world reset. No forced combat or neutral attacks. Parameters, visuals and recovery policy are provisional.

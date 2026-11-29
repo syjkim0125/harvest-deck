@@ -17,6 +17,10 @@ var world := MODEL.new()
 var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
+var combat_serial := 0
+var impact_sound: AudioStreamWAV
+var miss_sound: AudioStreamWAV
+var hurt_sound: AudioStreamWAV
 var start := Vector2.ZERO
 var pointer := Vector2.ZERO
 var steer := Vector2.ZERO
@@ -43,6 +47,9 @@ func _ready() -> void:
 	add_child(audio)
 	chime = make_sound(false)
 	audio.stream = chime
+	impact_sound=make_combat_sound(0)
+	miss_sound=make_combat_sound(1)
+	hurt_sound=make_combat_sound(2)
 	ambient = AudioStreamPlayer.new()
 	add_child(ambient)
 	ambient.stream = make_sound(true)
@@ -77,6 +84,29 @@ func make_sound(loop: bool) -> AudioStreamWAV:
 		wav.loop_end = count
 	return wav
 
+func make_combat_sound(kind:int)->AudioStreamWAV:
+	var bytes:=PackedByteArray()
+	bytes.resize(6616)
+	for i in range(3308):
+		var t:=float(i)/22050.0
+		var pitch:=120.0 if kind==0 else (580.0 if kind==1 else 75.0)
+		var noise:=sin(i*19.87)*sin(i*7.13)
+		var value:float=(sin(TAU*pitch*t)*(0.6 if kind!=1 else 0.2)+noise*0.32)*exp(-t*26)
+		bytes.encode_s16(i*2,int(value*14000))
+	var wav:=AudioStreamWAV.new()
+	wav.format=AudioStreamWAV.FORMAT_16_BITS
+	wav.mix_rate=22050
+	wav.data=bytes
+	return wav
+
+func attack_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x-124,sz.y-216,100,58)
+
+func evade_rect()->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(24,sz.y-216,100,58)
+
 func _exit_tree() -> void:
 	store()
 	for player in [audio,ambient]:
@@ -93,7 +123,9 @@ func store() -> void:
 func say(s: String) -> void:
 	message = s
 	message_time = 4.2
-	if not test_mode and not muted and is_instance_valid(audio): audio.play()
+	if not test_mode and not muted and is_instance_valid(audio):
+		audio.stream=chime
+		audio.play()
 
 func action_rect() -> Rect2:
 	var size := get_viewport_rect().size
@@ -114,7 +146,11 @@ func context_target() -> String:
 	return world.nearby()
 
 func perform_action(target: String) -> void:
-	if target=="surface" and world.landed=="moon":
+	if target=="attack" and world.landed=="moon":
+		world.surface.attack()
+	elif target=="evade" and world.landed=="moon":
+		world.surface.evade(Vector2.ZERO)
+	elif target=="surface" and world.landed=="moon":
 		var act:=world.surface.interact()
 		if act=="return" and world.launch(): say("Returned to orbit / cargo secured")
 		elif act=="observe": say("Luma trusts you / species recorded")
@@ -149,7 +185,11 @@ func begin(id: int,p: Vector2) -> void:
 	if paused: return
 	resume_audio()
 	pending_action=""
-	if action_rect().has_point(p):
+	if world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and attack_rect().has_point(p):
+		pending_action="attack"
+	elif world.landed=="moon" and world.surface.danger() and world.surface.hp>0 and evade_rect().has_point(p):
+		pending_action="evade"
+	elif action_rect().has_point(p):
 		pending_action=context_target()
 	elif world.landed.is_empty() and world.can_interact("moon") and p.distance_to(wp(world.site("moon"))) < 118.0*zoom:
 		pending_action="moon"
@@ -190,6 +230,9 @@ func _input(event: InputEvent) -> void:
 		drag(-2,event.position)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_E: begin(-3,action_rect().get_center()); end(-3)
+		if not paused and world.landed=="moon":
+			if event.keycode == KEY_SPACE: world.surface.attack()
+			if event.keycode == KEY_SHIFT: world.surface.evade(steer)
 		if event.keycode == KEY_ESCAPE: begin(-3,pause_rect().get_center())
 
 func _notification(what: int) -> void:
@@ -208,6 +251,11 @@ func _process(dt: float) -> void:
 			axis = Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		var before: int = world.discovered.size()
 		world.step(dt,axis)
+		if world.landed=="moon" and combat_serial!=world.surface.fx_serial:
+			combat_serial=world.surface.fx_serial
+			if not test_mode and not muted:
+				audio.stream=impact_sound if world.surface.fx=="hit" else (miss_sound if world.surface.fx=="miss" else hurt_sound)
+				audio.play()
 		if before != world.discovered.size():
 			say("New discovery • "+("silent relay" if world.discovered.back()=="echo" else "ancient wreck"))
 			store()
@@ -362,7 +410,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M2 SURFACE STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.2.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.3",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)

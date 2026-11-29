@@ -36,6 +36,7 @@ jobs:
           godot --headless --script tests/test_world.gd
           godot --headless --script tests/test_surface.gd
           godot --headless --script tests/test_landing_input.gd
+          godot --headless --script tests/test_combat.gd
           godot --headless --quit-after 90
       - name: Render and verify first flight
         env:
@@ -50,7 +51,7 @@ jobs:
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"mistwood-v0.2.1"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"mistwood-v0.3"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
