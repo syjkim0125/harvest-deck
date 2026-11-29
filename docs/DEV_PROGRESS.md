@@ -61,3 +61,5 @@ Cycle 01 candidate v0.8 direct action and rotating tactical deck implemented on 
 
 ## 2026-11-29 — development handoff / cycle 01 closed
 Actual Primary GitHub read and write verified. PR #25 merged SHA 3c2ca188b1fd558dba734cde8b748691fc8e15d7; Actions 46247958317 build/deploy success, deploy job 141299591521 log explicitly returned matching public build-info SHA/version p0b-tactics-v0.8. Prior exact-head CI and rendered sequence review documented in ledger. Cycle 01 counted 1/10; human acceptance NOT_RUN. Latest planning D114 approved / D115 pending. Root DEV_PROGRESS.md returned 404, recovered using docs/DEV_PROGRESS.md. Old task no-invocation cause unconfirmed; new hourly task created and old disabled. No open PR at handoff. Next active action control and spatial/contact readability experiment; preserve approved scope and all QA gates.
+
+Direct campaign: Cycle01 v0.8 and Cycle02 v0.9 public deployment verified, 2/10. Cycle02 PR #27 exact CI 46264025788, public deploy 46264187261. Cycle03 candidate: committed charge vs BREAK vs direct dodge, review and exact-head CI pending. See COMBAT_ITERATION_LEDGER.md. Game hourly automation disabled by user request.

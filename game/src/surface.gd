@@ -57,6 +57,11 @@ var buffered_attack:=false
 var buffer_consumed:=0
 var buffer_enabled:=true # comparison only
 var separation_enabled:=true # comparison only
+var armored_windup_enabled:=true # provisional comparison only
+var resisted_stagger:=0
+
+func armored()->bool:
+	return armored_windup_enabled and enemy_hp>0 and phase in ["warn","lunge"]
 const TACTICS=preload("res://src/tactics.gd")
 var tactics:=TACTICS.new()
 var brace_left:=0.0
@@ -194,8 +199,16 @@ func tick_combat(dt:float)->void:
 				if tactic_enabled:tactics.reward()
 				enemy_hp-=1
 				hostile=hostile.move_toward(hostile+strike_dir*23,23)
-				phase="stagger" if enemy_hp>0 else "down"
-				phase_left=0.36
+				# A normal hit still damages a committed charge, but does not
+				# erase its threat. BREAK creates a different tactical opening.
+				if enemy_hp<=0:
+					phase="down"
+					phase_left=0.36
+				elif armored():
+					resisted_stagger+=1
+				else:
+					phase="stagger"
+					phase_left=0.36
 				hitstop=0.065
 				emit_fx("hit",before-strike_dir*minf(18.0,v.length()*0.35))
 			else:

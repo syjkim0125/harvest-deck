@@ -142,7 +142,13 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var p:=proj(g.hostile,cam,sz)
 		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56,5)),Color("#26363c"))
 		n.draw_rect(Rect2(p+Vector2(-28,-88),Vector2(56*g.enemy_hp/3.0,5)),Color("#e5a06b"))
-		if g.phase=="warn": n.center_txt("!",Rect2(p+Vector2(-12,-115),Vector2(24,24)),23,GOLD)
+		if g.armored():
+			n.center_txt("CHARGE / ARMORED",Rect2(p+Vector2(-89,-117),Vector2(178,20)),12,GOLD)
+			n.draw_arc(p,36,0,TAU,48,Color("#f2bf82",0.6),2,true)
+		elif g.phase=="warn":
+			n.center_txt("!",Rect2(p+Vector2(-12,-115),Vector2(24,24)),23,GOLD)
+		elif g.phase in ["recover","stagger"]:
+			n.center_txt("OPEN",Rect2(p+Vector2(-50,-110),Vector2(100,20)),13,MINT)
 	for i in range(22):
 		var p:=proj(Vector2(-360+float((i*151)%720),-590+float((i*97)%840)),cam,sz)
 		p+=Vector2(sin(g.time*0.7+i)*8,cos(g.time*0.8+i)*6)
@@ -215,7 +221,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				n.panel(cr,Color("#28585a") if why=="" else Color("#293940"))
 				n.txt(card.to_upper(),cr.position+Vector2(9,23),15,WHITE)
 				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),14,GOLD)
-				var desc:String={"brace":"Block a charge","advance":"Close the gap","break":"Interrupt"}[card]
+				var desc:String={"brace":"Block a charge","advance":"Close the gap","break":"Break armor"}[card]
 				n.txt(desc,cr.position+Vector2(9,44),11,MINT)
 				n.txt("READY" if why=="" else why,cr.position+Vector2(9,62),10,GOLD if why=="" else Color("#a4adac"))
 			var cycle:Rect2=n.cycle_rect()
@@ -231,4 +237,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.9",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.10",Vector2(sz.x-53,sz.y-19),11,GOLD)
