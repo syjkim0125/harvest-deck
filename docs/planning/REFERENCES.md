@@ -1,4 +1,6 @@
 # 기획 레퍼런스 출처 및 이미지 검색 기록
+
+> CR-01 (2026-11-30): 아래 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 기존 액션 전투·입력·HUD 참고는 과거 비교 기록. 비상충 공간·일반 명중 연출 원리만 제한적으로 참고. 현재 전투 규칙 및 참고작은 [GDD CR-01](../LIVING_GALAXY_VISION.md#2026-11-30--cr-01-전투-방향-변경-사용자-승인-c).
 > [기존 이미지 보드](../VISUAL_REFERENCE_BOARD.md)에는 외부 이미지 태그 23건(중복 포함)이 있다. 이 페이지는 기획 재시작 이후의 참고작/검색 의도/채택 범위를 추가 기록한다. 원본 게임의 저작권은 각 권리자에게 있다. 원격 이미지는 바뀌거나 깨질 수 있다. 대화 자동 이미지의 실제 반환 URL/파일은 현재 재조회할 수 없으므로 동일 이미지를 확보했다고 주장하지 않는다. 이미지 검색 주제는 대화에서 확인 가능한 것을 범주별로 재구성한 것. 원작 화면·에셋을 게임에 복제하지 않는다.
 
 | 참고작 | 출처/스크린샷 보기 | 참고하는 원리 | 제외 또는 상태 |
@@ -7,7 +9,7 @@
 | 대항해시대 / Uncharted Waters Origin | [기존 보드 §02](../VISUAL_REFERENCE_BOARD.md) | 항해·교역·발견 | 원작 화면 복제 금지 |
 | Assassin's Creed IV Black Flag | [기존 보드 §02](../VISUAL_REFERENCE_BOARD.md) | 직접 항해·망원 관찰·추격·승선 | 3D 시점/해적 미술 복제 금지 |
 | RimWorld | [공식 스크린샷](https://rimworldgame.com/biotech/screenshots/impids.jpg) / [기존 보드](../VISUAL_REFERENCE_BOARD.md) | 동료·자율 작업·내부 생활/본거지 | 전체 주민 정밀 시뮬레이션 강제 금지 |
-| Absolum | [공식 Dotemu press kit](https://www.dotemu.com/PressKit/project/Games/Absolum) | 애니메이션/명중·피격·회피·반격 | 벨트스크롤 시점은 기각, 원리만 |
+| Absolum (역사 참고) | [공식 Dotemu press kit](https://www.dotemu.com/PressKit/project/Games/Absolum) | 애니메이션/명중·피격·회피·반격 | 벨트스크롤 시점은 기각, 원리만 |
 | Vanillaware | [공식 작품 목록](https://atlus-vanillaware.jp/) / [Unicorn Overlord](https://unicornoverlord.com/en/) / [13 Sentinels](https://atlus.com/13sentinels/lang/uk/) | 회화적 레이어·광원·캐릭터/실루엣 | Odin Sphere, Dragon's Crown 등은 미술 비교; 특정 캐릭터 복제 금지 |
 | Zelda BOTW/TOTK | [CEDEC 2017](https://cedec.cesa.or.jp/2017/session/GD/s59007c6395fd6.html) / [GDC 2017](https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions-with-The-Legend-of-Zelda-Breath-of-the-Wild) / [Nintendo 개발자 인터뷰](https://www.nintendo.com/sg/interview/totk/index.html) / [GDC 2024](https://gdcvault.com/play/1034667) | EXP-Z01~06, 호기심·가림·시각적 중력·연쇄 발견·곱셈 디자인 | 영상 P35fOgNdx_k 원본 미검증; Zelda 아트/캐릭터 복제 금지 |
 | Starsector | [캠페인 화면 위키](https://starsector.wiki.gg/wiki/Campaign_Screen) / [화면 분류](https://starsector.wiki.gg/wiki/Category%3AScreens) | 은하/항성계·함대 이동·조우·전투 화면 | 비교 후보, UI 밀도/이동 방식 복제 금지; 위키는 커뮤니티 출처 |
@@ -16,7 +18,7 @@
 | Subnautica | [기존 보드](../VISUAL_REFERENCE_BOARD.md) | 미지 생태/발견 | 1인칭/3D 복제 금지 |
 | FTL | [기존 참고 보드](../VISUAL_REFERENCE_BOARD.md) | 승선, 함선 내부·부위 상태 비교 | 전체 시설 정밀 피해는 선택하지 않음 |
 | Tunic | [퍼블리셔 Steam 페이지/게임 스크린샷](https://store.steampowered.com/app/553420/TUNIC/) | 쿼터뷰 지형과 숨은 길 | 원작 미술/퍼즐 복제 금지 |
-| Hades II | [Supergiant 공식 페이지/미디어](https://www.supergiantgames.com/games/hades-ii/) | 쿼터뷰 액션/회피/적 행동 | 전체 원정 초기화/강제 방 전투 제외(D19–20); 일부 절차 생성 비교 |
+| Hades II (역사 참고) | [Supergiant 공식 페이지/미디어](https://www.supergiantgames.com/games/hades-ii/) | 쿼터뷰 액션/회피/적 행동 | 전체 원정 초기화/강제 방 전투 제외(D19–20); 일부 절차 생성 비교 |
 | Hyper Light Drifter / Zelda A Link Between Worlds | 카메라 비교 당시 탑다운 예시 | 시점 비교 | 기각된 행성 카메라 비교; 활성 참고에서 제외 |
 | Everspace 2 / Transistor | 우주 카메라 비교 당시 3D/쿼터뷰 예시 | 시점 비교 | 기각된 우주 카메라 비교; 활성 참고에서 제외 |
 | Cut the Rope / Where's My Water? | [기존 보드 §08](../VISUAL_REFERENCE_BOARD.md) | 설명 최소·직관적 입력 | 기존 UI/퍼즐 복제 금지 |
@@ -121,3 +123,12 @@ D24 생태 시뮬레이션, D29 관계 보상, D38 개체 정체성의 연계. [
 
 ## Space Haven 심화 적용 (2026-11-27)
 [공식 자료 기반 적용 연구](SPACE_HAVEN_RESEARCH.md) — 기존 승인과 일치하는 원리는 D47에 연결, 새 시설/생활 환경/물류/난파선의 세부 시스템은 후속 승인 후보. 원작 IP·아트·UI 복제 금지.
+
+
+## CR-01 현재 전투 참고작
+- [Slay the Spire](https://store.steampowered.com/app/646570/Slay_the_Spire/) — 카드 조합·적 행동 예고.
+- [Darkest Dungeon](https://store.steampowered.com/app/262060/Darkest_Dungeon/) — 파티·진형·위험 관리.
+- [Across the Obelisk](https://store.steampowered.com/app/1385380/Across_the_Obelisk/) — 파티 덱.
+- [Wildfrost](https://store.steampowered.com/app/1811990/Wildfrost/) — 동료 시너지.
+- [Cobalt Core](https://store.steampowered.com/app/2179850/Cobalt_Core/) — 함선 전술 검토 후보.
+기존 표시 이미지 원본은 미확보, 실제 동영상 분석 미실시. 원작 에셋 복제 금지.
