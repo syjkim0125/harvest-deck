@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 129건 / 미결 D130. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 130건 / 미결 D131. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -751,7 +751,12 @@
 - 자체 설명 도식: [SVG-D129: 동료 행동 불능·소유 카드 제한 및 구조·복귀 비교 예시](visuals/129-companion-incapacitation-proposal.svg). 실제 아트 아님.
 
 ## D130
-**전투 철수와 패배 처리** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d130).
+**C. 명시적 철수 선택 + 위험·환경·동료 상태에 따른 조건부 탈출과 구조 + 결과를 보존하는 패배** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d130).
+
+- 자체 설명 도식: [SVG-D130: 전투 철수·탈출·구조와 패배 결과 유지 비교 및 탈출 체험 예시](visuals/130-retreat-defeat-proposal.svg). 실제 아트 아님.
+
+## D131
+**전투 목표와 승리 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d131).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
