@@ -577,3 +577,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D128 — 공통·고유 상태와 제한적 속성 연계 비교 및 카드 연계 예시
 ![공통·고유 상태와 제한적 속성 연계 비교 및 카드 연계 예시](visuals/128-status-synergy-proposal.svg)
 연결: [D128](DECISION_VISUAL_INDEX.md#d128). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 상태·연계·수치·최종 UI 미결.
+
+## D129 — 동료 행동 불능·소유 카드 제한 및 구조·복귀 비교 예시
+![동료 행동 불능·소유 카드 제한 및 구조·복귀 비교 예시](visuals/129-companion-incapacitation-proposal.svg)
+연결: [D129](DECISION_VISUAL_INDEX.md#d129). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 카드 순환·회복·수치·최종 UI 미결.
