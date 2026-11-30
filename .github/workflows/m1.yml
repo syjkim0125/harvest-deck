@@ -42,6 +42,7 @@ jobs:
           godot --headless --script tests/test_rhythm.gd
           godot --headless --script tests/test_tactical_rhythm.gd
           godot --headless --script tests/test_earned_evasion.gd
+          godot --headless --script tests/test_pattern_variation.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -160,11 +161,20 @@ jobs:
         with:
           name: cycle06-followup-comparison
           path: game/build/followup/
+      - name: Render cycle07 pattern and responses
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_patterns.gd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle07-pattern-comparison
+          path: game/build/patterns/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-followup-v0.13"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-patterns-v0.14"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck

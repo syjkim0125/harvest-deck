@@ -60,6 +60,12 @@ var buffer_enabled:=true # comparison only
 var separation_enabled:=true # comparison only
 var armored_windup_enabled:=true # provisional comparison only
 var resisted_stagger:=0
+# Provisional second attack pattern; first committed charge remains unchanged.
+const SWEEP_RADIUS:=74.0
+var pattern_variation_enabled:=true
+var completed_charges:=0
+var attack_pattern:="charge"
+var sweeps_started:=0
 # Provisional D59 experiment; only a threatened, resolved dodge earns a bonus.
 var spatial_evade_reward_enabled:=true
 var evade_candidate:=false
@@ -67,7 +73,7 @@ var evade_origin:=Vector2.ZERO
 var evade_rewards:=0
 
 func armored()->bool:
-	return armored_windup_enabled and enemy_hp>0 and phase in ["warn","lunge"]
+	return armored_windup_enabled and enemy_hp>0 and phase in ["warn","lunge"] and attack_pattern=="charge"
 const TACTICS=preload("res://src/tactics.gd")
 var tactics:=TACTICS.new()
 var brace_left:=0.0
@@ -88,7 +94,7 @@ func card_reason(i:int)->String:
 		"advance":
 			if phase not in ["recover","stagger"] or pos.distance_to(hostile)<58 or not clear_path(pos,hostile):return "Opening / distance"
 		"break":
-			if phase!="warn" or pos.distance_to(hostile)>90 or not clear_path(pos,hostile):return "Close windup"
+			if phase!="warn" or attack_pattern!="charge" or pos.distance_to(hostile)>90 or not clear_path(pos,hostile):return "Close windup"
 		_:return "Unavailable"
 	return ""
 
@@ -176,7 +182,7 @@ func evade(axis:Vector2)->bool:
 	if hp<=0 or not danger() or dodge_cd>0: return false
 	dodge_dir=axis.normalized() if axis.length()>0.1 else (pos-hostile).normalized()
 	if dodge_dir.length()<0.1: dodge_dir=facing
-	if spatial_evade_reward_enabled and tactic_enabled and phase in ["warn","lunge"] and not enemy_hit and pos.distance_to(lock)<32 and hostile.distance_to(lock)<=131 and clear_path(hostile,lock):
+	if spatial_evade_reward_enabled and tactic_enabled and phase in ["warn","lunge"] and not enemy_hit and ((attack_pattern=="sweep" and pos.distance_to(hostile)<SWEEP_RADIUS and clear_path(hostile,pos)) or (attack_pattern=="charge" and pos.distance_to(lock)<32 and hostile.distance_to(lock)<=131 and clear_path(hostile,lock))):
 		evade_candidate=true
 		evade_origin=pos
 	dodge_left=0.20
@@ -227,6 +233,7 @@ func tick_combat(dt:float)->void:
 				else:
 					phase="stagger"
 					phase_left=0.36
+					evade_candidate=false
 				hitstop=0.065
 				emit_fx("hit",before-strike_dir*minf(18.0,v.length()*0.35))
 			else:
@@ -248,6 +255,8 @@ func tick_combat(dt:float)->void:
 		buffered_attack=false
 		evade_candidate=false
 		phase="idle"
+		completed_charges=0
+		attack_pattern="charge"
 		hostile=hostile.move_toward(NEST,95*dt)
 		return
 	phase_left=maxf(0,phase_left-dt)
@@ -256,7 +265,11 @@ func tick_combat(dt:float)->void:
 			if pos.distance_to(hostile)<145 and clear_path(hostile,pos):
 				if pos.distance_to(hostile)<93:
 					phase="warn"
-					lock=pos
+					attack_pattern="sweep" if pattern_variation_enabled and completed_charges>0 and pos.distance_to(hostile)<SWEEP_RADIUS else "charge"
+					if attack_pattern=="sweep":
+						sweeps_started+=1
+						completed_charges=0
+					lock=hostile if attack_pattern=="sweep" else pos
 					phase_left=0.65
 					enemy_hit=false
 					evade_candidate=false
@@ -267,6 +280,9 @@ func tick_combat(dt:float)->void:
 				phase="lunge"
 				phase_left=0.23
 		"lunge":
+			if attack_pattern=="sweep":
+				tick_sweep()
+				return
 			var next:=hostile.move_toward(lock,430*dt)
 			# Stop the advancing body near the target, without moving the captain or
 			# altering the locked warning endpoint. Damage still tests actual distance.
@@ -298,10 +314,35 @@ func tick_combat(dt:float)->void:
 				if evade_candidate and not enemy_hit and pos.distance_to(lock)>=32 and pos.distance_to(evade_origin)>=32 and hostile.distance_to(lock)<32:
 					reward_evasion()
 				evade_candidate=false
+				completed_charges+=1
 				phase="recover"
 				phase_left=0.65
 		"recover","stagger":
 			if phase_left<=0: phase="idle"
+
+
+func tick_sweep()->void:
+	# A sweep resolves once at the end of its warning. It is interruptible
+	# during windup and stationary; direct attack, radial escape or BRACE work.
+	if not enemy_hit:
+		enemy_hit=true
+		var threatened:=pos.distance_to(hostile)<SWEEP_RADIUS and clear_path(hostile,pos)
+		if threatened and brace_left>0:
+			brace_left=0
+			mark_tactic("blocked",pos,hostile)
+		elif threatened and invuln<=0:
+			hp=maxi(0,hp-1)
+			invuln=0.7
+			fx_dir=(pos-hostile).normalized()
+			fx_target=pos
+			emit_fx("hurt",pos)
+			move(fx_dir*22)
+		elif evade_candidate and (not threatened or dodge_left>0) and pos.distance_to(evade_origin)>=16:
+			reward_evasion()
+		evade_candidate=false
+	if phase_left<=0:
+		phase="recover"
+		phase_left=0.65
 
 
 func step(dt: float, input: Vector2) -> void:
@@ -411,5 +452,7 @@ func restore(d: Dictionary) -> void:
 	tactic_left=0
 	buffered_attack=false
 	evade_candidate=false
+	attack_pattern="charge"
+	completed_charges=0
 	var saved_tactics=d.get("tactics",{})
 	if saved_tactics is Dictionary:tactics.restore(saved_tactics)
