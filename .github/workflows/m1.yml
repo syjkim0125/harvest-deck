@@ -46,6 +46,7 @@ jobs:
           godot --headless --script tests/test_deck_edit.gd
           godot --headless --script tests/test_tactical_link.gd
           godot --headless --script tests/test_combat_journey.gd
+          godot --headless --script tests/test_practice.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -228,7 +229,7 @@ jobs:
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-grounded-enemy-v0.17"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-combat-test-v0.17.1"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
