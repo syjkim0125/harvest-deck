@@ -82,6 +82,15 @@ var tactic_left:=0.0
 var tactic_from:=Vector2.ZERO
 var tactic_to:=Vector2.ZERO
 var tactic_serial:=0
+# One expiring opportunity after an actual useful card result, never a stacking buff.
+const LINK_BONUS:=0.3
+const LINK_WINDOW:=0.85
+var link_enabled:=true
+var link_left:=0.0
+var link_source:=""
+var link_hits:=0
+var link_flash:=0.0
+var link_gain:=0.0
 var tactic_enabled:=true # test-only action-only comparison
 
 func card_reason(i:int)->String:
@@ -104,6 +113,19 @@ func mark_tactic(kind:String,origin:Vector2,target:Vector2)->void:
 	tactic_from=origin
 	tactic_to=target
 	tactic_serial+=1
+	if link_enabled and kind in ["break","advance","blocked"]:
+		link_source=kind
+		link_left=LINK_WINDOW
+
+func consume_link(hit:bool)->void:
+	if link_enabled and link_left>0 and hit and tactic_enabled:
+		var before:=tactics.energy
+		tactics.reward(LINK_BONUS)
+		link_gain=tactics.energy-before
+		link_hits+=1
+		link_flash=0.5
+	link_left=0
+	link_source=""
 
 func play_card(i:int)->bool:
 	if card_reason(i)!="":return false
@@ -226,6 +248,7 @@ func tick_combat(dt:float)->void:
 				contact_time=time
 				last_outcome="hit"
 				if tactic_enabled:tactics.reward()
+				consume_link(true)
 				enemy_hp-=1
 				hostile=hostile.move_toward(hostile+strike_dir*23,23)
 				# A normal hit still damages a committed charge, but does not
@@ -245,6 +268,7 @@ func tick_combat(dt:float)->void:
 			else:
 				contact_time=time
 				last_outcome="miss"
+				consume_link(false)
 				fx_dir=strike_dir
 				emit_fx("miss",pos+strike_dir*55)
 	if attack_left<=0 and buffered_attack:
@@ -258,6 +282,7 @@ func tick_combat(dt:float)->void:
 		evade_candidate=false
 		return
 	if hp<=0 or pos.distance_to(NEST)>320:
+		consume_link(false)
 		buffered_attack=false
 		evade_candidate=false
 		phase="idle"
@@ -356,6 +381,9 @@ func step(dt: float, input: Vector2) -> void:
 	time+=dt
 	fx_left=maxf(0,fx_left-dt)
 	tactic_left=maxf(0,tactic_left-dt)
+	link_left=maxf(0,link_left-dt)
+	link_flash=maxf(0,link_flash-dt)
+	if link_left<=0:link_source=""
 	if hitstop>0:
 		hitstop=maxf(0,hitstop-dt)
 		return
@@ -460,5 +488,8 @@ func restore(d: Dictionary) -> void:
 	evade_candidate=false
 	attack_pattern="charge"
 	completed_charges=0
+	link_left=0
+	link_source=""
+	link_flash=0
 	var saved_tactics=d.get("tactics",{})
 	if saved_tactics is Dictionary:tactics.restore(saved_tactics)

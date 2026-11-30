@@ -27,8 +27,8 @@ func spend(i:int)->bool:
 func recover(dt:float)->void:
 	energy=minf(MAX_ENERGY,energy+dt*0.32)
 
-func reward()->void:
-	energy=minf(MAX_ENERGY,energy+0.6)
+func reward(amount:float=0.6)->void:
+	energy=minf(MAX_ENERGY,energy+maxf(0,amount))
 
 func valid_composition(cards:Array)->bool:
 	if cards.size()!=4:return false

@@ -152,6 +152,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			var reach:=progress*(30.0+float(j%3)*10.0)
 			n.draw_line(p+d*reach,p+d*(reach+9),Color("#ffe0a1" if g.fx=="hit" else "#ffae96",1-progress),2.5,true)
 		n.center_txt("1",Rect2(p+Vector2(-15,-30-progress*22),Vector2(30,20)),20,GOLD)
+	if g.link_left>0 or g.link_flash>0:
+		var foot:=proj(g.pos,cam,sz)
+		n.draw_arc(foot,25,0,TAU,32,Color("#f1d5a2",0.8),2.5,true)
 	if g.brace_left>0:
 		var p:=proj(g.pos,cam,sz)+Vector2(0,-32)
 		n.draw_arc(p,36,-PI/2,PI*1.5,48,Color("#b2e5df",0.8),3,true)
@@ -270,9 +273,14 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		if g.tactic_enabled:
 			var r:=Rect2(24,sz.y-337,sz.x-48,25)
 			n.panel(r,Color("#132b31",0.93))
-			n.txt("TACTICS  %.1f / 5"%g.tactics.energy,r.position+Vector2(8,17),12,MINT)
-			n.draw_rect(Rect2(r.position+Vector2(155,10),Vector2(r.size.x-166,6)),Color("#48616a"))
-			n.draw_rect(Rect2(r.position+Vector2(155,10),Vector2((r.size.x-166)*g.tactics.energy/5.0,6)),MINT)
+			n.txt("TACTICS %.1f / 5"%g.tactics.energy,r.position+Vector2(8,17),12,MINT)
+			var link_text:="LINK +%.1f"%g.link_gain if g.link_flash>0 else ("LINK READY" if g.link_left>0 else "")
+			n.txt(link_text,r.position+Vector2(142,17),12,GOLD)
+			var bar_x:=238.0
+			n.draw_rect(Rect2(r.position+Vector2(bar_x,10),Vector2(r.size.x-bar_x-11,6)),Color("#48616a"))
+			n.draw_rect(Rect2(r.position+Vector2(bar_x,10),Vector2((r.size.x-bar_x-11)*g.tactics.energy/5.0,6)),MINT)
+			if g.link_left>0:
+				n.draw_rect(Rect2(r.position+Vector2(142,21),Vector2(75*g.link_left/g.LINK_WINDOW,2)),GOLD)
 			for i in range(2):
 				var card:String=g.tactics.hand(i)
 				var cr:Rect2=n.card_rect(i)
@@ -298,4 +306,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.15",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.16",Vector2(sz.x-53,sz.y-19),11,GOLD)
