@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 115건 / 미결 D116. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 116건 / 미결 D117. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -680,7 +680,13 @@
 - 외부 참고(사후 연결): [REF-24](REFERENCE_GALLERY.md#ref-24) Space Haven — ship overview (범위 제한 참고).
 
 ## D116
-**중후반 콘텐츠와 반복 플레이 동기** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d116).
+**C. 자율적인 세계 변화 + 새로운 활동 조합 + 선택적 고난도 도전** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d116).
+
+- 기존 검토 통과 참고: [D53-IMG03](RECOVERY_CANDIDATE_GALLERY.md#d53-img03) 세력 지도 표현만; 자율 변화 시스템 자체의 증거 아님.
+- 연결 개별 자료 없음; 이전 원문 미확보.
+
+## D117
+**세계의 위험도와 난이도 변화** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d117).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
