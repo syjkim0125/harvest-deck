@@ -229,7 +229,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if n.message_time>0 and not g.danger():
 		n.panel(Rect2(22,142,sz.x-44,37),Color("#193c40",0.92))
 		n.center_txt(n.message,Rect2(22,142,sz.x-44,37),13,WHITE)
-	var action:=g.action()
+	var action:="" if n.practice_active else g.action()
 	if g.pos.distance_to(MODEL.START)<62 and g.time<12:
 		n.center_txt("Drag to explore the two paths",Rect2(0,sz.y-180,sz.x,25),15,WHITE)
 	if not action.is_empty():
@@ -305,10 +305,14 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.center_txt("QUEUED" if g.buffered_attack else "STRIKE",n.attack_rect(),15,MINT if g.buffered_attack else WHITE)
 		n.panel(n.evade_rect(),Color("#28585a") if g.dodge_cd<=0 else Color("#34454b"))
 		n.center_txt("EVADE",n.evade_rect(),15,WHITE)
-	if not g.danger() and g.pos.distance_to(MODEL.START)<62:
+	if not n.practice_active and not g.danger() and g.pos.distance_to(MODEL.START)<62:
+		if g.enemy_hp<=0:
+			n.center_txt("Thornback defeated / Pause > COMBAT TEST",Rect2(12,sz.y-275,sz.x-24,34),13,GOLD)
+		else:
+			n.center_txt("Thornback / follow the east path",Rect2(12,sz.y-275,sz.x-24,34),13,GOLD)
 		n.panel(n.deck_rect(),Color("#263d48"))
 		n.center_txt("DECK / "+g.tactics.preset.to_upper(),n.deck_rect(),12,MINT)
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.17",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.17.1",Vector2(sz.x-53,sz.y-19),11,GOLD)

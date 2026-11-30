@@ -16,6 +16,9 @@ const MINT := Color("#a7ebd7")
 const GOLD := Color("#e6bc89")
 const SAVE := "user://first_light_v1.json"
 var world := MODEL.new()
+# QA-only practice is an isolated, disposable world. Never save it as a voyage.
+var voyage_world:MODEL = null
+var practice_active:=false
 var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
@@ -178,10 +181,13 @@ func _exit_tree() -> void:
 			player.stream = null
 	chime = null
 
+func persistent_world()->MODEL:
+	return voyage_world if practice_active else world
+
 func store() -> void:
 	if test_mode: return
 	var file := FileAccess.open(SAVE,FileAccess.WRITE)
-	if file != null: file.store_string(JSON.stringify(world.snapshot(),"",true,true))
+	if file != null: file.store_string(JSON.stringify(persistent_world().snapshot(),"",true,true))
 
 func say(s: String) -> void:
 	message = s
@@ -219,7 +225,7 @@ func context_target() -> String:
 	if world.landed=="ship":
 		var act:=world.cabin.action(world.ship_docked)
 		return "cabin:"+act if not act.is_empty() else ""
-	if world.landed=="moon": return "surface" if not world.surface.action().is_empty() else ""
+	if world.landed=="moon": return "surface" if not practice_active and not world.surface.action().is_empty() else ""
 	if world.landed=="port": return "launch"
 	return world.nearby()
 
@@ -257,7 +263,7 @@ func perform_action(target: String) -> void:
 		world.surface.attack()
 	elif target=="evade" and world.landed=="moon":
 		world.surface.evade(steer)
-	elif target=="surface" and world.landed=="moon":
+	elif target=="surface" and world.landed=="moon" and not practice_active:
 		var act:=world.surface.interact()
 		if act=="return" and world.board_ship(): say("Aboard Courier / cargo secured")
 		elif act=="observe": say("Luma trusts you / species recorded")
@@ -277,11 +283,72 @@ func perform_action(target: String) -> void:
 		say("Move closer to Veyra to land")
 	store()
 
+func practice_rect(i:int=0)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(sz.x*0.5-140,sz.y*0.5+77+i*51,280,44)
+
+func clear_practice_input()->void:
+	finger=-1
+	combat_finger=-1
+	combat_pointer_action=""
+	pending_action=""
+	steer=Vector2.ZERO
+	deck_panel=false
+	crew_panel=false
+	if is_instance_valid(combat_audio):combat_audio.stop()
+
+func start_practice()->void:
+	var cards:Array[String]=world.surface.tactics.composition.duplicate()
+	if not practice_active:
+		store()
+		voyage_world=world
+		practice_active=true
+	world=MODEL.new()
+	world.landed="moon"
+	world.position=world.MOON
+	var g=world.surface
+	g.pos=g.NEST+Vector2(0,55)
+	g.tactics.configure_custom(cards)
+	g.tactics.energy=5.0
+	g.hp=5
+	clear_practice_input()
+	combat_serial=g.fx_serial
+	message=""
+	message_time=0
+	save_time=0
+	paused=false
+	resume_audio()
+	queue_redraw()
+
+func leave_practice()->void:
+	if not practice_active:return
+	world=voyage_world
+	voyage_world=null
+	practice_active=false
+	clear_practice_input()
+	combat_serial=world.surface.fx_serial
+	cam=world.position
+	message=""
+	message_time=0
+	save_time=0
+	paused=false
+	resume_audio()
+	queue_redraw()
+
 func motion_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(sz.x*0.5-102,sz.y*0.5+20,204,42)
 
 func begin(id: int,p: Vector2) -> void:
+	if paused and practice_rect().has_point(p):
+		start_practice()
+		return
+	if paused and practice_active and practice_rect(1).has_point(p):
+		leave_practice()
+		return
+	if not paused and practice_active and (world.surface.enemy_hp<=0 or world.surface.hp<=0) and action_rect().has_point(p):
+		start_practice()
+		return
 	if deck_panel and not paused:
 		deck_tap(p)
 		return
@@ -502,6 +569,7 @@ func _draw() -> void:
 			get_meta("feel_baseline").paint(self,world.surface,sz,world.cargo)
 		else:
 			ground_view.paint(self,world.surface,sz,world.cargo)
+		if practice_active:paint_practice(sz)
 		if deck_panel: paint_deck(sz)
 		if paused: paint_pause(sz)
 		return
@@ -574,12 +642,25 @@ func paint_deck(sz:Vector2)->void:
 		panel(r,Color("#28585a") if i==1 and ok else Color("#34454b"))
 		center_txt(["CANCEL","APPLY"][i],r,16,WHITE)
 
+func paint_practice(sz:Vector2)->void:
+	panel(Rect2(16,95,sz.x-32,37),Color("#284d51",0.98))
+	center_txt("COMBAT TEST / NO SAVE CHANGES",Rect2(16,95,sz.x-32,37),15,MINT)
+	if world.surface.enemy_hp<=0 or world.surface.hp<=0:
+		panel(action_rect(),Color("#28585a"))
+		center_txt("RETRY COMBAT TEST",action_rect(),17,MINT)
+		center_txt("Pause to return to your voyage",Rect2(0,sz.y-185,sz.x,25),13,WHITE)
+
 func paint_pause(sz: Vector2) -> void:
-	panel(Rect2(36,sz.y/2-76,sz.x-72,152),Color("#152438",0.98))
+	panel(Rect2(36,sz.y/2-76,sz.x-72,270 if practice_active else 218),Color("#152438",0.98))
 	center_txt("PAUSED",Rect2(36,sz.y/2-58,sz.x-72,50),25,MINT)
 	center_txt("Tap pause to resume",Rect2(36,sz.y/2,sz.x-72,35),15,WHITE)
 	panel(motion_rect(),Color("#34545c"))
 	center_txt("REDUCED MOTION: "+("ON" if reduce_motion else "OFF"),motion_rect(),13,WHITE)
+	panel(practice_rect(),Color("#28585a"))
+	center_txt("RESTART COMBAT TEST" if practice_active else "COMBAT TEST",practice_rect(),16,MINT)
+	if practice_active:
+		panel(practice_rect(1),Color("#35464e"))
+		center_txt("RETURN TO VOYAGE",practice_rect(1),15,WHITE)
 
 
 func paint_hud(sz: Vector2) -> void:
@@ -615,7 +696,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.17",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.17.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
