@@ -142,11 +142,29 @@ jobs:
         with:
           name: cycle05-earned-evasion-comparison
           path: game/build/earned-evasion/
+      - name: Render cycle06 followup pose comparison
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: |
+          xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_followup.gd
+          python3 - <<'PY'
+          import json, pathlib
+          p=pathlib.Path("build/followup")
+          assert json.loads((p/"baseline.json").read_text())==json.loads((p/"candidate.json").read_text())
+          assert len(list(p.glob("*.png")))==48
+          assert any((p/f"baseline-{i:02}.png").read_bytes()!=(p/f"candidate-{i:02}.png").read_bytes() for i in range(30,49,3))
+          print("Cycle06 same simulation, distinct followup presentation")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle06-followup-comparison
+          path: game/build/followup/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-earned-evasion-v0.12"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-followup-v0.13"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck

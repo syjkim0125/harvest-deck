@@ -1,5 +1,7 @@
 extends RefCounted
 const RIG=preload("res://src/combat_pose.gd")
+const OLD_RIG=preload("res://tests/cycle05_pose.gd")
+var old_rig:=OLD_RIG.new()
 var rig:=RIG.new()
 const GROUND=preload("res://art/veyra-ground.svg")
 const HOLLOW=preload("res://art/veyra-hollow-ground.svg")
@@ -83,7 +85,8 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var is_hero:bool=o.get("hero",false)
 		var size:Vector2=o["s"]
 		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
-			rig.paint(n,g,p)
+			if n.test_mode and n.has_meta("cycle06_baseline"): old_rig.paint(n,g,p)
+			else: rig.paint(n,g,p)
 			continue
 		if is_hero and g.moving:
 			p.y+=sin(g.time*22)*2.5
@@ -117,8 +120,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var angle:=Vector2(g.strike_dir.x,g.strike_dir.y*0.73).angle()
 		var sweep:=clampf((0.24-g.attack_left)/0.15,0,1)
 		var alpha:=clampf(g.attack_left/0.24,0,1)
-		n.draw_arc(p,66,angle-0.8,angle+1.2*sweep,28,Color("#7fd5c9",alpha*0.32),12,true)
-		n.draw_arc(p,67,angle-0.65,angle+1.2*sweep,28,Color("#e5ffe2",alpha*0.8),2.6,true)
+		var sign_dir:=1.0 if n.has_meta("cycle06_baseline") else RIG.swing_sign(g)*(1.0 if g.strike_dir.x>=0 else -1.0)
+		n.draw_arc(p,66,angle-0.8*sign_dir,angle+1.2*sweep*sign_dir,28,Color("#7fd5c9",alpha*0.32),12,true)
+		n.draw_arc(p,67,angle-0.65*sign_dir,angle+1.2*sweep*sign_dir,28,Color("#e5ffe2",alpha*0.8),2.6,true)
 	if g.fx_left>0 and g.fx in ["hit","hurt"]:
 		var p:=proj(g.fx_pos,cam,sz)+Vector2(0,-31)
 		var progress:=1.0-g.fx_left/0.32
@@ -281,4 +285,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.12",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.13",Vector2(sz.x-53,sz.y-19),11,GOLD)
