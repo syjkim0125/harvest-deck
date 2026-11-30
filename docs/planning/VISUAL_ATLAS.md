@@ -531,3 +531,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D117 — 동일 항성계의 사건 기반 위험도 변화
 ![동일 항성계의 사건 기반 위험도 변화](visuals/117-world-risk-proposal.svg)
 연결: [D117](DECISION_VISUAL_INDEX.md#d117). 이전 인라인 도식의 독립 SVG 재구성; 영문 라벨과 배경 조정, 최종 아트 아님.
+
+## D118 — 콘텐츠별 난이도와 접근성 설정 예시
+![콘텐츠별 난이도와 접근성 설정 예시](visuals/118-accessibility-proposal.svg)
+연결: [D118](DECISION_VISUAL_INDEX.md#d118). 이전 인터랙티브 예시의 정적 SVG 재구성; 최종 UI 아님.
