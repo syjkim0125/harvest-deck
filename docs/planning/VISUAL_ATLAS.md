@@ -565,3 +565,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D125 — 적 행동 예고 비교 및 분석·방어·회피·교란 대응 예시
 ![적 행동 예고 비교 및 분석·방어·회피·교란 대응 예시](visuals/125-enemy-intent-proposal.svg)
 연결: [D125](DECISION_VISUAL_INDEX.md#d125). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 예고 세부/AI/수치/최종 UI 미결.
+
+## D126 — 대상 지정·전열 후열 보호·우회 및 진형 이동 비교 예시
+![대상 지정·전열 후열 보호·우회 및 진형 이동 비교 예시](visuals/126-targeting-formation-proposal.svg)
+연결: [D126](DECISION_VISUAL_INDEX.md#d126). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 사거리/수치/이동 세부/최종 UI 미결.
