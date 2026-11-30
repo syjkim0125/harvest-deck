@@ -590,3 +590,8 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ![회복 선택 설명 도식](visuals/133-expedition-recovery.svg)
 
 C 구조 승인. 이전 상호작용 예시를 정적 도식으로 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d133).
+
+## D134 — 전투 중 세계 시간과 탐험 복귀
+![전투와 세계 시간 비교](visuals/134-combat-world-time.svg)
+
+C 구조 승인. 이전 그래프 및 상호작용 예시를 정적 도식으로 재구성; 턴당 시간 비용·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d134).
