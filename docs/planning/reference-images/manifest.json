@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "repositoryVisibility": "public",
-  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분. D116 C 승인; 기존 검토 통과 참고 연결, 신규 이미지 검색/표시 없음; 원본 집계 변경 없음. D117 C 승인; 기존 대화 인라인 도식 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D118 C 승인; 기존 인터랙티브 설정 예시의 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D119 C 승인; 기존 A/B/C 진형 비교 도식 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음.",
+  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분. D116 C 승인; 기존 검토 통과 참고 연결, 신규 이미지 검색/표시 없음; 원본 집계 변경 없음. D117 C 승인; 기존 대화 인라인 도식 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D118 C 승인; 기존 인터랙티브 설정 예시의 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D119 C 승인; 기존 A/B/C 진형 비교 도식 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D120 C 승인; A/B/C 비교 및 배치 편집 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음.",
   "entries": [
     {
       "id": "REF-01",
@@ -12045,6 +12045,17 @@
       "purpose": "파티 구성과 진형 A/B/C 비교",
       "mappingEvidence": "2026-11-30 static reconstruction of prior three inline A/B/C formation diagrams, English labels",
       "status": "local SVG; explanatory reconstruction; A/B rejected alternatives, C approved direction only; exact slots and art unapproved",
+      "archiveClass": "local_generated_diagram"
+    },
+    {
+      "id": "SVG-D120",
+      "decisionIds": [
+        "D120"
+      ],
+      "path": "docs/planning/visuals/120-party-capacity-proposal.svg",
+      "purpose": "파티 인원 및 전·후열 비교와 배치 편집 예시",
+      "mappingEvidence": "2026-11-30 static reconstruction of prior three inline capacity diagrams and party editor default state",
+      "status": "local SVG; explanatory reconstruction; A/B rejected alternatives, C direction only; exact slots and art unapproved",
       "archiveClass": "local_generated_diagram"
     }
   ],
