@@ -1,6 +1,6 @@
 # 참고 이미지 갤러리
 
-> CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-18/20/40의 화면은 항해 배경·명암·실루엣 등 비상충 시각 원리만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
+> CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
 > 승인 118건 / 미결 D119. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
@@ -8,7 +8,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 122개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 22개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 317건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 317건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -52,7 +52,7 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 
 ![Starsector — top-down combat](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg)
 
-탑다운 함선 방향·보호막 원·투사체와 공간적 거리. 복잡한 PC HUD 및 스케일 복제 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg). not downloaded; not verified for public rehosting.
+탑다운 항해 공간에서 함선 방향·거리·실루엣만 참고. 투사체·공격 범위·실시간 전투 HUD와 조작은 CR-01 이후 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-19
 **Tunic — isometric ruins** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D20](DECISION_VISUAL_INDEX.md#d20) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D36](DECISION_VISUAL_INDEX.md#d36)
@@ -60,13 +60,6 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 ![Tunic — isometric ruins](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg)
 
 계단·높이·벽·가림·경로로 읽히는 쿼터뷰 탐험. 로우폴리 아트 스타일과 원작 지형 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg). not downloaded; not verified for public rehosting.
-
-### REF-20
-**Hades II — quarter-view combat** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
-
-![Hades II — quarter-view combat](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg)
-
-청색 회화적 숲과 밝은 원형 공격 효과의 명암 대비, 전투 주체 가독성. 프레임 타이밍 입증 아님. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-24
 **Space Haven — ship overview** · [D47](DECISION_VISUAL_INDEX.md#d47) · [D115](DECISION_VISUAL_INDEX.md#d115)
@@ -116,13 +109,6 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 ![Space Colony Base Overview](https://fireflyworlds.com/press/Space%20Colony/images/5.png)
 
 쿼터뷰 거점의 착륙장·생활실·생산·전력 기능 배치와 연결. 원작 건설/관리 규칙 및 그래픽 복제 제외. Firefly Studios press image. [원본 주소](https://fireflyworlds.com/press/Space%20Colony/images/5.png). not downloaded; not verified for public rehosting.
-
-### REF-40
-**Hades II — readable attack area** · [D20](DECISION_VISUAL_INDEX.md#d20) · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
-
-![Hades II — readable attack area](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
-
-복수 전투 주체와 주황 원형/보라 투사체 대비. REF-20의 단일 원형 대비와 다른 혼전 가독성. 회피 타이밍 증거 아님. Jeuxvideo 기사 게임 화면, EA 버전. [원본 주소](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png). not downloaded; not verified for public rehosting.
 
 ### REF-42
 **Subnautica — glowing cave and scanner** · [D19](DECISION_VISUAL_INDEX.md#d19) · [D24](DECISION_VISUAL_INDEX.md#d24) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
@@ -251,6 +237,12 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 제외: 열기 오류. 출처/URL은 manifest에만 보존.
 
 
+### REF-20
+**Hades II — quarter-view combat** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
+
+제외: CR-01: realtime action combat composition is not a current combat reference; preserve original source and prior visual review evidence.. 출처/URL은 manifest에만 보존.
+
+
 ### REF-21
 **Absolum — attack impact** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
 
@@ -323,6 +315,12 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 제외: 열기 오류. 출처/URL은 manifest에만 보존.
 
 
+### REF-40
+**Hades II — readable attack area** · [D20](DECISION_VISUAL_INDEX.md#d20) · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+제외: CR-01: realtime action combat composition is not a current combat reference; preserve original source and prior visual review evidence.. 출처/URL은 manifest에만 보존.
+
+
 ### REF-41
 **Zelda BOTW — landmark and terrain** · [D11](DECISION_VISUAL_INDEX.md#d11) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
 
@@ -361,40 +359,40 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 외계 숲과 유적 연결. [D19](DECISION_VISUAL_INDEX.md#d19) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d19) · [검색 기록](CHAT_IMAGE_INDEX.md#d19). 원본/캡처 미확보.
 
 ### D20-IMG01
-생태 관찰·동일 공간 조우. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
+생태 관찰·동일 공간 조우 [CR-01 역사 자료; 전투 개발 제외]. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
 
 ### D20-IMG02
-탐험 중 교전. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
+탐험 중 교전 [CR-01 역사 자료; 전투 개발 제외]. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
 
 ### D20-IMG03
-특수 보스 구역. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
+특수 보스 구역 [CR-01 역사 자료; 전투 개발 제외]. [D20](DECISION_VISUAL_INDEX.md#d20) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d20) · [검색 기록](CHAT_IMAGE_INDEX.md#d20). 원본/캡처 미확보.
 
 ### D22-IMG01
-패링·반격 피드백. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+패링·반격 피드백 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG02
-중량 무기와 회피. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+중량 무기와 회피 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG03
-방패 대응. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+방패 대응 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG04
-검·방패 실루엣. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+검·방패 실루엣 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG05
-기동형 쌍검. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+기동형 쌍검 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG06
-중량 무기 무게감. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+중량 무기 무게감 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG07
-원거리 조준·드론. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+원거리 조준·드론 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG08
-기술자·드론. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+기술자·드론 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D22-IMG09
-외계 기술. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
+외계 기술 [CR-01 역사 자료; 전투 개발 제외]. [D22](DECISION_VISUAL_INDEX.md#d22) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d22) · [검색 기록](CHAT_IMAGE_INDEX.md#d22). 원본/캡처 미확보.
 
 ### D24-IMG01
 초식 군집. [D24](DECISION_VISUAL_INDEX.md#d24) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d24) · [검색 기록](CHAT_IMAGE_INDEX.md#d24). 원본/캡처 미확보.
@@ -880,16 +878,16 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 합금 예시. [D97](DECISION_VISUAL_INDEX.md#d97) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d97) · [검색 기록](CHAT_IMAGE_INDEX.md#d97). 원본/캡처 미확보.
 
 ### D98-IMG01
-항해 실시간. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+항해 실시간 [비상충 원리만]. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
 
 ### D98-IMG02
-안전 관리. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+안전 관리 [비상충 원리만]. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
 
 ### D98-IMG03
-대화·협상. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+대화·협상 [비상충 원리만]. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
 
 ### D98-IMG04
-전투 실시간. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
+전투 실시간 [비상충 원리만]. [D98](DECISION_VISUAL_INDEX.md#d98) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d98) · [검색 기록](CHAT_IMAGE_INDEX.md#d98). 원본/캡처 미확보.
 
 ### D99-IMG01
 자동 저장. [D99](DECISION_VISUAL_INDEX.md#d99) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d99) · [검색 기록](CHAT_IMAGE_INDEX.md#d99). 원본/캡처 미확보.
@@ -1093,40 +1091,40 @@ UI. [D90](DECISION_VISUAL_INDEX.md#d90) · [당시 예시](EXAMPLE_ARCHIVE.md#ex
 거주 도시. [D107](DECISION_VISUAL_INDEX.md#d107) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d107) · [검색 기록](CHAT_IMAGE_INDEX.md#d107). 원본/캡처 미확보.
 
 ### D108-IMG01
-전통 손패 A. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+전통 손패 A [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG02
-전통 카드 A. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+전통 카드 A [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG03
-능력 아이콘 B. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+능력 아이콘 B [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG04
-능력 아이콘 B. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+능력 아이콘 B [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG05
-액션 덱 C. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+액션 덱 C [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG06
-일러스트 카드 C. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+일러스트 카드 C [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG07
-보호막 예시. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+보호막 예시 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG08
-추진 예시. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+추진 예시 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG09
-탐지 예시. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+탐지 예시 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG10
-항해 손패. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+항해 손패 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG11
-지상 손패. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+지상 손패 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D108-IMG12
-작업 손패. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
+작업 손패 [CR-01 역사 자료; 전투 개발 제외]. [D108](DECISION_VISUAL_INDEX.md#d108) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d108) · [검색 기록](CHAT_IMAGE_INDEX.md#d108). 원본/캡처 미확보.
 
 ### D109-IMG01
 랑그릿사 서사형 질문. [D109](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109) · [검색 기록](CHAT_IMAGE_INDEX.md#d109). 원본/캡처 미확보.
