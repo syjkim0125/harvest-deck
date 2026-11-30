@@ -8,3 +8,5 @@ Living-galaxy SF sandbox RPG: real-time navigation/exploration and **party-based
 - [Art direction](docs/ART_DIRECTION.md) · [reference gallery](docs/planning/REFERENCE_GALLERY.md) · [theory](docs/planning/THEORY_APPLICATION.md)
 
 The playable v0.17.2 baseline still contains legacy action combat; it is not the target combat design. Preserve the [archive branch](https://github.com/syjkim0125/harvest-deck/tree/archive/realtime-combat-v0.17.2), saves and noncombat systems. See progress for current implementation and verified releases; do not infer implementation from approval.
+
+- [Step-by-step development workspace](docs/development/README.md) · [Current development step](docs/development/SESSION_RESUME.md)
