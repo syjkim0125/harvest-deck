@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 121건 / 미결 D122. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 122건 / 미결 D123. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -711,7 +711,12 @@
 - 자체 설명 도식: [SVG-D121: 카드 소유권과 공용 전투 덱 비교 및 연계 예시](visuals/121-party-deck-proposal.svg). 실제 아트 아님.
 
 ## D122
-**동료별 카드 구성량과 파티 덱 크기** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d122).
+**C. 개인별 기본 기여량 + 제한적 유연 배분 + 파티 덱 크기 제한** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d122).
+
+- 자체 설명 도식: [SVG-D122: 동료별 카드 기여량 비교와 덱 배분 편집 예시](visuals/122-deck-allocation-proposal.svg). 실제 아트 아님.
+
+## D123
+**공용 손패 드로우와 카드 순환** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d123).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
