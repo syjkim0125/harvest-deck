@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 11/317 · 후보 연결 22 · 고유 URL 20 · 보고된 사용량 22 credits.
+검색 시도 19/317 · 후보 연결 38 · 고유 URL 36 · 보고된 사용량 38 credits.
 
 ## D19
 
@@ -1117,28 +1117,108 @@ NPC 만남 — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d112) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d112)
 
 ### D112-IMG01
-젤다 환경 단서 — 미검색; 과거 원본 미확보.
+젤다 환경 단서 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![The Legend of Zelda: Breath of the Wild Review | by James Burns | SUPERJUMP  | Medium](<https://miro.medium.com/1*zAcRK9NYKrRqAd2JBiiZ1g.jpeg>)
+
+[The Legend of Zelda: Breath of the Wild Review | by James Burns | SUPERJUMP  | Medium](<https://medium.com/super-jump/the-legend-of-zelda-breath-of-the-wild-b05264f4e62e>) · [이미지 URL](<https://miro.medium.com/1*zAcRK9NYKrRqAd2JBiiZ1g.jpeg>) · 3000×1687 · 미검토 후보
+
+![Can you see those mountains in the distance? You CAN'T reach them, and  that's perfectly okay. : r/OcarinaOfTime](<https://preview.redd.it/can-you-see-those-mountains-in-the-distance-you-cant-reach-v0-39imacaq530i1.jpeg?width=1080&crop=smart&auto=webp&s=7df65bb29d47f9445938771b825f5415369ef3b1>)
+
+[Can you see those mountains in the distance? You CAN'T reach them, and  that's perfectly okay. : r/OcarinaOfTime](<https://www.reddit.com/r/OcarinaOfTime/comments/1xpsvai/can_you_see_those_mountains_in_the_distance_you/>) · [이미지 URL](<https://preview.redd.it/can-you-see-those-mountains-in-the-distance-you-cant-reach-v0-39imacaq530i1.jpeg?width=1080&crop=smart&auto=webp&s=7df65bb29d47f9445938771b825f5415369ef3b1>) · 1080×607 · 미검토 후보
 
 ### D112-IMG02
-Subnautica 탐험 동기 — 미검색; 과거 원본 미확보.
+Subnautica 탐험 동기 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![The Next Subnautica" aims to deliver underwater survival spooks in early  2025 : r/subnautica](<https://external-preview.redd.it/the-next-subnautica-aims-to-deliver-underwater-survival-v0-us--OsdUFTYSse4iJ5h8qSB0ZzgUtNoa7IXXZADtUwk.jpg?auto=webp&s=49e396b944963bfab287205ef7d7f6c3a7d935d0>)
+
+[The Next Subnautica" aims to deliver underwater survival spooks in early  2025 : r/subnautica](<https://www.reddit.com/r/subnautica/comments/17zs11z/the_next_subnautica_aims_to_deliver_underwater/>) · [이미지 URL](<https://external-preview.redd.it/the-next-subnautica-aims-to-deliver-underwater-survival-v0-us--OsdUFTYSse4iJ5h8qSB0ZzgUtNoa7IXXZADtUwk.jpg?auto=webp&s=49e396b944963bfab287205ef7d7f6c3a7d935d0>) · 1200×630 · 미검토 후보
+
+![Three notes about Subnautica 2 - by Stephen Totilo](<https://substackcdn.com/image/fetch/$s_!PoAi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3388f28-a570-4e77-938a-472e742c00d1_3840x2160.png>)
+
+[Three notes about Subnautica 2 - by Stephen Totilo](<https://www.gamefile.news/p/three-notes-about-subnautica-2>) · [이미지 URL](<https://substackcdn.com/image/fetch/$s_!PoAi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3388f28-a570-4e77-938a-472e742c00d1_3840x2160.png>) · 3840×2160 · 미검토 후보
 
 ### D112-IMG03
-Starsector 세계 정보 — 미검색; 과거 원본 미확보.
+Starsector 세계 정보 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Upcoming Political Map of the sector (factions, alliances, faction claims)  via Sector Map Layers : r/starsector](<https://preview.redd.it/upcoming-political-map-of-the-sector-factions-alliances-v0-9m4axwc3snmh1.png?width=640&crop=smart&auto=webp&s=74377e89627291ecbe3fe4262a87286f9ee0fac0>)
+
+[Upcoming Political Map of the sector (factions, alliances, faction claims)  via Sector Map Layers : r/starsector](<https://www.reddit.com/r/starsector/comments/1w36wd6/upcoming_political_map_of_the_sector_factions/>) · [이미지 URL](<https://preview.redd.it/upcoming-political-map-of-the-sector-factions-alliances-v0-9m4axwc3snmh1.png?width=640&crop=smart&auto=webp&s=74377e89627291ecbe3fe4262a87286f9ee0fac0>) · 640×508 · 미검토 후보
+
+![Intel screen - The Starsector Wiki](<https://starsector.wiki.gg/images/thumb/Intel_Section.png/320px-Intel_Section.png?7c4a3c>)
+
+[Intel screen - The Starsector Wiki](<https://starsector.wiki.gg/wiki/Intel_screen>) · [이미지 URL](<https://starsector.wiki.gg/images/thumb/Intel_Section.png/320px-Intel_Section.png?7c4a3c>) · 320×200 · 미검토 후보
 
 ### D112-IMG04
-여행자 소문 — 미검색; 과거 원본 미확보.
+여행자 소문 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Mystical Space Wanderer, Galactic Art, Surreal Fantasy, Cosmic Magician,  Magic Cube, Astral Illustration, Sci-fi Art - Etsy](<https://i.etsystatic.com/46345829/r/il/eab663/7037611591/il_fullxfull.7037611591_k5uk.jpg>)
+
+[Mystical Space Wanderer, Galactic Art, Surreal Fantasy, Cosmic Magician,  Magic Cube, Astral Illustration, Sci-fi Art - Etsy](<https://www.etsy.com/listing/4317723043/mystical-space-wanderer-galactic-art>) · [이미지 URL](<https://i.etsystatic.com/46345829/r/il/eab663/7037611591/il_fullxfull.7037611591_k5uk.jpg>) · 1024×1536 · 미검토 후보
+
+![Brutal 80s Sci-Fi Action Platformer Headed to Consoles in April! ~  Chalgyr's Game Room](<https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE5aCW8tAGLRe_BUzSdXc0NksuLz_qLt7Gzb5C5PhsRlEu_jEAAV3X8_vRN7pKL6R4HLj4O1G0dhvXDT2ykP4I9k5ZKmIyY2zx5Kt0HhMZjDXMii3ZKOlobf_QMZyTCmtus1EUvdPMZkBVAeSUuRQBNRMcWbnMObYZg9TgDW7BaNUq5XZBVHP0M4JOaK0/s1920/ChainStaff_KeyArt.png>)
+
+[Brutal 80s Sci-Fi Action Platformer Headed to Consoles in April! ~  Chalgyr's Game Room](<https://www.chalgyr.com/2026/02/news-chainstaff-preorders.html>) · [이미지 URL](<https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE5aCW8tAGLRe_BUzSdXc0NksuLz_qLt7Gzb5C5PhsRlEu_jEAAV3X8_vRN7pKL6R4HLj4O1G0dhvXDT2ykP4I9k5ZKmIyY2zx5Kt0HhMZjDXMii3ZKOlobf_QMZyTCmtus1EUvdPMZkBVAeSUuRQBNRMcWbnMObYZg9TgDW7BaNUq5XZBVHP0M4JOaK0/s1920/ChainStaff_KeyArt.png>) · 1920×1080 · 미검토 후보
 
 ### D112-IMG05
-상인 교역 기회 — 미검색; 과거 원본 미확보.
+상인 교역 기회 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Chibi Alien Clipart Bundle | Cute Space Characters PNG | Costume Aliens |  Summertime Alien Stickers | Digital Download - Etsy](<https://i.etsystatic.com/66340043/r/il/9ffa04/8207058724/il_fullxfull.8207058724_nizo.jpg>)
+
+[Chibi Alien Clipart Bundle | Cute Space Characters PNG | Costume Aliens |  Summertime Alien Stickers | Digital Download - Etsy](<https://www.etsy.com/listing/4518135930/chibi-alien-clipart-bundle-cute-space>) · [이미지 URL](<https://i.etsystatic.com/66340043/r/il/9ffa04/8207058724/il_fullxfull.8207058724_nizo.jpg>) · 1024×1024 · 미검토 후보
+
+![Cute Chibi Alien - Art Demangel - Drawings & Illustration, Fantasy &  Mythology, Space Fiction, Aliens - ArtPal](<https://img.artpal.com/910722/4-23-7-19-10-1-54m.jpg>)
+
+[Cute Chibi Alien - Art Demangel - Drawings & Illustration, Fantasy &  Mythology, Space Fiction, Aliens - ArtPal](<https://www.artpal.com/art-demangel?i=227019-4>) · [이미지 URL](<https://img.artpal.com/910722/4-23-7-19-10-1-54m.jpg>) · 485×720 · 미검토 후보
 
 ### D112-IMG06
-낯선 생명체 발견 — 미검색; 과거 원본 미확보.
+낯선 생명체 발견 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![alien baby - ishmiakov - Digital Art, Fantasy & Mythology, Space Fiction,  Aliens - ArtPal](<https://img.artpal.com/703412/17-21-8-16-0-36-11m.jpg>)
+
+[alien baby - ishmiakov - Digital Art, Fantasy & Mythology, Space Fiction,  Aliens - ArtPal](<https://www.artpal.com/buy/fantasy-mythology/space-fiction/aliens/?i=214307-17>) · [이미지 URL](<https://img.artpal.com/703412/17-21-8-16-0-36-11m.jpg>) · 576×720 · 미검토 후보
+
+![Pink Baby Alien | Polymer Clay Baby Alien | Glass Dome Figure With LED  Light | Handmade Doll - Etsy](<https://i.etsystatic.com/67154051/r/il/2759a6/8395166094/il_570xN.8395166094_qeds.jpg>)
+
+[Pink Baby Alien | Polymer Clay Baby Alien | Glass Dome Figure With LED  Light | Handmade Doll - Etsy](<https://www.etsy.com/listing/4557602526/handcrafted-alien-baby-doll>) · [이미지 URL](<https://i.etsystatic.com/67154051/r/il/2759a6/8395166094/il_570xN.8395166094_qeds.jpg>) · 570×760 · 미검토 후보
 
 ### D112-IMG07
-유물 연구 — 미검색; 과거 원본 미확보.
+유물 연구 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Space Themed Alien Illustration, Cute Alien, Sci Fi Illustration, Space Art  PNG Transparent Image and Clipart for Free Download](<https://png.pngtree.com/png-clipart/20250210/original/pngtree-space-themed-alien-illustration-png-image_19716007.png>)
+
+[Space Themed Alien Illustration, Cute Alien, Sci Fi Illustration, Space Art  PNG Transparent Image and Clipart for Free Download](<https://pngtree.com/freepng/space-themed-alien-illustration_19716007.html>) · [이미지 URL](<https://png.pngtree.com/png-clipart/20250210/original/pngtree-space-themed-alien-illustration-png-image_19716007.png>) · 2500×2500 · 미검토 후보
+
+![Phoebe Binder | Demon spaceship, Sci fi alien art, Spaceship alien](<https://i.pinimg.com/236x/e8/a6/0c/e8a60c193722afc7dc661b3294715e4d.jpg>)
+
+[Phoebe Binder | Demon spaceship, Sci fi alien art, Spaceship alien](<https://www.pinterest.com/pin/phoebe-binder--9640586682378601/>) · [이미지 URL](<https://i.pinimg.com/236x/e8/a6/0c/e8a60c193722afc7dc661b3294715e4d.jpg>) · 236×400 · 미검토 후보
 
 ### D112-IMG08
-개인 항해 일지 — 미검색; 과거 원본 미확보.
+개인 항해 일지 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Celestial Mechanics Art Print: Vintage Star Map, Antique Globe Illustration  - Etsy](<https://i.etsystatic.com/10724506/r/il/e15f2b/6931087717/il_570xN.6931087717_fxrt.jpg>)
+
+[Celestial Mechanics Art Print: Vintage Star Map, Antique Globe Illustration  - Etsy](<https://www.etsy.com/listing/1846381251/celestial-mechanics-art-print-vintage>) · [이미지 URL](<https://i.etsystatic.com/10724506/r/il/e15f2b/6931087717/il_570xN.6931087717_fxrt.jpg>) · 570×570 · 미검토 후보
+
+![How to Create a Star Map for a Completely Different Universe | by Lynda  Wallis | The Narrative | Medium](<https://miro.medium.com/0*ZtewjRCBHiOuWghA>)
+
+[How to Create a Star Map for a Completely Different Universe | by Lynda  Wallis | The Narrative | Medium](<https://medium.com/narrative/how-to-create-a-star-map-for-a-completely-different-universe-62567c4cb8c2>) · [이미지 URL](<https://miro.medium.com/0*ZtewjRCBHiOuWghA>) · 1600×728 · 미검토 후보
 
 ## D113
 
