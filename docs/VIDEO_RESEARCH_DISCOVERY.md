@@ -1,4 +1,4 @@
-> **연구/기술 기록 전용 (2026-11-26):** [통합 GDD](LIVING_GALAXY_VISION.md)가 우선. 기존 시간별 실행 규칙, 구현 요청과 우선순위는 폐기. 연구 결과는 가설이며 구현 승인 아님. 자동화 중지. 원본 검증 없는 주장 금지; vidIQ 잔액 부족 시 반복 호출 금지.
+> **연구/기술 기록 전용 (2026-11-26):** [통합 GDD](LIVING_GALAXY_VISION.md)가 우선. 기존 시간별 실행 규칙, 구현 요청과 우선순위는 폐기. 연구 결과는 가설이며 구현 승인 아님. 자동화는 최신 실행 계약 기준. CR-01 이후 기존 액션 전투 연구의 개발 과제 및 수용 테스트는 역사 기록이며 현재 실행하지 않는다. 원본 검증 없는 주장 금지; vidIQ 잔액 부족 시 반복 호출 금지.
 
 # VOID CARAVAN — New Game Design & Art Video Discovery Log
 
@@ -29,7 +29,7 @@ No automatic searches while paused. No paid calls or repeated balance checks bef
 | **1:25–2:00** | Lunge flag prevents duplicate damage when overlapping colliders; collision/obstacle can stop movement; test jumping over the lunge. | Test one lunge, one valid hit maximum, wall interruption, dodge/recovery route, no chain of unwanted repeated hits. |
 | **2:00–2:15** | This installment lacks player counterattacks; those are planned for next episode. | Do not claim the tutorial covers player offense or counter systems. |
 
-**Precise next development task:** Before adding more enemy variety, give **one existing alien-planet enemy** a visibly telegraphed directional attack and short recovery period, and differentiate successful player dodge from normal hurt/knockback. Reuse existing combat architecture and choose timings by actual Godot replay/motion comfort. **Acceptance tests:** repeated contact cannot cause multiple damage events per committed lunge; dodging to the side during windup avoids it; hit and miss have clearly different VFX/audio; player retains input recovery after animation. The user must still evaluate whether it feels good.
+**Historical action-combat task (retired by CR-01):** Before adding more enemy variety, give **one existing alien-planet enemy** a visibly telegraphed directional attack and short recovery period, and differentiate successful player dodge from normal hurt/knockback. Reuse existing combat architecture and choose timings by actual Godot replay/motion comfort. **Historical acceptance tests (not active):** repeated contact cannot cause multiple damage events per committed lunge; dodging to the side during windup avoids it; hit and miss have clearly different VFX/audio; player retains input recovery after animation. The user must still evaluate whether it feels good.
 
 **Design session action:** Create **original** enemy telegraph/attack/recovery silhouette frames with readable contrast at 360×640 and 393×852. Avoid rendering the enemy animation from the linked Unity footage. Check against approved Vanillaware-derived painterly 2D principles and companion Kindchenschema separation.
 
