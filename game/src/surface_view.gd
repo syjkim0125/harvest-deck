@@ -280,9 +280,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				n.panel(cr,Color("#28585a") if why=="" else Color("#293940"))
 				n.txt(card.to_upper(),cr.position+Vector2(9,23),18,WHITE)
 				n.txt(str(int(g.tactics.COST[card])),cr.position+Vector2(cr.size.x-21,23),17,GOLD)
-				var desc:String={"brace":"Block charge","advance":"Close gap","break":"Break armor"}[card]
+				var desc:String={"brace":"Block attack","advance":"Close gap","break":"Break armor"}[card]
 				n.txt(desc,cr.position+Vector2(9,44),13,MINT)
-				var label:String={"":"READY","Low energy":"LOW ENERGY","Finish action":"BUSY","Incoming strike":"WAIT: CHARGE","Opening / distance":"NEED GAP","Close windup":"WAIT: WINDUP"}.get(why,why.to_upper())
+				var label:String={"":"READY","Low energy":"LOW ENERGY","Finish action":"BUSY","Incoming strike":"WAIT: ATTACK","Opening / distance":"NEED GAP","Close windup":"WAIT: WINDUP"}.get(why,why.to_upper())
 				n.txt(label,cr.position+Vector2(9,64),12,GOLD if why=="" else WHITE)
 				if why=="":n.draw_rect(Rect2(cr.position+Vector2(9,cr.size.y-5),Vector2(cr.size.x-18,3)),GOLD)
 			var cycle:Rect2=n.cycle_rect()
@@ -298,4 +298,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.14",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.15",Vector2(sz.x-53,sz.y-19),11,GOLD)
