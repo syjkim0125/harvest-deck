@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "repositoryVisibility": "public",
-  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분.",
+  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분. D116 C 승인; 기존 검토 통과 참고 연결, 신규 이미지 검색/표시 없음; 원본 집계 변경 없음.",
   "entries": [
     {
       "id": "REF-01",
@@ -12057,6 +12057,13 @@
         "id": "D53-IMG03",
         "path": "RECOVERY_CANDIDATE_GALLERY.md#d53-img03",
         "purpose": "세력·거점·함대 규모의 시각적 차이만"
+      }
+    ],
+    "D116": [
+      {
+        "id": "D53-IMG03",
+        "path": "RECOVERY_CANDIDATE_GALLERY.md#d53-img03",
+        "purpose": "세력 지도 표현만; 자율 변화 시스템 자체의 증거 아님"
       }
     ]
   }
