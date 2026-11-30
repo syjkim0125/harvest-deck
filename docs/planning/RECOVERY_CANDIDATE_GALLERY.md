@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 43/317 · 후보 연결 86 · 고유 URL 82 · 보고된 사용량 86 credits.
+검색 시도 51/317 · 후보 연결 102 · 고유 URL 98 · 보고된 사용량 102 credits.
 
 ## D19
 
@@ -1018,28 +1018,108 @@ UI — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d109) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d109)
 
 ### D109-IMG01
-랑그릿사 서사형 질문 — 미검색; 과거 원본 미확보.
+랑그릿사 서사형 질문 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Langrisser Mobile Character Creation Quiz - Langrisser Wiki](<https://static.wikia.nocookie.net/langrisser_gamepedia_en/images/a/ab/Lushiris_Mobile_Face.png/revision/latest?cb=20200422014339>)
+
+[Langrisser Mobile Character Creation Quiz - Langrisser Wiki](<https://langrisser.fandom.com/wiki/Langrisser_Mobile_Character_Creation_Quiz>) · [이미지 URL](<https://static.wikia.nocookie.net/langrisser_gamepedia_en/images/a/ab/Lushiris_Mobile_Face.png/revision/latest?cb=20200422014339>) · 736×894 · 미검토 후보
+
+![Learn about Lucilis, goddess of light in Langrisser](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2842112982501550>)
+
+[Learn about Lucilis, goddess of light in Langrisser](<https://www.facebook.com/NISAmericaInc/posts/known-by-humans-as-the-goddess-of-light-lucilis-is-the-embodiment-of-peace-throu/2842113795834802/>) · [이미지 URL](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2842112982501550>) · 750×750 · 미검토 후보
 
 ### D109-IMG02
-배경 선택 — 미검색; 과거 원본 미확보.
+배경 선택 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Mount & Blade II Bannerlord Character Creation Guide - Gamers Heroes](<https://www.gamersheroes.com/wp-content/uploads/2020/03/Khuzaits-Families-5.jpg>)
+
+[Mount & Blade II Bannerlord Character Creation Guide - Gamers Heroes](<https://www.gamersheroes.com/game-guides/mount-blade-ii-bannerlord-character-creation-guide/>) · [이미지 URL](<https://www.gamersheroes.com/wp-content/uploads/2020/03/Khuzaits-Families-5.jpg>) · 900×506 · 미검토 후보
+
+![You can play Mount & Blade 2: Bannerlord as a bloodthirsty baby | PC Gamer](<https://cdn.mos.cms.futurecdn.net/4VhvhniU4qwWroisFii4eK-1200-80.jpg>)
+
+[You can play Mount & Blade 2: Bannerlord as a bloodthirsty baby | PC Gamer](<https://www.pcgamer.com/you-can-play-mount-and-blade-2-bannerlord-as-a-bloodthirsty-baby/>) · [이미지 URL](<https://cdn.mos.cms.futurecdn.net/4VhvhniU4qwWroisFii4eK-1200-80.jpg>) · 1200×675 · 미검토 후보
 
 ### D109-IMG03
-초기 함선 — 미검색; 과거 원본 미확보.
+초기 함선 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Early game fleet, good enough to start main quest + exploration? : r/ starsector](<https://preview.redd.it/early-game-fleet-good-enough-to-start-main-quest-exploration-v0-si7sd4kmu1lc1.png?width=640&crop=smart&auto=webp&s=3734408828f020e7ef0a4fda2044ea24a783a513>)
+
+[Early game fleet, good enough to start main quest + exploration? : r/ starsector](<https://www.reddit.com/r/starsector/comments/1b122cb/early_game_fleet_good_enough_to_start_main_quest/>) · [이미지 URL](<https://preview.redd.it/early-game-fleet-good-enough-to-start-main-quest-exploration-v0-si7sd4kmu1lc1.png?width=640&crop=smart&auto=webp&s=3734408828f020e7ef0a4fda2044ea24a783a513>) · 640×493 · 미검토 후보
+
+![Starsector » Extended Mode](<https://fractalsoftworks.com/wp-content/uploads/2026/06/new_game_ext.jpg>)
+
+[Starsector » Extended Mode](<https://fractalsoftworks.com/2026/06/14/extended-mode/>) · [이미지 URL](<https://fractalsoftworks.com/wp-content/uploads/2026/06/new_game_ext.jpg>) · 1280×800 · 미검토 후보
 
 ### D109-IMG04
-세계관 도입 — 미검색; 과거 원본 미확보.
+세계관 도입 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Futuristic Spaceship Flies Through Deep Space Nebula, Backgrounds Motion  Graphics ft. spaceship & futuristic - Envato](<https://elements-resized.envatousercontent.com/elements-video-cover-images/files/bf7afeef-987d-4f09-ace4-58ecfc19db9f/inline_image_preview.jpg?w=500&cf_fit=cover&q=85&format=auto&s=7b067e372878ceddb62adc36c597374cb0cfe04baa4b69a5c09a333560f033fc>)
+
+[Futuristic Spaceship Flies Through Deep Space Nebula, Backgrounds Motion  Graphics ft. spaceship & futuristic - Envato](<https://elements.envato.com/small-spaceship-exploring-the-depths-of-space-thro-EZTTPUQ?srsltid=AY6E963jZEut302zr9UCZr1bsroj8-dw0wvJghraKDFQ6UxlO4BexNF0>) · [이미지 URL](<https://elements-resized.envatousercontent.com/elements-video-cover-images/files/bf7afeef-987d-4f09-ace4-58ecfc19db9f/inline_image_preview.jpg?w=500&cf_fit=cover&q=85&format=auto&s=7b067e372878ceddb62adc36c597374cb0cfe04baa4b69a5c09a333560f033fc>) · 500×281 · 미검토 후보
+
+![Futuristic Spaceship Flying through Nebula Galaxy Cosmic Exploration  Adventure Space Travel Wallpaper Background Stock Illustration -  Illustration of adventure, spaceship: 402883011](<https://thumbs.dreamstime.com/b/futuristic-spaceship-soars-vibrant-nebula-blending-cosmic-exploration-fantasy-art-celestial-journey-awaits-402883011.jpg>)
+
+[Futuristic Spaceship Flying through Nebula Galaxy Cosmic Exploration  Adventure Space Travel Wallpaper Background Stock Illustration -  Illustration of adventure, spaceship: 402883011](<https://www.dreamstime.com/futuristic-spaceship-soars-vibrant-nebula-blending-cosmic-exploration-fantasy-art-celestial-journey-awaits-image402883011>) · [이미지 URL](<https://thumbs.dreamstime.com/b/futuristic-spaceship-soars-vibrant-nebula-blending-cosmic-exploration-fantasy-art-celestial-journey-awaits-402883011.jpg>) · 800×449 · 미검토 후보
 
 ### D109-IMG05
-캐릭터 질문 — 미검색; 과거 원본 미확보.
+캐릭터 질문 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Sci Fi Character Stock Illustrations – 2,209 Sci Fi Character Stock  Illustrations, Vectors & Clipart - Dreamstime](<https://thumbs.dreamstime.com/b/cute-chibi-character-cosplay-costume-design-no-style-large-eyes-cheerful-expression-stands-futuristic-cityscape-480631159.jpg>)
+
+[Sci Fi Character Stock Illustrations – 2,209 Sci Fi Character Stock  Illustrations, Vectors & Clipart - Dreamstime](<https://www.dreamstime.com/illustration/sci-fi-character.html>) · [이미지 URL](<https://thumbs.dreamstime.com/b/cute-chibi-character-cosplay-costume-design-no-style-large-eyes-cheerful-expression-stands-futuristic-cityscape-480631159.jpg>) · 654×900 · 미검토 후보
+
+![Chibi Space Explorer: A chibi a - Free AI Photo Generator - starryai](<https://r2.starryai.com/results/1050214377/d9d473a3-ddcc-4189-8cdf-82ac781b3c38.webp>)
+
+[Chibi Space Explorer: A chibi a - Free AI Photo Generator - starryai](<https://starryai.com/app/user/Jouha/creation/1050214377>) · [이미지 URL](<https://r2.starryai.com/results/1050214377/d9d473a3-ddcc-4189-8cdf-82ac781b3c38.webp>) · 2048×2560 · 미검토 후보
 
 ### D109-IMG06
-함선 추천 — 미검색; 과거 원본 미확보.
+함선 추천 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Stunning Sci-Fi Artwork 'Freighter' by Yuriy Mazurkin | Digital Art](<https://www.scififantasyhorror.co.uk/wp-content/uploads/2015/07/yuriy-mazurkin-freighter-artwork.jpg>)
+
+[Stunning Sci-Fi Artwork 'Freighter' by Yuriy Mazurkin | Digital Art](<https://www.scififantasyhorror.co.uk/stunning-sci-fi-artwork-by-yuriy-mazurkin/>) · [이미지 URL](<https://www.scififantasyhorror.co.uk/wp-content/uploads/2015/07/yuriy-mazurkin-freighter-artwork.jpg>) · 1920×968 · 미검토 후보
+
+![Space Freighter Concept Art | Space transport ship. Concept Ships,  Sectorial Transport, Concept Art ...](<https://i.pinimg.com/736x/2d/76/88/2d7688fa71f88c0820979a38056f32f7.jpg>)
+
+[Space Freighter Concept Art | Space transport ship. Concept Ships,  Sectorial Transport, Concept Art ...](<https://www.pinterest.com/pin/537406168030730101/>) · [이미지 URL](<https://i.pinimg.com/736x/2d/76/88/2d7688fa71f88c0820979a38056f32f7.jpg>) · 736×407 · 미검토 후보
 
 ### D109-IMG07
-첫 항해 — 미검색; 과거 원본 미확보.
+첫 항해 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![spaceship cockpit interior warm cluttered | Leonardo.Ai](<https://cdn.leonardo.ai/users/04cd0199-81cb-4b29-a3fa-b320c0895c4c/generations/1f12d70c-a835-6df0-a0d8-fc5b59e5414b/lucid-origin_spaceship_cockpit_interior_warm_cluttered_aesthetic_stickers_and_patches_on_ever-0.jpg>)
+
+[spaceship cockpit interior warm cluttered | Leonardo.Ai](<https://app.leonardo.ai/generation/image/spaceship-cockpit-interior-warm-cluttered-9d6a25ae-7f87-4753-b988-61686a4ce3bc>) · [이미지 URL](<https://cdn.leonardo.ai/users/04cd0199-81cb-4b29-a3fa-b320c0895c4c/generations/1f12d70c-a835-6df0-a0d8-fc5b59e5414b/lucid-origin_spaceship_cockpit_interior_warm_cluttered_aesthetic_stickers_and_patches_on_ever-0.jpg>) · 1024×1024 · 미검토 후보
+
+![Game where I'm in a cozy spaceship just drifting through space :  r/GamesThatFeelLike](<https://preview.redd.it/cozy-space-station-apartments-v0-syqqr2viyuzc1.jpg?width=1080&crop=smart&auto=webp&s=de82d54c58a344934906b93393f1afc1db31c351>)
+
+[Game where I'm in a cozy spaceship just drifting through space :  r/GamesThatFeelLike](<https://www.reddit.com/r/GamesThatFeelLike/comments/1y52ltw/game_where_im_in_a_cozy_spaceship_just_drifting/>) · [이미지 URL](<https://preview.redd.it/cozy-space-station-apartments-v0-syqqr2viyuzc1.jpg?width=1080&crop=smart&auto=webp&s=de82d54c58a344934906b93393f1afc1db31c351>) · 1080×605 · 미검토 후보
 
 ### D109-IMG08
-조난 신호 질문 — 미검색; 과거 원본 미확보.
+조난 신호 질문 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![ArtStation - Abandoned Spaceship](<https://cdna.artstation.com/p/assets/images/images/003/572/874/large/nina-valinger-spaceship-night.jpg?1475148835>)
+
+[ArtStation - Abandoned Spaceship](<https://www.artstation.com/artwork/VbgJb>) · [이미지 URL](<https://cdna.artstation.com/p/assets/images/images/003/572/874/large/nina-valinger-spaceship-night.jpg?1475148835>) · 1920×1080 · 미검토 후보
+
+![Abandoned Space Cruiser Drifting in Nebula with Salvage Ship Nearby Stock  Illustration - Illustration of cruiser, hull: 372880286](<https://thumbs.dreamstime.com/b/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-372880286.jpg>)
+
+[Abandoned Space Cruiser Drifting in Nebula with Salvage Ship Nearby Stock  Illustration - Illustration of cruiser, hull: 372880286](<https://www.dreamstime.com/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-image372880286>) · [이미지 URL](<https://thumbs.dreamstime.com/b/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-372880286.jpg>) · 800×449 · 미검토 후보
 
 ### D109-IMG09
 공명자 — 미검색; 과거 원본 미확보.

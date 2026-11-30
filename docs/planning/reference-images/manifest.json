@@ -6608,7 +6608,36 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-48ba-7003-9f93-7a9455f679c7",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Langrisser Mobile Character Creation Quiz - Langrisser Wiki",
+            "imageUrl": "https://static.wikia.nocookie.net/langrisser_gamepedia_en/images/a/ab/Lushiris_Mobile_Face.png/revision/latest?cb=20200422014339",
+            "sourcePage": "https://langrisser.fandom.com/wiki/Langrisser_Mobile_Character_Creation_Quiz",
+            "width": 736,
+            "height": 894,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Learn about Lucilis, goddess of light in Langrisser",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2842112982501550",
+            "sourcePage": "https://www.facebook.com/NISAmericaInc/posts/known-by-humans-as-the-goddess-of-light-lucilis-is-the-embodiment-of-peace-throu/2842113795834802/",
+            "width": 750,
+            "height": 750,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG02",
@@ -6628,7 +6657,36 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-48dc-753c-a124-fc5b20470052",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Mount & Blade II Bannerlord Character Creation Guide - Gamers Heroes",
+            "imageUrl": "https://www.gamersheroes.com/wp-content/uploads/2020/03/Khuzaits-Families-5.jpg",
+            "sourcePage": "https://www.gamersheroes.com/game-guides/mount-blade-ii-bannerlord-character-creation-guide/",
+            "width": 900,
+            "height": 506,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "You can play Mount & Blade 2: Bannerlord as a bloodthirsty baby | PC Gamer",
+            "imageUrl": "https://cdn.mos.cms.futurecdn.net/4VhvhniU4qwWroisFii4eK-1200-80.jpg",
+            "sourcePage": "https://www.pcgamer.com/you-can-play-mount-and-blade-2-bannerlord-as-a-bloodthirsty-baby/",
+            "width": 1200,
+            "height": 675,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG03",
@@ -6648,7 +6706,36 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-494b-742a-8f9d-26d3e57d5091",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Early game fleet, good enough to start main quest + exploration? : r/ starsector",
+            "imageUrl": "https://preview.redd.it/early-game-fleet-good-enough-to-start-main-quest-exploration-v0-si7sd4kmu1lc1.png?width=640&crop=smart&auto=webp&s=3734408828f020e7ef0a4fda2044ea24a783a513",
+            "sourcePage": "https://www.reddit.com/r/starsector/comments/1b122cb/early_game_fleet_good_enough_to_start_main_quest/",
+            "width": 640,
+            "height": 493,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Starsector » Extended Mode",
+            "imageUrl": "https://fractalsoftworks.com/wp-content/uploads/2026/06/new_game_ext.jpg",
+            "sourcePage": "https://fractalsoftworks.com/2026/06/14/extended-mode/",
+            "width": 1280,
+            "height": 800,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG04",
@@ -6668,7 +6755,36 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-4966-72fd-927e-1e57f7c106ce",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Futuristic Spaceship Flies Through Deep Space Nebula, Backgrounds Motion  Graphics ft. spaceship & futuristic - Envato",
+            "imageUrl": "https://elements-resized.envatousercontent.com/elements-video-cover-images/files/bf7afeef-987d-4f09-ace4-58ecfc19db9f/inline_image_preview.jpg?w=500&cf_fit=cover&q=85&format=auto&s=7b067e372878ceddb62adc36c597374cb0cfe04baa4b69a5c09a333560f033fc",
+            "sourcePage": "https://elements.envato.com/small-spaceship-exploring-the-depths-of-space-thro-EZTTPUQ?srsltid=AY6E963jZEut302zr9UCZr1bsroj8-dw0wvJghraKDFQ6UxlO4BexNF0",
+            "width": 500,
+            "height": 281,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Futuristic Spaceship Flying through Nebula Galaxy Cosmic Exploration  Adventure Space Travel Wallpaper Background Stock Illustration -  Illustration of adventure, spaceship: 402883011",
+            "imageUrl": "https://thumbs.dreamstime.com/b/futuristic-spaceship-soars-vibrant-nebula-blending-cosmic-exploration-fantasy-art-celestial-journey-awaits-402883011.jpg",
+            "sourcePage": "https://www.dreamstime.com/futuristic-spaceship-soars-vibrant-nebula-blending-cosmic-exploration-fantasy-art-celestial-journey-awaits-image402883011",
+            "width": 800,
+            "height": 449,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG05",
@@ -6688,7 +6804,36 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-49c8-72a8-9c8d-e8637c4443ba",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Sci Fi Character Stock Illustrations – 2,209 Sci Fi Character Stock  Illustrations, Vectors & Clipart - Dreamstime",
+            "imageUrl": "https://thumbs.dreamstime.com/b/cute-chibi-character-cosplay-costume-design-no-style-large-eyes-cheerful-expression-stands-futuristic-cityscape-480631159.jpg",
+            "sourcePage": "https://www.dreamstime.com/illustration/sci-fi-character.html",
+            "width": 654,
+            "height": 900,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Chibi Space Explorer: A chibi a - Free AI Photo Generator - starryai",
+            "imageUrl": "https://r2.starryai.com/results/1050214377/d9d473a3-ddcc-4189-8cdf-82ac781b3c38.webp",
+            "sourcePage": "https://starryai.com/app/user/Jouha/creation/1050214377",
+            "width": 2048,
+            "height": 2560,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG06",
@@ -6708,7 +6853,36 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-53c2-77ef-ab32-43ee64e5b19c",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Stunning Sci-Fi Artwork 'Freighter' by Yuriy Mazurkin | Digital Art",
+            "imageUrl": "https://www.scififantasyhorror.co.uk/wp-content/uploads/2015/07/yuriy-mazurkin-freighter-artwork.jpg",
+            "sourcePage": "https://www.scififantasyhorror.co.uk/stunning-sci-fi-artwork-by-yuriy-mazurkin/",
+            "width": 1920,
+            "height": 968,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Space Freighter Concept Art | Space transport ship. Concept Ships,  Sectorial Transport, Concept Art ...",
+            "imageUrl": "https://i.pinimg.com/736x/2d/76/88/2d7688fa71f88c0820979a38056f32f7.jpg",
+            "sourcePage": "https://www.pinterest.com/pin/537406168030730101/",
+            "width": 736,
+            "height": 407,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG07",
@@ -6728,7 +6902,36 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-5457-76ed-858e-2de30a3db7ef",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "spaceship cockpit interior warm cluttered | Leonardo.Ai",
+            "imageUrl": "https://cdn.leonardo.ai/users/04cd0199-81cb-4b29-a3fa-b320c0895c4c/generations/1f12d70c-a835-6df0-a0d8-fc5b59e5414b/lucid-origin_spaceship_cockpit_interior_warm_cluttered_aesthetic_stickers_and_patches_on_ever-0.jpg",
+            "sourcePage": "https://app.leonardo.ai/generation/image/spaceship-cockpit-interior-warm-cluttered-9d6a25ae-7f87-4753-b988-61686a4ce3bc",
+            "width": 1024,
+            "height": 1024,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Game where I'm in a cozy spaceship just drifting through space :  r/GamesThatFeelLike",
+            "imageUrl": "https://preview.redd.it/cozy-space-station-apartments-v0-syqqr2viyuzc1.jpg?width=1080&crop=smart&auto=webp&s=de82d54c58a344934906b93393f1afc1db31c351",
+            "sourcePage": "https://www.reddit.com/r/GamesThatFeelLike/comments/1y52ltw/game_where_im_in_a_cozy_spaceship_just_drifting/",
+            "width": 1080,
+            "height": 605,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG08",
@@ -6748,7 +6951,36 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0b-549b-759b-b68b-afb36ac29e04",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "ArtStation - Abandoned Spaceship",
+            "imageUrl": "https://cdna.artstation.com/p/assets/images/images/003/572/874/large/nina-valinger-spaceship-night.jpg?1475148835",
+            "sourcePage": "https://www.artstation.com/artwork/VbgJb",
+            "width": 1920,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Abandoned Space Cruiser Drifting in Nebula with Salvage Ship Nearby Stock  Illustration - Illustration of cruiser, hull: 372880286",
+            "imageUrl": "https://thumbs.dreamstime.com/b/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-372880286.jpg",
+            "sourcePage": "https://www.dreamstime.com/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-image372880286",
+            "width": 800,
+            "height": 449,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D109-IMG09",
@@ -10133,10 +10365,10 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "search candidates only, not historical originals",
-    "searched": 43,
-    "withCandidates": 43,
-    "associations": 86,
-    "uniqueUrls": 82,
-    "credits": 86
+    "searched": 51,
+    "withCandidates": 51,
+    "associations": 102,
+    "uniqueUrls": 98,
+    "credits": 102
   }
 }
