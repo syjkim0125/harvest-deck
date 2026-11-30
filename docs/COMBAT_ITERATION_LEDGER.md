@@ -1,4 +1,6 @@
 # VOID CARAVAN — combat self-review campaign
+
+> CLOSED / HUMAN_REJECTED / HISTORICAL ONLY — 2026-11-30 CR-01 승인. 아래 실시간 액션 캠페인 규칙·다음 작업·레퍼런스는 현재 실행 지시가 아니다. [현재 실행 계약](DEV_EXECUTION_CONTRACT.md)과 GDD의 파티 턴제 전투를 따른다. 기존 10/10은 기술 이력으로만 보존.
 2026-11-29 KST. User asks to autonomously implement, compare against Hades/Absolum and improve about ten times before requesting their next playtest. P0b supersedes repeated user approval for provisional experiments, not the GDD approval rules. Baseline v0.7, merged #24 5562d06c16d4f87f614b6c62697f165b43f0cdaa, public SHA verified in Actions 46245177097. D01–D112 approved; D113 pending at setup; re-read latest decisions each run.
 
 ## Count
