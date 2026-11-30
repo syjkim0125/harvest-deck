@@ -1,4 +1,6 @@
 extends RefCounted
+const THORN_POSE=preload("res://src/thorn_pose.gd")
+var thorn_pose:=THORN_POSE.new()
 const RIG=preload("res://src/combat_pose.gd")
 const OLD_RIG=preload("res://tests/cycle05_pose.gd")
 var old_rig:=OLD_RIG.new()
@@ -107,6 +109,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		if o.get("luma",false):
 			p.y+=sin(g.time*4)*2
 			size.y+=sin(g.time*4)*2
+		if o.get("hostile",false) and not (n.test_mode and n.has_meta("cycle10_baseline")):
+			thorn_pose.paint(n,g,proj(THORN_POSE.anchor(g),cam,sz))
+			continue
 		if o.get("hostile",false):
 			if g.phase=="warn": size*=Vector2(1.08,0.78)
 			elif g.phase=="lunge": size*=Vector2(1.35,0.72) if g.attack_pattern=="sweep" else Vector2(1.2,0.9)
@@ -306,4 +311,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.16",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.17",Vector2(sz.x-53,sz.y-19),11,GOLD)

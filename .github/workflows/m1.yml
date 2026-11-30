@@ -45,6 +45,7 @@ jobs:
           godot --headless --script tests/test_pattern_variation.gd
           godot --headless --script tests/test_deck_edit.gd
           godot --headless --script tests/test_tactical_link.gd
+          godot --headless --script tests/test_combat_journey.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -202,11 +203,32 @@ jobs:
         with:
           name: cycle09-tactical-link-comparison
           path: game/build/tactical-link/
+      - name: Render cycle10 grounded enemy comparison
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: |
+          xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_grounded_enemy.gd
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("build/grounded-enemy")
+          for scenario in ("charge","sweep"):
+              a=json.loads((p/f"baseline-{scenario}.json").read_text())
+              b=json.loads((p/f"candidate-{scenario}.json").read_text())
+              assert a["trace"]==b["trace"]
+              assert max(b["visual_offset"])==0
+              if scenario=="charge":assert max(a["visual_offset"])>5
+          print("Cycle10 grounded enemy, same combat traces")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle10-grounded-enemy-comparison
+          path: game/build/grounded-enemy/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-tactical-link-v0.16"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-grounded-enemy-v0.17"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck
