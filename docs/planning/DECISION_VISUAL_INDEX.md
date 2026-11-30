@@ -228,7 +228,6 @@
 ## D36
 **C. 기초 숙련의 수치·안정성 개선 + 핵심 기술의 새로운 행동·해결 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d36).
 
-- 재검색 후보: [D36 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d36) — 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-36: 고대 유적 네 가지 해결 경로](visuals/36-skill-solution-paths.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (active).
 - 대화 이미지: [D36-IMG01](REFERENCE_GALLERY.md#d36-img01) 고대 유적 입구·수호 생물 · [D36-IMG02](REFERENCE_GALLERY.md#d36-img02) 전투 전문가 · [D36-IMG03](REFERENCE_GALLERY.md#d36-img03) 기술 전문가 · [D36-IMG04](REFERENCE_GALLERY.md#d36-img04) 생태·의학 전문가 · [D36-IMG05](REFERENCE_GALLERY.md#d36-img05) 탐색 전문가.
@@ -607,6 +606,7 @@
 ## D105
 **C. 통일된 회화적 시각 언어 + 지역별 생태·지형·빛·문화에 따른 고유 정체성** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d105).
 
+- 검토 통과 대체 참고: [D105 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d105) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (active) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (active).
 - 대화 이미지: [D105-IMG01](REFERENCE_GALLERY.md#d105-img01) 독립 아트 A · [D105-IMG02](REFERENCE_GALLERY.md#d105-img02) 독립 아트 A · [D105-IMG03](REFERENCE_GALLERY.md#d105-img03) 색상 변주 B · [D105-IMG04](REFERENCE_GALLERY.md#d105-img04) 색상 변주 B · [D105-IMG05](REFERENCE_GALLERY.md#d105-img05) 회화적 생태 C · [D105-IMG06](REFERENCE_GALLERY.md#d105-img06) 회화적 광물 C · [D105-IMG07](REFERENCE_GALLERY.md#d105-img07) 회화적 빙하 C · [D105-IMG08](REFERENCE_GALLERY.md#d105-img08) 발광 숲 · [D105-IMG09](REFERENCE_GALLERY.md#d105-img09) 광물 사막 · [D105-IMG10](REFERENCE_GALLERY.md#d105-img10) 빙하 · [D105-IMG11](REFERENCE_GALLERY.md#d105-img11) 부유 군도 · [D105-IMG12](REFERENCE_GALLERY.md#d105-img12) 문명 산업 · [D105-IMG13](REFERENCE_GALLERY.md#d105-img13) 회화적 깊이 · [D105-IMG14](REFERENCE_GALLERY.md#d105-img14) 빛과 색상 · [D105-IMG15](REFERENCE_GALLERY.md#d105-img15) 생태 개성 · [D105-IMG16](REFERENCE_GALLERY.md#d105-img16) 랜드마크.
@@ -626,45 +626,42 @@
 ## D108
 **C. 카드의 수집·구성 정체성 + 맥락별 간결한 실시간 손패** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d108).
 
+- 검토 통과 대체 참고: [D108 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d108) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-108: 상세 수집 카드와 항해·지상·작업별 간편 손패 비교](visuals/108-contextual-card-proposal.svg). 실제 아트 아님.
 - 대화 이미지: [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) 전통 손패 A · [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) 전통 카드 A · [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) 능력 아이콘 B · [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) 능력 아이콘 B · [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) 액션 덱 C · [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) 일러스트 카드 C · [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) 보호막 예시 · [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) 추진 예시 · [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) 탐지 예시 · [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) 항해 손패 · [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) 지상 손패 · [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) 작업 손패.
 
 ## D109
 **C+. 서사형 질문 기반 초기 클래스 + 추천 수락 혜택 + 히든 클래스 및 조건부 NPC 퀘스트 해금** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d109).
 
-- 재검색 후보: [D109 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d109) — 원본 동일성 미검증.
 - 대화 이미지: [D109-IMG01](REFERENCE_GALLERY.md#d109-img01) 랑그릿사 서사형 질문 · [D109-IMG02](REFERENCE_GALLERY.md#d109-img02) 배경 선택 · [D109-IMG03](REFERENCE_GALLERY.md#d109-img03) 초기 함선 · [D109-IMG04](REFERENCE_GALLERY.md#d109-img04) 세계관 도입 · [D109-IMG05](REFERENCE_GALLERY.md#d109-img05) 캐릭터 질문 · [D109-IMG06](REFERENCE_GALLERY.md#d109-img06) 함선 추천 · [D109-IMG07](REFERENCE_GALLERY.md#d109-img07) 첫 항해 · [D109-IMG08](REFERENCE_GALLERY.md#d109-img08) 조난 신호 질문 · [D109-IMG09](REFERENCE_GALLERY.md#d109-img09) 공명자 · [D109-IMG10](REFERENCE_GALLERY.md#d109-img10) 공허의 항해자 · [D109-IMG11](REFERENCE_GALLERY.md#d109-img11) 유물 기술자 · [D109-IMG12](REFERENCE_GALLERY.md#d109-img12) NPC 만남 · [D109-IMG13](REFERENCE_GALLERY.md#d109-img13) 숨은 의뢰 · [D109-IMG14](REFERENCE_GALLERY.md#d109-img14) 교감 행동 조건.
 
 ## D110
 **C. 자유로운 직업 해금 및 영구 숙련 보존 + 주 직업·보조 전문화 조합 + 제한적인 고유 능력 활성화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d110).
 
-- 재검색 후보: [D110 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d110) — 원본 동일성 미검증.
 - 대화 이미지: [D110-IMG01](REFERENCE_GALLERY.md#d110-img01) 초기 파일럿 · [D110-IMG02](REFERENCE_GALLERY.md#d110-img02) 공명자 해금 · [D110-IMG03](REFERENCE_GALLERY.md#d110-img03) 공명자와 파일럿 조합 · [D110-IMG04](REFERENCE_GALLERY.md#d110-img04) 캐릭터 프로필 · [D110-IMG05](REFERENCE_GALLERY.md#d110-img05) 생명의 공명 카드 · [D110-IMG06](REFERENCE_GALLERY.md#d110-img06) 생태 감지 카드 · [D110-IMG07](REFERENCE_GALLERY.md#d110-img07) 긴급 기동 카드.
 - 사용자 제공 원본: [D110-CAP01](REFERENCE_GALLERY.md#d110-cap01). 비공개 Library; 최종 아트 아님.
 
 ## D111
 **C. 공통의 짧은 항해 사건 + 직업·함선별 차별화된 해결 경로 + 자발적인 탐험과 우회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d111).
 
-- 재검색 후보: [D111 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d111) — 원본 동일성 미검증.
+- 검토 통과 대체 참고: [D111 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d111) — 과거 원본 동일성 미검증.
 - 대화 이미지: [D111-IMG01](REFERENCE_GALLERY.md#d111-img01) 정거장 출항 · [D111-IMG02](REFERENCE_GALLERY.md#d111-img02) 손상 함선 발견 · [D111-IMG03](REFERENCE_GALLERY.md#d111-img03) 파일럿 해결 · [D111-IMG04](REFERENCE_GALLERY.md#d111-img04) 엔지니어 해결 · [D111-IMG05](REFERENCE_GALLERY.md#d111-img05) 의무관 해결 · [D111-IMG06](REFERENCE_GALLERY.md#d111-img06) 공명자 해결 · [D111-IMG07](REFERENCE_GALLERY.md#d111-img07) 행성 신호 · [D111-IMG08](REFERENCE_GALLERY.md#d111-img08) 자발적 탐험.
 
 ## D112
 **C. 실제 세계의 사건·소문·발견 기반 목표 생성 + 선택적 개인 목표 추적 + 자유로운 모험 진행** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d112).
 
-- 재검색 후보: [D112 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d112) — 원본 동일성 미검증.
+- 검토 통과 대체 참고: [D112 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d112) — 과거 원본 동일성 미검증.
 - 대화 이미지: [D112-IMG01](REFERENCE_GALLERY.md#d112-img01) 젤다 환경 단서 · [D112-IMG02](REFERENCE_GALLERY.md#d112-img02) Subnautica 탐험 동기 · [D112-IMG03](REFERENCE_GALLERY.md#d112-img03) Starsector 세계 정보 · [D112-IMG04](REFERENCE_GALLERY.md#d112-img04) 여행자 소문 · [D112-IMG05](REFERENCE_GALLERY.md#d112-img05) 상인 교역 기회 · [D112-IMG06](REFERENCE_GALLERY.md#d112-img06) 낯선 생명체 발견 · [D112-IMG07](REFERENCE_GALLERY.md#d112-img07) 유물 연구 · [D112-IMG08](REFERENCE_GALLERY.md#d112-img08) 개인 항해 일지.
 
 ## D113
 **C. 직접 집필한 세계관·세력별 깊은 서사 + 자율적으로 변화하는 세계 사건 + 플레이어의 선택적 참여와 다양한 해결 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d113).
 
-- 재검색 후보: [D113 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d113) — 원본 동일성 미검증.
 - 외부 참고(사후 연결): [REF-47](REFERENCE_GALLERY.md#ref-47) Outer Wilds — Nomai statue (active).
 - 대화 이미지: [D113-IMG01](REFERENCE_GALLERY.md#d113-img01) Kenshi 독립 세계 · [D113-IMG02](REFERENCE_GALLERY.md#d113-img02) Bannerlord 세력 전쟁 · [D113-IMG03](REFERENCE_GALLERY.md#d113-img03) Outer Wilds 미스터리 · [D113-IMG04](REFERENCE_GALLERY.md#d113-img04) 사라진 문명 · [D113-IMG05](REFERENCE_GALLERY.md#d113-img05) 은하계 분쟁 · [D113-IMG06](REFERENCE_GALLERY.md#d113-img06) 생태계 사건 · [D113-IMG07](REFERENCE_GALLERY.md#d113-img07) 동료의 과거.
 
 ## D114
 **C. 실제 세계 상태의 변화 + 사건 중요도에 따른 기억·관계·평판의 차등 지속 + 회복과 새로운 기회** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d114).
 
-- 재검색 후보: [D114 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d114) — 원본 동일성 미검증.
 - 외부 참고(사후 연결): [REF-48](REFERENCE_GALLERY.md#ref-48) Shadow of War — Nemesis encounter candidate (deferred).
 - 대화 이미지: [D114-IMG01](REFERENCE_GALLERY.md#d114-img01) RDR2 NPC 반응 · [D114-IMG02](REFERENCE_GALLERY.md#d114-img02) RimWorld 기억·관계 · [D114-IMG03](REFERENCE_GALLERY.md#d114-img03) Shadow of War 재조우 · [D114-IMG04](REFERENCE_GALLERY.md#d114-img04) 부상 생명체 구조 · [D114-IMG05](REFERENCE_GALLERY.md#d114-img05) 생명체와 재회 · [D114-IMG06](REFERENCE_GALLERY.md#d114-img06) 신뢰 기반 발견 · [D114-IMG07](REFERENCE_GALLERY.md#d114-img07) 지원 전 정거장 · [D114-IMG08](REFERENCE_GALLERY.md#d114-img08) 지원 후 정거장.
 
