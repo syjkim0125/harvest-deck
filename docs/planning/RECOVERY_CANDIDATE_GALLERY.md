@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 19/317 · 후보 연결 38 · 고유 URL 36 · 보고된 사용량 38 credits.
+검색 시도 28/317 · 후보 연결 56 · 고유 URL 54 · 보고된 사용량 56 credits.
 
 ## D19
 
@@ -1264,16 +1264,56 @@ Outer Wilds 미스터리 — candidates-returned; 과거 원본 미확보.
 [Outer Wilds Review](<https://sea.ign.com/outer-wilds/149774/outer-wilds-review>) · [이미지 URL](<https://sm.ign.com/ign_ap/gallery/o/outer-wild/outer-wilds-review-screenshots_z8ya.jpg>) · 1920×1080 · 미검토 후보
 
 ### D113-IMG04
-사라진 문명 — 미검색; 과거 원본 미확보.
+사라진 문명 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![breathtaking sci fi visualization massive ring | Leonardo.Ai](<https://cdn.leonardo.ai/users/64524161-fba0-404f-9e66-dc93caa278ca/generations/1f167ed1-0db3-6eb0-98f2-de0badc39af6/lucid-origin_A_stunning_and_vibrant_cinematic_photo_of_A_breathtaking_sci%E2%80%91fi_visualization_-0.jpg>)
+
+[breathtaking sci fi visualization massive ring | Leonardo.Ai](<https://app.leonardo.ai/generation/image/breathtaking-sci-fi-visualization-massive-ring-ff9f87d8-4500-42e4-9228-fe77dfdbd02b>) · [이미지 URL](<https://cdn.leonardo.ai/users/64524161-fba0-404f-9e66-dc93caa278ca/generations/1f167ed1-0db3-6eb0-98f2-de0badc39af6/lucid-origin_A_stunning_and_vibrant_cinematic_photo_of_A_breathtaking_sci%E2%80%91fi_visualization_-0.jpg>) · 768×1344 · 미검토 후보
+
+![Cosmic Pantheon . . . . #blender3d #b3d #conceptart #digitalart  #environmentdesign #gameart #gamedev #leveldesign #3dart #ancientrome  #romanarchitecture #kitbash3d #unrealengine #visualdevelopment  ](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3607830877503309184>)
+
+[Cosmic Pantheon . . . . #blender3d #b3d #conceptart #digitalart  #environmentdesign #gameart #gamedev #leveldesign #3dart #ancientrome  #romanarchitecture #kitbash3d #unrealengine #visualdevelopment  ](<https://www.instagram.com/p/DIRlxOlRAU1/>) · [이미지 URL](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3607830877503309184>) · 1440×1800 · 미검토 후보
 
 ### D113-IMG05
-은하계 분쟁 — 미검색; 과거 원본 미확보.
+은하계 분쟁 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Space Ships Battle Over Alien Planet in 80s Books Style. Retro Science  Fiction Illustration. Generated AI. Stock Image - Image of asteroid,  intergalactic: 294139215](<https://thumbs.dreamstime.com/b/space-ships-battle-over-alien-planet-s-books-style-retro-science-fiction-illustration-generated-ai-space-ships-battle-over-294139215.jpg>)
+
+[Space Ships Battle Over Alien Planet in 80s Books Style. Retro Science  Fiction Illustration. Generated AI. Stock Image - Image of asteroid,  intergalactic: 294139215](<https://www.dreamstime.com/space-ships-battle-over-alien-planet-s-books-style-retro-science-fiction-illustration-generated-ai-space-ships-battle-over-image294139215>) · [이미지 URL](<https://thumbs.dreamstime.com/b/space-ships-battle-over-alien-planet-s-books-style-retro-science-fiction-illustration-generated-ai-space-ships-battle-over-294139215.jpg>) · 800×449 · 미검토 후보
+
+![Futuristic Scifi Battle Ships Hover Over An Alien Planet Stock Photo -  Download Image Now - iStock](<https://media.istockphoto.com/id/1277822133/photo/futuristic-scifi-battle-ships-hover-over-an-alien-planet.jpg?s=170667a&w=0&k=20&c=9lm7l0txJkH9fG3ub-jRMfIbOt9P9FA_675uUjKE2iE=>)
+
+[Futuristic Scifi Battle Ships Hover Over An Alien Planet Stock Photo -  Download Image Now - iStock](<https://www.istockphoto.com/photo/futuristic-scifi-battle-ships-hover-over-an-alien-planet-gm1277822133-376932655>) · [이미지 URL](<https://media.istockphoto.com/id/1277822133/photo/futuristic-scifi-battle-ships-hover-over-an-alien-planet.jpg?s=170667a&w=0&k=20&c=9lm7l0txJkH9fG3ub-jRMfIbOt9P9FA_675uUjKE2iE=>) · 549×315 · 미검토 후보
 
 ### D113-IMG06
-생태계 사건 — 미검색; 과거 원본 미확보.
+생태계 사건 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Enchanting Moonlit Forest: Bioluminescent Alien Landscape | AI Art  Generator | Easy-Peasy.AI](<https://media.easy-peasy.ai/2f631e13-5132-4dbf-868c-e8bcd8c37804/6ea07072-ab37-4663-a48f-f4b4f204e381.png>)
+
+[Enchanting Moonlit Forest: Bioluminescent Alien Landscape | AI Art  Generator | Easy-Peasy.AI](<https://easy-peasy.ai/ai-image-generator/images/surreal-moonlit-forest-enchanting-alien-landscape>) · [이미지 URL](<https://media.easy-peasy.ai/2f631e13-5132-4dbf-868c-e8bcd8c37804/6ea07072-ab37-4663-a48f-f4b4f204e381.png>) · 1024×1024 · 미검토 후보
+
+![Download Alien Meets Nature Image - Alien, Extraterrestrial, Forest |  StockCake](<https://images.stockcake.com/public/f/3/7/f378c41d-dffb-4acc-9e3a-3d841ab3d975/alien-meets-nature-stockcake.jpg>)
+
+[Download Alien Meets Nature Image - Alien, Extraterrestrial, Forest |  StockCake](<https://stockcake.com/i/alien-meets-nature_3709211_1494629>) · [이미지 URL](<https://images.stockcake.com/public/f/3/7/f378c41d-dffb-4acc-9e3a-3d841ab3d975/alien-meets-nature-stockcake.jpg>) · 1376×768 · 미검토 후보
 
 ### D113-IMG07
-동료의 과거 — 미검색; 과거 원본 미확보.
+동료의 과거 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Cozy Fantasy Spaceship Room Decor: Moving to Mars! 🚀](<https://www.tiktok.com/api/img/?itemId=7536294039021178143&location=0&aid=1988>)
+
+[Cozy Fantasy Spaceship Room Decor: Moving to Mars! 🚀](<https://www.tiktok.com/@pig_let312/video/7536294039021178143>) · [이미지 URL](<https://www.tiktok.com/api/img/?itemId=7536294039021178143&location=0&aid=1988>) · 1080×1554 · 미검토 후보
+
+![Download Cozy Space Pod Image - Spaceship, Cozy, Futuristic | StockCake](<https://images.stockcake.com/public/6/c/1/6c164be8-72bb-463e-a4c5-c351af611032_large/cozy-space-pod-stockcake.jpg>)
+
+[Download Cozy Space Pod Image - Spaceship, Cozy, Futuristic | StockCake](<https://stockcake.com/i/cozy-space-pod_1688638_1230700>) · [이미지 URL](<https://images.stockcake.com/public/6/c/1/6c164be8-72bb-463e-a4c5-c351af611032_large/cozy-space-pod-stockcake.jpg>) · 512×512 · 미검토 후보
 
 ## D114
 
@@ -1319,17 +1359,67 @@ Shadow of War 재조우 — candidates-returned; 과거 원본 미확보.
 [Nemesis | Middle-earth: Shadow of War Wiki | Fandom](<https://shadowofwar.fandom.com/wiki/Nemesis>) · [이미지 URL](<https://static.wikia.nocookie.net/middleearthshadowofmordor7723/images/3/35/Nemesis_Duel.png/revision/latest?cb=20140617183612>) · 1920×1080 · 미검토 후보
 
 ### D114-IMG04
-부상 생명체 구조 — 미검색; 과거 원본 미확보.
+부상 생명체 구조 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Brave Astronaut Boy Floating Above Alien Planet — Ernie-Image Turbo AI  Generator | Proxima Pictures](<https://proxima.art/sites/proxima/files/fast-media/Alla83/proxima_12dd854b63b6d7a8.jpg>)
+
+[Brave Astronaut Boy Floating Above Alien Planet — Ernie-Image Turbo AI  Generator | Proxima Pictures](<https://proxima.art/prompt/brave-astronaut-boy-floating-above-alien-planet>) · [이미지 URL](<https://proxima.art/sites/proxima/files/fast-media/Alla83/proxima_12dd854b63b6d7a8.jpg>) · 3072×4096 · 미검토 후보
+
+![Adorable Blue Alien in Red Spacesuit | Alien Landscape | AI Art Generator |  Easy-Peasy.AI](<https://media.easy-peasy.ai/021260e5-6d10-480e-b29b-1385a6753a44/b8498007-d581-4775-9c51-0bb15bacd82c.png>)
+
+[Adorable Blue Alien in Red Spacesuit | Alien Landscape | AI Art Generator |  Easy-Peasy.AI](<https://easy-peasy.ai/ai-image-generator/images/adorable-blue-alien-red-spacesuit-alien-landscape>) · [이미지 URL](<https://media.easy-peasy.ai/021260e5-6d10-480e-b29b-1385a6753a44/b8498007-d581-4775-9c51-0bb15bacd82c.png>) · 1024×1024 · 미검토 후보
 
 ### D114-IMG05
-생명체와 재회 — 미검색; 과거 원본 미확보.
+생명체와 재회 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Happy Alien Mushrooms - a Bundle of 25 of the Cutest, Happiest, Mushrooms  From Space - Etsy](<https://i.etsystatic.com/43416467/r/il/e95bec/5156808652/il_1080xN.5156808652_49ul.jpg>)
+
+[Happy Alien Mushrooms - a Bundle of 25 of the Cutest, Happiest, Mushrooms  From Space - Etsy](<https://www.etsy.com/listing/1523819594/happy-alien-mushrooms-a-bundle-of-25-of>) · [이미지 URL](<https://i.etsystatic.com/43416467/r/il/e95bec/5156808652/il_1080xN.5156808652_49ul.jpg>) · 1080×1620 · 미검토 후보
+
+![Enchanted forest with glowing mushrooms illustration - Pixabay](<https://cdn.pixabay.com/photo/2024/05/16/22/50/alien-8767060_1280.png>)
+
+[Enchanted forest with glowing mushrooms illustration - Pixabay](<https://pixabay.com/illustrations/alien-forest-mushroom-nature-8767060/>) · [이미지 URL](<https://cdn.pixabay.com/photo/2024/05/16/22/50/alien-8767060_1280.png>) · 1280×876 · 미검토 후보
 
 ### D114-IMG06
-신뢰 기반 발견 — 미검색; 과거 원본 미확보.
+신뢰 기반 발견 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![A bunny astronaut exploring a bioluminescent alien jungle. Retro-futuristic  sci-fi, botanical illustration style, vibrant colors.](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10232184263896944>)
+
+[A bunny astronaut exploring a bioluminescent alien jungle. Retro-futuristic  sci-fi, botanical illustration style, vibrant colors.](<https://www.facebook.com/groups/200866236011250/posts/962474119850454/>) · [이미지 URL](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10232184263896944>) · 2016×1152 · 미검토 후보
+
+![Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>)
+
+[Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://stock.adobe.com/images/astronaut-boy-exploring-glowing-alien-mushrooms-in-fantasy-forest/1933346178>) · [이미지 URL](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>) · 1000×558 · 미검토 후보
 
 ### D114-IMG07
-지원 전 정거장 — 미검색; 과거 원본 미확보.
+지원 전 정거장 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Abandoned Space Station Challenge | CG Boost](<https://cdn.prod.website-files.com/623c638db44cf48bda21c5e1/625e81addf7e0f35287300f7_marco-gorlei-the-grave.jpg>)
+
+[Abandoned Space Station Challenge | CG Boost](<https://www.cgboost.com/challenges/abandoned-space-station-challenge>) · [이미지 URL](<https://cdn.prod.website-files.com/623c638db44cf48bda21c5e1/625e81addf7e0f35287300f7_marco-gorlei-the-grave.jpg>) · 1920×1080 · 미검토 후보
+
+![Abandoned space station, Sviatoslav Gerasimchuk](<https://i.pinimg.com/736x/b1/3c/97/b13c97519bc490e027e57096750cc61c.jpg>)
+
+[Abandoned space station, Sviatoslav Gerasimchuk](<https://www.pinterest.com/pin/abandoned-space-station-art-by-sviatoslav-gerasimchuk--7881368091983119/>) · [이미지 URL](<https://i.pinimg.com/736x/b1/3c/97/b13c97519bc490e027e57096750cc61c.jpg>) · 736×736 · 미검토 후보
 
 ### D114-IMG08
-지원 후 정거장 — 미검색; 과거 원본 미확보.
+지원 후 정거장 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Orbital Outpost: Concept renders for a space station, created with  Midjourney.](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=7680362832027745>)
+
+[Orbital Outpost: Concept renders for a space station, created with  Midjourney.](<https://www.facebook.com/groups/officialmidjourney/posts/579681617656740/>) · [이미지 URL](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=7680362832027745>) · 1933×2048 · 미검토 후보
+
+![Colorful Spaceship Matte Art Print, Sci-Fi Spacecraft Poster, Retro Futuristic Aircraft Illustration, Galactic Adventure Wall Decor](<https://i.etsystatic.com/54945168/r/il/69cc27/6645325381/il_fullxfull.6645325381_i3wc.jpg>)
+
+[Colorful Spaceship Matte Art Print, Sci-Fi Spacecraft Poster, Retro Futuristic Aircraft Illustration, Galactic Adventure Wall Decor](<https://www.etsy.com/listing/1864683555/colorful-spaceship-matte-art-print-sci>) · [이미지 URL](<https://i.etsystatic.com/54945168/r/il/69cc27/6645325381/il_fullxfull.6645325381_i3wc.jpg>) · 3000×3000 · 미검토 후보
 

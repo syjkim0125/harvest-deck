@@ -7727,7 +7727,36 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-6320-711a-b682-fc3ae7b6dcb6",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "breathtaking sci fi visualization massive ring | Leonardo.Ai",
+            "imageUrl": "https://cdn.leonardo.ai/users/64524161-fba0-404f-9e66-dc93caa278ca/generations/1f167ed1-0db3-6eb0-98f2-de0badc39af6/lucid-origin_A_stunning_and_vibrant_cinematic_photo_of_A_breathtaking_sci%E2%80%91fi_visualization_-0.jpg",
+            "sourcePage": "https://app.leonardo.ai/generation/image/breathtaking-sci-fi-visualization-massive-ring-ff9f87d8-4500-42e4-9228-fe77dfdbd02b",
+            "width": 768,
+            "height": 1344,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Cosmic Pantheon . . . . #blender3d #b3d #conceptart #digitalart  #environmentdesign #gameart #gamedev #leveldesign #3dart #ancientrome  #romanarchitecture #kitbash3d #unrealengine #visualdevelopment  #worldbuilding #romanhistory #romansci-fi #scifiart ...",
+            "imageUrl": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3607830877503309184",
+            "sourcePage": "https://www.instagram.com/p/DIRlxOlRAU1/",
+            "width": 1440,
+            "height": 1800,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D113-IMG05",
@@ -7747,7 +7776,36 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-634b-717c-95ad-1112fa0851b8",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Space Ships Battle Over Alien Planet in 80s Books Style. Retro Science  Fiction Illustration. Generated AI. Stock Image - Image of asteroid,  intergalactic: 294139215",
+            "imageUrl": "https://thumbs.dreamstime.com/b/space-ships-battle-over-alien-planet-s-books-style-retro-science-fiction-illustration-generated-ai-space-ships-battle-over-294139215.jpg",
+            "sourcePage": "https://www.dreamstime.com/space-ships-battle-over-alien-planet-s-books-style-retro-science-fiction-illustration-generated-ai-space-ships-battle-over-image294139215",
+            "width": 800,
+            "height": 449,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Futuristic Scifi Battle Ships Hover Over An Alien Planet Stock Photo -  Download Image Now - iStock",
+            "imageUrl": "https://media.istockphoto.com/id/1277822133/photo/futuristic-scifi-battle-ships-hover-over-an-alien-planet.jpg?s=170667a&w=0&k=20&c=9lm7l0txJkH9fG3ub-jRMfIbOt9P9FA_675uUjKE2iE=",
+            "sourcePage": "https://www.istockphoto.com/photo/futuristic-scifi-battle-ships-hover-over-an-alien-planet-gm1277822133-376932655",
+            "width": 549,
+            "height": 315,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D113-IMG06",
@@ -7767,7 +7825,36 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-63ae-767e-9a02-25d6c3cec609",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Enchanting Moonlit Forest: Bioluminescent Alien Landscape | AI Art  Generator | Easy-Peasy.AI",
+            "imageUrl": "https://media.easy-peasy.ai/2f631e13-5132-4dbf-868c-e8bcd8c37804/6ea07072-ab37-4663-a48f-f4b4f204e381.png",
+            "sourcePage": "https://easy-peasy.ai/ai-image-generator/images/surreal-moonlit-forest-enchanting-alien-landscape",
+            "width": 1024,
+            "height": 1024,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Download Alien Meets Nature Image - Alien, Extraterrestrial, Forest |  StockCake",
+            "imageUrl": "https://images.stockcake.com/public/f/3/7/f378c41d-dffb-4acc-9e3a-3d841ab3d975/alien-meets-nature-stockcake.jpg",
+            "sourcePage": "https://stockcake.com/i/alien-meets-nature_3709211_1494629",
+            "width": 1376,
+            "height": 768,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D113-IMG07",
@@ -7787,7 +7874,36 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-646c-77ba-916a-3f2216ac8fac",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Cozy Fantasy Spaceship Room Decor: Moving to Mars! 🚀",
+            "imageUrl": "https://www.tiktok.com/api/img/?itemId=7536294039021178143&location=0&aid=1988",
+            "sourcePage": "https://www.tiktok.com/@pig_let312/video/7536294039021178143",
+            "width": 1080,
+            "height": 1554,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Download Cozy Space Pod Image - Spaceship, Cozy, Futuristic | StockCake",
+            "imageUrl": "https://images.stockcake.com/public/6/c/1/6c164be8-72bb-463e-a4c5-c351af611032_large/cozy-space-pod-stockcake.jpg",
+            "sourcePage": "https://stockcake.com/i/cozy-space-pod_1688638_1230700",
+            "width": 512,
+            "height": 512,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D114-IMG01",
@@ -7954,7 +8070,36 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-6396-761d-b26e-156c16213ec8",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Brave Astronaut Boy Floating Above Alien Planet — Ernie-Image Turbo AI  Generator | Proxima Pictures",
+            "imageUrl": "https://proxima.art/sites/proxima/files/fast-media/Alla83/proxima_12dd854b63b6d7a8.jpg",
+            "sourcePage": "https://proxima.art/prompt/brave-astronaut-boy-floating-above-alien-planet",
+            "width": 3072,
+            "height": 4096,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Adorable Blue Alien in Red Spacesuit | Alien Landscape | AI Art Generator |  Easy-Peasy.AI",
+            "imageUrl": "https://media.easy-peasy.ai/021260e5-6d10-480e-b29b-1385a6753a44/b8498007-d581-4775-9c51-0bb15bacd82c.png",
+            "sourcePage": "https://easy-peasy.ai/ai-image-generator/images/adorable-blue-alien-red-spacesuit-alien-landscape",
+            "width": 1024,
+            "height": 1024,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D114-IMG05",
@@ -7974,7 +8119,36 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-688e-7002-93d7-0dc94c130cb7",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Happy Alien Mushrooms - a Bundle of 25 of the Cutest, Happiest, Mushrooms  From Space - Etsy",
+            "imageUrl": "https://i.etsystatic.com/43416467/r/il/e95bec/5156808652/il_1080xN.5156808652_49ul.jpg",
+            "sourcePage": "https://www.etsy.com/listing/1523819594/happy-alien-mushrooms-a-bundle-of-25-of",
+            "width": 1080,
+            "height": 1620,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Enchanted forest with glowing mushrooms illustration - Pixabay",
+            "imageUrl": "https://cdn.pixabay.com/photo/2024/05/16/22/50/alien-8767060_1280.png",
+            "sourcePage": "https://pixabay.com/illustrations/alien-forest-mushroom-nature-8767060/",
+            "width": 1280,
+            "height": 876,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D114-IMG06",
@@ -7994,7 +8168,36 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-6a2d-724d-8b09-0bd1303477ac",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "A bunny astronaut exploring a bioluminescent alien jungle. Retro-futuristic  sci-fi, botanical illustration style, vibrant colors.",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10232184263896944",
+            "sourcePage": "https://www.facebook.com/groups/200866236011250/posts/962474119850454/",
+            "width": 2016,
+            "height": 1152,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock",
+            "imageUrl": "https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg",
+            "sourcePage": "https://stock.adobe.com/images/astronaut-boy-exploring-glowing-alien-mushrooms-in-fantasy-forest/1933346178",
+            "width": 1000,
+            "height": 558,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D114-IMG07",
@@ -8014,7 +8217,36 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-6ab3-77fd-ac96-30bf9c190c9c",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Abandoned Space Station Challenge | CG Boost",
+            "imageUrl": "https://cdn.prod.website-files.com/623c638db44cf48bda21c5e1/625e81addf7e0f35287300f7_marco-gorlei-the-grave.jpg",
+            "sourcePage": "https://www.cgboost.com/challenges/abandoned-space-station-challenge",
+            "width": 1920,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Abandoned space station, Sviatoslav Gerasimchuk",
+            "imageUrl": "https://i.pinimg.com/736x/b1/3c/97/b13c97519bc490e027e57096750cc61c.jpg",
+            "sourcePage": "https://www.pinterest.com/pin/abandoned-space-station-art-by-sviatoslav-gerasimchuk--7881368091983119/",
+            "width": 736,
+            "height": 736,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D114-IMG08",
@@ -8034,7 +8266,36 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a09-71cd-72d8-ab64-82b1f2ed1737",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Orbital Outpost: Concept renders for a space station, created with  Midjourney.",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=7680362832027745",
+            "sourcePage": "https://www.facebook.com/groups/officialmidjourney/posts/579681617656740/",
+            "width": 1933,
+            "height": 2048,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Colorful Spaceship Matte Art Print, Sci-Fi Spacecraft Poster, Retro Futuristic Aircraft Illustration, Galactic Adventure Wall Decor",
+            "imageUrl": "https://i.etsystatic.com/54945168/r/il/69cc27/6645325381/il_fullxfull.6645325381_i3wc.jpg",
+            "sourcePage": "https://www.etsy.com/listing/1864683555/colorful-spaceship-matte-art-print-sci",
+            "width": 3000,
+            "height": 3000,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     }
   ],
   "diagrams": [
@@ -9437,10 +9698,10 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "search candidates only, not historical originals",
-    "searched": 19,
-    "withCandidates": 19,
-    "associations": 38,
-    "uniqueUrls": 36,
-    "credits": 38
+    "searched": 28,
+    "withCandidates": 28,
+    "associations": 56,
+    "uniqueUrls": 54,
+    "credits": 56
   }
 }
