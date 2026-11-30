@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "repositoryVisibility": "public",
-  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분. D116 C 승인; 기존 검토 통과 참고 연결, 신규 이미지 검색/표시 없음; 원본 집계 변경 없음. D117 C 승인; 기존 대화 인라인 도식 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D118 C 승인; 기존 인터랙티브 설정 예시의 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D119 C 승인; 기존 A/B/C 진형 비교 도식 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D120 C 승인; A/B/C 비교 및 배치 편집 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D121 C 승인; A/B/C 비교 및 카드 연계 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D122 C 승인; A/B/C 비교 및 덱 배분 편집 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D123 C 승인; A/B/C 비교 및 손패 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음.",
+  "note": "외부 URL은 사후 주제 연결; 원격 렌더링·바이트·재호스팅 권리 미검증. 대화 검색 기록은 원본 이미지 아님. SVG는 설명용 시안. 승인 여부는 DECISION_HISTORY 기준. 사용자 선호와 최종 아트 승인 구분. D116 C 승인; 기존 검토 통과 참고 연결, 신규 이미지 검색/표시 없음; 원본 집계 변경 없음. D117 C 승인; 기존 대화 인라인 도식 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D118 C 승인; 기존 인터랙티브 설정 예시의 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D119 C 승인; 기존 A/B/C 진형 비교 도식 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D120 C 승인; A/B/C 비교 및 배치 편집 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D121 C 승인; A/B/C 비교 및 카드 연계 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D122 C 승인; A/B/C 비교 및 덱 배분 편집 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D123 C 승인; A/B/C 비교 및 손패 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음. D124 C 승인; A/B/C 비교 및 단일 턴 예시 정적 SVG 재구성 보존, 신규 외부 이미지 검색 없음; 원본 회수 집계 변경 없음.",
   "entries": [
     {
       "id": "REF-01",
@@ -12089,6 +12089,17 @@
       "purpose": "공용 드로우·다양성 보정·카드 순환 비교 및 손패 예시",
       "mappingEvidence": "2026-11-30 static reconstruction of prior A/B/C draw diagrams and hand interaction default state",
       "status": "local SVG; explanatory reconstruction; A/B rejected alternatives, C direction only; draw counts and UI unapproved",
+      "archiveClass": "local_generated_diagram"
+    },
+    {
+      "id": "SVG-D124",
+      "decisionIds": [
+        "D124"
+      ],
+      "path": "docs/planning/visuals/124-turn-economy-proposal.svg",
+      "purpose": "파티 턴·공용 에너지·특수 자원 비교와 단일 턴 예시",
+      "mappingEvidence": "2026-11-30 static reconstruction of prior A/B/C turn economy diagrams and single-turn interaction default state",
+      "status": "local SVG; explanatory reconstruction; A/B rejected alternatives, C direction only; resources and UI unapproved",
       "archiveClass": "local_generated_diagram"
     }
   ],
