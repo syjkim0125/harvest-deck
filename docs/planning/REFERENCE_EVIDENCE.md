@@ -2,7 +2,7 @@
 2026-11-26 기록 · 2026-11-27 재감사: 아래 기존 장면 설명과 당시 열람 상태는 역사 기록이며 이번에 개별 이미지 파일을 재검증한 것은 아니다. 아래 4개는 이전에 등록한 외부 참고 이미지 URL이다. 2026-11-26 감사에서 출처 페이지(공식 Steam, Multiplayer.it, Nostick, GamingOnLinux)는 열람 확인했으나 각 이미지 파일의 정확한 일치·렌더링은 별도 확인 필요. 이전 채팅에서 자동 검색으로 보여준 이미지와 동일하다고 단정하지 않는다. 원격 이미지는 변경/차단 가능. 권리자 원본 게임 에셋으로 사용하거나 재배포하지 않으며 문서에는 원격 참조와 출처를 기록한다. [기존 이미지 보드 23개 참조](../VISUAL_REFERENCE_BOARD.md) · [레퍼런스 상세](REFERENCES.md).
 
 ## IMG-NEW-01 — Starsector — top-down combat
-![Starsector — top-down combat](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg)
+[Starsector — top-down combat — 과거 출처 기록](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg)
 
 - 권리자/게시처: Fractal Softworks; GamingOnLinux 게시 이미지
 - [이미지 출처 페이지](https://www.gamingonlinux.com/2018/11/open-world-single-player-space-combat-rpg-starsector-has-a-major-new-release-out-and-its-awesome/) · [직접 이미지](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg)
@@ -10,7 +10,7 @@
 - 상태: 출처 페이지 열람 확인, 개별 이미지 URL/장면 일치 및 렌더링 미검증. 로컬 원본 복제/실제 게임 플레이/동영상 시간코드 검증 아님.
 
 ## IMG-NEW-02 — Tunic — isometric ruins
-![Tunic — isometric ruins](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg)
+[Tunic — isometric ruins — 과거 출처 기록](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg)
 
 - 권리자/게시처: TUNIC Team/Finji; Multiplayer.it 인터뷰 게시 이미지
 - [이미지 출처 페이지](https://multiplayer.it/articoli/tunic-intervista-andrew-shouldice.html) · [직접 이미지](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg)
@@ -18,7 +18,7 @@
 - 상태: 출처 페이지 열람 확인, 개별 이미지 URL/장면 일치 및 렌더링 미검증. 로컬 원본 복제/실제 게임 플레이/동영상 시간코드 검증 아님.
 
 ## IMG-NEW-03 — Hades II — quarter-view combat
-![Hades II — quarter-view combat](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg)
+[Hades II — quarter-view combat — 과거 출처 기록](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg)
 
 - 권리자/게시처: Supergiant Games; Nostick 게시 Early Access 이미지
 - [이미지 출처 페이지](https://www.nostick.fr/articles-2024-mai-1005-hades-ii-divin-et-diabolique/) · [직접 이미지](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg)
@@ -26,7 +26,7 @@
 - 상태: 출처 페이지 열람 확인, 개별 이미지 URL/장면 일치 및 렌더링 미검증. 로컬 원본 복제/실제 게임 플레이/동영상 시간코드 검증 아님.
 
 ## IMG-NEW-04 — Absolum — attack impact
-![Absolum — attack impact](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757)
+[Absolum — attack impact — 과거 출처 기록](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757)
 
 - 권리자/게시처: Dotemu/Guard Crush/Supamonks; Steam 공식 게시 이미지
 - [이미지 출처 페이지](https://store.steampowered.com/app/1904480/Absolum/) · [직접 이미지](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757)
@@ -69,35 +69,38 @@
 실제 이미지 검색 결과에서 표시·URL 확인. 파일 다운로드/재호스팅 권리·정확한 원본 채팅 동일성 미확인. 정지 이미지에서 실제 타이밍/시스템 결과는 판정하지 않는다. [적용 연구](FUN_FIRST_DESIGN_STUDY.md).
 
 ### REF-39 — Absolum — contact silhouette
-![Absolum — contact silhouette](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg)
+[Absolum — contact silhouette — 과거 출처 기록](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg)
 - [원본 페이지](https://ps.playstation.com/M06wYT9MQa) · [직접 이미지](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg) · PlayStation 상품 페이지의 공식 홍보 게임 장면. 공격자의 자세, 길게 이어지는 발광 궤적과 충돌 지점 대비. 실제 프레임 타이밍은 미확인. 연결 D23, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-40 — Hades II — readable attack area
-![Hades II — readable attack area](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
+[Hades II — readable attack area — 과거 출처 기록](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
 - [원본 페이지](https://www.jeuxvideo.com/news/1882761/hades-2-5-choses-que-j-aurais-aime-savoir-avant-de-commencer-a-jouer-a-l-acces-anticipe.htm) · [직접 이미지](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png) · Jeuxvideo 기사 게임 화면, EA 버전. 쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음. 연결 D20, D23, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-41 — Zelda BOTW — landmark and terrain
-![Zelda BOTW — landmark and terrain](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png)
+[Zelda BOTW — landmark and terrain — 과거 출처 기록](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png)
 - [원본 페이지](https://www.superjumpmagazine.com/the-legend-of-zelda-breath-of-the-wild-review/) · [직접 이미지](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png) · SUPERJUMP 리뷰 스크린샷. 설원 지형과 주황 발광 유적의 대비, 멀리서 목적을 추론하는 시각적 유인. 사당 복제 금지. 연결 D11, D19, D25, D29, D101, D105. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-42 — Subnautica — glowing cave and scanner
-![Subnautica — glowing cave and scanner](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1)
+[Subnautica — glowing cave and scanner — 과거 출처 기록](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1)
 - [원본 페이지](https://waytoomany.games/2018/03/12/review-subnautica-pc/) · [직접 이미지](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1) · WayTooManyGames 2018 PC 리뷰 스크린샷. 빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님. 연결 D19, D24, D25, D29, D101, D105. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-43 — Space Haven — jobs and physical facilities
-![Space Haven — jobs and physical facilities](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/)
+[Space Haven — jobs and physical facilities — 과거 출처 기록](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/)
 - [원본 페이지](https://steamcommunity.com/sharedfiles/filedetails/?id=2105271294) · [직접 이미지](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/) · Steam 커뮤니티 사용자 가이드 스크린샷. 작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지. 연결 D42, D43, D46, D47, D49, D102. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-44 — DAVE THE DIVER — capture and recovery
-![DAVE THE DIVER — capture and recovery](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg)
+[DAVE THE DIVER — capture and recovery — 과거 출처 기록](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg)
 - [원본 페이지](https://www.mhnse.com/news/articleView.html?idxno=153730) · [직접 이미지](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg) · MHN 기사 게임 화면. 직접 채집 시 조작과 보상의 연결; REF-04 식당 화면과 짝지어 획득→활용→다음 탐험 비교. 강제 낮밤 금지. 연결 D26, D27, D28, D29, D50, D68. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-45 — Chainsaw Juice King — promotional action preview
-![Chainsaw Juice King — promotional action preview](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840)
+[Chainsaw Juice King — promotional action preview — 과거 출처 기록](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840)
 - [원본 페이지](https://blog.say.games/posts/saygames-reports-300-million-in-idle-arcades-revenue-partners-with-loadcomplete-to-launch-chainsaw-juice-king) · [직접 이미지](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840) · SayGames 공식 홍보 이미지; 합성 홍보물. 귀여운 실루엣, 절단 결과의 시각적 즉시성 후보. 실제 연속 타격·진동·화면 흔들림은 원본 영상 검증 필요; 과일게임/체인소 시스템 복원 금지. 연결 D23, D26, D94, D106. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 ### REF-46 — Space Haven — work and character state
-![Space Haven — work and character state](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
+[Space Haven — work and character state — 과거 출처 기록](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
 - [원본 페이지](https://www.eneba.com/hub/games/games-like-rimworld/) · [직접 이미지](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg) · Eneba 비교 기사 게임 스크린샷. 시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지. 연결 D38, D41, D42, D44, D46, D102. 신규 보충 자료, 바이트 미확보, 최종 아트 미승인.
 
 REF-04 동일 이미지 URL(닌텐도 식당 장면) 검색 표시 재확인: [출처](https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/DAVE-THE-DIVER-2439847.html) · [이미지](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). Bugbyte Press 페이지 직접 open 404; Steam 공식 업데이트로 업무 우선순위 보강, 원본 압축 파일 미확보. MINTROCKET 공식 PR 본문 탐험→식당→재투자 확인. Chainsaw Juice King 공식 소개 및 홍보물 확인, 실제 타격 영상 미확인.
+
+
+> 2026-11-30 재감사 이후 이 페이지는 역사적 출처 증거만 보존하며 이미지 직접 삽입을 제거했다. 최신 검토 통과 여부와 제한 범위는 [현재 갤러리](REFERENCE_GALLERY.md), [재감사](VISUAL_REAUDIT_20261130.md)를 따른다. 기존 장면 설명을 최신 이미지 검증 또는 채택 지시로 사용하지 않는다.

@@ -6,7 +6,7 @@
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 120개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개는 원격 임베드(렌더링·권리·바이트 미검증), 대화 참조 317건은 원본 상태를 표시. 과거 표시 이미지와 동일성 미확인. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 22개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 317건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -31,343 +31,319 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 
 ## 현재 기획 참고 이미지
 
-### REF-01
-**Mount & Blade II: Bannerlord** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D04](DECISION_VISUAL_INDEX.md#d04) · [D05](DECISION_VISUAL_INDEX.md#d05) · [D16](DECISION_VISUAL_INDEX.md#d16) · [D30](DECISION_VISUAL_INDEX.md#d30) · [D31](DECISION_VISUAL_INDEX.md#d31) · [D34](DECISION_VISUAL_INDEX.md#d34)
-
-![Mount & Blade II: Bannerlord](https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg)
-
-세력·인물·재기·배경과 성장 비교; 홍보 이미지 자체로 세부 UI 확인 불가. Mount & Blade II: Bannerlord — 이미지 출처: Steam / TaleWorlds 공식 프로모션 이미지. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg). not downloaded; not verified for public rehosting.
-
-### REF-02
-**EVE Online** · [D03](DECISION_VISUAL_INDEX.md#d03) · [D05](DECISION_VISUAL_INDEX.md#d05) · [D17](DECISION_VISUAL_INDEX.md#d17)
-
-![EVE Online](https://content.eveonline.com/www/newssystem/media/67273/1/Kronos.jpg)
-
-우주 세력과 함선 규모 비교; MMO 제외. EVE Online — 이미지 출처: EVE Online 공식 뉴스 이미지 (CCP). [원본 주소](https://content.eveonline.com/www/newssystem/media/67273/1/Kronos.jpg). not downloaded; not verified for public rehosting.
-
-### REF-03
-**Assassin’s Creed IV: Black Flag** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D11](DECISION_VISUAL_INDEX.md#d11) · [D12](DECISION_VISUAL_INDEX.md#d12) · [D15](DECISION_VISUAL_INDEX.md#d15)
-
-![Assassin’s Creed IV: Black Flag](https://mperials.com/images/screenshots/assassins-creed-iv-black-flag-illustrious-pirates-pack/original/sc7zd1.jpg)
-
-항해·관찰·조우·승선 비교; 3D/해적 미술 제외. Assassin’s Creed IV: Black Flag — 이미지 출처: MPERIALS에 게시된 Ubisoft 게임 스크린샷. [원본 주소](https://mperials.com/images/screenshots/assassins-creed-iv-black-flag-illustrious-pirates-pack/original/sc7zd1.jpg). not downloaded; not verified for public rehosting.
-
-### REF-05
-**Absolum** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
-
-![Absolum](https://cdn.akamai.steamstatic.com/steam/apps/1904480/header.jpg)
-
-액션 표현 원리; 홍보 이미지는 타이밍 증거 아님. Absolum — 이미지 출처: Steam / Dotemu 공식 프로모션 이미지; 게임플레이는 공식 Press Kit 참조. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/1904480/header.jpg). not downloaded; not verified for public rehosting.
-
-### REF-06
-**RimWorld** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D04](DECISION_VISUAL_INDEX.md#d04) · [D17](DECISION_VISUAL_INDEX.md#d17) · [D33](DECISION_VISUAL_INDEX.md#d33) · [D35](DECISION_VISUAL_INDEX.md#d35)
-
-![RimWorld](https://rimworldgame.com/biotech/screenshots/impids.jpg)
-
-동료·역할 보완·자율 작업 원리. RimWorld — 이미지 출처: RimWorld 공식 스크린샷 (Ludeon). [원본 주소](https://rimworldgame.com/biotech/screenshots/impids.jpg). not downloaded; not verified for public rehosting.
-
 ### REF-07
 **Uncharted Waters Origin** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D03](DECISION_VISUAL_INDEX.md#d03) · [D11](DECISION_VISUAL_INDEX.md#d11) · [D12](DECISION_VISUAL_INDEX.md#d12) · [D32](DECISION_VISUAL_INDEX.md#d32)
 
 ![Uncharted Waters Origin](https://jolstatic.fr/www/captures/6693/1/161971.jpg)
 
-직접 항해·발견·교역·함선 선택. Uncharted Waters Origin — 이미지 출처: JeuxOnLine 게임 스크린샷 (LINE Games 제공 타이틀). [원본 주소](https://jolstatic.fr/www/captures/6693/1/161971.jpg). not downloaded; not verified for public rehosting.
-
-### REF-12
-**Langrisser I & II** · [D30](DECISION_VISUAL_INDEX.md#d30) · [D31](DECISION_VISUAL_INDEX.md#d31)
-
-![Langrisser I & II](https://cdn.akamai.steamstatic.com/steam/apps/1060220/ss_5a60f8b41afb5e1f74406d0560c285648968b79f.1920x1080.jpg?t=1668469958)
-
-성향 질문/초기 프로필 비교; 해당 장면 여부 미검증. Langrisser I & II — 이미지 출처: Steam / NIS America 게임 스크린샷. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/1060220/ss_5a60f8b41afb5e1f74406d0560c285648968b79f.1920x1080.jpg?t=1668469958). not downloaded; not verified for public rehosting.
+항해 화면의 직접 이동 방향·주변 항구 거리 및 남은 항해 정보 표시만. 3D 카메라와 과밀 HUD는 제외. Uncharted Waters Origin — 이미지 출처: JeuxOnLine 게임 스크린샷 (LINE Games 제공 타이틀). [원본 주소](https://jolstatic.fr/www/captures/6693/1/161971.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-17
 **Cut the Rope** · [D08](DECISION_VISUAL_INDEX.md#d08) · [D21](DECISION_VISUAL_INDEX.md#d21)
 
 ![Cut the Rope](https://cdn.mobygames.com/screenshots/7040818-cut-the-rope-android-the-spiders-are-gonna-get-that-candy.png)
 
-직관 터치·설명 최소화. Cut the Rope — 이미지 출처: MobyGames의 ZeptoLab 원작 게임 스크린샷. [원본 주소](https://cdn.mobygames.com/screenshots/7040818-cut-the-rope-android-the-spiders-are-gonna-get-that-candy.png). not downloaded; not verified for public rehosting.
+사탕·줄·장애물·목표가 한눈에 읽히는 최소 UI, 터치 행동의 시각적 단서. 퍼즐 규칙과 원작 아트 제외. Cut the Rope — 이미지 출처: MobyGames의 ZeptoLab 원작 게임 스크린샷. [원본 주소](https://cdn.mobygames.com/screenshots/7040818-cut-the-rope-android-the-spiders-are-gonna-get-that-candy.png). not downloaded; not verified for public rehosting.
 
 ### REF-18
 **Starsector — top-down combat** · [D03](DECISION_VISUAL_INDEX.md#d03) · [D07](DECISION_VISUAL_INDEX.md#d07) · [D12](DECISION_VISUAL_INDEX.md#d12) · [D13](DECISION_VISUAL_INDEX.md#d13) · [D14](DECISION_VISUAL_INDEX.md#d14) · [D17](DECISION_VISUAL_INDEX.md#d17) · [D32](DECISION_VISUAL_INDEX.md#d32)
 
 ![Starsector — top-down combat](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg)
 
-탑다운 함선·거리·방향·전투 비교. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg). not downloaded; not verified for public rehosting.
+탑다운 함선 방향·보호막 원·투사체와 공간적 거리. 복잡한 PC HUD 및 스케일 복제 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://www.gamingonlinux.com/uploads/articles/tagline_images/1754243259id12996gol.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-19
 **Tunic — isometric ruins** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D20](DECISION_VISUAL_INDEX.md#d20) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D36](DECISION_VISUAL_INDEX.md#d36)
 
 ![Tunic — isometric ruins](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg)
 
-쿼터뷰 경로·가림·숨은 길; D36 구조 승인, 세부 예시 미확정. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg). not downloaded; not verified for public rehosting.
+계단·높이·벽·가림·경로로 읽히는 쿼터뷰 탐험. 로우폴리 아트 스타일과 원작 지형 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://multiplayer.net-cdn.it/thumbs/images/2021/04/26/tunic_01_jpg_1400x0_q85.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-20
 **Hades II — quarter-view combat** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
 
 ![Hades II — quarter-view combat](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg)
 
-쿼터뷰 액션·피격·예고; 강제 방 전투 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg). not downloaded; not verified for public rehosting.
-
-### REF-21
-**Absolum — attack impact** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
-
-![Absolum — attack impact](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757)
-
-공격 자세·궤적·피격 가독성; 벨트스크롤 제외. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757). not downloaded; not verified for public rehosting.
+청색 회화적 숲과 밝은 원형 공격 효과의 명암 대비, 전투 주체 가독성. 프레임 타이밍 입증 아님. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-24
 **Space Haven — ship overview** · [D47](DECISION_VISUAL_INDEX.md#d47)
 
 ![Space Haven — ship overview](https://cdn.akamai.steamstatic.com/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg)
 
-C 쿼터뷰 후보: 지붕 제거·시설·통로·함선 전체 공간 읽기. Bugbyte Steam CDN screenshot via Ensigame. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg). not downloaded; not verified for public rehosting.
+함선 전체 지붕 제거, 기능 구역과 통로를 한눈에 구분. 타일 건설·PC HUD 그대로 복제 금지. Bugbyte Steam CDN screenshot via Ensigame. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-25
 **Space Haven — living deck** · [D47](DECISION_VISUAL_INDEX.md#d47)
 
 ![Space Haven — living deck](https://shared.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.1920x1080.jpg)
 
-C 생활 공간 후보: 식사·휴식·자율 행동·공간 입체감. Bugbyte Steam CDN screenshot via wasdland. [원본 주소](https://shared.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.1920x1080.jpg). not downloaded; not verified for public rehosting.
+식탁·휴식 시설·사람·상태 아이콘이 공간 안에서 연결되는 실제 생활 구역. UI 밀도 복제 금지. Bugbyte Steam CDN screenshot via wasdland. [원본 주소](https://shared.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.1920x1080.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-26
 **Space Haven — boarding** · [D47](DECISION_VISUAL_INDEX.md#d47)
 
 ![Space Haven — boarding](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/ss_f0565ff50257d42717da10052cc8cd643745da88.1920x1080.jpg?t=1694086997)
 
-C 승선·이동 공간 후보: 내부 인물 가독성; 전투 입력 및 UI 복제 아님. Bugbyte official Steam screenshot. [원본 주소](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/ss_f0565ff50257d42717da10052cc8cd643745da88.1920x1080.jpg?t=1694086997). not downloaded; not verified for public rehosting.
+격납·승선 공간에서 인물과 입구·장비·통로 관계. 전투 입력과 원작 HUD 제외. Bugbyte official Steam screenshot. [원본 주소](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/ss_f0565ff50257d42717da10052cc8cd643745da88.1920x1080.jpg?t=1694086997). not downloaded; not verified for public rehosting.
 
 ### REF-27
 **Interstellar Bazaar** · [D51](DECISION_VISUAL_INDEX.md#d51)
 
 ![Interstellar Bazaar](https://www.entropypc.com/assets/alliance-casual-DVgJMtVi.jpg)
 
-상점 및 외계 종족 생활. Project Entropy official site. [원본 주소](https://www.entropypc.com/assets/alliance-casual-DVgJMtVi.jpg). not downloaded; not verified for public rehosting.
-
-### REF-28
-**Universe: 113 — Alien Armory** · [D51](DECISION_VISUAL_INDEX.md#d51)
-
-![Universe: 113 — Alien Armory](https://mir-s3-cdn-cf.behance.net/project_modules/disp/04f83457327039.59d1fdc8b942c.jpg)
-
-장비 상점의 쿼터뷰 구성. Behance creator portfolio. [원본 주소](https://mir-s3-cdn-cf.behance.net/project_modules/disp/04f83457327039.59d1fdc8b942c.jpg). not downloaded; not verified for public rehosting.
+외계 주민·상점·중앙 이동 동선·정거장 창의 공간 분위기. 원근 콘셉트 아트이며 쿼터뷰 조작 증거 아님. Project Entropy official site. [원본 주소](https://www.entropypc.com/assets/alliance-casual-DVgJMtVi.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-29
 **Avatar — Overgrown RDA Outpost** · [D51](DECISION_VISUAL_INDEX.md#d51)
 
 ![Avatar — Overgrown RDA Outpost](https://www.massive.se/wp-content/uploads/2021/06/afop_conceptart_rdaovergrown_1200x675.jpg)
 
-폐시설 발견 및 자연 침식. Massive Entertainment official concept art. [원본 주소](https://www.massive.se/wp-content/uploads/2021/06/afop_conceptart_rdaovergrown_1200x675.jpg). not downloaded; not verified for public rehosting.
-
-### REF-30
-**Enclosed Jungle Facility** · [D51](DECISION_VISUAL_INDEX.md#d51)
-
-![Enclosed Jungle Facility](https://image.api.playstation.com/cdn/UP0002/CUSA02290_00/FREE_CONTENTd9qo6pGF0dnxN5s8VnP/PREVIEW_SCREENSHOT9_149262.jpg)
-
-복구 후 생태 연구 공간의 환경 참고; 실제 복구 장면 아님. PlayStation store screenshot. [원본 주소](https://image.api.playstation.com/cdn/UP0002/CUSA02290_00/FREE_CONTENTd9qo6pGF0dnxN5s8VnP/PREVIEW_SCREENSHOT9_149262.jpg). not downloaded; not verified for public rehosting.
+산업 시설을 자연이 침식한 흔적·구조물과 식생의 대비. 1인칭 구도·원작 IP 제외. Massive Entertainment official concept art. [원본 주소](https://www.massive.se/wp-content/uploads/2021/06/afop_conceptart_rdaovergrown_1200x675.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-31
 **Starfield Modular Outpost** · [D51](DECISION_VISUAL_INDEX.md#d51)
 
 ![Starfield Modular Outpost](https://cdn.mos.cms.futurecdn.net/DzZcR9aTmTVNHwd5kVQKz3.png)
 
-초기 모듈형 거점. PC Gamer screenshot. [원본 주소](https://cdn.mos.cms.futurecdn.net/DzZcR9aTmTVNHwd5kVQKz3.png). not downloaded; not verified for public rehosting.
+착륙 플랫폼 옆 별도 기능 모듈·자원 시설로 초기 전초기지 기능 분리. 3D 사실주의 제외. PC Gamer screenshot. [원본 주소](https://cdn.mos.cms.futurecdn.net/DzZcR9aTmTVNHwd5kVQKz3.png). not downloaded; not verified for public rehosting.
 
 ### REF-32
 **Space Colony Base Overview** · [D51](DECISION_VISUAL_INDEX.md#d51)
 
 ![Space Colony Base Overview](https://fireflyworlds.com/press/Space%20Colony/images/5.png)
 
-확장 복합 거점과 기능 배치. Firefly Studios press image. [원본 주소](https://fireflyworlds.com/press/Space%20Colony/images/5.png). not downloaded; not verified for public rehosting.
-
-### REF-33
-**RimWorld Colony Base Layout** · [D51](DECISION_VISUAL_INDEX.md#d51)
-
-![RimWorld Colony Base Layout](https://miro.medium.com/max/1400/1%2AcZzRybBqRUo2PTn20hhy-A.jpeg)
-
-자유 타일 건설 비교. Ross Heintzkill Medium screenshot. [원본 주소](https://miro.medium.com/max/1400/1%2AcZzRybBqRUo2PTn20hhy-A.jpeg). not downloaded; not verified for public rehosting.
-
-### REF-34
-**The Outer Worlds 2 — Market** · [D51](DECISION_VISUAL_INDEX.md#d51)
-
-![The Outer Worlds 2 — Market](https://images.rpgsite.net/image/da49c9a1/153351/original/The-Outer-Worlds-2_20250608_02.png)
-
-기존 정거장 상업 구역 참고. RPG Site screenshot. [원본 주소](https://images.rpgsite.net/image/da49c9a1/153351/original/The-Outer-Worlds-2_20250608_02.png). not downloaded; not verified for public rehosting.
-
-### REF-39
-**Absolum — contact silhouette** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
-
-![Absolum — contact silhouette](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg)
-
-공격자의 자세, 길게 이어지는 발광 궤적과 충돌 지점 대비. 실제 프레임 타이밍은 미확인. PlayStation 상품 페이지의 공식 홍보 게임 장면. [원본 주소](https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg). not downloaded; not verified for public rehosting.
+쿼터뷰 거점의 착륙장·생활실·생산·전력 기능 배치와 연결. 원작 건설/관리 규칙 및 그래픽 복제 제외. Firefly Studios press image. [원본 주소](https://fireflyworlds.com/press/Space%20Colony/images/5.png). not downloaded; not verified for public rehosting.
 
 ### REF-40
 **Hades II — readable attack area** · [D20](DECISION_VISUAL_INDEX.md#d20) · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
 
 ![Hades II — readable attack area](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png)
 
-쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음. Jeuxvideo 기사 게임 화면, EA 버전. [원본 주소](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png). not downloaded; not verified for public rehosting.
-
-### REF-41
-**Zelda BOTW — landmark and terrain** · [D11](DECISION_VISUAL_INDEX.md#d11) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
-
-![Zelda BOTW — landmark and terrain](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png)
-
-설원 지형과 주황 발광 유적의 대비, 멀리서 목적을 추론하는 시각적 유인. 사당 복제 금지. SUPERJUMP 리뷰 스크린샷. [원본 주소](https://www.superjumpmagazine.com/content/images/2022/02/image-18.png). not downloaded; not verified for public rehosting.
+복수 전투 주체와 주황 원형/보라 투사체 대비. REF-20의 단일 원형 대비와 다른 혼전 가독성. 회피 타이밍 증거 아님. Jeuxvideo 기사 게임 화면, EA 버전. [원본 주소](https://image.jeuxvideo.com/medias-md/171501/1715012645-2703-capture-d-ecran.png). not downloaded; not verified for public rehosting.
 
 ### REF-42
 **Subnautica — glowing cave and scanner** · [D19](DECISION_VISUAL_INDEX.md#d19) · [D24](DECISION_VISUAL_INDEX.md#d24) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
 
 ![Subnautica — glowing cave and scanner](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1)
 
-빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님. WayTooManyGames 2018 PC 리뷰 스크린샷. [원본 주소](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1). not downloaded; not verified for public rehosting.
+좁은 동굴 안에서 발광 생물과 도구가 발견 단서를 드러내는 구도. 1인칭/산소 시스템 제외. WayTooManyGames 2018 PC 리뷰 스크린샷. [원본 주소](https://i0.wp.com/waytoomany.games/wp-content/uploads/2018/03/20180311140506_1.jpg?ssl=1). not downloaded; not verified for public rehosting.
 
 ### REF-43
 **Space Haven — jobs and physical facilities** · [D42](DECISION_VISUAL_INDEX.md#d42) · [D43](DECISION_VISUAL_INDEX.md#d43) · [D46](DECISION_VISUAL_INDEX.md#d46) · [D47](DECISION_VISUAL_INDEX.md#d47) · [D49](DECISION_VISUAL_INDEX.md#d49) · [D102](DECISION_VISUAL_INDEX.md#d102)
 
 ![Space Haven — jobs and physical facilities](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/)
 
-작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지. Steam 커뮤니티 사용자 가이드 스크린샷. [원본 주소](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/). not downloaded; not verified for public rehosting.
-
-### REF-44
-**DAVE THE DIVER — capture and recovery** · [D26](DECISION_VISUAL_INDEX.md#d26) · [D27](DECISION_VISUAL_INDEX.md#d27) · [D28](DECISION_VISUAL_INDEX.md#d28) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D50](DECISION_VISUAL_INDEX.md#d50) · [D68](DECISION_VISUAL_INDEX.md#d68)
-
-![DAVE THE DIVER — capture and recovery](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg)
-
-직접 채집 시 조작과 보상의 연결; REF-04 식당 화면과 짝지어 획득→활용→다음 탐험 비교. 강제 낮밤 금지. MHN 기사 게임 화면. [원본 주소](https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg). not downloaded; not verified for public rehosting.
-
-### REF-45
-**Chainsaw Juice King — promotional action preview** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D26](DECISION_VISUAL_INDEX.md#d26) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
-
-![Chainsaw Juice King — promotional action preview](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840)
-
-귀여운 실루엣, 절단 결과의 시각적 즉시성 후보. 실제 연속 타격·진동·화면 흔들림은 원본 영상 검증 필요; 과일게임/체인소 시스템 복원 금지. SayGames 공식 홍보 이미지; 합성 홍보물. [원본 주소](https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840). not downloaded; not verified for public rehosting.
+기기 위치·승무원 위치·UNREACHABLE AREAS 경고의 실제 공간 연결. 복잡한 PC HUD 제외. Steam 커뮤니티 사용자 가이드 스크린샷. [원본 주소](https://images.steamusercontent.com/ugc/1026203865984778741/A4E70B6AE6B82898D53F0C18178C1FF5D1E54EF4/). not downloaded; not verified for public rehosting.
 
 ### REF-46
 **Space Haven — work and character state** · [D38](DECISION_VISUAL_INDEX.md#d38) · [D41](DECISION_VISUAL_INDEX.md#d41) · [D42](DECISION_VISUAL_INDEX.md#d42) · [D44](DECISION_VISUAL_INDEX.md#d44) · [D46](DECISION_VISUAL_INDEX.md#d46) · [D102](DECISION_VISUAL_INDEX.md#d102)
 
 ![Space Haven — work and character state](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg)
 
-시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지. Eneba 비교 기사 게임 스크린샷. [원본 주소](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg). not downloaded; not verified for public rehosting.
+운반 중 승무원 선택 상태와 물리 시설·상자 위치의 연결. REF-43의 오류 표시와 구분. 원작 UI 제외. Eneba 비교 기사 게임 스크린샷. [원본 주소](https://blog-uploads.eneba.games/uploads/2025/08/space-haven-machines-in-the-factory.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-47
 **Outer Wilds — Nomai statue** · [D113](DECISION_VISUAL_INDEX.md#d113)
 
 ![Outer Wilds — Nomai statue](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg)
 
-유적의 시각적 단서로 세계관 미스터리를 전달하는 참고. 2026-11-29 URL-first 새 예시. Alex Beachum (creator), Wikimedia Commons; https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg. [원본 주소](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg). not downloaded; direct download attempt failed 2026-11-29; CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ (source page verified; attribution required; unmodified link).
+유물 조각상과 발광 문양으로 고대 문명의 미스터리를 전달하는 시각 단서. 원작 디자인·1인칭 구도 제외. Alex Beachum (creator), Wikimedia Commons; https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg. [원본 주소](https://upload.wikimedia.org/wikipedia/commons/2/24/Outer_Wilds_-_Nomai_statue_screenshot.jpg). not downloaded; direct download attempt failed 2026-11-29; CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ (source page verified; attribution required; unmodified link).
 
-## 후속 검토 후보
+## 검토 통과 — 선택적 작업 참고
 
 ### REF-04
 **DAVE THE DIVER** · [D28](DECISION_VISUAL_INDEX.md#d28) · [D29](DECISION_VISUAL_INDEX.md#d29)
 
 ![DAVE THE DIVER](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg)
 
-귀환과 탐험 보상 후보; 강제 낮밤 루프 제외; REF-44와 함께 탐험 획득물→활용→장비 준비 원리 연구. DAVE THE DIVER — 이미지 출처: Nintendo 공식 게임 페이지 / MINTROCKET 제공. [원본 주소](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). not downloaded; not verified for public rehosting.
-
-### REF-09
-**Monster Sanctuary** · [D24](DECISION_VISUAL_INDEX.md#d24) · [D29](DECISION_VISUAL_INDEX.md#d29)
-
-![Monster Sanctuary](https://cdn.akamai.steamstatic.com/steam/apps/814370/header.jpg)
-
-후속 생물 동료 수집 후보. Monster Sanctuary — 이미지 출처: Steam / Moi Rai Games 공식 프로모션 이미지. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/814370/header.jpg). not downloaded; not verified for public rehosting.
-
-### REF-10
-**Cassette Beasts** · [D24](DECISION_VISUAL_INDEX.md#d24) · [D29](DECISION_VISUAL_INDEX.md#d29)
-
-![Cassette Beasts](https://cdn.akamai.steamstatic.com/steam/apps/1321440/header.jpg)
-
-후속 생물 수집 후보; 원작 시스템 채택 아님. Cassette Beasts — 이미지 출처: Steam / Bytten Studio 공식 프로모션 이미지. [원본 주소](https://cdn.akamai.steamstatic.com/steam/apps/1321440/header.jpg). not downloaded; not verified for public rehosting.
+식당 카운터·고객 주문 말풍선·재료 활용 결과를 읽는 방식만. D77–78 선택적 사업 참고, 강제 낮밤 루프 금지. DAVE THE DIVER — 이미지 출처: Nintendo 공식 게임 페이지 / MINTROCKET 제공. [원본 주소](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-11
 **Cult of the Lamb** · [D17](DECISION_VISUAL_INDEX.md#d17) · [D29](DECISION_VISUAL_INDEX.md#d29)
 
 ![Cult of the Lamb](https://images.everyeye.it/img-notizie/che-tipo-gioco-cult-of-the-lamb-come-funziona-v6-602875-1200x1200.webp)
 
-후속 동료·정착지 운영 후보. Cult of the Lamb — 이미지 출처: Everyeye에 게시된 Massive Monster 게임 스크린샷. [원본 주소](https://images.everyeye.it/img-notizie/che-tipo-gioco-cult-of-the-lamb-come-funziona-v6-602875-1200x1200.webp). not downloaded; not verified for public rehosting.
+정착 공간에 배치된 작은 인물·시설·작업 공간의 가독성만. 종교·의식·원작 아트 복제 제외. Cult of the Lamb — 이미지 출처: Everyeye에 게시된 Massive Monster 게임 스크린샷. [원본 주소](https://images.everyeye.it/img-notizie/che-tipo-gioco-cult-of-the-lamb-come-funziona-v6-602875-1200x1200.webp). not downloaded; not verified for public rehosting.
 
 ### REF-13
 **Moonlighter** · [D27](DECISION_VISUAL_INDEX.md#d27) · [D29](DECISION_VISUAL_INDEX.md#d29)
 
 ![Moonlighter](https://i0.wp.com/aiptcomics.com/wp-content/uploads/2018/06/Screen-Shot-2018-06-05-at-4.26.36-PM.png?fit=740%2C433&ssl=1)
 
-후속 제작·판매 후보; 강제 상점 루프 제외. Moonlighter — 이미지 출처: AIPT 리뷰에 게시된 Digital Sun 게임 화면. [원본 주소](https://i0.wp.com/aiptcomics.com/wp-content/uploads/2018/06/Screen-Shot-2018-06-05-at-4.26.36-PM.png?fit=740%2C433&ssl=1). not downloaded; not verified for public rehosting.
+상품 진열대·계산대·이동하는 고객·맥락 상호작용. 선택적 상점 운영만, 강제 반복 루프 제외. Moonlighter — 이미지 출처: AIPT 리뷰에 게시된 Digital Sun 게임 화면. [원본 주소](https://i0.wp.com/aiptcomics.com/wp-content/uploads/2018/06/Screen-Shot-2018-06-05-at-4.26.36-PM.png?fit=740%2C433&ssl=1). not downloaded; not verified for public rehosting.
 
 ### REF-14
 **Overcooked! 2** · [D17](DECISION_VISUAL_INDEX.md#d17) · [D29](DECISION_VISUAL_INDEX.md#d29)
 
 ![Overcooked! 2](https://img-eshop.cdn.nintendo.net/i/43b02178d85638fee4982f5b286c3aae8b91f6034b39e34512ed9ae082ca4e20.jpg)
 
-후속 공간·동료 업무 운영 후보. Overcooked! 2 — 이미지 출처: Nintendo 공식 판매 페이지 / Team17 게임 스크린샷. [원본 주소](https://img-eshop.cdn.nintendo.net/i/43b02178d85638fee4982f5b286c3aae8b91f6034b39e34512ed9ae082ca4e20.jpg). not downloaded; not verified for public rehosting.
+작업대와 재료·주문 아이콘 및 이동 동선의 관계. 멀티플레이·강제 타이머·움직이는 플랫폼 규칙 제외. Overcooked! 2 — 이미지 출처: Nintendo 공식 판매 페이지 / Team17 게임 스크린샷. [원본 주소](https://img-eshop.cdn.nintendo.net/i/43b02178d85638fee4982f5b286c3aae8b91f6034b39e34512ed9ae082ca4e20.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-15
 **Dome Keeper** · [D27](DECISION_VISUAL_INDEX.md#d27) · [D28](DECISION_VISUAL_INDEX.md#d28)
 
 ![Dome Keeper](https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/Screenshot2_DK_XSX-03716d193c63d680218a.png)
 
-위험과 귀환 판단 비교 후보. Dome Keeper — 이미지 출처: Xbox Wire 공식 게임 소개 이미지 / Raw Fury. [원본 주소](https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/Screenshot2_DK_XSX-03716d193c63d680218a.png). not downloaded; not verified for public rehosting.
+채집물·광맥·회수 경로·운반의 읽기 쉬운 표현. 정지 이미지로 위험 판단 타이밍 입증 불가. Dome Keeper — 이미지 출처: Xbox Wire 공식 게임 소개 이미지 / Raw Fury. [원본 주소](https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/Screenshot2_DK_XSX-03716d193c63d680218a.png). not downloaded; not verified for public rehosting.
 
-### REF-16
-**Fallout 4** · [D29](DECISION_VISUAL_INDEX.md#d29)
+## 제외·역사적 자료 — 이미지 표시 및 개발 참고 금지
 
-![Fallout 4](https://files.giga-video.de/81/ee/73/83afb144bc6ccd1cb553df1b5a_AzhlOGY0Y2NjNWY1.jpg)
+### REF-01
+**Mount & Blade II: Bannerlord** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D04](DECISION_VISUAL_INDEX.md#d04) · [D05](DECISION_VISUAL_INDEX.md#d05) · [D16](DECISION_VISUAL_INDEX.md#d16) · [D30](DECISION_VISUAL_INDEX.md#d30) · [D31](DECISION_VISUAL_INDEX.md#d31) · [D34](DECISION_VISUAL_INDEX.md#d34)
 
-후속 거점 변화 후보; FPS 제외. Fallout 4 — 이미지 출처: GIGA에 게시된 Bethesda 게임 스크린샷. [원본 주소](https://files.giga-video.de/81/ee/73/83afb144bc6ccd1cb553df1b5a_AzhlOGY0Y2NjNWY1.jpg). not downloaded; not verified for public rehosting.
+제외: 게임 로고·말·인물 홍보 헤더. 자율 세력/정치 시스템 확인 불가. Bannerlord 텍스트 참고는 유지.. 출처/URL은 manifest에만 보존.
 
-### REF-22
-**FTL — top-down ship interior** · [D47](DECISION_VISUAL_INDEX.md#d47)
 
-![FTL — top-down ship interior](https://images.cgames.de/images/gamestar/4/faster-than-light_2346088.jpg)
+### REF-02
+**EVE Online** · [D03](DECISION_VISUAL_INDEX.md#d03) · [D05](DECISION_VISUAL_INDEX.md#d05) · [D17](DECISION_VISUAL_INDEX.md#d17)
 
-A 평면형 비교: 방·통로·승무원 위치 가독성; 평면 시점 확정 아님. Subset Games game screenshot via GameStar. [원본 주소](https://images.cgames.de/images/gamestar/4/faster-than-light_2346088.jpg). not downloaded; not verified for public rehosting.
+제외: 사실적 단일 군용 함선 일러스트. 세력·함선 규모 비교 불가, 채택된 친근한 모듈형 SF 아트와 혼동 위험.. 출처/URL은 manifest에만 보존.
 
-### REF-23
-**Fallout Shelter — side cutaway** · [D47](DECISION_VISUAL_INDEX.md#d47)
 
-![Fallout Shelter — side cutaway](https://gameranks.gg/media/screenshots/webp/thk0u0kyhmncmqtmsn5o_1920x1080.webp)
+### REF-03
+**Assassin’s Creed IV: Black Flag** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D11](DECISION_VISUAL_INDEX.md#d11) · [D12](DECISION_VISUAL_INDEX.md#d12) · [D15](DECISION_VISUAL_INDEX.md#d15)
 
-B 측면 단면 비교: 층별 생활·시설 표현; 지상 쿼터뷰 대체 확정 아님. Bethesda game screenshot via Game Ranks. [원본 주소](https://gameranks.gg/media/screenshots/webp/thk0u0kyhmncmqtmsn5o_1920x1080.webp). not downloaded; not verified for public rehosting.
+제외: 403 접근 제한. 출처/URL은 manifest에만 보존.
 
-### REF-35
-**The Ascent — isometric combat** · [D53](DECISION_VISUAL_INDEX.md#d53)
 
-![The Ascent — isometric combat](https://cdn.mos.cms.futurecdn.net/xyw2VNqQJ8EqVsGf6FY2iP-1200-80.jpg)
+### REF-05
+**Absolum** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
 
-직접 방어전에서 쿼터뷰 공간 및 피격 가독성. PC Gamer review screenshot. [원본 주소](https://cdn.mos.cms.futurecdn.net/xyw2VNqQJ8EqVsGf6FY2iP-1200-80.jpg). not downloaded; not verified for public rehosting.
+제외: 로고가 포함된 캐릭터 홍보 헤더. 명중/피격/타격 타이밍 정보 없음. Absolum 게임플레이 및 영상 연구는 유지.. 출처/URL은 manifest에만 보존.
 
-### REF-36
-**Asteroids: Outpost — asteroid base** · [D53](DECISION_VISUAL_INDEX.md#d53)
 
-![Asteroids: Outpost — asteroid base](https://cdn.mos.cms.futurecdn.net/8ad2a416406e9524747aa2299e8df4f9.jpg)
+### REF-06
+**RimWorld** · [D01](DECISION_VISUAL_INDEX.md#d01) · [D04](DECISION_VISUAL_INDEX.md#d04) · [D17](DECISION_VISUAL_INDEX.md#d17) · [D33](DECISION_VISUAL_INDEX.md#d33) · [D35](DECISION_VISUAL_INDEX.md#d35)
 
-개척·소행성 거점의 공간 분위기. PC Gamer concept art. [원본 주소](https://cdn.mos.cms.futurecdn.net/8ad2a416406e9524747aa2299e8df4f9.jpg). not downloaded; not verified for public rehosting.
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
 
-### REF-37
-**Crash Site Repair Camp** · [D53](DECISION_VISUAL_INDEX.md#d53)
-
-![Crash Site Repair Camp](https://content.encounterkit.com/cdn-cgi/image/width%3D1080%2Cquality%3D75%2Cformat%3Dauto/https%3A/content.encounterkit.com/map/preview/8c7d4d3a478fee4beee793c3a92350eb.webp)
-
-손상 공간 및 현장 복구 분위기; 같은 거점 전후 장면 아님. Czepeku concept art. [원본 주소](https://content.encounterkit.com/cdn-cgi/image/width%3D1080%2Cquality%3D75%2Cformat%3Dauto/https%3A/content.encounterkit.com/map/preview/8c7d4d3a478fee4beee793c3a92350eb.webp). not downloaded; not verified for public rehosting.
-
-### REF-38
-**RimWorld — colony defense** · [D53](DECISION_VISUAL_INDEX.md#d53)
-
-![RimWorld — colony defense](https://blog-imgs-171-origin.fc2.com/c/h/i/chiha97/20240922154113_1.jpg)
-
-시설과 동료의 방어 배치 참고; 원작 함정 중심 설계 채택 아님. player blog screenshot. [원본 주소](https://blog-imgs-171-origin.fc2.com/c/h/i/chiha97/20240922154113_1.jpg). not downloaded; not verified for public rehosting.
-
-### REF-48
-**Shadow of War — Nemesis encounter candidate** · [D114](DECISION_VISUAL_INDEX.md#d114)
-
-![Shadow of War — Nemesis encounter candidate](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5)
-
-D114-IMG03의 재검색 후보: 과거 조우가 후속 인물 서사로 연결되는 구조 참고. TheGamer — Middle-Earth: Shadow Of War - Nemesis System Complete Guide; https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/. [원본 주소](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5). URL only; bytes and rendering unverified; not verified for public rehosting.
-
-## 역사적 자료 — 활성 참조 금지
 
 ### REF-08
 **Dungeons & Dragons: Shadow over Mystara** · [D18](DECISION_VISUAL_INDEX.md#d18)
 
-기각된 벨트스크롤 비교; 활성 참조 금지. Dungeons & Dragons: Shadow over Mystara — 이미지 출처: Bitvint에 게시된 Capcom 원작 게임 화면. [원본 주소](https://bitvint.com/cdn/shop/files/Dungeons_Dragons_Shadow_over_Mystara_1996_Arcade_Gameplay_Capcom_Fighter.png?v=1746455928&width=1000). not downloaded; not verified for public rehosting.
+제외: 열기 오류; 기각된 벨트스크롤 대안. 출처/URL은 manifest에만 보존.
+
+
+### REF-09
+**Monster Sanctuary** · [D24](DECISION_VISUAL_INDEX.md#d24) · [D29](DECISION_VISUAL_INDEX.md#d29)
+
+제외: Steam 홍보 헤더. 실제 동료 행동/생태/수집 UI 확인 불가.. 출처/URL은 manifest에만 보존.
+
+
+### REF-10
+**Cassette Beasts** · [D24](DECISION_VISUAL_INDEX.md#d24) · [D29](DECISION_VISUAL_INDEX.md#d29)
+
+제외: Steam 홍보 헤더. 실제 생명체 수집·교감 구조 확인 불가.. 출처/URL은 manifest에만 보존.
+
+
+### REF-12
+**Langrisser I & II** · [D30](DECISION_VISUAL_INDEX.md#d30) · [D31](DECISION_VISUAL_INDEX.md#d31)
+
+제외: 열기 오류; 성향 질문 화면 미확인. 출처/URL은 manifest에만 보존.
+
+
+### REF-16
+**Fallout 4** · [D29](DECISION_VISUAL_INDEX.md#d29)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-21
+**Absolum — attack impact** · [D18](DECISION_VISUAL_INDEX.md#d18) · [D22](DECISION_VISUAL_INDEX.md#d22) · [D23](DECISION_VISUAL_INDEX.md#d23)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-22
+**FTL — top-down ship interior** · [D47](DECISION_VISUAL_INDEX.md#d47)
+
+제외: 실제 이미지이지만 D47에서 채택하지 않은 탑다운 평면형 내부 시점. 다른 기능의 FTL 텍스트 비교는 유지.. 출처/URL은 manifest에만 보존.
+
+
+### REF-23
+**Fallout Shelter — side cutaway** · [D47](DECISION_VISUAL_INDEX.md#d47)
+
+제외: 실제 이미지이지만 D47에서 채택하지 않은 측면 단면 시점.. 출처/URL은 manifest에만 보존.
+
+
+### REF-28
+**Universe: 113 — Alien Armory** · [D51](DECISION_VISUAL_INDEX.md#d51)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-30
+**Enclosed Jungle Facility** · [D51](DECISION_VISUAL_INDEX.md#d51)
+
+제외: 도구 접근 불가; 실제 복구 장면도 아님. 출처/URL은 manifest에만 보존.
+
+
+### REF-33
+**RimWorld Colony Base Layout** · [D51](DECISION_VISUAL_INDEX.md#d51)
+
+제외: RimWorld 자유 타일 건설·과밀 PC UI. REF-24/32의 공간 구성과 중복되고 채택한 모듈형 거점과 혼동 위험.. 출처/URL은 manifest에만 보존.
+
+
+### REF-34
+**The Outer Worlds 2 — Market** · [D51](DECISION_VISUAL_INDEX.md#d51)
+
+제외: 응답 이미지 크기 제한(약 12MB). 출처/URL은 manifest에만 보존.
+
+
+### REF-35
+**The Ascent — isometric combat** · [D53](DECISION_VISUAL_INDEX.md#d53)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-36
+**Asteroids: Outpost — asteroid base** · [D53](DECISION_VISUAL_INDEX.md#d53)
+
+제외: 로고가 있는 사실적 산업형 거점 콘셉트. REF-31/32의 명확한 기능 배치와 중복, 채택한 시각 언어와 차이.. 출처/URL은 manifest에만 보존.
+
+
+### REF-37
+**Crash Site Repair Camp** · [D53](DECISION_VISUAL_INDEX.md#d53)
+
+제외: 열기 오류; 같은 거점의 복구 전후 장면 아님. 출처/URL은 manifest에만 보존.
+
+
+### REF-38
+**RimWorld — colony defense** · [D53](DECISION_VISUAL_INDEX.md#d53)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-39
+**Absolum — contact silhouette** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+제외: 열기 오류. 출처/URL은 manifest에만 보존.
+
+
+### REF-41
+**Zelda BOTW — landmark and terrain** · [D11](DECISION_VISUAL_INDEX.md#d11) · [D19](DECISION_VISUAL_INDEX.md#d19) · [D25](DECISION_VISUAL_INDEX.md#d25) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D101](DECISION_VISUAL_INDEX.md#d101) · [D105](DECISION_VISUAL_INDEX.md#d105)
+
+제외: 리디렉션 후 접근 실패; D112-IMG01 대체 참고 유지. 출처/URL은 manifest에만 보존.
+
+
+### REF-44
+**DAVE THE DIVER — capture and recovery** · [D26](DECISION_VISUAL_INDEX.md#d26) · [D27](DECISION_VISUAL_INDEX.md#d27) · [D28](DECISION_VISUAL_INDEX.md#d28) · [D29](DECISION_VISUAL_INDEX.md#d29) · [D50](DECISION_VISUAL_INDEX.md#d50) · [D68](DECISION_VISUAL_INDEX.md#d68)
+
+제외: 403 접근 제한. 출처/URL은 manifest에만 보존.
+
+
+### REF-45
+**Chainsaw Juice King — promotional action preview** · [D23](DECISION_VISUAL_INDEX.md#d23) · [D26](DECISION_VISUAL_INDEX.md#d26) · [D94](DECISION_VISUAL_INDEX.md#d94) · [D106](DECISION_VISUAL_INDEX.md#d106)
+
+제외: 합성 홍보 배너. 과일·체인소 콘셉트는 폐기되었으며 연속 타격/진동/화면 흔들림을 정지 이미지로 검증할 수 없음. 사용자 지정 영상·타격감 원리 연구 유지.. 출처/URL은 manifest에만 보존.
+
+
+### REF-48
+**Shadow of War — Nemesis encounter candidate** · [D114](DECISION_VISUAL_INDEX.md#d114)
+
+제외: 도구 접근 불가; 이미 동일 후보 재검색에서 제외. 출처/URL은 manifest에만 보존.
+
 
 ## 다른 대화 예시 이미지 카드
 ### D19-IMG01

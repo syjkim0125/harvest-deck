@@ -8,7 +8,7 @@
       "title": "Mount & Blade II: Bannerlord",
       "source": "Mount & Blade II: Bannerlord — 이미지 출처: Steam / TaleWorlds 공식 프로모션 이미지",
       "url": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -24,14 +24,23 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "reason": "게임 로고·말·인물 홍보 헤더. 자율 세력/정치 시스템 확인 불가. Bannerlord 텍스트 참고는 유지.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-02",
       "title": "EVE Online",
       "source": "EVE Online — 이미지 출처: EVE Online 공식 뉴스 이미지 (CCP)",
       "url": "https://content.eveonline.com/www/newssystem/media/67273/1/Kronos.jpg",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -43,14 +52,23 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "reason": "사실적 단일 군용 함선 일러스트. 세력·함선 규모 비교 불가, 채택된 친근한 모듈형 SF 아트와 혼동 위험.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-03",
       "title": "Assassin’s Creed IV: Black Flag",
       "source": "Assassin’s Creed IV: Black Flag — 이미지 출처: MPERIALS에 게시된 Ubisoft 게임 스크린샷",
       "url": "https://mperials.com/images/screenshots/assassins-creed-iv-black-flag-illustrious-pirates-pack/original/sc7zd1.jpg",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -63,7 +81,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "403 접근 제한",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-04",
@@ -77,19 +104,27 @@
         "D28",
         "D29"
       ],
-      "referencePurpose": "귀환과 탐험 보상 후보; 강제 낮밤 루프 제외; REF-44와 함께 탐험 획득물→활용→장비 준비 원리 연구",
+      "referencePurpose": "식당 카운터·고객 주문 말풍선·재료 활용 결과를 읽는 방식만. D77–78 선택적 사업 참고, 강제 낮밤 루프 금지.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified; 2026-11-29 same URL visible image search result, restaurant screenshot; not recovered chat original",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "page": "https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/DAVE-THE-DIVER-2439847.html",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "scope": "식당 카운터·고객 주문 말풍선·재료 활용 결과를 읽는 방식만. D77–78 선택적 사업 참고, 강제 낮밤 루프 금지.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-05",
       "title": "Absolum",
       "source": "Absolum — 이미지 출처: Steam / Dotemu 공식 프로모션 이미지; 게임플레이는 공식 Press Kit 참조",
       "url": "https://cdn.akamai.steamstatic.com/steam/apps/1904480/header.jpg",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -101,14 +136,23 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "reason": "로고가 포함된 캐릭터 홍보 헤더. 명중/피격/타격 타이밍 정보 없음. Absolum 게임플레이 및 영상 연구는 유지.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-06",
       "title": "RimWorld",
       "source": "RimWorld — 이미지 출처: RimWorld 공식 스크린샷 (Ludeon)",
       "url": "https://rimworldgame.com/biotech/screenshots/impids.jpg",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -122,7 +166,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-07",
@@ -139,11 +192,19 @@
         "D12",
         "D32"
       ],
-      "referencePurpose": "직접 항해·발견·교역·함선 선택",
+      "referencePurpose": "항해 화면의 직접 이동 방향·주변 항구 거리 및 남은 항해 정보 표시만. 3D 카메라와 과밀 HUD는 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "항해 화면의 직접 이동 방향·주변 항구 거리 및 남은 항해 정보 표시만. 3D 카메라와 과밀 HUD는 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-08",
@@ -160,14 +221,23 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "historical",
+        "reason": "열기 오류; 기각된 벨트스크롤 대안",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-09",
       "title": "Monster Sanctuary",
       "source": "Monster Sanctuary — 이미지 출처: Steam / Moi Rai Games 공식 프로모션 이미지",
       "url": "https://cdn.akamai.steamstatic.com/steam/apps/814370/header.jpg",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -178,14 +248,23 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "reason": "Steam 홍보 헤더. 실제 동료 행동/생태/수집 UI 확인 불가.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-10",
       "title": "Cassette Beasts",
       "source": "Cassette Beasts — 이미지 출처: Steam / Bytten Studio 공식 프로모션 이미지",
       "url": "https://cdn.akamai.steamstatic.com/steam/apps/1321440/header.jpg",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -196,7 +275,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "reason": "Steam 홍보 헤더. 실제 생명체 수집·교감 구조 확인 불가.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-11",
@@ -210,18 +298,26 @@
         "D17",
         "D29"
       ],
-      "referencePurpose": "후속 동료·정착지 운영 후보",
+      "referencePurpose": "정착 공간에 배치된 작은 인물·시설·작업 공간의 가독성만. 종교·의식·원작 아트 복제 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "scope": "정착 공간에 배치된 작은 인물·시설·작업 공간의 가독성만. 종교·의식·원작 아트 복제 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-12",
       "title": "Langrisser I & II",
       "source": "Langrisser I & II — 이미지 출처: Steam / NIS America 게임 스크린샷",
       "url": "https://cdn.akamai.steamstatic.com/steam/apps/1060220/ss_5a60f8b41afb5e1f74406d0560c285648968b79f.1920x1080.jpg?t=1668469958",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -232,7 +328,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "열기 오류; 성향 질문 화면 미확인",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-13",
@@ -246,11 +351,19 @@
         "D27",
         "D29"
       ],
-      "referencePurpose": "후속 제작·판매 후보; 강제 상점 루프 제외",
+      "referencePurpose": "상품 진열대·계산대·이동하는 고객·맥락 상호작용. 선택적 상점 운영만, 강제 반복 루프 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "scope": "상품 진열대·계산대·이동하는 고객·맥락 상호작용. 선택적 상점 운영만, 강제 반복 루프 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-14",
@@ -264,11 +377,19 @@
         "D17",
         "D29"
       ],
-      "referencePurpose": "후속 공간·동료 업무 운영 후보",
+      "referencePurpose": "작업대와 재료·주문 아이콘 및 이동 동선의 관계. 멀티플레이·강제 타이머·움직이는 플랫폼 규칙 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "scope": "작업대와 재료·주문 아이콘 및 이동 동선의 관계. 멀티플레이·강제 타이머·움직이는 플랫폼 규칙 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-15",
@@ -282,18 +403,26 @@
         "D27",
         "D28"
       ],
-      "referencePurpose": "위험과 귀환 판단 비교 후보",
+      "referencePurpose": "채집물·광맥·회수 경로·운반의 읽기 쉬운 표현. 정지 이미지로 위험 판단 타이밍 입증 불가.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "scope": "채집물·광맥·회수 경로·운반의 읽기 쉬운 표현. 정지 이미지로 위험 판단 타이밍 입증 불가.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-16",
       "title": "Fallout 4",
       "source": "Fallout 4 — 이미지 출처: GIGA에 게시된 Bethesda 게임 스크린샷",
       "url": "https://files.giga-video.de/81/ee/73/83afb144bc6ccd1cb553df1b5a_AzhlOGY0Y2NjNWY1.jpg",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -303,7 +432,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "deferred",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-17",
@@ -317,11 +455,19 @@
         "D08",
         "D21"
       ],
-      "referencePurpose": "직관 터치·설명 최소화",
+      "referencePurpose": "사탕·줄·장애물·목표가 한눈에 읽히는 최소 UI, 터치 행동의 시각적 단서. 퍼즐 규칙과 원작 아트 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "사탕·줄·장애물·목표가 한눈에 읽히는 최소 UI, 터치 행동의 시각적 단서. 퍼즐 규칙과 원작 아트 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-18",
@@ -340,11 +486,19 @@
         "D17",
         "D32"
       ],
-      "referencePurpose": "탑다운 함선·거리·방향·전투 비교",
+      "referencePurpose": "탑다운 함선 방향·보호막 원·투사체와 공간적 거리. 복잡한 PC HUD 및 스케일 복제 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "탑다운 함선 방향·보호막 원·투사체와 공간적 거리. 복잡한 PC HUD 및 스케일 복제 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-19",
@@ -362,11 +516,19 @@
         "D29",
         "D36"
       ],
-      "referencePurpose": "쿼터뷰 경로·가림·숨은 길; D36 구조 승인, 세부 예시 미확정",
+      "referencePurpose": "계단·높이·벽·가림·경로로 읽히는 쿼터뷰 탐험. 로우폴리 아트 스타일과 원작 지형 제외.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "계단·높이·벽·가림·경로로 읽히는 쿼터뷰 탐험. 로우폴리 아트 스타일과 원작 지형 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-20",
@@ -382,18 +544,26 @@
         "D22",
         "D23"
       ],
-      "referencePurpose": "쿼터뷰 액션·피격·예고; 강제 방 전투 제외",
+      "referencePurpose": "청색 회화적 숲과 밝은 원형 공격 효과의 명암 대비, 전투 주체 가독성. 프레임 타이밍 입증 아님.",
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "청색 회화적 숲과 밝은 원형 공격 효과의 명암 대비, 전투 주체 가독성. 프레임 타이밍 입증 아님.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-21",
       "title": "Absolum — attack impact",
       "source": "기존 REFERENCE_EVIDENCE 원본 출처 기록",
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904480/ea0656207cbaf00003294eee4ce963b6df166916/ss_ea0656207cbaf00003294eee4ce963b6df166916.1920x1080.jpg?t=1759486757",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -405,7 +575,16 @@
       "mappingEvidence": "retrospective thematic association; exact chat occurrence unverified",
       "exclusions": "원작 IP·에셋 복제 금지; GDD 및 상태 기준",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-22",
@@ -413,7 +592,7 @@
       "url": "https://images.cgames.de/images/gamestar/4/faster-than-light_2346088.jpg",
       "page": "https://www.gamestar.de/artikel/ftl-faster-than-light%2C3195_138/",
       "source": "Subset Games game screenshot via GameStar",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -423,7 +602,16 @@
       "mappingEvidence": "actual D47 follow-up displayed image; web image search returned visible screenshot and exact URL 2026-11-27",
       "exclusions": "비교 시각 자료만; 원작 IP·UI·아트 복제 금지; 기획 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "reason": "실제 이미지이지만 D47에서 채택하지 않은 탑다운 평면형 내부 시점. 다른 기능의 FTL 텍스트 비교는 유지.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-23",
@@ -431,7 +619,7 @@
       "url": "https://gameranks.gg/media/screenshots/webp/thk0u0kyhmncmqtmsn5o_1920x1080.webp",
       "page": "https://gameranks.gg/games/fallout-shelter",
       "source": "Bethesda game screenshot via Game Ranks",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -441,7 +629,16 @@
       "mappingEvidence": "actual D47 follow-up displayed image; web image search returned visible screenshot and exact URL 2026-11-27",
       "exclusions": "비교 시각 자료만; 원작 IP·UI·아트 복제 금지; 기획 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "reason": "실제 이미지이지만 D47에서 채택하지 않은 측면 단면 시점.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-24",
@@ -455,11 +652,19 @@
       "decisionIds": [
         "D47"
       ],
-      "referencePurpose": "C 쿼터뷰 후보: 지붕 제거·시설·통로·함선 전체 공간 읽기",
+      "referencePurpose": "함선 전체 지붕 제거, 기능 구역과 통로를 한눈에 구분. 타일 건설·PC HUD 그대로 복제 금지.",
       "mappingEvidence": "actual D47 follow-up displayed image; web image search returned visible screenshot and exact URL 2026-11-27",
       "exclusions": "비교 시각 자료만; 원작 IP·UI·아트 복제 금지; 기획 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "함선 전체 지붕 제거, 기능 구역과 통로를 한눈에 구분. 타일 건설·PC HUD 그대로 복제 금지.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-25",
@@ -473,11 +678,19 @@
       "decisionIds": [
         "D47"
       ],
-      "referencePurpose": "C 생활 공간 후보: 식사·휴식·자율 행동·공간 입체감",
+      "referencePurpose": "식탁·휴식 시설·사람·상태 아이콘이 공간 안에서 연결되는 실제 생활 구역. UI 밀도 복제 금지.",
       "mappingEvidence": "actual D47 follow-up displayed image; web image search returned visible screenshot and exact URL 2026-11-27",
       "exclusions": "비교 시각 자료만; 원작 IP·UI·아트 복제 금지; 기획 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "식탁·휴식 시설·사람·상태 아이콘이 공간 안에서 연결되는 실제 생활 구역. UI 밀도 복제 금지.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-26",
@@ -491,11 +704,19 @@
       "decisionIds": [
         "D47"
       ],
-      "referencePurpose": "C 승선·이동 공간 후보: 내부 인물 가독성; 전투 입력 및 UI 복제 아님",
+      "referencePurpose": "격납·승선 공간에서 인물과 입구·장비·통로 관계. 전투 입력과 원작 HUD 제외.",
       "mappingEvidence": "actual D47 follow-up displayed image; web image search returned visible screenshot and exact URL 2026-11-27",
       "exclusions": "비교 시각 자료만; 원작 IP·UI·아트 복제 금지; 기획 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "격납·승선 공간에서 인물과 입구·장비·통로 관계. 전투 입력과 원작 HUD 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-27",
@@ -509,11 +730,19 @@
       "decisionIds": [
         "D51"
       ],
-      "referencePurpose": "상점 및 외계 종족 생활",
+      "referencePurpose": "외계 주민·상점·중앙 이동 동선·정거장 창의 공간 분위기. 원근 콘셉트 아트이며 쿼터뷰 조작 증거 아님.",
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "외계 주민·상점·중앙 이동 동선·정거장 창의 공간 분위기. 원근 콘셉트 아트이며 쿼터뷰 조작 증거 아님.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-28",
@@ -521,7 +750,7 @@
       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/04f83457327039.59d1fdc8b942c.jpg",
       "page": "https://www.behance.net/gallery/57327039/Universe-113-Character-Poster",
       "source": "Behance creator portfolio",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -531,7 +760,16 @@
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-29",
@@ -545,11 +783,19 @@
       "decisionIds": [
         "D51"
       ],
-      "referencePurpose": "폐시설 발견 및 자연 침식",
+      "referencePurpose": "산업 시설을 자연이 침식한 흔적·구조물과 식생의 대비. 1인칭 구도·원작 IP 제외.",
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "산업 시설을 자연이 침식한 흔적·구조물과 식생의 대비. 1인칭 구도·원작 IP 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-30",
@@ -557,7 +803,7 @@
       "url": "https://image.api.playstation.com/cdn/UP0002/CUSA02290_00/FREE_CONTENTd9qo6pGF0dnxN5s8VnP/PREVIEW_SCREENSHOT9_149262.jpg",
       "page": "https://store.playstation.com/en-ca/product/UP0002-CUSA02290_00-CODBO3ZOMBIESHD1",
       "source": "PlayStation store screenshot",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -567,7 +813,16 @@
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "도구 접근 불가; 실제 복구 장면도 아님",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-31",
@@ -581,11 +836,19 @@
       "decisionIds": [
         "D51"
       ],
-      "referencePurpose": "초기 모듈형 거점",
+      "referencePurpose": "착륙 플랫폼 옆 별도 기능 모듈·자원 시설로 초기 전초기지 기능 분리. 3D 사실주의 제외.",
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "착륙 플랫폼 옆 별도 기능 모듈·자원 시설로 초기 전초기지 기능 분리. 3D 사실주의 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-32",
@@ -599,11 +862,19 @@
       "decisionIds": [
         "D51"
       ],
-      "referencePurpose": "확장 복합 거점과 기능 배치",
+      "referencePurpose": "쿼터뷰 거점의 착륙장·생활실·생산·전력 기능 배치와 연결. 원작 건설/관리 규칙 및 그래픽 복제 제외.",
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "쿼터뷰 거점의 착륙장·생활실·생산·전력 기능 배치와 연결. 원작 건설/관리 규칙 및 그래픽 복제 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-33",
@@ -611,7 +882,7 @@
       "url": "https://miro.medium.com/max/1400/1%2AcZzRybBqRUo2PTn20hhy-A.jpeg",
       "page": "https://medium.com/%40heinyken/base-building-in-rimworld-minecraft-and-7-days-to-die-takeaways-and-lessons-85f67d8f0771",
       "source": "Ross Heintzkill Medium screenshot",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -621,7 +892,16 @@
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "reason": "RimWorld 자유 타일 건설·과밀 PC UI. REF-24/32의 공간 구성과 중복되고 채택한 모듈형 거점과 혼동 위험.",
+        "reasonType": "not-needed-or-misleading"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-34",
@@ -629,7 +909,7 @@
       "url": "https://images.rpgsite.net/image/da49c9a1/153351/original/The-Outer-Worlds-2_20250608_02.png",
       "page": "https://www.rpgsite.net/interview/17785-outer-worlds-2-director-interview-respec-rpg-choice-consequences",
       "source": "RPG Site screenshot",
-      "status": "active",
+      "status": "historical",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -639,7 +919,16 @@
       "mappingEvidence": "2026-11-28 new web image search returned image and exact URL; substitute reference, not recovered original",
       "exclusions": "시각 원리만; 원작 IP·UI 복제 금지; 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "응답 이미지 크기 제한(약 12MB)",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     },
     {
       "id": "REF-35",
@@ -647,8 +936,8 @@
       "url": "https://cdn.mos.cms.futurecdn.net/xyw2VNqQJ8EqVsGf6FY2iP-1200-80.jpg",
       "page": "https://www.pcgamer.com/the-ascent-review/",
       "source": "PC Gamer review screenshot",
-      "status": "deferred",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -658,7 +947,15 @@
       "mappingEvidence": "2026-11-28 web image search returned visible image and URL; substitute for D53-IMG08, not recovered original",
       "exclusions": "비교·분위기 참고만; 원작 IP·UI·아트 복제 금지; 최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "deferred",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-36",
@@ -666,8 +963,8 @@
       "url": "https://cdn.mos.cms.futurecdn.net/8ad2a416406e9524747aa2299e8df4f9.jpg",
       "page": "https://www.pcgamer.com/asteroids-outpost-is-an-open-world-survival-sandbox/",
       "source": "PC Gamer concept art",
-      "status": "deferred",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -677,7 +974,15 @@
       "mappingEvidence": "2026-11-28 web image search returned visible image and URL; substitute for D53-IMG05, not recovered original",
       "exclusions": "비교·분위기 참고만; 원작 IP·UI·아트 복제 금지; 최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "deferred",
+        "reason": "로고가 있는 사실적 산업형 거점 콘셉트. REF-31/32의 명확한 기능 배치와 중복, 채택한 시각 언어와 차이.",
+        "reasonType": "not-needed-or-misleading"
+      }
     },
     {
       "id": "REF-37",
@@ -685,8 +990,8 @@
       "url": "https://content.encounterkit.com/cdn-cgi/image/width%3D1080%2Cquality%3D75%2Cformat%3Dauto/https%3A/content.encounterkit.com/map/preview/8c7d4d3a478fee4beee793c3a92350eb.webp",
       "page": "https://www.czepeku.com/scifi/scenes/crash-site-repair-camp",
       "source": "Czepeku concept art",
-      "status": "deferred",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -696,7 +1001,15 @@
       "mappingEvidence": "2026-11-28 web image search returned visible image and URL; substitute for D53-IMG12, not recovered original",
       "exclusions": "비교·분위기 참고만; 원작 IP·UI·아트 복제 금지; 최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "deferred",
+        "reason": "열기 오류; 같은 거점의 복구 전후 장면 아님",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-38",
@@ -704,8 +1017,8 @@
       "url": "https://blog-imgs-171-origin.fc2.com/c/h/i/chiha97/20240922154113_1.jpg",
       "page": "https://chiha97.blog45.fc2.com/blog-entry-2844.html",
       "source": "player blog screenshot",
-      "status": "deferred",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -715,7 +1028,15 @@
       "mappingEvidence": "2026-11-28 web image search returned visible image and URL; substitute for D53-IMG09, not recovered original",
       "exclusions": "비교·분위기 참고만; 원작 IP·UI·아트 복제 금지; 최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "deferred",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-39",
@@ -723,8 +1044,8 @@
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0810/2c17ecdb08702a178f329b0a0cdd9ca7e02ef379b250de37.jpg",
       "page": "https://ps.playstation.com/M06wYT9MQa",
       "source": "PlayStation 상품 페이지의 공식 홍보 게임 장면",
-      "status": "active",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -736,7 +1057,15 @@
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "열기 오류",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-40",
@@ -754,11 +1083,19 @@
         "D94",
         "D106"
       ],
-      "referencePurpose": "쿼터뷰에서 원형 공격 범위, 밝기 대비, 배경과 전투 정보 계층 비교. 회피 시간은 알 수 없음",
+      "referencePurpose": "복수 전투 주체와 주황 원형/보라 투사체 대비. REF-20의 단일 원형 대비와 다른 혼전 가독성. 회피 타이밍 증거 아님.",
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "복수 전투 주체와 주황 원형/보라 투사체 대비. REF-20의 단일 원형 대비와 다른 혼전 가독성. 회피 타이밍 증거 아님.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-41",
@@ -766,8 +1103,8 @@
       "url": "https://www.superjumpmagazine.com/content/images/2022/02/image-18.png",
       "page": "https://www.superjumpmagazine.com/the-legend-of-zelda-breath-of-the-wild-review/",
       "source": "SUPERJUMP 리뷰 스크린샷",
-      "status": "active",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -782,7 +1119,15 @@
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "리디렉션 후 접근 실패; D112-IMG01 대체 참고 유지",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-42",
@@ -802,11 +1147,19 @@
         "D101",
         "D105"
       ],
-      "referencePurpose": "빛나는 생물과 좁은 시야, 도구가 발견을 이해하는 데 연결되는 방식. 1인칭 및 산소 시스템 채택 아님",
+      "referencePurpose": "좁은 동굴 안에서 발광 생물과 도구가 발견 단서를 드러내는 구도. 1인칭/산소 시스템 제외.",
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "좁은 동굴 안에서 발광 생물과 도구가 발견 단서를 드러내는 구도. 1인칭/산소 시스템 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-43",
@@ -826,11 +1179,19 @@
         "D49",
         "D102"
       ],
-      "referencePurpose": "작업 오류와 접근 불가 영역, 실제 시설과 승무원 상태의 관계. PC UI 밀도와 타일 건설 복제 금지",
+      "referencePurpose": "기기 위치·승무원 위치·UNREACHABLE AREAS 경고의 실제 공간 연결. 복잡한 PC HUD 제외.",
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "기기 위치·승무원 위치·UNREACHABLE AREAS 경고의 실제 공간 연결. 복잡한 PC HUD 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-44",
@@ -838,8 +1199,8 @@
       "url": "https://cdn.mhnse.com/news/photo/202211/153730_147910_3011.jpg",
       "page": "https://www.mhnse.com/news/articleView.html?idxno=153730",
       "source": "MHN 기사 게임 화면",
-      "status": "active",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -854,7 +1215,15 @@
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "active",
+        "reason": "403 접근 제한",
+        "reasonType": "access-unverified"
+      }
     },
     {
       "id": "REF-45",
@@ -862,8 +1231,8 @@
       "url": "https://blog.say.games/_next/image?q=75&url=https%3A%2F%2Fblog.sgdn.io%2Fsayblog%2F39.webp%3Fv%3D2025-09-29T11%3A28%3A37.033Z&w=3840",
       "page": "https://blog.say.games/posts/saygames-reports-300-million-in-idle-arcades-revenue-partners-with-loadcomplete-to-launch-chainsaw-juice-king",
       "source": "SayGames 공식 홍보 이미지; 합성 홍보물",
-      "status": "active",
-      "role": "supplemental-reference",
+      "status": "historical",
+      "role": "archive-only",
       "bytes": "not downloaded",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -876,7 +1245,15 @@
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "reason": "합성 홍보 배너. 과일·체인소 콘셉트는 폐기되었으며 연속 타격/진동/화면 흔들림을 정지 이미지로 검증할 수 없음. 사용자 지정 영상·타격감 원리 연구 유지.",
+        "reasonType": "not-needed-or-misleading"
+      }
     },
     {
       "id": "REF-46",
@@ -896,11 +1273,19 @@
         "D46",
         "D102"
       ],
-      "referencePurpose": "시설 사용·운반과 개별 상태 연결, 인물이 공간에 존재하는 표현. 원작 수치·PC 관리 UI 복제 금지",
+      "referencePurpose": "운반 중 승무원 선택 상태와 물리 시설·상자 위치의 연결. REF-43의 오류 표시와 구분. 원작 UI 제외.",
       "mappingEvidence": "2026-11-29 web image search returned visible image and exact URL; new supplemental reference, not recovered prior chat image or time-coded footage",
       "exclusions": "이미지에서 관찰 가능한 원리만; 원작 IP/에셋/UI 복제 및 세부 기획·최종 아트 승인 아님",
       "archiveClass": "linked_external_source_unverified",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "운반 중 승무원 선택 상태와 물리 시설·상자 위치의 연결. REF-43의 오류 표시와 구분. 원작 UI 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-47",
@@ -914,11 +1299,19 @@
       "decisionIds": [
         "D113"
       ],
-      "referencePurpose": "유적의 시각적 단서로 세계관 미스터리를 전달하는 참고. 2026-11-29 URL-first 새 예시",
+      "referencePurpose": "유물 조각상과 발광 문양으로 고대 문명의 미스터리를 전달하는 시각 단서. 원작 디자인·1인칭 구도 제외.",
       "mappingEvidence": "new exact image search result shown in current conversation; not recovery of prior D113-IMG03",
       "exclusions": "원작 IP·캐릭터·에셋 복제 금지; 최종 아트 승인 아님",
       "archiveClass": "source_page_recorded_external",
-      "archiveVerification": "prior source-page and license verification reported; bytes not verified"
+      "archiveVerification": "prior source-page and license verification reported; bytes not verified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "pass",
+        "imageAccess": "rendered and inspected",
+        "previousStatus": "active",
+        "scope": "유물 조각상과 발광 문양으로 고대 문명의 미스터리를 전달하는 시각 단서. 원작 디자인·1인칭 구도 제외.",
+        "verificationLimit": "visual relevance only; historical identity, local bytes and rights not verified"
+      }
     },
     {
       "id": "REF-48",
@@ -926,7 +1319,7 @@
       "source": "TheGamer — Middle-Earth: Shadow Of War - Nemesis System Complete Guide; https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/",
       "url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5",
       "sourcePage": "https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/",
-      "status": "deferred",
+      "status": "historical",
       "bytes": "URL only; bytes and rendering unverified",
       "license": "not verified for public rehosting",
       "decisionIds": [
@@ -938,7 +1331,16 @@
       "width": 825,
       "height": 413,
       "archiveClass": "candidate_external",
-      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified"
+      "archiveVerification": "URL recorded; current source/rendering/bytes not reverified",
+      "visualAudit": {
+        "date": "2026-11-30",
+        "state": "excluded",
+        "imageAccess": "unavailable in current check",
+        "previousStatus": "deferred",
+        "reason": "도구 접근 불가; 이미 동일 후보 재검색에서 제외",
+        "reasonType": "access-unverified"
+      },
+      "role": "archive-only"
     }
   ],
   "kits": [
@@ -5985,7 +6387,7 @@
         "searchId": "01a22a5e-0609-728e-9273-940f613594eb",
         "credits": 2,
         "status": "visually-reviewed-replacement",
-        "reviewNote": "실제 이미지 확인: 다층 수목·앞뒤 배경·빛의 대비로 회화적 공간 깊이 표현. 횡스크롤 구조는 채택하지 않음.",
+        "reviewNote": "실제 숲 화면 재확인: 전경 잎과 중경 인물·나무, 황금색 후경 광원. 회화적 레이어만, 횡스크롤 제외.",
         "excludedCount": 1,
         "candidates": [
           {
@@ -5996,8 +6398,9 @@
             "height": 720,
             "rank": 1,
             "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "실제 이미지 확인: 다층 수목·앞뒤 배경·빛의 대비로 회화적 공간 깊이 표현. 횡스크롤 구조는 채택하지 않음.",
-            "verifiedOn": "2026-11-30"
+            "visualReview": "실제 숲 화면 재확인: 전경 잎과 중경 인물·나무, 황금색 후경 광원. 회화적 레이어만, 횡스크롤 제외.",
+            "verifiedOn": "2026-11-30",
+            "reauditDate": "2026-11-30"
           }
         ]
       }
@@ -6056,22 +6459,11 @@
         "date": "2026-11-30",
         "searchId": "01a22a5e-0826-7264-a4f5-87c41aa39bff",
         "credits": 2,
-        "status": "visually-reviewed-replacement",
-        "reviewNote": "실제 이미지 확인: 반복되는 거대 버섯 생물과 물속 생태계의 지역 정체성. 3D/수중 조작 복제 금지.",
-        "excludedCount": 1,
-        "candidates": [
-          {
-            "title": "Subnautica — Mushroom Forest",
-            "imageUrl": "https://vignette.wikia.nocookie.net/subnautica/images/e/e2/MushroomEastTrue.png/revision/latest/scale-to-width-down/500?cb=20190313204309",
-            "sourcePage": "https://subnauticamap.io/i/Mushroom_Forest",
-            "width": 500,
-            "height": 281,
-            "rank": 1,
-            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "실제 이미지 확인: 반복되는 거대 버섯 생물과 물속 생태계의 지역 정체성. 3D/수중 조작 복제 금지.",
-            "verifiedOn": "2026-11-30"
-          }
-        ]
+        "status": "excluded-uncertain",
+        "reviewNote": "재감사에서 이미지 직접 열기 실패(402); 현재 갤러리에서 제거. 생태 참고는 REF-42로 제한.",
+        "excludedCount": 2,
+        "candidates": [],
+        "reauditDate": "2026-11-30"
       }
     },
     {
@@ -6469,7 +6861,7 @@
         "searchId": "01a22a5d-1536-72e0-b562-1558132086ef",
         "credits": 2,
         "status": "visually-reviewed-replacement",
-        "reviewNote": "실제 이미지 확인: 전투 그리드와 하단 주문 카드·마나 UI. 액션 중 카드 정보의 가독성만 참고, 원작 그리드 전투 복제 금지.",
+        "reviewNote": "실제 전투 화면 재확인: 좌측 주문 순환/하단 선택 카드·마나와 실시간 전투 정보 가독성. 격자 전투·픽셀 스타일 복제 금지.",
         "excludedCount": 1,
         "candidates": [
           {
@@ -6480,8 +6872,9 @@
             "height": 404,
             "rank": 1,
             "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "실제 이미지 확인: 전투 그리드와 하단 주문 카드·마나 UI. 액션 중 카드 정보의 가독성만 참고, 원작 그리드 전투 복제 금지.",
-            "verifiedOn": "2026-11-30"
+            "visualReview": "실제 전투 화면 재확인: 좌측 주문 순환/하단 선택 카드·마나와 실시간 전투 정보 가독성. 격자 전투·픽셀 스타일 복제 금지.",
+            "verifiedOn": "2026-11-30",
+            "reauditDate": "2026-11-30"
           }
         ]
       }
@@ -6511,7 +6904,7 @@
         "searchId": "01a22a5d-1e47-7398-b03d-852771ba5a30",
         "credits": 2,
         "status": "visually-reviewed-replacement",
-        "reviewNote": "실제 이미지 확인: 그림과 제목·효과가 읽히는 카드 구성. 수집 카드 표현만 참고, 테이블 UI나 원작 아트 복제 금지.",
+        "reviewNote": "실제 카드 화면 재확인: 제목·그림·효과(예: Gain +1 Gold) 위계. 보상 카드 화면이며 실시간 전술 손패/카드 규칙의 증거 아님.",
         "excludedCount": 1,
         "candidates": [
           {
@@ -6522,8 +6915,9 @@
             "height": 534,
             "rank": 2,
             "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "실제 이미지 확인: 그림과 제목·효과가 읽히는 카드 구성. 수집 카드 표현만 참고, 테이블 UI나 원작 아트 복제 금지.",
-            "verifiedOn": "2026-11-30"
+            "visualReview": "실제 카드 화면 재확인: 제목·그림·효과(예: Gain +1 Gold) 위계. 보상 카드 화면이며 실시간 전술 손패/카드 규칙의 증거 아님.",
+            "verifiedOn": "2026-11-30",
+            "reauditDate": "2026-11-30"
           }
         ]
       }
@@ -7333,12 +7727,13 @@
             "height": 557,
             "rank": 2,
             "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "격납고 안의 소형 함선·정비 장비·출항구 구조만 참고. 어두운 톤과 캐릭터 스타일은 기준 아님.",
-            "verifiedOn": "2026-11-30"
+            "visualReview": "격납고 콘셉트 화면 재확인: 둥근 소형 함선, 정비 기계·발판·큰 출항구. 원근 구도·사실적 장비 미술 복제 금지.",
+            "verifiedOn": "2026-11-30",
+            "reauditDate": "2026-11-30"
           }
         ],
         "error": null,
-        "reviewNote": "격납고 안의 소형 함선·정비 장비·출항구 구조만 참고. 어두운 톤과 캐릭터 스타일은 기준 아님.",
+        "reviewNote": "격납고 콘셉트 화면 재확인: 둥근 소형 함선, 정비 기계·발판·큰 출항구. 원근 구도·사실적 장비 미술 복제 금지.",
         "excludedCount": 1
       }
     },
@@ -7593,12 +7988,13 @@
             "height": 1687,
             "rank": 1,
             "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
-            "visualReview": "원거리 산·화산·숲으로 탐험 목적을 자연스럽게 유도하는 실제 BotW 화면.",
-            "verifiedOn": "2026-11-30"
+            "visualReview": "실제 BotW 화면 재확인: 멀리 화산·산맥·숲을 보여 주는 시야와 목표 단서. 3D 카메라 복제 제외.",
+            "verifiedOn": "2026-11-30",
+            "reauditDate": "2026-11-30"
           }
         ],
         "error": null,
-        "reviewNote": "원거리 산·화산·숲으로 탐험 목적을 자연스럽게 유도하는 실제 BotW 화면.",
+        "reviewNote": "실제 BotW 화면 재확인: 멀리 화산·산맥·숲을 보여 주는 시야와 목표 단서. 3D 카메라 복제 제외.",
         "excludedCount": 1
       }
     },
@@ -9686,12 +10082,29 @@
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "visually reviewed relevant replacement only; unclear images omitted; never historical originals",
     "searched": 67,
-    "withCandidates": 6,
-    "associations": 6,
-    "uniqueUrls": 6,
-    "excludedAssociations": 128,
+    "withCandidates": 5,
+    "associations": 5,
+    "uniqueUrls": 5,
+    "excludedAssociations": 129,
     "credits": 134,
     "exactOriginals": 0,
     "remaining": 250
+  },
+  "visualReaudit": {
+    "date": "2026-11-30",
+    "externalAttempted": 48,
+    "externalRendered": 32,
+    "externalKept": 22,
+    "active": 17,
+    "optional": 5,
+    "externalExcluded": 26,
+    "externalUnavailable": 16,
+    "externalUnnecessary": 10,
+    "recoveryAttempted": 6,
+    "recoveryRendered": 5,
+    "recoveryKept": 5,
+    "recoveryExcluded": 1,
+    "originalRecovered": 0,
+    "note": "All 54 current URLs attempted; 37 rendered; 27 retained as scoped references, not approval; 27 excluded, including 17 inaccessible. Historical reference URLs preserved as metadata only; no excluded images embedded."
   }
 }
