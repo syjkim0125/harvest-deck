@@ -561,3 +561,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D124 — 파티 턴·공용 에너지·특수 자원 비교와 단일 턴 예시
 ![파티 턴·공용 에너지·특수 자원 비교와 단일 턴 예시](visuals/124-turn-economy-proposal.svg)
 연결: [D124](DECISION_VISUAL_INDEX.md#d124). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 자원 수치/반응/최종 UI 미결.
+
+## D125 — 적 행동 예고 비교 및 분석·방어·회피·교란 대응 예시
+![적 행동 예고 비교 및 분석·방어·회피·교란 대응 예시](visuals/125-enemy-intent-proposal.svg)
+연결: [D125](DECISION_VISUAL_INDEX.md#d125). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 예고 세부/AI/수치/최종 UI 미결.
