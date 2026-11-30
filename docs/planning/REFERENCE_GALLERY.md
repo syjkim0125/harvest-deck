@@ -1,5 +1,7 @@
 # 참고 이미지 갤러리
 
+> CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존.
+
 > 승인 116건 / 미결 D117. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
