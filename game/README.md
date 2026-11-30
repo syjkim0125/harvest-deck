@@ -1,4 +1,6 @@
 # VOID CARAVAN / FIRST LIGHT
+
+> **Legacy runtime / CR-01:** The controls and combat notes below describe the existing v0.17.x action prototype, not current combat requirements. User rejected that combat. The approved target is party-based turn-based deckbuilding; preserve the old build and saves while developing a separate candidate. See ../docs/LIVING_GALAXY_VISION.md and ../docs/DEV_PROGRESS.md.
 New Godot 4.6 project (clean-slate M1 playtest, not the retired SF game).
 Open project.godot in Godot 4.6.3 and press F6/F5 (F5 runs flight.tscn).
 Portrait touch: drag to steer, release to coast; approach objects then tap the contextual action. Desktop: mouse drag or WASD/arrows, E to interact, Esc pause. Audio unlocks after touch; mute at top. Save lives in user://first_light_v1.json, no wall-clock simulation. Landing is a temporary arrival screen, not ground gameplay.
