@@ -541,3 +541,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D119 — 파티 구성과 진형 A/B/C 비교
 ![파티 구성과 진형 A/B/C 비교](visuals/119-party-formation-proposal.svg)
 연결: [D119](DECISION_VISUAL_INDEX.md#d119). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 최종 슬롯/아트 미결.
+
+## D120 — 파티 인원 및 전·후열 비교와 배치 편집 예시
+![파티 인원 및 전·후열 비교와 배치 편집 예시](visuals/120-party-capacity-proposal.svg)
+연결: [D120](DECISION_VISUAL_INDEX.md#d120). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 정확한 슬롯/최대 인원/아트 미결.
