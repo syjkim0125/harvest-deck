@@ -1,6 +1,6 @@
 # 참고 이미지 갤러리
 
-> 승인 114건 / 미결 D115. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 115건 / 미결 D116. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -67,7 +67,7 @@ portrait and role hierarchy, skill bars and active cards; not final art. [D110](
 청색 회화적 숲과 밝은 원형 공격 효과의 명암 대비, 전투 주체 가독성. 프레임 타이밍 입증 아님. 기존 REFERENCE_EVIDENCE 원본 출처 기록. [원본 주소](https://storage.ghost.io/c/86/e7/86e7c943-181b-4d95-84cf-11e4a7c6b083/content/images/2024/mai/1005-hades-ii-divin-et-diabolique/hades-ii-3.jpg). not downloaded; not verified for public rehosting.
 
 ### REF-24
-**Space Haven — ship overview** · [D47](DECISION_VISUAL_INDEX.md#d47)
+**Space Haven — ship overview** · [D47](DECISION_VISUAL_INDEX.md#d47) · [D115](DECISION_VISUAL_INDEX.md#d115)
 
 ![Space Haven — ship overview](https://cdn.akamai.steamstatic.com/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg)
 

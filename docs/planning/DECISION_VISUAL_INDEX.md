@@ -1,6 +1,6 @@
 # 결정별 시각 자료
 
-> 승인 114건 / 미결 D115. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 115건 / 미결 D116. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -674,7 +674,13 @@
 - 대화 이미지: [D114-IMG01](REFERENCE_GALLERY.md#d114-img01) RDR2 NPC 반응 · [D114-IMG02](REFERENCE_GALLERY.md#d114-img02) RimWorld 기억·관계 · [D114-IMG03](REFERENCE_GALLERY.md#d114-img03) Shadow of War 재조우 · [D114-IMG04](REFERENCE_GALLERY.md#d114-img04) 부상 생명체 구조 · [D114-IMG05](REFERENCE_GALLERY.md#d114-img05) 생명체와 재회 · [D114-IMG06](REFERENCE_GALLERY.md#d114-img06) 신뢰 기반 발견 · [D114-IMG07](REFERENCE_GALLERY.md#d114-img07) 지원 전 정거장 · [D114-IMG08](REFERENCE_GALLERY.md#d114-img08) 지원 후 정거장.
 
 ## D115
-**장기 성취와 성장 동기** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d115).
+**C. 실제 세계에 축적되는 성취 + 새로운 행동 가능성 + 자율적인 목표** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d115).
+
+- 기존 검토 통과 참고: [D34-IMG02](RECOVERY_CANDIDATE_GALLERY.md#d34-img02) 숙련별 수치 및 활동 기반 전문화 표현만 · [D53-IMG03](RECOVERY_CANDIDATE_GALLERY.md#d53-img03) 세력·거점·함대 규모의 시각적 차이만.
+- 외부 참고(사후 연결): [REF-24](REFERENCE_GALLERY.md#ref-24) Space Haven — ship overview (범위 제한 참고).
+
+## D116
+**중후반 콘텐츠와 반복 플레이 동기** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d116).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
