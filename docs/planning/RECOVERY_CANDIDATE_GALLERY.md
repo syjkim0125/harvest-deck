@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 51/317 · 후보 연결 102 · 고유 URL 98 · 보고된 사용량 102 credits.
+검색 시도 57/317 · 후보 연결 114 · 고유 URL 109 · 보고된 사용량 114 credits.
 
 ## D19
 
@@ -1122,22 +1122,82 @@ UI — 미검색; 과거 원본 미확보.
 [Abandoned Space Cruiser Drifting in Nebula with Salvage Ship Nearby Stock  Illustration - Illustration of cruiser, hull: 372880286](<https://www.dreamstime.com/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-image372880286>) · [이미지 URL](<https://thumbs.dreamstime.com/b/massive-derelict-space-cruiser-floats-silent-nebula-cloud-its-cracked-hull-flickering-lights-telling-stories-past-372880286.jpg>) · 800×449 · 미검토 후보
 
 ### D109-IMG09
-공명자 — 미검색; 과거 원본 미확보.
+공명자 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Download Friendly Space Creature Image - Purple, Alien, Creature | StockCake](<https://images.stockcake.com/public/4/a/e/4ae1afbd-8155-4d71-82f7-e8aa3e7e1337/friendly-space-creature-stockcake.jpg>)
+
+[Download Friendly Space Creature Image - Purple, Alien, Creature | StockCake](<https://stockcake.com/i/friendly-space-creature_2736748_1549089>) · [이미지 URL](<https://images.stockcake.com/public/4/a/e/4ae1afbd-8155-4d71-82f7-e8aa3e7e1337/friendly-space-creature-stockcake.jpg>) · 768×1344 · 미검토 후보
+
+![Cute Space Explorer Child With Alien Companion In Suit And Red Cape,  Cosmic, Adventure, Fantasy PNG Transparent Image and Clipart for Free  Download](<https://png.pngtree.com/png-vector/20260826/ourmid/pngtree-cute-space-explorer-child-with-alien-companion-in-suit-and-red-png-image_20043219.webp>)
+
+[Cute Space Explorer Child With Alien Companion In Suit And Red Cape,  Cosmic, Adventure, Fantasy PNG Transparent Image and Clipart for Free  Download](<https://pngtree.com/freepng/cute-space-explorer-child-with-alien-companion-in-suit-and-red-cape_24540561.html>) · [이미지 URL](<https://png.pngtree.com/png-vector/20260826/ourmid/pngtree-cute-space-explorer-child-with-alien-companion-in-suit-and-red-png-image_20043219.webp>) · 360×360 · 미검토 후보
 
 ### D109-IMG10
-공허의 항해자 — 미검색; 과거 원본 미확보.
+공허의 항해자 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Celestial Navigator ✨ New profile pic art featuring my Celestial Navigator  character I came up with a while back. The sea and stars theme is one of my  favorite character design themes](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4015989075764443025>)
+
+[Celestial Navigator ✨ New profile pic art featuring my Celestial Navigator  character I came up with a while back. The sea and stars theme is one of my  favorite character design themes](<https://www.instagram.com/p/C4nRdFJvsuB/>) · [이미지 URL](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4015989075764443025>) · 720×958 · 미검토 후보
+
+![Celestial Navigator ✨ New profile pic art featuring my Celestial Navigator  character I came up with a while back. The sea and stars theme is one of my  favorite character design themes](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4024587081965696575>)
+
+[Celestial Navigator ✨ New profile pic art featuring my Celestial Navigator  character I came up with a while back. The sea and stars theme is one of my  favorite character design themes](<https://www.instagram.com/p/C4nRdFJvsuB/>) · [이미지 URL](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=4024587081965696575>) · 640×1136 · 미검토 후보
 
 ### D109-IMG11
-유물 기술자 — 미검색; 과거 원본 미확보.
+유물 기술자 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![🤖 Cute Robot Mechanic STL | Chibi Robot 3D Print | Desk Decor Model |  Sci-Fi Collectible Figure | Digital Download・ STL File for 3D printing・Cults](<https://images.cults3d.com/KMHZJIdUafdmzMuFYareLdBzahQ=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/43644452/illustration-file/997a63a3-d9b5-4a04-a163-126b763fbd15/WhatsApp-Image-2026-06-16-at-21.03.09-1.jpeg>)
+
+[🤖 Cute Robot Mechanic STL | Chibi Robot 3D Print | Desk Decor Model |  Sci-Fi Collectible Figure | Digital Download・ STL File for 3D printing・Cults](<https://cults3d.com/en/3d-model/home/cute-robot-mechanic-stl-chibi-robot-3d-print-desk-decor-model-sci-fi-colle?srsltid=AY6E961QLvmXW6kE2uI_O2r_uUcEl-3gu9A80HSoVjiVf85wioyvxOl3>) · [이미지 URL](<https://images.cults3d.com/KMHZJIdUafdmzMuFYareLdBzahQ=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/43644452/illustration-file/997a63a3-d9b5-4a04-a163-126b763fbd15/WhatsApp-Image-2026-06-16-at-21.03.09-1.jpeg>) · 516×516 · 미검토 후보
+
+![🤖 Chibi Robot Cute Sci-Fi Mech STL・ STL File for 3D printing・Cults](<https://fbi.cults3d.com/uploaders/47336748/illustration-file/771a5550-c76d-4d43-a649-fa766077ddec/robo-chibi3.png>)
+
+[🤖 Chibi Robot Cute Sci-Fi Mech STL・ STL File for 3D printing・Cults](<https://cults3d.com/en/3d-model/game/chibi-robot-cute-sci-fi-mech-stl?srsltid=AY6E962yAF1wRSnCgFlU74Nqrlxz98eTkicgte1bavkxlkYBDfVHKf38>) · [이미지 URL](<https://fbi.cults3d.com/uploaders/47336748/illustration-file/771a5550-c76d-4d43-a649-fa766077ddec/robo-chibi3.png>) · 1212×1298 · 미검토 후보
 
 ### D109-IMG12
-NPC 만남 — 미검색; 과거 원본 미확보.
+NPC 만남 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Cyberpunk Alien Planet Outpost Animated Virtual Background Vtuber Twitch Streaming Moving Wallpaper Loop HD, Outer Space Sci-Fi Cabin,AI Art](<https://i.etsystatic.com/41069920/r/il/1b2aec/5656743358/il_570xN.5656743358_5xm4.jpg>)
+
+[Cyberpunk Alien Planet Outpost Animated Virtual Background Vtuber Twitch Streaming Moving Wallpaper Loop HD, Outer Space Sci-Fi Cabin,AI Art](<https://www.etsy.com/listing/1653817081/cyberpunk-alien-planet-outpost-animated>) · [이미지 URL](<https://i.etsystatic.com/41069920/r/il/1b2aec/5656743358/il_570xN.5656743358_5xm4.jpg>) · 570×321 · 미검토 후보
+
+![Bustling Alien Spaceport Tavern in Gritty Sci-Fi S... - AI Art](<https://images.nightcafe.studio/ik-seo/jobs/uw1EejNntSTP6dpU3I4n/uw1EejNntSTP6dpU3I4n--ady9h/an-intergalactic-spaceport-tavern-bustling-with-diverse-alien-species-and-weary-space-explorers-outs.jpg?tr=w-1600,c-at_max>)
+
+[Bustling Alien Spaceport Tavern in Gritty Sci-Fi S... - AI Art](<https://creator.nightcafe.studio/creation/uw1EejNntSTP6dpU3I4n/an-intergalactic-spaceport-tavern-bustling-with-diverse-alien-species-and-weary-space-explorers-outs>) · [이미지 URL](<https://images.nightcafe.studio/ik-seo/jobs/uw1EejNntSTP6dpU3I4n/uw1EejNntSTP6dpU3I4n--ady9h/an-intergalactic-spaceport-tavern-bustling-with-diverse-alien-species-and-weary-space-explorers-outs.jpg?tr=w-1600,c-at_max>) · 1536×1536 · 미검토 후보
 
 ### D109-IMG13
-숨은 의뢰 — 미검색; 과거 원본 미확보.
+숨은 의뢰 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Alien Planet Fantasy Environment - Swamp Plants | Fab](<https://media.fab.com/image_previews/gallery_images/6d279d8d-020a-4cd9-ac2a-289dc76d4424/c0c1400e-b29e-4931-8aca-c613a828f319.jpg>)
+
+[Alien Planet Fantasy Environment - Swamp Plants | Fab](<https://www.fab.com/listings/bb6390fe-a420-45d5-b4ed-ad9860f0e0b6?lang=es-es>) · [이미지 URL](<https://media.fab.com/image_previews/gallery_images/6d279d8d-020a-4cd9-ac2a-289dc76d4424/c0c1400e-b29e-4931-8aca-c613a828f319.jpg>) · 1280×720 · 미검토 후보
+
+![glowing underwater cave with bioluminescent magical alien plants, pink and  purple ambiance and magical setting for fantasy role playing table top game.  Generative AI Stock Illustration | Adobe Stock](<https://t4.ftcdn.net/jpg/05/67/56/89/360_F_567568996_PZTlmrz414bpabLOtRxdQOhtlFG7eDgP.jpg>)
+
+[glowing underwater cave with bioluminescent magical alien plants, pink and  purple ambiance and magical setting for fantasy role playing table top game.  Generative AI Stock Illustration | Adobe Stock](<https://stock.adobe.com/images/glowing-underwater-cave-with-bioluminescent-magical-alien-plants-pink-and-purple-ambiance-and-magical-setting-for-fantasy-role-playing-table-top-game-generative-ai/567568996>) · [이미지 URL](<https://t4.ftcdn.net/jpg/05/67/56/89/360_F_567568996_PZTlmrz414bpabLOtRxdQOhtlFG7eDgP.jpg>) · 540×360 · 미검토 후보
 
 ### D109-IMG14
-교감 행동 조건 — 미검색; 과거 원본 미확보.
+교감 행동 조건 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>)
+
+[Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://stock.adobe.com/images/astronaut-boy-exploring-glowing-alien-mushrooms-in-fantasy-forest/1933346178>) · [이미지 URL](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>) · 1000×558 · 미검토 후보
+
+![Creepy Cute Magical - v2.0 Flux ER - Flux.1 D | Diffus](<https://diffus-public-us-west-2.s3.amazonaws.com/images/gallery/thumbnails/60290962.webp>)
+
+[Creepy Cute Magical - v2.0 Flux ER - Flux.1 D | Diffus](<https://www.diffus.me/models/creepy-cute-magical-v2-0-flux-er>) · [이미지 URL](<https://diffus-public-us-west-2.s3.amazonaws.com/images/gallery/thumbnails/60290962.webp>) · 320×533 · 미검토 후보
 
 ## D110
 
