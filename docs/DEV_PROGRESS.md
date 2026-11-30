@@ -78,3 +78,7 @@ User reports game not playable / black screen after landing. PR #38 exact head 4
 
 ## 2026-11-30 — CR-01 combat pivot authorized
 User rejected realtime combat after campaign and approved option C party turn-based deckbuilding. Preserve v0.17.2 public SHA 08be498c42c062618d8ea7f873dc4f53857f8590 in archive/realtime-combat-v0.17.2. CR-01 supersedes conflicting realtime combat rules only. Next isolated turn-based practice prototype; no runtime change or new deployment in this planning update. See GDD, roadmap and latest execution contract. Existing D116 pending and unrelated decisions unchanged.
+
+
+## 2026-11-30 — CR-01 active GDD reconciliation
+Replaced conflicting realtime combat text in active GDD body (D09/D12/D13/D18/D20–23/D54/D56–59/D91/D93/D98/D101/D106/D108), approval summary, art direction, execution contract, quality gate, fun study and theory mapping. Prior combat decisions/examples/visuals/ledger are marked historical; general feedback principles remain. Preserve current noncombat rules, D115 approved/D116 pending, ship combat detail and turn-based values undecided. Documentation only; no runtime or deployment change. Generated visual notices also wired into generator; generator --check not run in this session.
