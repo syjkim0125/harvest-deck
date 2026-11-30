@@ -20,6 +20,8 @@ var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
 var crew_panel := false
+var deck_panel := false
+var deck_draft:Array[String]=[]
 # Separate combat pointer preserves the primary movement drag.
 var combat_finger := -1
 var combat_pointer_action := ""
@@ -132,6 +134,38 @@ func deck_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(sz.x-142,sz.y-216,118,50)
 
+func deck_slot(i:int)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(40+(i%2)*(sz.x-72)/2,sz.y*0.29+100+floori(i/2.0)*94,(sz.x-96)/2,82)
+
+func deck_preset_rect(i:int)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(40+i*(sz.x-72)/2,sz.y*0.29+52,(sz.x-96)/2,38)
+
+func deck_commit_rect(i:int)->Rect2:
+	var sz:=get_viewport_rect().size
+	return Rect2(40+i*(sz.x-72)/2,sz.y*0.29+308,(sz.x-96)/2,46)
+
+func deck_tap(p:Vector2)->void:
+	if world.landed!="moon" or not world.surface.deck_safe():
+		deck_panel=false
+		return
+	for i in range(4):
+		if deck_slot(i).has_point(p):
+			var choices:Array[String]=["brace","advance","break"]
+			deck_draft[i]=choices[(choices.find(deck_draft[i])+1)%choices.size()]
+			return
+	for i in range(2):
+		if deck_preset_rect(i).has_point(p):
+			deck_draft.assign(world.surface.tactics.PRESETS[["guard","pressure"][i]])
+			return
+	if deck_commit_rect(0).has_point(p):
+		deck_panel=false
+	elif deck_commit_rect(1).has_point(p) and world.surface.tactics.valid_composition(deck_draft):
+		if world.surface.edit_deck(deck_draft):say("Deck configured / energy retained")
+		deck_panel=false
+		store()
+
 func evade_rect()->Rect2:
 	var sz:=get_viewport_rect().size
 	return Rect2(24,sz.y-216,100,58)
@@ -216,7 +250,9 @@ func perform_action(target: String) -> void:
 	elif target=="cycle" and world.landed=="moon":
 		world.surface.cycle_card()
 	elif target=="deck" and world.landed=="moon":
-		if world.surface.change_deck():say("Deck / "+world.surface.tactics.preset.to_upper())
+		if world.surface.deck_safe():
+			deck_draft.assign(world.surface.tactics.composition)
+			deck_panel=true
 	elif target=="attack" and world.landed=="moon":
 		world.surface.attack()
 	elif target=="evade" and world.landed=="moon":
@@ -246,6 +282,9 @@ func motion_rect()->Rect2:
 	return Rect2(sz.x*0.5-102,sz.y*0.5+20,204,42)
 
 func begin(id: int,p: Vector2) -> void:
+	if deck_panel and not paused:
+		deck_tap(p)
+		return
 	if paused and motion_rect().has_point(p):
 		reduce_motion=not reduce_motion
 		return
@@ -342,13 +381,15 @@ func _input(event: InputEvent) -> void:
 		drag(-2,event.position)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_E: begin(-3,action_rect().get_center()); end(-3)
-		if not paused and world.landed=="moon":
+		if not paused and world.landed=="moon" and not deck_panel:
 			if event.keycode == KEY_SPACE: world.surface.attack()
 			if event.keycode == KEY_SHIFT: world.surface.evade(steer)
 			if event.keycode == KEY_1: world.surface.play_card(0)
 			if event.keycode == KEY_2: world.surface.play_card(1)
 			if event.keycode == KEY_Q: world.surface.cycle_card()
-		if event.keycode == KEY_ESCAPE: begin(-3,pause_rect().get_center())
+		if event.keycode == KEY_ESCAPE:
+			if deck_panel:deck_panel=false
+			else:begin(-3,pause_rect().get_center())
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and is_instance_valid(ambient):
@@ -356,6 +397,7 @@ func _notification(what: int) -> void:
 		combat_finger=-1
 		combat_pointer_action=""
 		pending_action=""
+		deck_panel=false
 		steer = Vector2.ZERO
 		paused = true
 		ambient.stop()
@@ -368,7 +410,8 @@ func _process(dt: float) -> void:
 			axis = Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		var before: int = world.discovered.size()
 		var knew_hollow:bool=world.surface.hollow_seen
-		world.step(dt,Vector2.ZERO if crew_panel else axis)
+		world.step(dt,Vector2.ZERO if crew_panel or deck_panel else axis)
+		if deck_panel and (world.landed!="moon" or not world.surface.deck_safe()):deck_panel=false
 		if world.landed=="moon" and not knew_hollow and world.surface.hollow_seen:
 			say("Discovered / Lantern Hollow")
 			store()
@@ -459,6 +502,7 @@ func _draw() -> void:
 			get_meta("feel_baseline").paint(self,world.surface,sz,world.cargo)
 		else:
 			ground_view.paint(self,world.surface,sz,world.cargo)
+		if deck_panel: paint_deck(sz)
 		if paused: paint_pause(sz)
 		return
 	draw_texture_rect(SKY,Rect2(Vector2.ZERO,sz),false)
@@ -506,6 +550,30 @@ func _draw() -> void:
 	if not world.landed.is_empty(): paint_arrival(sz)
 	if paused: paint_pause(sz)
 
+func paint_deck(sz:Vector2)->void:
+	var y:=sz.y*0.29
+	panel(Rect2(24,y-20,sz.x-48,390),Color("#142c39",0.98))
+	txt("TACTICAL DECK",Vector2(40,y+10),22,WHITE)
+	txt("Tap slots to choose cards / first two start in hand",Vector2(40,y+32),13,MINT)
+	for i in range(2):
+		var r:=deck_preset_rect(i)
+		panel(r,Color("#36515b"))
+		center_txt(["GUARD PRESET","PRESSURE PRESET"][i],r,14,WHITE)
+	for i in range(4):
+		var r:=deck_slot(i)
+		var card:String=deck_draft[i]
+		panel(r,Color("#2d5459") if i<2 else Color("#293f49"))
+		txt(("HAND " if i<2 else "DRAW ")+str(i+1),r.position+Vector2(10,18),11,GOLD)
+		txt(card.to_upper(),r.position+Vector2(10,43),18,WHITE)
+		txt(str(int(world.surface.tactics.COST[card])),r.position+Vector2(r.size.x-25,43),17,GOLD)
+		txt({"brace":"Block attack","advance":"Close gap","break":"Break armor"}[card],r.position+Vector2(10,65),13,MINT)
+	var ok:bool=world.surface.tactics.valid_composition(deck_draft)
+	center_txt("Max two copies / energy unchanged" if ok else "Too many copies: max two",Rect2(36,y+280,sz.x-72,25),13,MINT if ok else GOLD)
+	for i in range(2):
+		var r:=deck_commit_rect(i)
+		panel(r,Color("#28585a") if i==1 and ok else Color("#34454b"))
+		center_txt(["CANCEL","APPLY"][i],r,16,WHITE)
+
 func paint_pause(sz: Vector2) -> void:
 	panel(Rect2(36,sz.y/2-76,sz.x-72,152),Color("#152438",0.98))
 	center_txt("PAUSED",Rect2(36,sz.y/2-58,sz.x-72,50),25,MINT)
@@ -547,7 +615,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.14",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.15",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)

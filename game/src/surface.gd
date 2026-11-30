@@ -138,8 +138,14 @@ func cycle_card()->bool:
 	tactics.energy-=1
 	return true
 
+func deck_safe()->bool:
+	return not danger() and hp>0 and pos.distance_to(START)<62 and attack_left<=0 and dodge_left<=0
+
+func edit_deck(cards:Array)->bool:
+	return deck_safe() and tactics.configure_custom(cards)
+
 func change_deck()->bool:
-	if danger() or pos.distance_to(START)>62:return false
+	if not deck_safe():return false
 	return tactics.configure("pressure" if tactics.preset=="guard" else "guard")
 
 func region() -> String:
