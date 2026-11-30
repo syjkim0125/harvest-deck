@@ -4,13 +4,19 @@ import fs from 'node:fs/promises';
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
 const errors=[];
+const diagnostics=[];
 const context=await browser.newContext({viewport:{width:480,height:854},deviceScaleFactor:1,hasTouch:true,isMobile:true});
 const page=await context.newPage();
 page.on('pageerror',e=>errors.push(String(e)));
-page.on('console',m=>{if(m.type()==='error' && !/favicon|Failed to load resource.*404/.test(m.text()))errors.push(m.text());});
+page.on('console',m=>{diagnostics.push({type:m.type(),text:m.text()});if(m.type()==='error' && !/favicon/.test(m.text()))errors.push(m.text());});
+page.on('response',r=>{if(r.status()>=400)diagnostics.push({status:r.status(),url:r.url()});});
+page.on('crash',()=>errors.push('Page crashed'));
 page.on('requestfailed',r=>{if(!/favicon/.test(r.url()))errors.push(r.url()+': '+r.failure()?.errorText)});
 await fs.mkdir('build/web-smoke',{recursive:true});
-async function state(prefix){await page.waitForFunction(p=>document.documentElement.dataset.gameState?.startsWith(p),prefix,{timeout:60000});}
+async function state(prefix){
+  try { await page.waitForFunction(p=>document.documentElement.dataset.gameState?.startsWith(p),prefix,{timeout:60000}); }
+  catch(e) { console.error('Expected game state:',prefix,'diagnostics:',JSON.stringify(diagnostics.slice(-40)),'errors:',JSON.stringify(errors)); throw e; }
+}
 async function pixels(name){
   await page.waitForTimeout(500);
   const b=await page.locator('canvas').screenshot({path:'build/web-smoke/'+name+'.png'});
@@ -49,7 +55,13 @@ try{
   await tap(240,576);await state('moon:false:');await pixels('return');
   if(errors.length)throw Error(errors.join('\n'));
   console.log('WEB LANDING SMOKE PASS: landing, reload, practice, original voyage restored');
+}catch(e){
+  await page.screenshot({path:'build/web-smoke/failure.png',timeout:5000}).catch(()=>{});
+  const snapshot=await page.evaluate(()=>({url:location.href,state:document.documentElement.dataset.gameState,body:document.body.innerText.slice(0,3000),canvas:[...document.querySelectorAll('canvas')].map(c=>({width:c.width,height:c.height})),scripts:[...document.scripts].map(s=>s.src).filter(Boolean)})).catch(e=>({error:String(e)}));
+  await fs.writeFile('build/web-smoke/failure.json',JSON.stringify(snapshot,null,2));
+  console.error('Browser failure snapshot:',JSON.stringify(snapshot));
+  throw e;
 }finally{
-  await fs.writeFile('build/web-smoke/console.json',JSON.stringify(errors,null,2));
+  await fs.writeFile('build/web-smoke/console.json',JSON.stringify({errors,diagnostics},null,2));
   await browser.close();
 }
