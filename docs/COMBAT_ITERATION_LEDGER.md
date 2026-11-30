@@ -92,3 +92,7 @@ PR #36 merged 36087e1dc729c7833b86877a16dce3afac189e77; exact head 301beddfdc6ef
 
 ## Campaign closure 2026-11-30
 Baseline v0.7 → v0.17, ten verified improvement cycles. Latest public build commit 36087e1dc729c7833b86877a16dce3afac189e77, https://syjkim0125.github.io/harvest-deck/?v=0.17 . Cycles06–10 each distinct PR, exact-head CI and public SHA: 206 sequential renders and 15 traces, not real-time recorded footage. Final playtest tasks: (1) compare attack/evade timing against charge/sweep, (2) edit deck near landing and combine BREAK/BRACE/ADVANCE with direct hit; judge whether choices and contact feel matter. User may reject feel; do not claim Hades/Absolum parity. No approval state changes or automation modifications. Campaign complete, subsequent work follows latest approved roadmap and execution policy rather than counting extra cycles. No fabricated gameplay/audio verification.
+
+
+## 2026-11-30 — HUMAN_REJECTED / CR-01
+사용자 실시간 전투 재미 불합격 및 C 파티 턴제 덱빌딩 승인. 기존 10/10 기술 검증 기록은 보존하되 인간 수용 실패, 추가 액션 회차 중단. v0.17.2 보존 브랜치 archive/realtime-combat-v0.17.2. 새 턴제 캠페인은 별도 기록, 기존 카운트 재사용 금지.
