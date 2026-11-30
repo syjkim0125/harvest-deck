@@ -724,3 +724,16 @@ D116 중후반 콘텐츠와 반복 플레이 동기 — A 더 높은 등급의 �
 
 ### D114 Firecrawl 재검색 시험 (2026-11-29)
 [REF-48](REFERENCE_GALLERY.md#ref-48) — D114-IMG03 대체 후보, 과거 채팅 원본 동일성 미확인. [시험 기록](FIRECRAWL_IMAGE_RECOVERY_PILOT.md). D114-IMG02 원본도 미확보.
+
+
+## CR-01 — 파티 턴제 덱빌딩 전투 예시
+### CR-01 첫 전투 수직 슬라이스 (가설, 최종 수치 아님)
+기존 Veyra/Thornback을 사용한 격리된 연습 전투로 먼저 검증: 예시 2–3인 파티, 공격/방어/교란/지원 카드, 적 행동 예고, 제한된 턴 자원, 카드 소유자/대상/진형 조건, 드로우·버림·재순환, 턴 종료, 명확한 승패/재시도/귀환. 한 가지 유효한 동료 연계와 적 행동에 대한 두 가지 의미 있는 대응을 같은 seed에서 비교한다. 카드 탭→대상 선택→짧고 강한 원본 연출(포즈·히트스톱·소리·피격)→상태 변화. 실제 전투 결과와 화면 정보 일치, 불가 이유 표시, 모바일 터치 및 접근성. 기존 저장/항해 복원과 비전투 경로 보존; 테스트 모드의 보상을 본편에 기록하지 않는다. 첫 프로토타입부터 최종 아트·파티 규칙을 확정하지 않는다.
+검증: 모델 결정론/턴 전이/자원 상한/유효 대상/다운된 동료/카드 중복 실행 방지/승패, 실제 Godot 렌더 및 브라우저 입력·저장·복귀, 정확한 PR head CI 및 공개 SHA. 인간 재미 평가는 별도. P1 탐험·P2 동료·P3 통합은 턴제 핵심 재미 검토 뒤 진행. 기존 전투 10/10은 기술 기록이며 사용자 재미 불합격, 재개하지 않는다.
+### 참고 자료 (2026-11-30 공개 설명 조회, 실제 영상/이미지 원본 미검증)
+- Slay the Spire: https://store.steampowered.com/app/646570/Slay_the_Spire/ — 덱 구성/다양한 조우.
+- Darkest Dungeon: https://store.steampowered.com/app/262060/Darkest_Dungeon/ — 턴제 파티와 원정 위험.
+- Across the Obelisk: https://store.steampowered.com/app/1385380/Across_the_Obelisk/ — 파티 기반 덱빌딩 비교.
+- Cobalt Core: https://store.steampowered.com/app/2179850/Cobalt_Core/ — 승무원 명령, 보호막/회피/무장.
+- Wildfrost: https://store.steampowered.com/app/1811990/Wildfrost/ — 동료의 카드 기반 성장과 커스터마이징.
+이전 채팅에 표시된 원본 이미지의 정확한 URL/바이트는 미확보; 검색 문구를 복구 완료로 표시하지 말고 신규 참고와 분리한다. 원작 UI/캐릭터/카드/에셋 복제 금지.
