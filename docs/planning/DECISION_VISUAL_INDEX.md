@@ -9,7 +9,7 @@
 [갤러리](REFERENCE_GALLERY.md) · [검색 문구](CHAT_IMAGE_INDEX.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md) · [자체 도식](VISUAL_ATLAS.md).
 
 ## D01
-**Bannerlord 구조 + 대항해시대/Black Flag 항해 + RimWorld 성장/운영; Absolum 액션, Vanillaware 회화적 표현** — 구조 승인.
+**Bannerlord 구조 + 대항해시대/Black Flag 항해 + RimWorld 성장/운영; Absolum 액션, Vanillaware 회화적 표현** — 과거 승인 — 전투 상충 부분 CR-01 대체.
 
 - 외부 참고(사후 연결): [REF-01](REFERENCE_GALLERY.md#ref-01) Mount & Blade II: Bannerlord (제외·역사 기록) · [REF-03](REFERENCE_GALLERY.md#ref-03) Assassin’s Creed IV: Black Flag (제외·역사 기록) · [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (제외·역사 기록) · [REF-06](REFERENCE_GALLERY.md#ref-06) RimWorld (제외·역사 기록) · [REF-07](REFERENCE_GALLERY.md#ref-07) Uncharted Waters Origin (범위 제한 참고).
 
@@ -44,7 +44,7 @@
 ## D07
 **탑다운 2D + 회화적 배경** — 구조 승인.
 
-- 자체 설명 도식: [SVG-03: ship controls](visuals/03-ship-controls.svg) · [SVG-12: camera comparison](visuals/12-camera-comparison.svg) · [SVG-14: navigation layout](visuals/14-navigation-layout.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-03: ship controls](visuals/03-ship-controls.svg) · [SVG-12: camera comparison](visuals/12-camera-comparison.svg) [비상충 원리만] · [SVG-14: navigation layout](visuals/14-navigation-layout.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-18](REFERENCE_GALLERY.md#ref-18) Starsector — top-down combat (범위 제한 참고).
 
 ## D08
@@ -54,7 +54,7 @@
 - 외부 참고(사후 연결): [REF-17](REFERENCE_GALLERY.md#ref-17) Cut the Rope (범위 제한 참고).
 
 ## D09
-**B. 실시간 + 전술 능력 사용** — 구조 승인.
+**B. 실시간 + 전술 능력 사용** — 과거 승인 — 전투 상충 부분 CR-01 대체.
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
@@ -66,25 +66,25 @@
 ## D11
 **C. 직접 발견 + 소문·정보 거래·탐지 능력** — 구조 승인.
 
-- 자체 설명 도식: [SVG-04: discovery loop](visuals/04-discovery-loop.svg) · [SVG-11: information](visuals/11-information.svg) · [SVG-15: occlusion detour](visuals/15-occlusion-detour.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-04: discovery loop](visuals/04-discovery-loop.svg) · [SVG-11: information](visuals/11-information.svg) · [SVG-15: occlusion detour](visuals/15-occlusion-detour.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-03](REFERENCE_GALLERY.md#ref-03) Assassin’s Creed IV: Black Flag (제외·역사 기록) · [REF-07](REFERENCE_GALLERY.md#ref-07) Uncharted Waters Origin (범위 제한 참고) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록).
 
 ## D12
-**C. 실시간 조우 + 필요할 때 상세 화면** — 구조 승인.
+**C. 실시간 조우 + 필요할 때 상세 화면** — 과거 승인 — 전투 상충 부분 CR-01 대체.
 
-- 자체 설명 도식: [SVG-05: encounter](visuals/05-encounter.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-05: encounter](visuals/05-encounter.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-03](REFERENCE_GALLERY.md#ref-03) Assassin’s Creed IV: Black Flag (제외·역사 기록) · [REF-07](REFERENCE_GALLERY.md#ref-07) Uncharted Waters Origin (범위 제한 참고) · [REF-18](REFERENCE_GALLERY.md#ref-18) Starsector — top-down combat (범위 제한 참고).
 
 ## D13
-**C. 자동 기본 무기 + 수동 조준·특수 공격 + 전술 능력** — 구조 승인.
+**C. 자동 기본 무기 + 수동 조준·특수 공격 + 전술 능력** — 과거 승인 — 전투 상충 부분 CR-01 대체.
 
-- 자체 설명 도식: [SVG-16: ship anatomy arcs](visuals/16-ship-anatomy-arcs.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-16: ship anatomy arcs](visuals/16-ship-anatomy-arcs.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-18](REFERENCE_GALLERY.md#ref-18) Starsector — top-down combat (범위 제한 참고).
 
 ## D14
 **B. 보호막·선체·핵심 부위 피해** — 구조 승인.
 
-- 자체 설명 도식: [SVG-06: damage](visuals/06-damage.svg) · [SVG-16: ship anatomy arcs](visuals/16-ship-anatomy-arcs.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-06: damage](visuals/06-damage.svg) · [SVG-16: ship anatomy arcs](visuals/16-ship-anatomy-arcs.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-18](REFERENCE_GALLERY.md#ref-18) Starsector — top-down combat (범위 제한 참고).
 
 ## D15
@@ -106,44 +106,43 @@
 - 외부 참고(사후 연결): [REF-02](REFERENCE_GALLERY.md#ref-02) EVE Online (제외·역사 기록) · [REF-06](REFERENCE_GALLERY.md#ref-06) RimWorld (제외·역사 기록) · [REF-11](REFERENCE_GALLERY.md#ref-11) Cult of the Lamb (범위 제한 참고) · [REF-14](REFERENCE_GALLERY.md#ref-14) Overcooked! 2 (범위 제한 참고) · [REF-18](REFERENCE_GALLERY.md#ref-18) Starsector — top-down combat (범위 제한 참고).
 
 ## D18
-**B. 쿼터뷰 액션으로 행성 탐험과 지상 전투** — 구조 승인.
+**B. 쿼터뷰 액션으로 행성 탐험과 지상 전투** — 과거 승인 — 전투 상충 부분 CR-01 대체.
 
-- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) · [SVG-12: camera comparison](visuals/12-camera-comparison.svg) · [SVG-17: quarter view layout](visuals/17-quarter-view-layout.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-08](REFERENCE_GALLERY.md#ref-08) Dungeons & Dragons: Shadow over Mystara (제외·역사 기록) · [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (범위 제한 참고) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록).
+- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) [비상충 원리만] · [SVG-12: camera comparison](visuals/12-camera-comparison.svg) [비상충 원리만] · [SVG-17: quarter view layout](visuals/17-quarter-view-layout.svg) [비상충 원리만]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-08](REFERENCE_GALLERY.md#ref-08) Dungeons & Dragons: Shadow over Mystara (제외·역사 기록) · [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (제외·역사 기록) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록).
 
 ## D19
 **D. 연결된 탐험 지역 + 일부 절차 생성 공간** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d19).
 
-- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) · [SVG-19: planet regions procedural](visuals/19-planet-regions-procedural.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (범위 제한 참고) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
+- 자체 설명 도식: [SVG-10: planet exploration](visuals/10-planet-exploration.svg) [비상충 원리만] · [SVG-19: planet regions procedural](visuals/19-planet-regions-procedural.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (제외·역사 기록) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
 - 대화 이미지: [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) 넓은 지형과 시각 단서 · [D19-IMG02](REFERENCE_GALLERY.md#d19-img02) 연결된 유적·숨은 길 · [D19-IMG03](REFERENCE_GALLERY.md#d19-img03) 일부 절차 생성 분기 비교 · [D19-IMG04](REFERENCE_GALLERY.md#d19-img04) 외계 숲과 유적 연결.
 
 ## D20
-**C. 동일 공간 전투 + 특수 전투 구역** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d20).
+**C. 동일 공간 전투 + 특수 전투 구역** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d20).
 
-- 검토 통과 대체 참고: [D20 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d20) — 과거 원본 동일성 미검증.
-- 자체 설명 도식: [SVG-20: ground encounter](visuals/20-ground-encounter.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (범위 제한 참고).
-- 대화 이미지: [D20-IMG01](REFERENCE_GALLERY.md#d20-img01) 생태 관찰·동일 공간 조우 · [D20-IMG02](REFERENCE_GALLERY.md#d20-img02) 탐험 중 교전 · [D20-IMG03](REFERENCE_GALLERY.md#d20-img03) 특수 보스 구역.
+- 자체 설명 도식: [SVG-20: ground encounter](visuals/20-ground-encounter.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (제외·역사 기록).
+- 대화 이미지: [D20-IMG01](REFERENCE_GALLERY.md#d20-img01) 생태 관찰·동일 공간 조우 [CR-01 역사 자료; 전투 개발 제외] · [D20-IMG02](REFERENCE_GALLERY.md#d20-img02) 탐험 중 교전 [CR-01 역사 자료; 전투 개발 제외] · [D20-IMG03](REFERENCE_GALLERY.md#d20-img03) 특수 보스 구역 [CR-01 역사 자료; 전투 개발 제외].
 
 ## D21
-**C. 직접 이동·수동 공격 + 조준·연계 보조** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d21).
+**C. 직접 이동·수동 공격 + 조준·연계 보조** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d21).
 
-- 자체 설명 도식: [SVG-21: ground input](visuals/21-ground-input.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-21: ground input](visuals/21-ground-input.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-17](REFERENCE_GALLERY.md#ref-17) Cut the Rope (범위 제한 참고).
 
 ## D22
-**C. 공통 공격·회피 + 무기·직업별 방어·반격·연계** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d22).
+**C. 공통 공격·회피 + 무기·직업별 방어·반격·연계** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d22).
 
-- 자체 설명 도식: [SVG-22: ground combat styles](visuals/22-ground-combat-styles.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (제외·역사 기록) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (범위 제한 참고) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록).
-- 대화 이미지: [D22-IMG01](REFERENCE_GALLERY.md#d22-img01) 패링·반격 피드백 · [D22-IMG02](REFERENCE_GALLERY.md#d22-img02) 중량 무기와 회피 · [D22-IMG03](REFERENCE_GALLERY.md#d22-img03) 방패 대응 · [D22-IMG04](REFERENCE_GALLERY.md#d22-img04) 검·방패 실루엣 · [D22-IMG05](REFERENCE_GALLERY.md#d22-img05) 기동형 쌍검 · [D22-IMG06](REFERENCE_GALLERY.md#d22-img06) 중량 무기 무게감 · [D22-IMG07](REFERENCE_GALLERY.md#d22-img07) 원거리 조준·드론 · [D22-IMG08](REFERENCE_GALLERY.md#d22-img08) 기술자·드론 · [D22-IMG09](REFERENCE_GALLERY.md#d22-img09) 외계 기술.
+- 자체 설명 도식: [SVG-22: ground combat styles](visuals/22-ground-combat-styles.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (제외·역사 기록) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (제외·역사 기록) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록).
+- 대화 이미지: [D22-IMG01](REFERENCE_GALLERY.md#d22-img01) 패링·반격 피드백 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG02](REFERENCE_GALLERY.md#d22-img02) 중량 무기와 회피 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG03](REFERENCE_GALLERY.md#d22-img03) 방패 대응 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG04](REFERENCE_GALLERY.md#d22-img04) 검·방패 실루엣 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG05](REFERENCE_GALLERY.md#d22-img05) 기동형 쌍검 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG06](REFERENCE_GALLERY.md#d22-img06) 중량 무기 무게감 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG07](REFERENCE_GALLERY.md#d22-img07) 원거리 조준·드론 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG08](REFERENCE_GALLERY.md#d22-img08) 기술자·드론 [CR-01 역사 자료; 전투 개발 제외] · [D22-IMG09](REFERENCE_GALLERY.md#d22-img09) 외계 기술 [CR-01 역사 자료; 전투 개발 제외].
 
 ## D23
-**C. 무기·상황별 차등 타격감 + 입력 반응성 유지** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d23).
+**C. 무기·상황별 차등 타격감 + 입력 반응성 유지** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d23).
 
-- 자체 설명 도식: [SVG-23: combat impact timing](visuals/23-combat-impact-timing.svg) · [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (제외·역사 기록) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (범위 제한 참고) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록) · [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (범위 제한 참고) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
+- 자체 설명 도식: [SVG-23: combat impact timing](visuals/23-combat-impact-timing.svg) [비상충 원리만] · [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg) [비상충 원리만]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-05](REFERENCE_GALLERY.md#ref-05) Absolum (제외·역사 기록) · [REF-20](REFERENCE_GALLERY.md#ref-20) Hades II — quarter-view combat (제외·역사 기록) · [REF-21](REFERENCE_GALLERY.md#ref-21) Absolum — attack impact (제외·역사 기록) · [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (제외·역사 기록) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
 
 ## D24
 **C. 개체 시뮬레이션 + 집단 생태계 시뮬레이션** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d24).
@@ -156,7 +155,7 @@
 **C. 제한된 공통 환경 속성 + 도구 조합** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d25).
 
 - 검토 통과 대체 참고: [D25 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d25) — 과거 원본 동일성 미검증.
-- 자체 설명 도식: [SVG-25: systemic environment](visuals/25-systemic-environment.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-25: systemic environment](visuals/25-systemic-environment.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
 - 대화 이미지: [D25-IMG01](REFERENCE_GALLERY.md#d25-img01) 열·연소 · [D25-IMG02](REFERENCE_GALLERY.md#d25-img02) 전기·전도성 · [D25-IMG03](REFERENCE_GALLERY.md#d25-img03) 무게·물리력 · [D25-IMG04](REFERENCE_GALLERY.md#d25-img04) 은신·가시성.
 
@@ -183,7 +182,7 @@
 ## D29
 **C. 자원·정보·관계·세계 변화·새로운 탐험 기회 결합** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d29).
 
-- 자체 설명 도식: [SVG-29: discovery reward loop](visuals/29-discovery-reward-loop.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-29: discovery reward loop](visuals/29-discovery-reward-loop.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-04](REFERENCE_GALLERY.md#ref-04) DAVE THE DIVER (범위 제한 참고) · [REF-09](REFERENCE_GALLERY.md#ref-09) Monster Sanctuary (제외·역사 기록) · [REF-10](REFERENCE_GALLERY.md#ref-10) Cassette Beasts (제외·역사 기록) · [REF-11](REFERENCE_GALLERY.md#ref-11) Cult of the Lamb (범위 제한 참고) · [REF-13](REFERENCE_GALLERY.md#ref-13) Moonlighter (범위 제한 참고) · [REF-14](REFERENCE_GALLERY.md#ref-14) Overcooked! 2 (범위 제한 참고) · [REF-16](REFERENCE_GALLERY.md#ref-16) Fallout 4 (제외·역사 기록) · [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고) · [REF-44](REFERENCE_GALLERY.md#ref-44) DAVE THE DIVER — capture and recovery (제외·역사 기록).
 - 대화 이미지: [D29-IMG01](REFERENCE_GALLERY.md#d29-img01) 환경 발견 자체 · [D29-IMG02](REFERENCE_GALLERY.md#d29-img02) 지식·숨은 길 · [D29-IMG03](REFERENCE_GALLERY.md#d29-img03) 교감·관계 · [D29-IMG04](REFERENCE_GALLERY.md#d29-img04) 정착지 변화.
 
@@ -342,9 +341,9 @@
 - 대화 이미지: [D53-IMG01](REFERENCE_GALLERY.md#d53-img01) A 안전 거점 · [D53-IMG02](REFERENCE_GALLERY.md#d53-img02) B 전면 공격 · [D53-IMG03](REFERENCE_GALLERY.md#d53-img03) C 분쟁 구조 · [D53-IMG04](REFERENCE_GALLERY.md#d53-img04) 중심 지역 · [D53-IMG05](REFERENCE_GALLERY.md#d53-img05) 개척 지역 · [D53-IMG06](REFERENCE_GALLERY.md#d53-img06) 무법 지대 · [D53-IMG07](REFERENCE_GALLERY.md#d53-img07) 국경 지역 · [D53-IMG08](REFERENCE_GALLERY.md#d53-img08) 직접 방어 전투 가독성 · [D53-IMG09](REFERENCE_GALLERY.md#d53-img09) 자율 방어와 시설 · [D53-IMG10](REFERENCE_GALLERY.md#d53-img10) 지상 거점 방어 · [D53-IMG11](REFERENCE_GALLERY.md#d53-img11) 피해 입은 거점 · [D53-IMG12](REFERENCE_GALLERY.md#d53-img12) 복구 및 재건.
 
 ## D54
-**실시간 플레이와 덱빌딩의 관계** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d54).
+**실시간 플레이와 덱빌딩의 관계** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d54).
 
-- 자체 설명 도식: [SVG-54: 직접 조작과 전술·운용 덱의 관계](visuals/54-deck-real-time-proposal.svg) · [SVG-54B: 전술·운용 카드 6개 시각 예시 재구성](visuals/54-card-examples.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-54: 직접 조작과 전술·운용 덱의 관계](visuals/54-deck-real-time-proposal.svg) [CR-01 역사 자료; 전투 개발 제외] · [SVG-54B: 전술·운용 카드 6개 시각 예시 재구성](visuals/54-card-examples.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 
 ## D55
 **전술 덱과 운용 덱의 구성 및 연결** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d55).
@@ -352,24 +351,24 @@
 - 자체 설명 도식: [SVG-55: 역할별 덱과 공유 성장·교차 시너지](visuals/55-deck-connection-proposal.svg) · [SVG-55B: A/B/C 덱 비교·탐험에서 전술까지·성장 순환 재구성](visuals/55-deck-examples.svg). 실제 아트 아님.
 
 ## D56
-**전술 카드 드로우와 순환 방식** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d56).
+**전술 카드 드로우와 순환 방식** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d56).
 
-- 자체 설명 도식: [SVG-56: 전술 카드 손패·버림·순환](visuals/56-tactical-draw-proposal.svg) · [SVG-56B: A/B/C 카드 순환 비교 및 기본 조작 독립 관계](visuals/56-card-comparison.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-56: 전술 카드 손패·버림·순환](visuals/56-tactical-draw-proposal.svg) [CR-01 역사 자료; 전투 개발 제외] · [SVG-56B: A/B/C 카드 순환 비교 및 기본 조작 독립 관계](visuals/56-card-comparison.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 
 ## D57
-**실시간 전술 카드 발동과 시간 흐름** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d57).
+**실시간 전술 카드 발동과 시간 흐름** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d57).
 
-- 자체 설명 도식: [SVG-57: 즉시형과 조준형 카드 발동 흐름](visuals/57-card-activation-proposal.svg) · [SVG-57B: A/B/C 발동 비교 및 시간 완화 그래프 재구성](visuals/57-activation-examples.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-57: 즉시형과 조준형 카드 발동 흐름](visuals/57-card-activation-proposal.svg) [CR-01 역사 자료; 전투 개발 제외] · [SVG-57B: A/B/C 발동 비교 및 시간 완화 그래프 재구성](visuals/57-activation-examples.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 
 ## D58
-**전술 카드 사용 비용과 연속 사용 제한** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d58).
+**전술 카드 사용 비용과 연속 사용 제한** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d58).
 
-- 자체 설명 도식: [SVG-58: 공통 전술 발동 자원과 기본 조작 독립](visuals/58-card-cost-proposal.svg) · [SVG-58B: 비용 비교 및 조건부 카드 4종 시각 예시 재구성](visuals/58-cost-examples.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-58: 공통 전술 발동 자원과 기본 조작 독립](visuals/58-card-cost-proposal.svg) [CR-01 역사 자료; 전투 개발 제외] · [SVG-58B: 비용 비교 및 조건부 카드 4종 시각 예시 재구성](visuals/58-cost-examples.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 
 ## D59
-**전술 에너지 회복과 전투 리듬** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d59).
+**전술 에너지 회복과 전투 리듬** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d59).
 
-- 자체 설명 도식: [SVG-59: 시간 기본 회복과 유효 행동 보너스 회복](visuals/59-energy-recovery-proposal.svg) · [SVG-59B: 회복 방식 A/B/C 그래프·교전 및 직업별 회복 예시 재구성](visuals/59-recovery-examples.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-59: 시간 기본 회복과 유효 행동 보너스 회복](visuals/59-energy-recovery-proposal.svg) [CR-01 역사 자료; 전투 개발 제외] · [SVG-59B: 회복 방식 A/B/C 그래프·교전 및 직업별 회복 예시 재구성](visuals/59-recovery-examples.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
 
 ## D60
 **운용 덱의 발동·드로우·순환 방식** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d60).
@@ -531,7 +530,7 @@
 - 대화 이미지: [D90-IMG01](REFERENCE_GALLERY.md#d90-img01) A 픽셀 참고 · [D90-IMG02](REFERENCE_GALLERY.md#d90-img02) A 픽셀 참고 · [D90-IMG03](REFERENCE_GALLERY.md#d90-img03) B 고밀도 참고 · [D90-IMG04](REFERENCE_GALLERY.md#d90-img04) B 고밀도 참고 · [D90-IMG05](REFERENCE_GALLERY.md#d90-img05) C 스타일 참고 · [D90-IMG06](REFERENCE_GALLERY.md#d90-img06) C 스타일 참고 · [D90-IMG07](REFERENCE_GALLERY.md#d90-img07) C 스타일 참고 · [D90-IMG08](REFERENCE_GALLERY.md#d90-img08) 환경 · [D90-IMG09](REFERENCE_GALLERY.md#d90-img09) 동료 · [D90-IMG10](REFERENCE_GALLERY.md#d90-img10) 함선 · [D90-IMG11](REFERENCE_GALLERY.md#d90-img11) UI.
 
 ## D91
-**C. 기본은 중간 거리 + 상황별 부드러운 가변 줌** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d91).
+**C. 기본은 중간 거리 + 상황별 부드러운 가변 줌** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d91).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
@@ -541,15 +540,15 @@
 - 자체 설명 도식: [SVG-92: 항해·탐험·전투·함내의 상황별 최소 HUD 비교](visuals/92-context-hud-proposal.svg). 실제 아트 아님.
 
 ## D93
-**C. 공통 직접 조작 + 맥락별 터치 행동·최소 명시적 버튼** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d93).
+**C. 공통 직접 조작 + 맥락별 터치 행동·최소 명시적 버튼** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d93).
 
-- 자체 설명 도식: [SVG-93: 고정 버튼/제스처 전용/맥락 혼합 조작 비교 및 이동·상호작용·전투·카드 예시](visuals/93-mobile-input-proposal.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-93: 고정 버튼/제스처 전용/맥락 혼합 조작 비교 및 이동·상호작용·전투·카드 예시](visuals/93-mobile-input-proposal.svg) [비상충 원리만]. 실제 아트 아님.
 
 ## D94
 **C. 세계 속 시각·청각 피드백 중심 + 필요 시 짧은 명시적 정보·접근성 옵션** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d94).
 
-- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (범위 제한 참고) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
+- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg) [비상충 원리만]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (제외·역사 기록) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
 - 대화 이미지: [D94-IMG01](REFERENCE_GALLERY.md#d94-img01) 공격 예고 · [D94-IMG02](REFERENCE_GALLERY.md#d94-img02) 타격감 · [D94-IMG03](REFERENCE_GALLERY.md#d94-img03) 발견 · [D94-IMG04](REFERENCE_GALLERY.md#d94-img04) 함선 손상 · [D94-IMG05](REFERENCE_GALLERY.md#d94-img05) 동료 감정.
 
 ## D95
@@ -571,10 +570,10 @@
 - 대화 이미지: [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) 함선 시설 관리 · [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) 세계관 메뉴 · [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) 아이템 구분 · [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) 화물 공간 · [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) 함선 예시 · [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) 동료 예시 · [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) 정비 동료 예시 · [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) 결정 예시 · [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) 생체 소재 예시 · [D97-IMG10](REFERENCE_GALLERY.md#d97-img10) 합금 예시.
 
 ## D98
-**C. 안전한 관리·대화는 선택적 일시정지 또는 완화 + 위험 상황은 제한된 실시간·전술 완화** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d98).
+**C. 안전한 관리·대화는 선택적 일시정지 또는 완화 + 위험 상황은 제한된 실시간·전술 완화** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d98).
 
-- 자체 설명 도식: [SVG-98: 실시간·전술 완화·정지 모드 예시](visuals/98-time-flow-proposal.svg). 실제 아트 아님.
-- 대화 이미지: [D98-IMG01](REFERENCE_GALLERY.md#d98-img01) 항해 실시간 · [D98-IMG02](REFERENCE_GALLERY.md#d98-img02) 안전 관리 · [D98-IMG03](REFERENCE_GALLERY.md#d98-img03) 대화·협상 · [D98-IMG04](REFERENCE_GALLERY.md#d98-img04) 전투 실시간.
+- 자체 설명 도식: [SVG-98: 실시간·전술 완화·정지 모드 예시](visuals/98-time-flow-proposal.svg) [비상충 원리만]. 실제 아트 아님.
+- 대화 이미지: [D98-IMG01](REFERENCE_GALLERY.md#d98-img01) 항해 실시간 [비상충 원리만] · [D98-IMG02](REFERENCE_GALLERY.md#d98-img02) 안전 관리 [비상충 원리만] · [D98-IMG03](REFERENCE_GALLERY.md#d98-img03) 대화·협상 [비상충 원리만] · [D98-IMG04](REFERENCE_GALLERY.md#d98-img04) 전투 실시간 [비상충 원리만].
 
 ## D99
 **C. 안정적인 자동 저장 + 선택적 수동 저장·복구 지점, 세계의 결과 지속** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d99).
@@ -590,9 +589,9 @@
 - 대화 이미지: [D100-IMG01](REFERENCE_GALLERY.md#d100-img01) 전술 지도 · [D100-IMG02](REFERENCE_GALLERY.md#d100-img02) 근접 구도 · [D100-IMG03](REFERENCE_GALLERY.md#d100-img03) 직접 항해 · [D100-IMG04](REFERENCE_GALLERY.md#d100-img04) 발견.
 
 ## D101
-**C. 연결된 중형 탐험 구역 + 시야 너머에 대한 호기심을 유도하는 구조** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d101).
+**C. 연결된 중형 탐험 구역 + 시야 너머에 대한 호기심을 유도하는 구조** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d101).
 
-- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
 
 ## D102
@@ -617,15 +616,15 @@
 **C. 통일된 회화적 시각 언어 + 지역별 생태·지형·빛·문화에 따른 고유 정체성** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d105).
 
 - 검토 통과 대체 참고: [D105 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d105) — 과거 원본 동일성 미검증.
-- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg) [비상충 원리만]. 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
 - 대화 이미지: [D105-IMG01](REFERENCE_GALLERY.md#d105-img01) 독립 아트 A · [D105-IMG02](REFERENCE_GALLERY.md#d105-img02) 독립 아트 A · [D105-IMG03](REFERENCE_GALLERY.md#d105-img03) 색상 변주 B · [D105-IMG04](REFERENCE_GALLERY.md#d105-img04) 색상 변주 B · [D105-IMG05](REFERENCE_GALLERY.md#d105-img05) 회화적 생태 C · [D105-IMG06](REFERENCE_GALLERY.md#d105-img06) 회화적 광물 C · [D105-IMG07](REFERENCE_GALLERY.md#d105-img07) 회화적 빙하 C · [D105-IMG08](REFERENCE_GALLERY.md#d105-img08) 발광 숲 · [D105-IMG09](REFERENCE_GALLERY.md#d105-img09) 광물 사막 · [D105-IMG10](REFERENCE_GALLERY.md#d105-img10) 빙하 · [D105-IMG11](REFERENCE_GALLERY.md#d105-img11) 부유 군도 · [D105-IMG12](REFERENCE_GALLERY.md#d105-img12) 문명 산업 · [D105-IMG13](REFERENCE_GALLERY.md#d105-img13) 회화적 깊이 · [D105-IMG14](REFERENCE_GALLERY.md#d105-img14) 빛과 색상 · [D105-IMG15](REFERENCE_GALLERY.md#d105-img15) 생태 개성 · [D105-IMG16](REFERENCE_GALLERY.md#d105-img16) 랜드마크.
 
 ## D106
-**C. 명확한 정보 전달 + 순간적인 강한 타격 피드백 + 상황별 강약 조절** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d106).
+**C. 명확한 정보 전달 + 순간적인 강한 타격 피드백 + 상황별 강약 조절** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d106).
 
-- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg). 실제 아트 아님.
-- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (범위 제한 참고) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
+- 자체 설명 도식: [SVG-FUN-01: 타격의 시간 구조와 실제 접촉 이벤트](visuals/fun-first-impact.svg) [비상충 원리만]. 실제 아트 아님.
+- 외부 참고(사후 연결): [REF-39](REFERENCE_GALLERY.md#ref-39) Absolum — contact silhouette (제외·역사 기록) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (제외·역사 기록) · [REF-45](REFERENCE_GALLERY.md#ref-45) Chainsaw Juice King — promotional action preview (제외·역사 기록).
 
 ## D107
 **C. 실제 생활·교역 공간 + 읽기 쉬운 핵심 동선·간편 관리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d107).
@@ -634,11 +633,10 @@
 - 대화 이미지: [D107-IMG01](REFERENCE_GALLERY.md#d107-img01) 메뉴 A · [D107-IMG02](REFERENCE_GALLERY.md#d107-img02) 대형 도시 B · [D107-IMG03](REFERENCE_GALLERY.md#d107-img03) 시장 C · [D107-IMG04](REFERENCE_GALLERY.md#d107-img04) 격납고 C · [D107-IMG05](REFERENCE_GALLERY.md#d107-img05) 상점 · [D107-IMG06](REFERENCE_GALLERY.md#d107-img06) 정비 · [D107-IMG07](REFERENCE_GALLERY.md#d107-img07) 휴식·교류 · [D107-IMG08](REFERENCE_GALLERY.md#d107-img08) 물류 · [D107-IMG09](REFERENCE_GALLERY.md#d107-img09) 전초기지 · [D107-IMG10](REFERENCE_GALLERY.md#d107-img10) 교역 정거장 · [D107-IMG11](REFERENCE_GALLERY.md#d107-img11) 거주 도시.
 
 ## D108
-**C. 카드의 수집·구성 정체성 + 맥락별 간결한 실시간 손패** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d108).
+**C. 카드의 수집·구성 정체성 + 맥락별 간결한 실시간 손패** — 과거 승인 — 전투 상충 부분 CR-01 대체. [상세 예시](EXAMPLE_ARCHIVE.md#example-d108).
 
-- 검토 통과 대체 참고: [D108 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d108) — 과거 원본 동일성 미검증.
-- 자체 설명 도식: [SVG-108: 상세 수집 카드와 항해·지상·작업별 간편 손패 비교](visuals/108-contextual-card-proposal.svg). 실제 아트 아님.
-- 대화 이미지: [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) 전통 손패 A · [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) 전통 카드 A · [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) 능력 아이콘 B · [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) 능력 아이콘 B · [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) 액션 덱 C · [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) 일러스트 카드 C · [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) 보호막 예시 · [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) 추진 예시 · [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) 탐지 예시 · [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) 항해 손패 · [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) 지상 손패 · [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) 작업 손패.
+- 자체 설명 도식: [SVG-108: 상세 수집 카드와 항해·지상·작업별 간편 손패 비교](visuals/108-contextual-card-proposal.svg) [CR-01 역사 자료; 전투 개발 제외]. 실제 아트 아님.
+- 대화 이미지: [D108-IMG01](REFERENCE_GALLERY.md#d108-img01) 전통 손패 A [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG02](REFERENCE_GALLERY.md#d108-img02) 전통 카드 A [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG03](REFERENCE_GALLERY.md#d108-img03) 능력 아이콘 B [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG04](REFERENCE_GALLERY.md#d108-img04) 능력 아이콘 B [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG05](REFERENCE_GALLERY.md#d108-img05) 액션 덱 C [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG06](REFERENCE_GALLERY.md#d108-img06) 일러스트 카드 C [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG07](REFERENCE_GALLERY.md#d108-img07) 보호막 예시 [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG08](REFERENCE_GALLERY.md#d108-img08) 추진 예시 [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG09](REFERENCE_GALLERY.md#d108-img09) 탐지 예시 [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG10](REFERENCE_GALLERY.md#d108-img10) 항해 손패 [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG11](REFERENCE_GALLERY.md#d108-img11) 지상 손패 [CR-01 역사 자료; 전투 개발 제외] · [D108-IMG12](REFERENCE_GALLERY.md#d108-img12) 작업 손패 [CR-01 역사 자료; 전투 개발 제외].
 
 ## D109
 **C+. 서사형 질문 기반 초기 클래스 + 추천 수락 혜택 + 히든 클래스 및 조건부 NPC 퀘스트 해금** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d109).
