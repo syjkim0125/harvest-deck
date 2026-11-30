@@ -4740,7 +4740,17 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a6f-5036-7694-a80e-7323260f1046",
+        "credits": 2,
+        "status": "excluded-uncertain",
+        "reviewNote": "팬 제작 UI 모형 및 치트시트. 실제 인벤토리 화면을 확인할 수 없어 제외.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D94-IMG01",
@@ -4760,7 +4770,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-40/20 공격 범위·명암 대비 유지; 동일 정지 화면 중복 수집 불필요.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D94-IMG02",
@@ -5060,7 +5077,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-43/46 업무와 물리 시설 연결 및 REF-24/25 시설 배치 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG02",
@@ -5080,7 +5104,30 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a6f-4e57-7667-ac8d-981ae37e6ba7",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "실제 화면 직접 열기 성공: 전화기 안에 기능별 아이콘, 배경 세계 유지. 세계관과 연결된 통합 관리 진입점 및 아이콘의 가독성만 참고; 스마트폰 외형·원작 아이콘·앱 복제 금지.",
+        "excludedCount": 1,
+        "candidates": [
+          {
+            "title": "Dave the Diver — in-world phone menu",
+            "imageUrl": "https://www.gameaccessibilitynexus.com/wp-content/uploads/2024/02/Dave-The-Diver-Phone-UI-1200x675.jpg",
+            "sourcePage": "https://www.gameaccessibilitynexus.com/blog/2024/02/13/dave-the-diver-deaf-game-review/",
+            "width": 1200,
+            "height": 675,
+            "rank": 1,
+            "provider": "Firecrawl",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "실제 화면 직접 열기 성공: 전화기 안에 기능별 아이콘, 배경 세계 유지. 세계관과 연결된 통합 관리 진입점 및 아이콘의 가독성만 참고; 스마트폰 외형·원작 아이콘·앱 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D97-IMG03",
@@ -5100,7 +5147,30 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl + basic web image search",
+        "date": "2026-11-30",
+        "searchId": "01a22a6f-4fd5-7059-a8d7-d8acc734c29b",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Firecrawl 후보 직접 확인 실패; 기본 이미지 검색으로 찾은 실제 화면을 직접 열어 확인. 소재 탭·아이콘·보유 수량·선택한 소재 설명의 정보 위계만 참고; 원작 캐릭터·아이콘·그리드 배치와 조작 그대로 복제 금지.",
+        "excludedCount": 2,
+        "candidates": [
+          {
+            "title": "Zelda Tears of the Kingdom — material inventory",
+            "imageUrl": "https://assets.st-note.com/img/1684217356447-Hv1SopBxEC.jpg",
+            "sourcePage": "https://note.com/glass_ias/n/ndcc4c5f63e47",
+            "width": null,
+            "height": null,
+            "rank": null,
+            "provider": "web image search fallback",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Firecrawl 후보 직접 확인 실패; 기본 이미지 검색으로 찾은 실제 화면을 직접 열어 확인. 소재 탭·아이콘·보유 수량·선택한 소재 설명의 정보 위계만 참고; 원작 캐릭터·아이콘·그리드 배치와 조작 그대로 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D97-IMG04",
@@ -5120,7 +5190,17 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a6f-4fa4-75f2-90db-e59333ec89f0",
+        "credits": 2,
+        "status": "excluded-uncertain",
+        "reviewNote": "Firecrawl 결과 부적합/접근 실패. 기본 검색에서 실제 Dredge 적재 격자 확인했지만 D72 간결 화물 용량과 달라 혼동 우려로 제외. 테트리스식 적재 채택 아님.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D97-IMG05",
@@ -5320,7 +5400,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-40/20 공격 범위 참고와 중복; 실시간 템포는 영상 검증 영역.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D99-IMG01",
@@ -5420,7 +5507,30 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl + basic web image search",
+        "date": "2026-11-30",
+        "searchId": "01a22a6f-5112-74bd-b398-7e3b32bdf94d",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Firecrawl 공식 이미지 접근 실패; 기본 검색에서 실제 항성계 지도 직접 열기 성공. 항성·행성·관심 지점의 위치 및 Sector/System 탭 구분만 참고. 직접 항해 화면·회화적 배경의 예시가 아니며 원작 PC UI 복제 금지.",
+        "excludedCount": 2,
+        "candidates": [
+          {
+            "title": "Starsector — Corvus star system map",
+            "imageUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/b/block30/20240604/20240604204454.jpg",
+            "sourcePage": "https://www.himajin-block30.com/entry/2024/07/02/200420",
+            "width": null,
+            "height": null,
+            "rank": null,
+            "provider": "web image search fallback",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Firecrawl 공식 이미지 접근 실패; 기본 검색에서 실제 항성계 지도 직접 열기 성공. 항성·행성·관심 지점의 위치 및 Sector/System 탭 구분만 참고. 직접 항해 화면·회화적 배경의 예시가 아니며 원작 PC UI 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D100-IMG02",
@@ -5500,7 +5610,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-24/25/26 실제 함선 내부·시설 가독성 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D102-IMG02",
@@ -5580,7 +5697,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "사실주의 외형 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG02",
@@ -5600,7 +5724,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "사실주의 외형 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG03",
@@ -5620,7 +5751,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "귀여움만 강조 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG04",
@@ -5640,7 +5778,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "귀여움만 강조 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG05",
@@ -5900,7 +6045,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "산업 사실주의 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG02",
@@ -5920,7 +6072,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "군용 사실주의 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG03",
@@ -5940,7 +6099,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "장난감 중심 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG04",
@@ -5960,7 +6126,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "장난감 중심 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG05",
@@ -6140,7 +6313,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "지역마다 독립 미술 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG02",
@@ -6160,7 +6340,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "지역마다 독립 미술 A 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG03",
@@ -6180,7 +6367,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "색상만 변주 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG04",
@@ -6200,7 +6394,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "색상만 변주 B 미채택.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG05",
@@ -6514,7 +6715,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "메뉴 중심 A 미채택; 실제 공간의 이동·교역 중심 C 승인.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG02",
@@ -6534,7 +6742,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "대형 도시 중심 B 미채택; 규모보다 실제 생활 공간·동선 중심 C 승인.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG03",
@@ -10081,14 +10296,16 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "visually reviewed relevant replacement only; unclear images omitted; never historical originals",
-    "searched": 67,
-    "withCandidates": 5,
-    "associations": 5,
-    "uniqueUrls": 5,
-    "excludedAssociations": 129,
-    "credits": 134,
+    "searched": 72,
+    "withCandidates": 8,
+    "associations": 8,
+    "uniqueUrls": 8,
+    "excludedAssociations": 138,
+    "credits": 144,
     "exactOriginals": 0,
-    "remaining": 250
+    "remaining": 245,
+    "skippedWithoutSearch": 18,
+    "remainingToReview": 227
   },
   "visualReaudit": {
     "date": "2026-11-30",

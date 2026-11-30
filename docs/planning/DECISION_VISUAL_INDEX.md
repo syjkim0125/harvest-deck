@@ -558,6 +558,7 @@
 ## D97
 **C. 공통 간편 관리 + 실제 세계와 연결된 맥락별 상세 관리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d97).
 
+- 검토 통과 대체 참고: [D97 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d97) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-97: 함선·동료·화물·카드·기록 관리 5탭 설명](visuals/97-contextual-management-proposal.svg). 실제 아트 아님.
 - 대화 이미지: [D97-IMG01](REFERENCE_GALLERY.md#d97-img01) 함선 시설 관리 · [D97-IMG02](REFERENCE_GALLERY.md#d97-img02) 세계관 메뉴 · [D97-IMG03](REFERENCE_GALLERY.md#d97-img03) 아이템 구분 · [D97-IMG04](REFERENCE_GALLERY.md#d97-img04) 화물 공간 · [D97-IMG05](REFERENCE_GALLERY.md#d97-img05) 함선 예시 · [D97-IMG06](REFERENCE_GALLERY.md#d97-img06) 동료 예시 · [D97-IMG07](REFERENCE_GALLERY.md#d97-img07) 정비 동료 예시 · [D97-IMG08](REFERENCE_GALLERY.md#d97-img08) 결정 예시 · [D97-IMG09](REFERENCE_GALLERY.md#d97-img09) 생체 소재 예시 · [D97-IMG10](REFERENCE_GALLERY.md#d97-img10) 합금 예시.
 
@@ -576,6 +577,7 @@
 ## D100
 **C. 직접 조작 가능한 넓은 항해 공간 + 회화적 깊이·맥락별 가변 구도** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d100).
 
+- 검토 통과 대체 참고: [D100 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d100) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-100: 세로 항해 화면 구도](visuals/100-space-navigation-proposal.svg). 실제 아트 아님.
 - 대화 이미지: [D100-IMG01](REFERENCE_GALLERY.md#d100-img01) 전술 지도 · [D100-IMG02](REFERENCE_GALLERY.md#d100-img02) 근접 구도 · [D100-IMG03](REFERENCE_GALLERY.md#d100-img03) 직접 항해 · [D100-IMG04](REFERENCE_GALLERY.md#d100-img04) 발견.
 

@@ -1,8 +1,37 @@
 # 검토 통과 대체 이미지 갤러리
 
-2026-11-30 재감사: 실제 이미지를 다시 열어 기획 의도가 명확한 5개만 표시. 과거 채팅 원본 복구 아님. 미검색·제외 기록은 [원본 복구 대기](VISUAL_RECOVERY_QUEUE.md) 및 [manifest](reference-images/manifest.json). 원본 파일/재호스팅 권리 미확인.
+2026-11-30 최신: 실제 화면을 열어 기획 의도가 명확한 이미지 URL만 표시. 과거 채팅 원본 복구 아님. 원본 파일/재호스팅 권리 미확인. [기존 갤러리](REFERENCE_GALLERY.md) · [원본 복구 대기](VISUAL_RECOVERY_QUEUE.md) · [manifest](reference-images/manifest.json).
 
-검색 67/317 · 표시 5 · 제외 후보 연결 129 · 미검색 250.
+검색 72/317 · 표시 8 · 제외 후보 연결 138 · 불필요/미채택으로 검색 생략 18 · 검토 대기 227.
+
+## D97
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d97)
+
+### D97-IMG02
+세계관 메뉴 — 실제 화면 직접 열기 성공: 전화기 안에 기능별 아이콘, 배경 세계 유지. 세계관과 연결된 통합 관리 진입점 및 아이콘의 가독성만 참고; 스마트폰 외형·원작 아이콘·앱 복제 금지.
+
+![Dave the Diver — in-world phone menu](<https://www.gameaccessibilitynexus.com/wp-content/uploads/2024/02/Dave-The-Diver-Phone-UI-1200x675.jpg>)
+
+[출처](<https://www.gameaccessibilitynexus.com/blog/2024/02/13/dave-the-diver-deaf-game-review/>) · [이미지 URL](<https://www.gameaccessibilitynexus.com/wp-content/uploads/2024/02/Dave-The-Diver-Phone-UI-1200x675.jpg>) · 원본 미확인 대체 참고
+
+### D97-IMG03
+아이템 구분 — Firecrawl 후보 직접 확인 실패; 기본 이미지 검색으로 찾은 실제 화면을 직접 열어 확인. 소재 탭·아이콘·보유 수량·선택한 소재 설명의 정보 위계만 참고; 원작 캐릭터·아이콘·그리드 배치와 조작 그대로 복제 금지.
+
+![Zelda Tears of the Kingdom — material inventory](<https://assets.st-note.com/img/1684217356447-Hv1SopBxEC.jpg>)
+
+[출처](<https://note.com/glass_ias/n/ndcc4c5f63e47>) · [이미지 URL](<https://assets.st-note.com/img/1684217356447-Hv1SopBxEC.jpg>) · 원본 미확인 대체 참고
+
+## D100
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d100)
+
+### D100-IMG01
+전술 지도 — Firecrawl 공식 이미지 접근 실패; 기본 검색에서 실제 항성계 지도 직접 열기 성공. 항성·행성·관심 지점의 위치 및 Sector/System 탭 구분만 참고. 직접 항해 화면·회화적 배경의 예시가 아니며 원작 PC UI 복제 금지.
+
+![Starsector — Corvus star system map](<https://cdn-ak.f.st-hatena.com/images/fotolife/b/block30/20240604/20240604204454.jpg>)
+
+[출처](<https://www.himajin-block30.com/entry/2024/07/02/200420>) · [이미지 URL](<https://cdn-ak.f.st-hatena.com/images/fotolife/b/block30/20240604/20240604204454.jpg>) · 원본 미확인 대체 참고
 
 ## D105
 
