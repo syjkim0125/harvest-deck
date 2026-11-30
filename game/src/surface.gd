@@ -54,6 +54,7 @@ var last_outcome := ""
 const ATTACK_BUFFER_WINDOW:=0.13
 const CONTACT_GAP:=27.0
 var buffered_attack:=false
+var followup_pose:=false # visual only, never changes attack rules
 var buffer_consumed:=0
 var buffer_enabled:=true # comparison only
 var separation_enabled:=true # comparison only
@@ -163,6 +164,7 @@ func attack()->bool:
 	strike_dir=to_enemy.normalized() if to_enemy.length()<115 and to_enemy.length()>0.01 else facing
 	facing=strike_dir
 	attack_left=0.36
+	followup_pose=false
 	attack_resolved=false
 	attack_serial+=1
 	attack_started=time
@@ -235,7 +237,9 @@ func tick_combat(dt:float)->void:
 	if attack_left<=0 and buffered_attack:
 		buffered_attack=false
 		if hp>0 and enemy_hp>0 and danger() and dodge_left<=0:
-			if attack(): buffer_consumed+=1
+			if attack():
+				buffer_consumed+=1
+				followup_pose=true
 	if enemy_hp<=0:
 		buffered_attack=false
 		evade_candidate=false
