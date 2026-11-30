@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 124건 / 미결 D125. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 125건 / 미결 D126. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -726,7 +726,12 @@
 - 자체 설명 도식: [SVG-D124: 파티 턴·공용 에너지·특수 자원 비교와 단일 턴 예시](visuals/124-turn-economy-proposal.svg). 실제 아트 아님.
 
 ## D125
-**적 행동 예고와 대응 방식** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d125).
+**C. 읽기 쉬운 기본 행동 예고 + 상황별 정보 깊이·조건부 변화 + 다양한 대응 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d125).
+
+- 자체 설명 도식: [SVG-D125: 적 행동 예고 비교 및 분석·방어·회피·교란 대응 예시](visuals/125-enemy-intent-proposal.svg). 실제 아트 아님.
+
+## D126
+**공격 대상 지정과 진형 효과** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d126).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
