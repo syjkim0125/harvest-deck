@@ -553,3 +553,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D122 — 동료별 카드 기여량 비교와 덱 배분 편집 예시
 ![동료별 카드 기여량 비교와 덱 배분 편집 예시](visuals/122-deck-allocation-proposal.svg)
 연결: [D122](DECISION_VISUAL_INDEX.md#d122). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 정확한 카드 수/최종 UI 미결.
+
+## D123 — 공용 드로우·다양성 보정·카드 순환 비교 및 손패 예시
+![공용 드로우·다양성 보정·카드 순환 비교 및 손패 예시](visuals/123-draw-cycle-proposal.svg)
+연결: [D123](DECISION_VISUAL_INDEX.md#d123). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 손패 크기/보정 강도/최종 UI 미결.
