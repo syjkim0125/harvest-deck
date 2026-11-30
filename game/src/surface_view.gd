@@ -64,11 +64,24 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var a:=proj(g.hostile,cam,sz)
 		var b:=proj(g.lock,cam,sz)
 		var progress:=clampf(1-g.phase_left/0.65,0,1) if g.phase=="warn" else 1.0
-		n.draw_line(a,b,Color("#e5a06b",0.16+0.22*progress),36,true)
-		ground_ring(n,b,25,Color("#ffd19a"))
-		n.draw_line(a,b,Color("#ffd19a",0.9),2,true)
-		if g.phase=="warn":
-			n.draw_arc(b,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffe2a9"),4,true)
+		if g.attack_pattern=="sweep":
+			var ring:=PackedVector2Array()
+			for j in range(65):
+				var angle:=TAU*float(j)/64
+				ring.append(a+Vector2(cos(angle)*g.SWEEP_RADIUS,sin(angle)*g.SWEEP_RADIUS*0.73))
+			n.draw_colored_polygon(ring,Color("#e5a06b",0.18+0.16*progress))
+			n.draw_polyline(ring,Color("#ffd19a"),3,true)
+			var fill_ring:=PackedVector2Array()
+			for j in range(1+maxi(1,int(64*progress))):
+				var angle:=-PI/2+TAU*float(j)/64
+				fill_ring.append(a+Vector2(cos(angle)*(g.SWEEP_RADIUS+5),sin(angle)*(g.SWEEP_RADIUS+5)*0.73))
+			n.draw_polyline(fill_ring,Color("#ffe2a9"),4,true)
+		else:
+			n.draw_line(a,b,Color("#e5a06b",0.16+0.22*progress),36,true)
+			ground_ring(n,b,25,Color("#ffd19a"))
+			n.draw_line(a,b,Color("#ffd19a",0.9),2,true)
+			if g.phase=="warn":
+				n.draw_arc(b,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffe2a9"),4,true)
 	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
 		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
 	for r in MODEL.OBSTACLES:
@@ -96,7 +109,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			size.y+=sin(g.time*4)*2
 		if o.get("hostile",false):
 			if g.phase=="warn": size*=Vector2(1.08,0.78)
-			elif g.phase=="lunge": size*=Vector2(1.2,0.9)
+			elif g.phase=="lunge": size*=Vector2(1.35,0.72) if g.attack_pattern=="sweep" else Vector2(1.2,0.9)
 			elif g.phase=="stagger": size*=Vector2(0.94,1.1)
 			if g.fx=="hit" and g.fx_left>0:
 				var progress:=1.0-g.fx_left/0.32
@@ -229,12 +242,12 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var duration:=0.0
 		var value:=0.0
 		if g.phase=="warn":
-			state="ARMORED CHARGE" if g.armored() else "CHARGE"
+			state="SWEEP / STEP OUT" if g.attack_pattern=="sweep" else ("ARMORED CHARGE" if g.armored() else "CHARGE")
 			tint=GOLD
 			duration=0.65
 			value=1-g.phase_left/duration
 		elif g.phase=="lunge":
-			state="DODGE / BLOCK"
+			state="SWEEP / BLOCK" if g.attack_pattern=="sweep" else "DODGE / BLOCK"
 			tint=GOLD
 			duration=0.23
 			value=1-g.phase_left/duration
@@ -285,4 +298,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.13",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.14",Vector2(sz.x-53,sz.y-19),11,GOLD)
