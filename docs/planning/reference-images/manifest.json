@@ -6888,7 +6888,36 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-b706-72c1-beb9-ebc9ad210b6f",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Cute Chibi-style Aviator Character Shown Front Stock Vector (Royalty Free)  2722685217 | Shutterstock",
+            "imageUrl": "https://www.shutterstock.com/image-vector/cute-chibistyle-aviator-character-shown-260nw-2722685217.jpg",
+            "sourcePage": "https://www.shutterstock.com/image-vector/cute-chibistyle-aviator-character-shown-front-2722685217",
+            "width": 348,
+            "height": 280,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Adorable Astronaut Character Dressed Pilot Complete Stock Vector (Royalty  Free) 2763409577 | Shutterstock",
+            "imageUrl": "https://www.shutterstock.com/shutterstock/photos/2763409577/display_1500/stock-vector-an-adorable-astronaut-character-dressed-as-a-pilot-complete-with-goggles-and-a-scarf-floats-in-2763409577.jpg",
+            "sourcePage": "https://www.shutterstock.com/image-vector/adorable-astronaut-character-dressed-pilot-complete-2763409577",
+            "width": 1500,
+            "height": 917,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D110-IMG02",
@@ -6908,7 +6937,36 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-b43c-7109-867b-f07a319a41fd",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Drawing Cute Alien & Astronaut OCs for a Sticker Sheet! | TikTok",
+            "imageUrl": "https://www.tiktok.com/api/img/?itemId=7493285952329141534&location=0&aid=1988",
+            "sourcePage": "https://www.tiktok.com/@milky.tomato/video/7493285952329141534",
+            "width": 1515,
+            "height": 2100,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Cute sci fi cats 👽😺😺😺 - Three kawaii cute white alien cats near their  spaceship",
+            "imageUrl": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3683132699934334533",
+            "sourcePage": "https://www.instagram.com/p/DMdHa0wNh5F/",
+            "width": 1440,
+            "height": 1440,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D110-IMG03",
@@ -6928,7 +6986,36 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-b43d-7483-94af-47cb70e705d2",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Space Villains :: Behance",
+            "imageUrl": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/07345b19397965.59b5be415de71.png",
+            "sourcePage": "https://www.behance.net/gallery/19397965/Space-Villains",
+            "width": 604,
+            "height": 868,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "ArtStation - Alien Astronaut +creature concepts",
+            "imageUrl": "https://cdna.artstation.com/p/assets/images/images/014/996/708/large/loan-aohmin-estevez-alien-astronaut-concepts.jpg?1546635448",
+            "sourcePage": "https://www.artstation.com/artwork/dOyNQx",
+            "width": 1920,
+            "height": 1357,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D110-IMG04",
@@ -6948,7 +7035,36 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-b441-740c-b893-3fc6b57e24bf",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Chibi Alien Clipart Bundle | Cute Space Characters PNG | Costume Aliens |  Summertime Alien Stickers | Digital Download - Etsy",
+            "imageUrl": "https://i.etsystatic.com/66340043/r/il/9ffa04/8207058724/il_1080xN.8207058724_nizo.jpg",
+            "sourcePage": "https://www.etsy.com/listing/4518135930/chibi-alien-clipart-bundle-cute-space",
+            "width": 1080,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Cute alien astronaut in a fantasy space world, illustration - Pixabay",
+            "imageUrl": "https://cdn.pixabay.com/photo/2023/09/20/10/34/space-8264411_1280.jpg",
+            "sourcePage": "https://pixabay.com/illustrations/space-cute-baby-alien-ai-generated-8264411/",
+            "width": 925,
+            "height": 1280,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "사용자 제공 D110-CAP01 원본 캡처 우선; 후보는 캡처의 개별 이미지와 동일성 검증 전 대체 금지."
+      }
     },
     {
       "id": "D110-IMG05",
@@ -6968,7 +7084,36 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-b42b-764f-9573-d04f5ddbdd86",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Glowing Green Spectre Rising in Nebula, Fantasy Art Stock Image - Image of  supernatural, otherworldly: 361290197",
+            "imageUrl": "https://thumbs.dreamstime.com/b/glowing-green-spectre-rising-nebula-fantasy-art-glowing-green-spectre-rising-nebula-fantasy-art-361290197.jpg",
+            "sourcePage": "https://www.dreamstime.com/glowing-green-spectre-rising-nebula-fantasy-art-glowing-green-spectre-rising-nebula-fantasy-art-image361290197",
+            "width": 800,
+            "height": 449,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Magic: The Gathering Goes Sci-fi - 9 New Cards from Edge of Eternities - IGN",
+            "imageUrl": "https://assets-prd.ignimgs.com/2025/07/09/mtg-eternities-blogroll-1-1752033052464.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "sourcePage": "https://www.ign.com/articles/magic-the-gathering-edge-of-eternities-spoilers",
+            "width": 1280,
+            "height": 720,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D110-IMG06",
@@ -6988,7 +7133,36 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-bc97-746a-a57d-c4b552defca6",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Fantasy Art, ALIEN , King of CUPS, Tarot, Painting outerspace sci-fi  fantasy art Print",
+            "imageUrl": "https://i.etsystatic.com/5155464/r/il/22dd86/1394657883/il_570xN.1394657883_7jcw.jpg",
+            "sourcePage": "https://www.etsy.com/listing/558322644/fantasy-art-alien-king-of-cups-tarot",
+            "width": 570,
+            "height": 708,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Magic: The Gathering has gone to space, so we talked to an astrophysicist  about the striking art in 'Edge of Eternities' (exclusive) | Space",
+            "imageUrl": "https://cdn.mos.cms.futurecdn.net/Z7cESdVxVimR5HCqxjtpM3.jpg",
+            "sourcePage": "https://www.space.com/entertainment/magic-the-gathering-has-gone-to-space-so-we-talked-to-an-astrophysicist-about-the-striking-art-in-edge-of-eternities-exclusive",
+            "width": 1920,
+            "height": 1080,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D110-IMG07",
@@ -7008,7 +7182,36 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-bd15-725b-b2c9-331f4c73b52b",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Magic the Gathering - Commander 2013 - \"Evasive Maneuvers\" | eBay",
+            "imageUrl": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/nE4AAOSw4qNeFTch/$_57.JPG?set_id=8800005007",
+            "sourcePage": "https://www.ebay.com/itm/283735536066",
+            "width": 1200,
+            "height": 1600,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Scientists Pursue Warp Drive, From Theory Toward Experiments",
+            "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/final-opening-spread-68e7c1f644e50.jpg?crop=1.00xw:0.785xh;0,0.0701xh&resize=768:*",
+            "sourcePage": "https://www.popularmechanics.com/space/a69677658/inside-the-quest-to-build-a-warp-drive/",
+            "width": 768,
+            "height": 433,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG01",
@@ -9930,10 +10133,10 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "search candidates only, not historical originals",
-    "searched": 36,
-    "withCandidates": 36,
-    "associations": 72,
-    "uniqueUrls": 68,
-    "credits": 72
+    "searched": 43,
+    "withCandidates": 43,
+    "associations": 86,
+    "uniqueUrls": 82,
+    "credits": 86
   }
 }

@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 36/317 · 후보 연결 72 · 고유 URL 68 · 보고된 사용량 72 credits.
+검색 시도 43/317 · 후보 연결 86 · 고유 URL 82 · 보고된 사용량 86 credits.
 
 ## D19
 
@@ -1064,25 +1064,95 @@ NPC 만남 — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d110) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d110)
 
 ### D110-IMG01
-초기 파일럿 — 미검색; 과거 원본 미확보.
+초기 파일럿 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Cute Chibi-style Aviator Character Shown Front Stock Vector (Royalty Free)  2722685217 | Shutterstock](<https://www.shutterstock.com/image-vector/cute-chibistyle-aviator-character-shown-260nw-2722685217.jpg>)
+
+[Cute Chibi-style Aviator Character Shown Front Stock Vector (Royalty Free)  2722685217 | Shutterstock](<https://www.shutterstock.com/image-vector/cute-chibistyle-aviator-character-shown-front-2722685217>) · [이미지 URL](<https://www.shutterstock.com/image-vector/cute-chibistyle-aviator-character-shown-260nw-2722685217.jpg>) · 348×280 · 미검토 후보
+
+![Adorable Astronaut Character Dressed Pilot Complete Stock Vector (Royalty  Free) 2763409577 | Shutterstock](<https://www.shutterstock.com/shutterstock/photos/2763409577/display_1500/stock-vector-an-adorable-astronaut-character-dressed-as-a-pilot-complete-with-goggles-and-a-scarf-floats-in-2763409577.jpg>)
+
+[Adorable Astronaut Character Dressed Pilot Complete Stock Vector (Royalty  Free) 2763409577 | Shutterstock](<https://www.shutterstock.com/image-vector/adorable-astronaut-character-dressed-pilot-complete-2763409577>) · [이미지 URL](<https://www.shutterstock.com/shutterstock/photos/2763409577/display_1500/stock-vector-an-adorable-astronaut-character-dressed-as-a-pilot-complete-with-goggles-and-a-scarf-floats-in-2763409577.jpg>) · 1500×917 · 미검토 후보
 
 ### D110-IMG02
-공명자 해금 — 미검색; 과거 원본 미확보.
+공명자 해금 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Drawing Cute Alien & Astronaut OCs for a Sticker Sheet! | TikTok](<https://www.tiktok.com/api/img/?itemId=7493285952329141534&location=0&aid=1988>)
+
+[Drawing Cute Alien & Astronaut OCs for a Sticker Sheet! | TikTok](<https://www.tiktok.com/@milky.tomato/video/7493285952329141534>) · [이미지 URL](<https://www.tiktok.com/api/img/?itemId=7493285952329141534&location=0&aid=1988>) · 1515×2100 · 미검토 후보
+
+![Cute sci fi cats 👽😺😺😺 - Three kawaii cute white alien cats near their  spaceship](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3683132699934334533>)
+
+[Cute sci fi cats 👽😺😺😺 - Three kawaii cute white alien cats near their  spaceship](<https://www.instagram.com/p/DMdHa0wNh5F/>) · [이미지 URL](<https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3683132699934334533>) · 1440×1440 · 미검토 후보
 
 ### D110-IMG03
-공명자와 파일럿 조합 — 미검색; 과거 원본 미확보.
+공명자와 파일럿 조합 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Space Villains :: Behance](<https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/07345b19397965.59b5be415de71.png>)
+
+[Space Villains :: Behance](<https://www.behance.net/gallery/19397965/Space-Villains>) · [이미지 URL](<https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/07345b19397965.59b5be415de71.png>) · 604×868 · 미검토 후보
+
+![ArtStation - Alien Astronaut +creature concepts](<https://cdna.artstation.com/p/assets/images/images/014/996/708/large/loan-aohmin-estevez-alien-astronaut-concepts.jpg?1546635448>)
+
+[ArtStation - Alien Astronaut +creature concepts](<https://www.artstation.com/artwork/dOyNQx>) · [이미지 URL](<https://cdna.artstation.com/p/assets/images/images/014/996/708/large/loan-aohmin-estevez-alien-astronaut-concepts.jpg?1546635448>) · 1920×1357 · 미검토 후보
 
 ### D110-IMG04
-캐릭터 프로필 — 미검색; 과거 원본 미확보.
+캐릭터 프로필 — candidates-returned; 과거 원본 미확보.
+
+사용자 제공 D110-CAP01 원본 캡처 우선; 후보는 캡처의 개별 이미지와 동일성 검증 전 대체 금지.
+
+![Chibi Alien Clipart Bundle | Cute Space Characters PNG | Costume Aliens |  Summertime Alien Stickers | Digital Download - Etsy](<https://i.etsystatic.com/66340043/r/il/9ffa04/8207058724/il_1080xN.8207058724_nizo.jpg>)
+
+[Chibi Alien Clipart Bundle | Cute Space Characters PNG | Costume Aliens |  Summertime Alien Stickers | Digital Download - Etsy](<https://www.etsy.com/listing/4518135930/chibi-alien-clipart-bundle-cute-space>) · [이미지 URL](<https://i.etsystatic.com/66340043/r/il/9ffa04/8207058724/il_1080xN.8207058724_nizo.jpg>) · 1080×1080 · 미검토 후보
+
+![Cute alien astronaut in a fantasy space world, illustration - Pixabay](<https://cdn.pixabay.com/photo/2023/09/20/10/34/space-8264411_1280.jpg>)
+
+[Cute alien astronaut in a fantasy space world, illustration - Pixabay](<https://pixabay.com/illustrations/space-cute-baby-alien-ai-generated-8264411/>) · [이미지 URL](<https://cdn.pixabay.com/photo/2023/09/20/10/34/space-8264411_1280.jpg>) · 925×1280 · 미검토 후보
 
 ### D110-IMG05
-생명의 공명 카드 — 미검색; 과거 원본 미확보.
+생명의 공명 카드 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Glowing Green Spectre Rising in Nebula, Fantasy Art Stock Image - Image of  supernatural, otherworldly: 361290197](<https://thumbs.dreamstime.com/b/glowing-green-spectre-rising-nebula-fantasy-art-glowing-green-spectre-rising-nebula-fantasy-art-361290197.jpg>)
+
+[Glowing Green Spectre Rising in Nebula, Fantasy Art Stock Image - Image of  supernatural, otherworldly: 361290197](<https://www.dreamstime.com/glowing-green-spectre-rising-nebula-fantasy-art-glowing-green-spectre-rising-nebula-fantasy-art-image361290197>) · [이미지 URL](<https://thumbs.dreamstime.com/b/glowing-green-spectre-rising-nebula-fantasy-art-glowing-green-spectre-rising-nebula-fantasy-art-361290197.jpg>) · 800×449 · 미검토 후보
+
+![Magic: The Gathering Goes Sci-fi - 9 New Cards from Edge of Eternities - IGN](<https://assets-prd.ignimgs.com/2025/07/09/mtg-eternities-blogroll-1-1752033052464.jpg?width=1280&format=jpg&auto=webp&quality=80>)
+
+[Magic: The Gathering Goes Sci-fi - 9 New Cards from Edge of Eternities - IGN](<https://www.ign.com/articles/magic-the-gathering-edge-of-eternities-spoilers>) · [이미지 URL](<https://assets-prd.ignimgs.com/2025/07/09/mtg-eternities-blogroll-1-1752033052464.jpg?width=1280&format=jpg&auto=webp&quality=80>) · 1280×720 · 미검토 후보
 
 ### D110-IMG06
-생태 감지 카드 — 미검색; 과거 원본 미확보.
+생태 감지 카드 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Fantasy Art, ALIEN , King of CUPS, Tarot, Painting outerspace sci-fi  fantasy art Print](<https://i.etsystatic.com/5155464/r/il/22dd86/1394657883/il_570xN.1394657883_7jcw.jpg>)
+
+[Fantasy Art, ALIEN , King of CUPS, Tarot, Painting outerspace sci-fi  fantasy art Print](<https://www.etsy.com/listing/558322644/fantasy-art-alien-king-of-cups-tarot>) · [이미지 URL](<https://i.etsystatic.com/5155464/r/il/22dd86/1394657883/il_570xN.1394657883_7jcw.jpg>) · 570×708 · 미검토 후보
+
+![Magic: The Gathering has gone to space, so we talked to an astrophysicist  about the striking art in 'Edge of Eternities' (exclusive) | Space](<https://cdn.mos.cms.futurecdn.net/Z7cESdVxVimR5HCqxjtpM3.jpg>)
+
+[Magic: The Gathering has gone to space, so we talked to an astrophysicist  about the striking art in 'Edge of Eternities' (exclusive) | Space](<https://www.space.com/entertainment/magic-the-gathering-has-gone-to-space-so-we-talked-to-an-astrophysicist-about-the-striking-art-in-edge-of-eternities-exclusive>) · [이미지 URL](<https://cdn.mos.cms.futurecdn.net/Z7cESdVxVimR5HCqxjtpM3.jpg>) · 1920×1080 · 미검토 후보
 
 ### D110-IMG07
-긴급 기동 카드 — 미검색; 과거 원본 미확보.
+긴급 기동 카드 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Magic the Gathering - Commander 2013 - "Evasive Maneuvers" | eBay](<https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/nE4AAOSw4qNeFTch/$_57.JPG?set_id=8800005007>)
+
+[Magic the Gathering - Commander 2013 - "Evasive Maneuvers" | eBay](<https://www.ebay.com/itm/283735536066>) · [이미지 URL](<https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/nE4AAOSw4qNeFTch/$_57.JPG?set_id=8800005007>) · 1200×1600 · 미검토 후보
+
+![Scientists Pursue Warp Drive, From Theory Toward Experiments](<https://hips.hearstapps.com/hmg-prod/images/final-opening-spread-68e7c1f644e50.jpg?crop=1.00xw:0.785xh;0,0.0701xh&resize=768:*>)
+
+[Scientists Pursue Warp Drive, From Theory Toward Experiments](<https://www.popularmechanics.com/space/a69677658/inside-the-quest-to-build-a-warp-drive/>) · [이미지 URL](<https://hips.hearstapps.com/hmg-prod/images/final-opening-spread-68e7c1f644e50.jpg?crop=1.00xw:0.785xh;0,0.0701xh&resize=768:*>) · 768×433 · 미검토 후보
 
 ## D111
 
