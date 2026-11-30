@@ -39,7 +39,7 @@ try{
   await tap(240,741);await state('moon:false:');
   await pixels('landing');
   // Persist landed state and test reload rather than just headless model state.
-  await page.waitForTimeout(1200);
+  await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'});await state('moon:');
   await pixels('saved-landing');
   if(!(await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);

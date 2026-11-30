@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: game
@@ -228,12 +228,15 @@ jobs:
       - name: Export Web
         run: |
           mkdir -p build/web
+          touch build/.gdignore
           godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
           mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
           printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s "build/web/game-$GITHUB_SHA.wasm"
           test -s "build/web/game-$GITHUB_SHA.pck"
+          du -h "build/web/game-$GITHUB_SHA.pck"
+          test "$(stat -c %s "build/web/game-$GITHUB_SHA.pck")" -lt 16000000
       - name: Verify exported game landing in Chromium WebGL
         timeout-minutes: 6
         run: |
@@ -258,7 +261,7 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
