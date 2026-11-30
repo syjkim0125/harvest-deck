@@ -537,3 +537,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D118 — 콘텐츠별 난이도와 접근성 설정 예시
 ![콘텐츠별 난이도와 접근성 설정 예시](visuals/118-accessibility-proposal.svg)
 연결: [D118](DECISION_VISUAL_INDEX.md#d118). 이전 인터랙티브 예시의 정적 SVG 재구성; 최종 UI 아님.
+
+## D119 — 파티 구성과 진형 A/B/C 비교
+![파티 구성과 진형 A/B/C 비교](visuals/119-party-formation-proposal.svg)
+연결: [D119](DECISION_VISUAL_INDEX.md#d119). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 최종 슬롯/아트 미결.
