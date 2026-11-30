@@ -7028,7 +7028,36 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-194d-72e8-9a26-903a348d6504",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Leartes Studios - Sci-Fi Spaceship Hangar Environment",
+            "imageUrl": "https://cdnb.artstation.com/p/assets/images/images/092/357/623/4k/leartes-studios-1.webp?1759407602",
+            "sourcePage": "https://leartesstudios.artstation.com/projects/8BN1rE",
+            "width": 3840,
+            "height": 2160,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "2D Art: Sci-Fi Hangar | Coolvibe – Digital Art",
+            "imageUrl": "https://coolvibe.com/wp-content/uploads/2014/03/2D-Art-Tae-Won-Jun-Sci-Fi-Hangar-992x557.jpg",
+            "sourcePage": "https://coolvibe.com/2014/2d-art-sci-fi-hangar/",
+            "width": 992,
+            "height": 557,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG02",
@@ -7048,7 +7077,36 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-1922-744d-8779-5448bfb1dee5",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Project Nebula on Steam",
+            "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5076170/c22aa6d6608e6933d75d596a036d21de6414b9d6/capsule_616x353.jpg?t=1791746588",
+            "sourcePage": "https://store.steampowered.com/app/5076170/Project_Nebula/",
+            "width": 616,
+            "height": 353,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Asteroid field drifting through deep space with glowing nebula and distant  stars cinematic cosmic journey through rocky debris in the galaxy 79181495  Stock Video at Vecteezy",
+            "imageUrl": "https://static.vecteezy.com/system/resources/thumbnails/079/181/495/small_2x/asteroid-field-drifting-through-deep-space-with-glowing-nebula-and-distant-stars-cinematic-cosmic-journey-through-rocky-debris-in-the-galaxy-free-video.jpg",
+            "sourcePage": "https://www.vecteezy.com/video/79181495-asteroid-field-drifting-through-deep-space-with-glowing-nebula-and-distant-stars-cinematic-cosmic-journey-through-rocky-debris-in-the-galaxy",
+            "width": 1244,
+            "height": 700,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG03",
@@ -7068,7 +7126,36 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-1ad8-77eb-875c-5056f7e6820b",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Asteroid Field Spaceship, Space Travel and Sci-fi, Stock Photo, Generative  AI Stock Illustration - Illustration of navigating, cosmic: 369314738",
+            "imageUrl": "https://thumbs.dreamstime.com/z/spaceship-navigating-asteroid-field-depicting-space-travel-science-fiction-adventure-interstellar-journey-369314738.jpg",
+            "sourcePage": "https://www.dreamstime.com/spaceship-navigating-asteroid-field-depicting-space-travel-science-fiction-adventure-interstellar-journey-image369314738",
+            "width": 1600,
+            "height": 1004,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Galactic Cruiser Navigating an Asteroid Field Stock Illustration -  Illustration of cosmos, adventure: 413946459",
+            "imageUrl": "https://thumbs.dreamstime.com/z/breathtaking-science-fiction-scene-depicting-massive-futuristic-starship-navigating-perilous-asteroid-field-deep-space-413946459.jpg",
+            "sourcePage": "https://www.dreamstime.com/breathtaking-science-fiction-scene-depicting-massive-futuristic-starship-navigating-perilous-asteroid-field-deep-space-image413946459",
+            "width": 1600,
+            "height": 1125,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG04",
@@ -7088,7 +7175,36 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-1b31-7443-ad3b-917b7e279e7b",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Spacecraft Repair in Outer Space Stock Vector - Illustration of space,  exploration: 405152539",
+            "imageUrl": "https://thumbs.dreamstime.com/b/cartoon-astronaut-spacesuit-working-damaged-spaceship-engine-vast-expanse-space-spacecraft-depicted-405152539.jpg",
+            "sourcePage": "https://www.dreamstime.com/cartoon-astronaut-spacesuit-working-damaged-spaceship-engine-vast-expanse-space-spacecraft-depicted-image405152539",
+            "width": 800,
+            "height": 437,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "ArtStation - Spaceship Repair",
+            "imageUrl": "https://cdna.artstation.com/p/assets/images/images/003/686/416/large/virnard-magpantay-img-3241.jpg?1476417836",
+            "sourcePage": "https://www.artstation.com/artwork/qEKYa",
+            "width": 1920,
+            "height": 1440,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG05",
@@ -7108,7 +7224,36 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-1b97-75db-8a32-cb266a58d164",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Cute Alien Astronaut – Cartoon Space Explorer with Flag by BelBuilds |  Download free STL model | Printables.com",
+            "imageUrl": "https://media.printables.com/media/prints/6db27fa8-3607-44eb-8c26-f49d402b3e3c/images/12283174_71abac34-f29f-4f78-b914-15b2693e12ed_2bc41961-5882-4ebf-8d10-4c81ef43903b/thumbs/inside/1280x960/png/77.webp",
+            "sourcePage": "https://www.printables.com/model/1633906-cute-alien-astronaut-cartoon-space-explorer-with-f",
+            "width": 657,
+            "height": 611,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Cute Astronaut Doctor Cartoon, Space Medicine, Kawaii Sticker Stock  Illustration - Illustration of planet, medicine: 423222708",
+            "imageUrl": "https://thumbs.dreamstime.com/z/cute-astronaut-doctor-cartoon-space-medicine-kawaii-sticker-adorable-illustration-floating-surrounded-planets-stars-423222708.jpg",
+            "sourcePage": "https://www.dreamstime.com/cute-astronaut-doctor-cartoon-space-medicine-kawaii-sticker-adorable-illustration-floating-surrounded-planets-stars-image423222708",
+            "width": 1600,
+            "height": 990,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG06",
@@ -7128,7 +7273,36 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-254f-72e8-bedf-77e737038d4f",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Sebastian du Toit - Cute/Creepy Alien Creature",
+            "imageUrl": "https://cdna.artstation.com/p/assets/images/images/023/705/700/large/sebastian-du-toit-hoo-standing.jpg?1580096441",
+            "sourcePage": "https://sebastiandutoit.artstation.com/projects/mqeaAd",
+            "width": 1920,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Cute Chibi Alien - Art Demangel - Drawings & Illustration, Fantasy &  Mythology, Space Fiction, Aliens - ArtPal",
+            "imageUrl": "https://img.artpal.com/910722/4-23-7-19-10-1-54m.jpg",
+            "sourcePage": "https://www.artpal.com/buy/fantasy-mythology/space-fiction/aliens/?i=227019-4",
+            "width": 485,
+            "height": 720,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG07",
@@ -7148,7 +7322,36 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-2407-73c7-bc63-7fb78c1d6d1d",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "290 Alien Waterfall Royalty-Free Images, Stock Photos & Pictures |  Shutterstock",
+            "imageUrl": "https://www.shutterstock.com/image-vector/cracked-planet-looms-sky-above-260nw-2626550863.jpg",
+            "sourcePage": "https://www.shutterstock.com/search/alien-waterfall",
+            "width": 390,
+            "height": 280,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Fantasy Landscape with Floating Islands in Magical Sky. Beautiful World  with Waterfalls, Glowing Crystals, and Epic Trees Above Stock Illustration  - Illustration of backdrop, vibrant: 398667361",
+            "imageUrl": "https://thumbs.dreamstime.com/b/fantasy-landscape-floating-islands-magical-sky-beautiful-world-waterfalls-glowing-crystals-epic-trees-above-398667361.jpg",
+            "sourcePage": "https://www.dreamstime.com/fantasy-landscape-floating-islands-magical-sky-beautiful-world-waterfalls-glowing-crystals-epic-trees-above-image398667361",
+            "width": 800,
+            "height": 437,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D111-IMG08",
@@ -7168,7 +7371,36 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a0a-242b-7302-8550-d688ef27e6d2",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock",
+            "imageUrl": "https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg",
+            "sourcePage": "https://stock.adobe.com/images/astronaut-boy-exploring-glowing-alien-mushrooms-in-fantasy-forest/1933346178",
+            "width": 1000,
+            "height": 558,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Astronaut Exploring Bioluminescent Mushroom Forest on Alien Planet  wallpaper by OrbitArt By Ayu - Download on ZEDGE™ | eba5",
+            "imageUrl": "https://is.zobj.net/image-server/v1/images?r=sc1sXcv5O1oknz5wVUTYYNUOvdPZt_IFczSRiEMjwK46_he7Hp3TBsBK4l7UntxhvTVvKK1fvEyyoCPutT0H__9N3-8fGxUS7Yud9KA9JMH9gJQHvUjrk0h44JDWS9iqFNnkmI1XphTcU7mLK-AKGqcytdSpd26nq0iBV6gMCIwSWJ9r-fGJ2KnqMM9iLeRWc0ccJPQQKIj5-3QzmgUtEobziGkbSLCILbdwKuF9Jc1n93nt6JsPza82ZI4",
+            "sourcePage": "https://www.zedge.net/wallpapers/7dfa89d5-3acd-47dc-85ce-fa101073eba5",
+            "width": 673,
+            "height": 1198,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류."
+      }
     },
     {
       "id": "D112-IMG01",
@@ -9698,10 +9930,10 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "search candidates only, not historical originals",
-    "searched": 28,
-    "withCandidates": 28,
-    "associations": 56,
-    "uniqueUrls": 54,
-    "credits": 56
+    "searched": 36,
+    "withCandidates": 36,
+    "associations": 72,
+    "uniqueUrls": 68,
+    "credits": 72
   }
 }

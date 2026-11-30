@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 28/317 · 후보 연결 56 · 고유 URL 54 · 보고된 사용량 56 credits.
+검색 시도 36/317 · 후보 연결 72 · 고유 URL 68 · 보고된 사용량 72 credits.
 
 ## D19
 
@@ -1089,28 +1089,108 @@ NPC 만남 — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d111) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d111)
 
 ### D111-IMG01
-정거장 출항 — 미검색; 과거 원본 미확보.
+정거장 출항 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Leartes Studios - Sci-Fi Spaceship Hangar Environment](<https://cdnb.artstation.com/p/assets/images/images/092/357/623/4k/leartes-studios-1.webp?1759407602>)
+
+[Leartes Studios - Sci-Fi Spaceship Hangar Environment](<https://leartesstudios.artstation.com/projects/8BN1rE>) · [이미지 URL](<https://cdnb.artstation.com/p/assets/images/images/092/357/623/4k/leartes-studios-1.webp?1759407602>) · 3840×2160 · 미검토 후보
+
+![2D Art: Sci-Fi Hangar | Coolvibe – Digital Art](<https://coolvibe.com/wp-content/uploads/2014/03/2D-Art-Tae-Won-Jun-Sci-Fi-Hangar-992x557.jpg>)
+
+[2D Art: Sci-Fi Hangar | Coolvibe – Digital Art](<https://coolvibe.com/2014/2d-art-sci-fi-hangar/>) · [이미지 URL](<https://coolvibe.com/wp-content/uploads/2014/03/2D-Art-Tae-Won-Jun-Sci-Fi-Hangar-992x557.jpg>) · 992×557 · 미검토 후보
 
 ### D111-IMG02
-손상 함선 발견 — 미검색; 과거 원본 미확보.
+손상 함선 발견 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Project Nebula on Steam](<https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5076170/c22aa6d6608e6933d75d596a036d21de6414b9d6/capsule_616x353.jpg?t=1791746588>)
+
+[Project Nebula on Steam](<https://store.steampowered.com/app/5076170/Project_Nebula/>) · [이미지 URL](<https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5076170/c22aa6d6608e6933d75d596a036d21de6414b9d6/capsule_616x353.jpg?t=1791746588>) · 616×353 · 미검토 후보
+
+![Asteroid field drifting through deep space with glowing nebula and distant  stars cinematic cosmic journey through rocky debris in the galaxy 79181495  Stock Video at Vecteezy](<https://static.vecteezy.com/system/resources/thumbnails/079/181/495/small_2x/asteroid-field-drifting-through-deep-space-with-glowing-nebula-and-distant-stars-cinematic-cosmic-journey-through-rocky-debris-in-the-galaxy-free-video.jpg>)
+
+[Asteroid field drifting through deep space with glowing nebula and distant  stars cinematic cosmic journey through rocky debris in the galaxy 79181495  Stock Video at Vecteezy](<https://www.vecteezy.com/video/79181495-asteroid-field-drifting-through-deep-space-with-glowing-nebula-and-distant-stars-cinematic-cosmic-journey-through-rocky-debris-in-the-galaxy>) · [이미지 URL](<https://static.vecteezy.com/system/resources/thumbnails/079/181/495/small_2x/asteroid-field-drifting-through-deep-space-with-glowing-nebula-and-distant-stars-cinematic-cosmic-journey-through-rocky-debris-in-the-galaxy-free-video.jpg>) · 1244×700 · 미검토 후보
 
 ### D111-IMG03
-파일럿 해결 — 미검색; 과거 원본 미확보.
+파일럿 해결 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Asteroid Field Spaceship, Space Travel and Sci-fi, Stock Photo, Generative  AI Stock Illustration - Illustration of navigating, cosmic: 369314738](<https://thumbs.dreamstime.com/z/spaceship-navigating-asteroid-field-depicting-space-travel-science-fiction-adventure-interstellar-journey-369314738.jpg>)
+
+[Asteroid Field Spaceship, Space Travel and Sci-fi, Stock Photo, Generative  AI Stock Illustration - Illustration of navigating, cosmic: 369314738](<https://www.dreamstime.com/spaceship-navigating-asteroid-field-depicting-space-travel-science-fiction-adventure-interstellar-journey-image369314738>) · [이미지 URL](<https://thumbs.dreamstime.com/z/spaceship-navigating-asteroid-field-depicting-space-travel-science-fiction-adventure-interstellar-journey-369314738.jpg>) · 1600×1004 · 미검토 후보
+
+![Galactic Cruiser Navigating an Asteroid Field Stock Illustration -  Illustration of cosmos, adventure: 413946459](<https://thumbs.dreamstime.com/z/breathtaking-science-fiction-scene-depicting-massive-futuristic-starship-navigating-perilous-asteroid-field-deep-space-413946459.jpg>)
+
+[Galactic Cruiser Navigating an Asteroid Field Stock Illustration -  Illustration of cosmos, adventure: 413946459](<https://www.dreamstime.com/breathtaking-science-fiction-scene-depicting-massive-futuristic-starship-navigating-perilous-asteroid-field-deep-space-image413946459>) · [이미지 URL](<https://thumbs.dreamstime.com/z/breathtaking-science-fiction-scene-depicting-massive-futuristic-starship-navigating-perilous-asteroid-field-deep-space-413946459.jpg>) · 1600×1125 · 미검토 후보
 
 ### D111-IMG04
-엔지니어 해결 — 미검색; 과거 원본 미확보.
+엔지니어 해결 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Spacecraft Repair in Outer Space Stock Vector - Illustration of space,  exploration: 405152539](<https://thumbs.dreamstime.com/b/cartoon-astronaut-spacesuit-working-damaged-spaceship-engine-vast-expanse-space-spacecraft-depicted-405152539.jpg>)
+
+[Spacecraft Repair in Outer Space Stock Vector - Illustration of space,  exploration: 405152539](<https://www.dreamstime.com/cartoon-astronaut-spacesuit-working-damaged-spaceship-engine-vast-expanse-space-spacecraft-depicted-image405152539>) · [이미지 URL](<https://thumbs.dreamstime.com/b/cartoon-astronaut-spacesuit-working-damaged-spaceship-engine-vast-expanse-space-spacecraft-depicted-405152539.jpg>) · 800×437 · 미검토 후보
+
+![ArtStation - Spaceship Repair](<https://cdna.artstation.com/p/assets/images/images/003/686/416/large/virnard-magpantay-img-3241.jpg?1476417836>)
+
+[ArtStation - Spaceship Repair](<https://www.artstation.com/artwork/qEKYa>) · [이미지 URL](<https://cdna.artstation.com/p/assets/images/images/003/686/416/large/virnard-magpantay-img-3241.jpg?1476417836>) · 1920×1440 · 미검토 후보
 
 ### D111-IMG05
-의무관 해결 — 미검색; 과거 원본 미확보.
+의무관 해결 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Cute Alien Astronaut – Cartoon Space Explorer with Flag by BelBuilds |  Download free STL model | Printables.com](<https://media.printables.com/media/prints/6db27fa8-3607-44eb-8c26-f49d402b3e3c/images/12283174_71abac34-f29f-4f78-b914-15b2693e12ed_2bc41961-5882-4ebf-8d10-4c81ef43903b/thumbs/inside/1280x960/png/77.webp>)
+
+[Cute Alien Astronaut – Cartoon Space Explorer with Flag by BelBuilds |  Download free STL model | Printables.com](<https://www.printables.com/model/1633906-cute-alien-astronaut-cartoon-space-explorer-with-f>) · [이미지 URL](<https://media.printables.com/media/prints/6db27fa8-3607-44eb-8c26-f49d402b3e3c/images/12283174_71abac34-f29f-4f78-b914-15b2693e12ed_2bc41961-5882-4ebf-8d10-4c81ef43903b/thumbs/inside/1280x960/png/77.webp>) · 657×611 · 미검토 후보
+
+![Cute Astronaut Doctor Cartoon, Space Medicine, Kawaii Sticker Stock  Illustration - Illustration of planet, medicine: 423222708](<https://thumbs.dreamstime.com/z/cute-astronaut-doctor-cartoon-space-medicine-kawaii-sticker-adorable-illustration-floating-surrounded-planets-stars-423222708.jpg>)
+
+[Cute Astronaut Doctor Cartoon, Space Medicine, Kawaii Sticker Stock  Illustration - Illustration of planet, medicine: 423222708](<https://www.dreamstime.com/cute-astronaut-doctor-cartoon-space-medicine-kawaii-sticker-adorable-illustration-floating-surrounded-planets-stars-image423222708>) · [이미지 URL](<https://thumbs.dreamstime.com/z/cute-astronaut-doctor-cartoon-space-medicine-kawaii-sticker-adorable-illustration-floating-surrounded-planets-stars-423222708.jpg>) · 1600×990 · 미검토 후보
 
 ### D111-IMG06
-공명자 해결 — 미검색; 과거 원본 미확보.
+공명자 해결 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Sebastian du Toit - Cute/Creepy Alien Creature](<https://cdna.artstation.com/p/assets/images/images/023/705/700/large/sebastian-du-toit-hoo-standing.jpg?1580096441>)
+
+[Sebastian du Toit - Cute/Creepy Alien Creature](<https://sebastiandutoit.artstation.com/projects/mqeaAd>) · [이미지 URL](<https://cdna.artstation.com/p/assets/images/images/023/705/700/large/sebastian-du-toit-hoo-standing.jpg?1580096441>) · 1920×1080 · 미검토 후보
+
+![Cute Chibi Alien - Art Demangel - Drawings & Illustration, Fantasy &  Mythology, Space Fiction, Aliens - ArtPal](<https://img.artpal.com/910722/4-23-7-19-10-1-54m.jpg>)
+
+[Cute Chibi Alien - Art Demangel - Drawings & Illustration, Fantasy &  Mythology, Space Fiction, Aliens - ArtPal](<https://www.artpal.com/buy/fantasy-mythology/space-fiction/aliens/?i=227019-4>) · [이미지 URL](<https://img.artpal.com/910722/4-23-7-19-10-1-54m.jpg>) · 485×720 · 미검토 후보
 
 ### D111-IMG07
-행성 신호 — 미검색; 과거 원본 미확보.
+행성 신호 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![290 Alien Waterfall Royalty-Free Images, Stock Photos & Pictures |  Shutterstock](<https://www.shutterstock.com/image-vector/cracked-planet-looms-sky-above-260nw-2626550863.jpg>)
+
+[290 Alien Waterfall Royalty-Free Images, Stock Photos & Pictures |  Shutterstock](<https://www.shutterstock.com/search/alien-waterfall>) · [이미지 URL](<https://www.shutterstock.com/image-vector/cracked-planet-looms-sky-above-260nw-2626550863.jpg>) · 390×280 · 미검토 후보
+
+![Fantasy Landscape with Floating Islands in Magical Sky. Beautiful World  with Waterfalls, Glowing Crystals, and Epic Trees Above Stock Illustration  - Illustration of backdrop, vibrant: 398667361](<https://thumbs.dreamstime.com/b/fantasy-landscape-floating-islands-magical-sky-beautiful-world-waterfalls-glowing-crystals-epic-trees-above-398667361.jpg>)
+
+[Fantasy Landscape with Floating Islands in Magical Sky. Beautiful World  with Waterfalls, Glowing Crystals, and Epic Trees Above Stock Illustration  - Illustration of backdrop, vibrant: 398667361](<https://www.dreamstime.com/fantasy-landscape-floating-islands-magical-sky-beautiful-world-waterfalls-glowing-crystals-epic-trees-above-image398667361>) · [이미지 URL](<https://thumbs.dreamstime.com/b/fantasy-landscape-floating-islands-magical-sky-beautiful-world-waterfalls-glowing-crystals-epic-trees-above-398667361.jpg>) · 800×437 · 미검토 후보
 
 ### D111-IMG08
-자발적 탐험 — 미검색; 과거 원본 미확보.
+자발적 탐험 — candidates-returned; 과거 원본 미확보.
+
+검색 후보; 화면 내용·기획 목적 일치 검증 전 활성화 금지. 스톡·AI 생성·무관 이미지 및 중복은 보류.
+
+![Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>)
+
+[Astronaut boy exploring glowing alien mushrooms in fantasy forest Stock  Photo | Adobe Stock](<https://stock.adobe.com/images/astronaut-boy-exploring-glowing-alien-mushrooms-in-fantasy-forest/1933346178>) · [이미지 URL](<https://as2.ftcdn.net/jpg/19/33/34/61/1000_F_1933346178_RMeDiNEpWN0mQuPci2o7ZXDvfh1o65v2.jpg>) · 1000×558 · 미검토 후보
+
+![Astronaut Exploring Bioluminescent Mushroom Forest on Alien Planet  wallpaper by OrbitArt By Ayu - Download on ZEDGE™ | eba5](<https://is.zobj.net/image-server/v1/images?r=sc1sXcv5O1oknz5wVUTYYNUOvdPZt_IFczSRiEMjwK46_he7Hp3TBsBK4l7UntxhvTVvKK1fvEyyoCPutT0H__9N3-8fGxUS7Yud9KA9JMH9gJQHvUjrk0h44JDWS9iqFNnkmI1XphTcU7mLK-AKGqcytdSpd26nq0iBV6gMCIwSWJ9r-fGJ2KnqMM9iLeRWc0ccJPQQKIj5-3QzmgUtEobziGkbSLCILbdwKuF9Jc1n93nt6JsPza82ZI4>)
+
+[Astronaut Exploring Bioluminescent Mushroom Forest on Alien Planet  wallpaper by OrbitArt By Ayu - Download on ZEDGE™ | eba5](<https://www.zedge.net/wallpapers/7dfa89d5-3acd-47dc-85ce-fa101073eba5>) · [이미지 URL](<https://is.zobj.net/image-server/v1/images?r=sc1sXcv5O1oknz5wVUTYYNUOvdPZt_IFczSRiEMjwK46_he7Hp3TBsBK4l7UntxhvTVvKK1fvEyyoCPutT0H__9N3-8fGxUS7Yud9KA9JMH9gJQHvUjrk0h44JDWS9iqFNnkmI1XphTcU7mLK-AKGqcytdSpd26nq0iBV6gMCIwSWJ9r-fGJ2KnqMM9iLeRWc0ccJPQQKIj5-3QzmgUtEobziGkbSLCILbdwKuF9Jc1n93nt6JsPza82ZI4>) · 673×1198 · 미검토 후보
 
 ## D112
 
