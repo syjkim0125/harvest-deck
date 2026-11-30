@@ -585,3 +585,8 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D130 — 전투 철수·탈출·구조와 패배 결과 유지 비교 및 탈출 체험 예시
 ![전투 철수·탈출·구조와 패배 결과 유지 비교 및 탈출 체험 예시](visuals/130-retreat-defeat-proposal.svg)
 연결: [D130](DECISION_VISUAL_INDEX.md#d130). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 탈출 조건·결과·수치·최종 UI 미결.
+
+## D133 — 전투 종료 후 회복과 원정 지속
+![회복 선택 설명 도식](visuals/133-expedition-recovery.svg)
+
+C 구조 승인. 이전 상호작용 예시를 정적 도식으로 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d133).
