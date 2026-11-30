@@ -549,3 +549,7 @@ STEP 4 핵심 방향 확정 이후 실제 쿼터뷰 탐험 장면과 자유 드�
 ## D121 — 카드 소유권과 공용 전투 덱 비교 및 연계 예시
 ![카드 소유권과 공용 전투 덱 비교 및 연계 예시](visuals/121-party-deck-proposal.svg)
 연결: [D121](DECISION_VISUAL_INDEX.md#d121). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 카드 수/수치/최종 UI 미결.
+
+## D122 — 동료별 카드 기여량 비교와 덱 배분 편집 예시
+![동료별 카드 기여량 비교와 덱 배분 편집 예시](visuals/122-deck-allocation-proposal.svg)
+연결: [D122](DECISION_VISUAL_INDEX.md#d122). 이전 인라인 예시 재구성, A/B 미선택, C 방향만 승인, 정확한 카드 수/최종 UI 미결.
