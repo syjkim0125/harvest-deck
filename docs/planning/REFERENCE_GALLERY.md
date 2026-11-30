@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 130건 / 미결 D131. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 132건 / 미결 D133. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
 [결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 134개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 317건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 323건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1281,6 +1281,23 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D114-IMG08
 지원 후 정거장. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+### D132-IMG01
+선택형 카드 보상 비교. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
+### D132-IMG02
+실제 전리품 비교. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
+### D132-IMG03
+보상 UI 비교. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
+### D132-IMG04
+서리 동굴 예시. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
+### D132-IMG05
+서리 결정 아이콘 예시. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
+### D132-IMG06
+냉기 저항 외피 아이콘 예시. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

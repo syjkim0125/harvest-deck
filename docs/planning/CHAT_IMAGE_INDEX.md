@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 130건 / 미결 D131. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 132건 / 미결 D133. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 317건: 검색 문구 확인 289건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 323건: 검색 문구 확인 295건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -414,4 +414,12 @@
 - [D114-IMG06](REFERENCE_GALLERY.md#d114-img06) · `cute alien creatures surrounding chibi astronaut offering mysterious glowing crystal in secret bioluminescent forest hand painted fantasy art` — 문구 확인; 원본 미확보.
 - [D114-IMG07](REFERENCE_GALLERY.md#d114-img07) · `abandoned damaged small orbital space station dark atmosphere debris painterly science fiction art` — 문구 확인; 원본 미확보.
 - [D114-IMG08](REFERENCE_GALLERY.md#d114-img08) · `thriving cozy colorful orbital trading space station many small spaceships hand painted science fiction art` — 문구 확인; 원본 미확보.
+
+## D132
+- [D132-IMG01](REFERENCE_GALLERY.md#d132-img01) · `Slay the Spire post battle card reward choose one of three cards screen` — 문구 확인; 원본 미확보.
+- [D132-IMG02](REFERENCE_GALLERY.md#d132-img02) · `Battle Brothers game post battle loot inventory equipment spoils screen` — 문구 확인; 원본 미확보.
+- [D132-IMG03](REFERENCE_GALLERY.md#d132-img03) · `Darkest Dungeon 2 post combat victory loot rewards inventory game screenshot` — 문구 확인; 원본 미확보.
+- [D132-IMG04](REFERENCE_GALLERY.md#d132-img04) · `beautiful hand painted 2D fantasy science fiction icy alien cavern cute glowing crystal creatures atmospheric RPG environment` — 문구 확인; 원본 미확보.
+- [D132-IMG05](REFERENCE_GALLERY.md#d132-img05) · `blue ice crystal RPG game inventory item icon` — 문구 확인; 원본 미확보.
+- [D132-IMG06](REFERENCE_GALLERY.md#d132-img06) · `fantasy RPG blue alien monster scale material inventory icon` — 문구 확인; 원본 미확보.
 

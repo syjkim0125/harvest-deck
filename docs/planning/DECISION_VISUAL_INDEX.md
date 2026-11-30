@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 130건 / 미결 D131. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 132건 / 미결 D133. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -756,7 +756,17 @@
 - 자체 설명 도식: [SVG-D130: 전투 철수·탈출·구조와 패배 결과 유지 비교 및 탈출 체험 예시](visuals/130-retreat-defeat-proposal.svg). 실제 아트 아님.
 
 ## D131
-**전투 목표와 승리 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d131).
+**C. 기본 제압 + 조우 맥락별 대안 목표·비살상 해결 + 실제 결과에 따른 종료·보상** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d131).
+
+- 연결 개별 자료 없음; 이전 원문 미확보.
+
+## D132
+**C. 실제 전투 결과 기반 전리품 + 행동·발견 기반 성장 + 조건부 선택형 보상** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d132).
+
+- 대화 이미지: [D132-IMG01](REFERENCE_GALLERY.md#d132-img01) 선택형 카드 보상 비교 · [D132-IMG02](REFERENCE_GALLERY.md#d132-img02) 실제 전리품 비교 · [D132-IMG03](REFERENCE_GALLERY.md#d132-img03) 보상 UI 비교 · [D132-IMG04](REFERENCE_GALLERY.md#d132-img04) 서리 동굴 예시 · [D132-IMG05](REFERENCE_GALLERY.md#d132-img05) 서리 결정 아이콘 예시 · [D132-IMG06](REFERENCE_GALLERY.md#d132-img06) 냉기 저항 외피 아이콘 예시.
+
+## D133
+**전투 종료 후 회복과 원정 지속** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d133).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
