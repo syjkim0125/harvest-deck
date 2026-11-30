@@ -1,8 +1,81 @@
 # 검토 통과 대체 이미지 갤러리
 
-2026-11-30 최신: 실제 화면을 열어 기획 의도가 명확한 이미지 URL만 표시. 과거 채팅 원본 복구 아님. 원본 파일/재호스팅 권리 미확인. [기존 갤러리](REFERENCE_GALLERY.md) · [원본 복구 대기](VISUAL_RECOVERY_QUEUE.md) · [manifest](reference-images/manifest.json).
+실제 화면을 직접 열어 참고 목적이 명확한 이미지만 표시. 과거 채팅 원본 복구 아님. 원본 파일/권리 미확인. [기존 갤러리](REFERENCE_GALLERY.md) · [원본 복구 대기](VISUAL_RECOVERY_QUEUE.md) · [전체 선별 보고](AUDIT_20261130_BULK_REFERENCE_TRIAGE.md).
 
-검색 72/317 · 표시 8 · 제외 후보 연결 138 · 불필요/미채택으로 검색 생략 18 · 검토 대기 227.
+검색 시도 90/317 · 검토 통과 15개 · 제외 후보 연결 153건 · 검색 생략 156 · 자체 시안/원본 회수 보류 71 · 구체 장면 재검색 대기 0.
+
+## D20
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d20)
+
+### D20-IMG01
+생태 관찰·동일 공간 조우 — 기본 웹 검색 및 직접 열기 확인: 풀숲에 남아 있는 플레이어와 야생 생명체, 실제 지역과 조우 화면의 연결. 턴제 전투·포켓몬 포획 규칙·3D 카메라 제외.
+
+![Pokémon Legends: Arceus — encounter in the environment](<https://images.nintendolife.com/2b03c0ad814c1/graphics.large.jpg>)
+
+[출처](<https://www.nintendolife.com/features/talking-point-a-pokepro-and-a-pokenoob-discuss-pokemon-legends-arceus>) · [이미지 URL](<https://images.nintendolife.com/2b03c0ad814c1/graphics.large.jpg>) · 원본 미확인 대체 참고
+
+## D25
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d25)
+
+### D25-IMG01
+열·연소 — Firecrawl 두 후보 직접 열기 실패; 기본 웹 검색 대체 이미지 직접 열어 확인. 바위 경사면의 식생 화재와 연기 가독성 참고. 정지 화면만으로 전파 규칙·시간을 증명하지 않음.
+
+![Zelda BOTW — burning vegetation](<https://i2.ruliweb.com/img/23/04/12/18774a1448b5128fa.jpg>)
+
+[출처](<https://m.ruliweb.com/community/board/300143/read/61080367>) · [이미지 URL](<https://i2.ruliweb.com/img/23/04/12/18774a1448b5128fa.jpg>) · 원본 미확인 대체 참고
+
+## D30
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d30)
+
+### D30-IMG02
+성장 배경 — 직접 확인: 세계 속 가족 배경 선택과 설명, 숙련 변화가 한 화면에 연계. 우리 D109 서사형 질문·추천의 참고. 점수 매핑은 숨기고 원작의 가족 배경/수치/PC UI 복제 금지.
+
+![Bannerlord — family background selection](<https://www.gamersheroes.com/wp-content/uploads/2020/03/Battanians-Families-2.jpg>)
+
+[출처](<https://www.gamersheroes.com/game-guides/mount-blade-ii-bannerlord-character-creation-guide/>) · [이미지 URL](<https://www.gamersheroes.com/wp-content/uploads/2020/03/Battanians-Families-2.jpg>) · 원본 미확인 대체 참고
+
+## D34
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d34)
+
+### D34-IMG02
+활동과 전문 분야 — Firecrawl 원본 후보 접근 실패/영상 썸네일. 기본 웹 검색 대체 직접 확인: 숙련별 수치, 실제 사용을 통한 학습 방법, 전문화 포인트/특성 선택. D110 프로필 캡처 우선; 중세 미술·복잡한 PC 레이아웃·수치 복제 제외.
+
+![Bannerlord — activity skills and perks](<https://cdn.mos.cms.futurecdn.net/5BZf8yRHyaXoJsram7kzh8-2048-80.jpg>)
+
+[출처](<https://www.windowscentral.com/everything-you-need-know-about-skills-and-leveling-mount-blade-ii-bannerlord>) · [이미지 URL](<https://cdn.mos.cms.futurecdn.net/5BZf8yRHyaXoJsram7kzh8-2048-80.jpg>) · 원본 미확인 대체 참고
+
+## D53
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d53)
+
+### D53-IMG03
+C 분쟁 구조 — Firecrawl 두 Reddit URL 열기 실패. 기본 웹 검색 대체 직접 확인: 서로 다른 색·문장의 세력, 거점과 이동 군대의 위치·규모. 실제 전쟁 AI 및 공성 규칙의 증거 아님; 지형/중세 UI 복제 금지.
+
+![Bannerlord — faction campaign map](<https://static.actugaming.net/media/2020/04/Mount-Blade-II-Bannerlord-Screenshot-2020.04.04-23.39.22.44.jpg>)
+
+[출처](<https://www.actugaming.net/apercu-mount-blade-ii-bannerlord-322716/>) · [이미지 URL](<https://static.actugaming.net/media/2020/04/Mount-Blade-II-Bannerlord-Screenshot-2020.04.04-23.39.22.44.jpg>) · 원본 미확인 대체 참고
+
+## D90
+
+[결정별 색인](DECISION_VISUAL_INDEX.md#d90)
+
+### D90-IMG06
+C 스타일 참고 — Steam 공식 이미지 직접 확인: 녹색·황토색 지면, 돌길·식물·높낮이, 주인공과 배경의 가독성. 회화적 쿼터뷰 공간에 한정; 부유 타일 생성·원작 캐릭터 복제 금지.
+
+![Bastion — painted isometric ruins](<https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/ss_01559b6e41018243e6ada58adc1d8c4deb1e7f25.1920x1080.jpg?t=1670649904>)
+
+[출처](<https://store.steampowered.com/app/107100/Bastion/>) · [이미지 URL](<https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/ss_01559b6e41018243e6ada58adc1d8c4deb1e7f25.1920x1080.jpg?t=1670649904>) · 원본 미확인 대체 참고
+
+### D90-IMG07
+C 스타일 참고 — 공식 이미지 직접 열기 확인: 캐릭터 실루엣과 초록 물/황색 배경의 명확한 색 대비, 전경·후경 분리. 실제 조작 UI/타격감/애니메이션 증거 아님; 벨트스크롤, 원작 IP와 미술 복제 금지.
+
+![Absolum — official character and environment composition](<https://a.storyblok.com/f/285332211191230/1920x1080/21c0b97560/layer-39.png/m/fit-in/1920x1080/filters:quality(90)>)
+
+[출처](<https://playabsolum.com/>) · [이미지 URL](<https://a.storyblok.com/f/285332211191230/1920x1080/21c0b97560/layer-39.png/m/fit-in/1920x1080/filters:quality(90)>) · 원본 미확인 대체 참고
 
 ## D97
 

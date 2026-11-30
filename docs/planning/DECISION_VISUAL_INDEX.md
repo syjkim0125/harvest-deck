@@ -119,6 +119,7 @@
 ## D20
 **C. 동일 공간 전투 + 특수 전투 구역** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d20).
 
+- 검토 통과 대체 참고: [D20 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d20) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-20: ground encounter](visuals/20-ground-encounter.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-40](REFERENCE_GALLERY.md#ref-40) Hades II — readable attack area (범위 제한 참고).
 - 대화 이미지: [D20-IMG01](REFERENCE_GALLERY.md#d20-img01) 생태 관찰·동일 공간 조우 · [D20-IMG02](REFERENCE_GALLERY.md#d20-img02) 탐험 중 교전 · [D20-IMG03](REFERENCE_GALLERY.md#d20-img03) 특수 보스 구역.
@@ -152,6 +153,7 @@
 ## D25
 **C. 제한된 공통 환경 속성 + 도구 조합** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d25).
 
+- 검토 통과 대체 참고: [D25 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d25) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-25: systemic environment](visuals/25-systemic-environment.svg) · [SVG-FUN-02: 환경 단서에서 정보와 다음 선택으로 이어지는 탐험](visuals/fun-first-discovery.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-19](REFERENCE_GALLERY.md#ref-19) Tunic — isometric ruins (범위 제한 참고) · [REF-41](REFERENCE_GALLERY.md#ref-41) Zelda BOTW — landmark and terrain (제외·역사 기록) · [REF-42](REFERENCE_GALLERY.md#ref-42) Subnautica — glowing cave and scanner (범위 제한 참고).
 - 대화 이미지: [D25-IMG01](REFERENCE_GALLERY.md#d25-img01) 열·연소 · [D25-IMG02](REFERENCE_GALLERY.md#d25-img02) 전기·전도성 · [D25-IMG03](REFERENCE_GALLERY.md#d25-img03) 무게·물리력 · [D25-IMG04](REFERENCE_GALLERY.md#d25-img04) 은신·가시성.
@@ -186,6 +188,7 @@
 ## D30
 **C. 성향 질문 기반 추천 + 직접 확인·수정** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d30).
 
+- 검토 통과 대체 참고: [D30 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d30) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-30: character creation](visuals/30-character-creation.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-01](REFERENCE_GALLERY.md#ref-01) Mount & Blade II: Bannerlord (제외·역사 기록) · [REF-12](REFERENCE_GALLERY.md#ref-12) Langrisser I & II (제외·역사 기록).
 - 대화 이미지: [D30-IMG01](REFERENCE_GALLERY.md#d30-img01) 성향 질문 · [D30-IMG02](REFERENCE_GALLERY.md#d30-img02) 성장 배경 · [D30-IMG03](REFERENCE_GALLERY.md#d30-img03) 질문과 직접 선택 · [D30-IMG04](REFERENCE_GALLERY.md#d30-img04) 조종석 분위기.
@@ -214,6 +217,7 @@
 ## D34
 **C. 실제 활동 숙련 + 의미 있는 기술 습득 선택** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d34).
 
+- 검토 통과 대체 참고: [D34 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d34) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-34: activity skill growth](visuals/34-activity-skill-growth.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-01](REFERENCE_GALLERY.md#ref-01) Mount & Blade II: Bannerlord (제외·역사 기록).
 - 대화 이미지: [D34-IMG01](REFERENCE_GALLERY.md#d34-img01) 숙련과 특성 선택 · [D34-IMG02](REFERENCE_GALLERY.md#d34-img02) 활동과 전문 분야.
@@ -330,6 +334,7 @@
 ## D53
 **거점 방어·분쟁과 손실 방식** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d53).
 
+- 검토 통과 대체 참고: [D53 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d53) — 과거 원본 동일성 미검증.
 - 자체 설명 도식: [SVG-53: 위험 감지·대응·결과 및 복구 흐름](visuals/53-outpost-defense-proposal.svg). 실제 아트 아님.
 - 외부 참고(사후 연결): [REF-35](REFERENCE_GALLERY.md#ref-35) The Ascent — isometric combat (제외·역사 기록) · [REF-36](REFERENCE_GALLERY.md#ref-36) Asteroids: Outpost — asteroid base (제외·역사 기록) · [REF-37](REFERENCE_GALLERY.md#ref-37) Crash Site Repair Camp (제외·역사 기록) · [REF-38](REFERENCE_GALLERY.md#ref-38) RimWorld — colony defense (제외·역사 기록).
 - 대화 이미지: [D53-IMG01](REFERENCE_GALLERY.md#d53-img01) A 안전 거점 · [D53-IMG02](REFERENCE_GALLERY.md#d53-img02) B 전면 공격 · [D53-IMG03](REFERENCE_GALLERY.md#d53-img03) C 분쟁 구조 · [D53-IMG04](REFERENCE_GALLERY.md#d53-img04) 중심 지역 · [D53-IMG05](REFERENCE_GALLERY.md#d53-img05) 개척 지역 · [D53-IMG06](REFERENCE_GALLERY.md#d53-img06) 무법 지대 · [D53-IMG07](REFERENCE_GALLERY.md#d53-img07) 국경 지역 · [D53-IMG08](REFERENCE_GALLERY.md#d53-img08) 직접 방어 전투 가독성 · [D53-IMG09](REFERENCE_GALLERY.md#d53-img09) 자율 방어와 시설 · [D53-IMG10](REFERENCE_GALLERY.md#d53-img10) 지상 거점 방어 · [D53-IMG11](REFERENCE_GALLERY.md#d53-img11) 피해 입은 거점 · [D53-IMG12](REFERENCE_GALLERY.md#d53-img12) 복구 및 재건.
@@ -520,6 +525,7 @@
 ## D90
 **C. 회화적 환경 + 읽기 쉬운 스타일화 캐릭터·장비·UI, 통일된 시각 언어** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d90).
 
+- 검토 통과 대체 참고: [D90 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md#d90) — 과거 원본 동일성 미검증.
 - 대화 이미지: [D90-IMG01](REFERENCE_GALLERY.md#d90-img01) A 픽셀 참고 · [D90-IMG02](REFERENCE_GALLERY.md#d90-img02) A 픽셀 참고 · [D90-IMG03](REFERENCE_GALLERY.md#d90-img03) B 고밀도 참고 · [D90-IMG04](REFERENCE_GALLERY.md#d90-img04) B 고밀도 참고 · [D90-IMG05](REFERENCE_GALLERY.md#d90-img05) C 스타일 참고 · [D90-IMG06](REFERENCE_GALLERY.md#d90-img06) C 스타일 참고 · [D90-IMG07](REFERENCE_GALLERY.md#d90-img07) C 스타일 참고 · [D90-IMG08](REFERENCE_GALLERY.md#d90-img08) 환경 · [D90-IMG09](REFERENCE_GALLERY.md#d90-img09) 동료 · [D90-IMG10](REFERENCE_GALLERY.md#d90-img10) 함선 · [D90-IMG11](REFERENCE_GALLERY.md#d90-img11) UI.
 
 ## D91

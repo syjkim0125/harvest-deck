@@ -1418,7 +1418,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "D112-IMG01 BOTW 원거리 지형·랜드마크와 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D19-IMG02",
@@ -1439,7 +1446,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-19 Tunic 연결 경로·숨은 길과 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D19-IMG03",
@@ -1460,7 +1474,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "Hades II 방 분기 비교는 실제 지속 연결 구역을 대신할 수 없음. 미채택 구조 오해 방지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D19-IMG04",
@@ -1481,7 +1502,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D20-IMG01",
@@ -1502,7 +1530,27 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "기본 웹 검색 및 직접 열기 확인: 풀숲에 남아 있는 플레이어와 야생 생명체, 실제 지역과 조우 화면의 연결. 턴제 전투·포켓몬 포획 규칙·3D 카메라 제외.",
+        "excludedCount": 0,
+        "candidates": [
+          {
+            "title": "Pokémon Legends: Arceus — encounter in the environment",
+            "imageUrl": "https://images.nintendolife.com/2b03c0ad814c1/graphics.large.jpg",
+            "sourcePage": "https://www.nintendolife.com/features/talking-point-a-pokepro-and-a-pokenoob-discuss-pokemon-legends-arceus",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "기본 웹 검색 및 직접 열기 확인: 풀숲에 남아 있는 플레이어와 야생 생명체, 실제 지역과 조우 화면의 연결. 턴제 전투·포켓몬 포획 규칙·3D 카메라 제외.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D20-IMG02",
@@ -1523,7 +1571,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-19 쿼터뷰 공간과 D20 동일 공간 교전의 규칙으로 충분; 전투 동작은 영상 참고.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D20-IMG03",
@@ -1544,7 +1599,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "특수 보스 구역 상세 미승인. 고정 보스 방 예시를 현재 구현 근거로 사용 금지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG01",
@@ -1565,7 +1627,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "반격 타이밍은 정지 화면 아닌 영상과 입력 테스트 필요. Absolum의 참고 원리 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG02",
@@ -1586,7 +1655,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "Hades II 도끼 공격 이미지 미리보기는 확인했으나 직접 열기 실패. 타격·회피 타이밍은 영상 검증.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D22-IMG03",
@@ -1607,7 +1686,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "방패 반응은 동적 검증 대상; Tunic 화면 중복 수집 생략.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG04",
@@ -1628,7 +1714,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG05",
@@ -1649,7 +1742,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG06",
@@ -1670,7 +1770,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG07",
@@ -1691,7 +1798,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG08",
@@ -1712,7 +1826,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D22-IMG09",
@@ -1733,7 +1854,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D24-IMG01",
@@ -1754,7 +1882,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D24-IMG02",
@@ -1775,7 +1910,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D24-IMG03",
@@ -1796,7 +1938,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D24-IMG04",
@@ -1817,7 +1966,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D25-IMG01",
@@ -1838,7 +1994,27 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl + basic web image search",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-29a0-71f7-b330-89801e151e18",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Firecrawl 두 후보 직접 열기 실패; 기본 웹 검색 대체 이미지 직접 열어 확인. 바위 경사면의 식생 화재와 연기 가독성 참고. 정지 화면만으로 전파 규칙·시간을 증명하지 않음.",
+        "excludedCount": 2,
+        "candidates": [
+          {
+            "title": "Zelda BOTW — burning vegetation",
+            "imageUrl": "https://i2.ruliweb.com/img/23/04/12/18774a1448b5128fa.jpg",
+            "sourcePage": "https://m.ruliweb.com/community/board/300143/read/61080367",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Firecrawl 두 후보 직접 열기 실패; 기본 웹 검색 대체 이미지 직접 열어 확인. 바위 경사면의 식생 화재와 연기 가독성 참고. 정지 화면만으로 전파 규칙·시간을 증명하지 않음.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D25-IMG02",
@@ -1859,7 +2035,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-2a99-736e-8953-d7bc71955b4c",
+        "credits": 2,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "두 직접 이미지 접근 실패. 번개 피격 및 물 전도성의 실제 장면 미확인.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D25-IMG03",
@@ -1880,7 +2066,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-2c6e-770c-bdfc-f57647d9a90e",
+        "credits": 2,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "첫 이미지 접근 실패, 두 번째 소셜 영상 썸네일. 기본 검색에서도 정확한 직접 이미지 미확보. 금속 이동 원리는 텍스트로 유지.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D25-IMG04",
@@ -1901,7 +2097,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-2bf9-711d-b432-220fdf95fee6",
+        "credits": 2,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "영상 썸네일 2개; 은신·가시성의 실제 조건 화면 미확인.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D26-IMG01",
@@ -1922,7 +2128,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D26-IMG02",
@@ -1943,7 +2156,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D26-IMG03",
@@ -1964,7 +2184,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D26-IMG04",
@@ -1985,7 +2212,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D28-IMG01",
@@ -2006,7 +2240,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D28-IMG02",
@@ -2027,7 +2268,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D28-IMG03",
@@ -2048,7 +2296,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D28-IMG04",
@@ -2069,7 +2324,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D29-IMG01",
@@ -2090,7 +2352,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "기본 웹 검색 이미지 미리보기 확인했으나 직접 열기 402. 제외.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D29-IMG02",
@@ -2111,7 +2383,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-19 및 REF-47 숨은 길·유물 발견 단서 참고로 충분.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D29-IMG03",
@@ -2132,7 +2411,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D29-IMG04",
@@ -2153,7 +2439,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D30-IMG01",
@@ -2174,7 +2467,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "Langrisser I & II 해당 질문 장면 여부 불명; D30/D109의 서사형 질문 규칙 및 구체 대체 이미지 우선.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D30-IMG02",
@@ -2195,7 +2495,27 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "직접 확인: 세계 속 가족 배경 선택과 설명, 숙련 변화가 한 화면에 연계. 우리 D109 서사형 질문·추천의 참고. 점수 매핑은 숨기고 원작의 가족 배경/수치/PC UI 복제 금지.",
+        "excludedCount": 0,
+        "candidates": [
+          {
+            "title": "Bannerlord — family background selection",
+            "imageUrl": "https://www.gamersheroes.com/wp-content/uploads/2020/03/Battanians-Families-2.jpg",
+            "sourcePage": "https://www.gamersheroes.com/game-guides/mount-blade-ii-bannerlord-character-creation-guide/",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "직접 확인: 세계 속 가족 배경 선택과 설명, 숙련 변화가 한 화면에 연계. 우리 D109 서사형 질문·추천의 참고. 점수 매핑은 숨기고 원작의 가족 배경/수치/PC UI 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D30-IMG03",
@@ -2216,7 +2536,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "Vigor Tester는 수동 능력치 배분 화면이며 질문 장면이 아님. 이미지 제외, 질문과 직접 선택 원리는 텍스트로 유지.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D30-IMG04",
@@ -2237,7 +2567,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG01",
@@ -2258,7 +2595,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG02",
@@ -2279,7 +2623,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG03",
@@ -2300,7 +2651,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG04",
@@ -2321,7 +2679,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG05",
@@ -2342,7 +2707,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D31-IMG06",
@@ -2363,7 +2735,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D32-IMG01",
@@ -2384,7 +2763,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D32-IMG02",
@@ -2405,7 +2791,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D32-IMG03",
@@ -2426,7 +2819,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D34-IMG01",
@@ -2447,7 +2847,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "별자리형 고정 특성 트리와 D110 활동 기반·자유 전문화 혼동 우려. Bannerlord 숙련 화면 우선.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D34-IMG02",
@@ -2468,7 +2875,27 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl + basic web image search",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-2bf9-7109-a94a-774e159e0c0d",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Firecrawl 원본 후보 접근 실패/영상 썸네일. 기본 웹 검색 대체 직접 확인: 숙련별 수치, 실제 사용을 통한 학습 방법, 전문화 포인트/특성 선택. D110 프로필 캡처 우선; 중세 미술·복잡한 PC 레이아웃·수치 복제 제외.",
+        "excludedCount": 2,
+        "candidates": [
+          {
+            "title": "Bannerlord — activity skills and perks",
+            "imageUrl": "https://cdn.mos.cms.futurecdn.net/5BZf8yRHyaXoJsram7kzh8-2048-80.jpg",
+            "sourcePage": "https://www.windowscentral.com/everything-you-need-know-about-skills-and-leveling-mount-blade-ii-bannerlord",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Firecrawl 원본 후보 접근 실패/영상 썸네일. 기본 웹 검색 대체 직접 확인: 숙련별 수치, 실제 사용을 통한 학습 방법, 전문화 포인트/특성 선택. D110 프로필 캡처 우선; 중세 미술·복잡한 PC 레이아웃·수치 복제 제외.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D35-IMG01",
@@ -2489,7 +2916,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D35-IMG02",
@@ -2510,7 +2944,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D35-IMG03",
@@ -2531,7 +2972,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "recover when original accessible",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D36-IMG01",
@@ -2712,7 +3160,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-24/43/46의 실제 기능 시설 및 작업으로 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D48-IMG02",
@@ -2733,7 +3188,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-25 생활 구역과 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D48-IMG03",
@@ -2754,7 +3216,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "난파선 조우 이미지 직접 열기 실패. 기존 REF-26 승선 공간 참고 유지.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D48-IMG04",
@@ -2775,7 +3247,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-24/31/32의 모듈 공간 참고; Space Haven 타일 건설 혼동 위험.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D48-IMG05",
@@ -2796,7 +3275,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "검색 결과가 다른 게임/기존 REF-43 이미지로 돌아왔으며 실제 셔틀 화물 이동 화면 확인 못함. 제외.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D48-IMG06",
@@ -2817,7 +3306,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 고정 시설 비교.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D48-IMG07",
@@ -2838,7 +3334,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 자유 타일 건설 비교.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG01",
@@ -2859,7 +3362,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 생활 관리 없음 비교.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG02",
@@ -2880,7 +3390,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 정밀 생존 비교.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG03",
@@ -2901,7 +3418,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-25 생활 공간과 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG04",
@@ -2922,7 +3446,17 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "검색 결과 기존 REF-43 또는 다른 장면과 중복, 선체 파손 수리 확인 불가.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D49-IMG05",
@@ -2943,7 +3477,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "FTL의 정밀 방별 화재 위기 표현과 우리 사건 기반 기능 손상 혼동 위험; 텍스트 비교 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG06",
@@ -2964,7 +3505,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG07",
@@ -2985,7 +3533,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG08",
@@ -3006,7 +3561,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D49-IMG09",
@@ -3027,7 +3589,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG01",
@@ -3048,7 +3617,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 함선만 거점.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG02",
@@ -3069,7 +3645,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 고정 거점.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG03",
@@ -3090,7 +3673,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-31/32 선택적 전초기지·기능 시설과 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG04",
@@ -3111,7 +3701,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG05",
@@ -3132,7 +3729,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG06",
@@ -3153,7 +3757,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D50-IMG07",
@@ -3174,7 +3785,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG01",
@@ -3195,7 +3813,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 기존 시설만.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG02",
@@ -3216,7 +3841,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 자유 타일 건설.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG03",
@@ -3237,7 +3869,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-31 동일 모듈형 거점 사례.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG04",
@@ -3258,7 +3897,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG05",
@@ -3279,7 +3925,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG06",
@@ -3300,7 +3953,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG07",
@@ -3321,7 +3981,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG08",
@@ -3342,7 +4009,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D51-IMG09",
@@ -3363,7 +4037,14 @@
       "captureStatus": "missing; exact chat-rendered pixels unavailable",
       "priority": "normal",
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG01",
@@ -3386,7 +4067,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 안전 거점.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG02",
@@ -3409,7 +4097,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 전면 공격 중심.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG03",
@@ -3432,7 +4127,27 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl + basic web image search",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-346f-77bc-874e-3de026c6cb72",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Firecrawl 두 Reddit URL 열기 실패. 기본 웹 검색 대체 직접 확인: 서로 다른 색·문장의 세력, 거점과 이동 군대의 위치·규모. 실제 전쟁 AI 및 공성 규칙의 증거 아님; 지형/중세 UI 복제 금지.",
+        "excludedCount": 2,
+        "candidates": [
+          {
+            "title": "Bannerlord — faction campaign map",
+            "imageUrl": "https://static.actugaming.net/media/2020/04/Mount-Blade-II-Bannerlord-Screenshot-2020.04.04-23.39.22.44.jpg",
+            "sourcePage": "https://www.actugaming.net/apercu-mount-blade-ii-bannerlord-322716/",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Firecrawl 두 Reddit URL 열기 실패. 기본 웹 검색 대체 직접 확인: 서로 다른 색·문장의 세력, 거점과 이동 군대의 위치·규모. 실제 전쟁 AI 및 공성 규칙의 증거 아님; 지형/중세 UI 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D53-IMG04",
@@ -3455,7 +4170,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG05",
@@ -3478,7 +4200,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG06",
@@ -3501,7 +4230,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG07",
@@ -3524,7 +4260,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG08",
@@ -3547,7 +4290,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "쿼터뷰 혼전 가독성 REF-20/40 유지, Ascent 총기 중심 아트와 혼동 위험.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG09",
@@ -3570,7 +4320,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "자율 방어 행동은 정지 이미지로 검증 불가, 세부 함정 중심 설계 채택 아님.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG10",
@@ -3593,7 +4350,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG11",
@@ -3616,7 +4380,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D53-IMG12",
@@ -3639,7 +4410,14 @@
       "priority": "normal",
       "displayOrder": 12,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG01",
@@ -3662,7 +4440,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 메뉴 중심.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG02",
@@ -3685,7 +4470,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 전 작업 직접 조작; REF-14 동선 참고만 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG03",
@@ -3708,7 +4500,17 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "공식 식당 이미지 직접 열기 확인했으나 기존 REF-04와 동일한 주문·카운터·고객 표현 목적. 새 이미지를 중복 저장하지 않음.",
+        "excludedCount": 0,
+        "candidates": []
+      }
     },
     {
       "id": "D78-IMG04",
@@ -3731,7 +4533,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG05",
@@ -3754,7 +4563,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG06",
@@ -3777,7 +4593,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D78-IMG07",
@@ -3800,7 +4623,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D81-IMG01",
@@ -3820,7 +4650,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D81-IMG02",
@@ -3840,7 +4677,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D81-IMG03",
@@ -3860,7 +4704,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D82-IMG01",
@@ -3880,7 +4731,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D82-IMG02",
@@ -3900,7 +4758,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D82-IMG03",
@@ -3920,7 +4785,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D82-IMG04",
@@ -3940,7 +4812,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG01",
@@ -3960,7 +4839,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG02",
@@ -3980,7 +4866,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG03",
@@ -4000,7 +4893,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG04",
@@ -4020,7 +4920,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG05",
@@ -4040,7 +4947,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D84-IMG06",
@@ -4060,7 +4974,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG01",
@@ -4080,7 +5001,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG02",
@@ -4100,7 +5028,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG03",
@@ -4120,7 +5055,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG04",
@@ -4140,7 +5082,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG05",
@@ -4160,7 +5109,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG06",
@@ -4180,7 +5136,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D85-IMG07",
@@ -4200,7 +5163,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D87-IMG01",
@@ -4220,7 +5190,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D87-IMG02",
@@ -4240,7 +5217,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D87-IMG03",
@@ -4260,7 +5244,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D87-IMG04",
@@ -4280,7 +5271,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D87-IMG05",
@@ -4300,7 +5298,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG01",
@@ -4320,7 +5325,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG02",
@@ -4340,7 +5352,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG03",
@@ -4360,7 +5379,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG04",
@@ -4380,7 +5406,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG05",
@@ -4400,7 +5433,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG06",
@@ -4420,7 +5460,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D88-IMG07",
@@ -4440,7 +5487,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D89-IMG01",
@@ -4460,7 +5514,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D89-IMG02",
@@ -4480,7 +5541,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D89-IMG03",
@@ -4500,7 +5568,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D89-IMG04",
@@ -4520,7 +5595,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG01",
@@ -4540,7 +5622,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 픽셀 중심 스타일 비교; 실제 픽셀 제작 도구 연구 자체는 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG02",
@@ -4560,7 +5649,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 A 픽셀 중심 스타일 비교; 실제 픽셀 제작 도구 연구 자체는 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG03",
@@ -4580,7 +5676,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "D105-IMG13 동일 Odin Sphere 회화 레이어 참고로 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG04",
@@ -4600,7 +5703,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "미채택 B 고밀도 배경 비교. 회화적 환경이더라도 가독성 우선.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG05",
@@ -4620,7 +5730,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-20/40 Hades II 회화적 대비와 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG06",
@@ -4640,7 +5757,27 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "basic web image search",
+        "date": "2026-11-30",
+        "searchId": null,
+        "credits": 0,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "Steam 공식 이미지 직접 확인: 녹색·황토색 지면, 돌길·식물·높낮이, 주인공과 배경의 가독성. 회화적 쿼터뷰 공간에 한정; 부유 타일 생성·원작 캐릭터 복제 금지.",
+        "excludedCount": 0,
+        "candidates": [
+          {
+            "title": "Bastion — painted isometric ruins",
+            "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/ss_01559b6e41018243e6ada58adc1d8c4deb1e7f25.1920x1080.jpg?t=1670649904",
+            "sourcePage": "https://store.steampowered.com/app/107100/Bastion/",
+            "provider": "basic web image search",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "Steam 공식 이미지 직접 확인: 녹색·황토색 지면, 돌길·식물·높낮이, 주인공과 배경의 가독성. 회화적 쿼터뷰 공간에 한정; 부유 타일 생성·원작 캐릭터 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D90-IMG07",
@@ -4660,7 +5797,27 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-3579-72a9-8028-924f6bb74779",
+        "credits": 2,
+        "status": "visually-reviewed-replacement",
+        "reviewNote": "공식 이미지 직접 열기 확인: 캐릭터 실루엣과 초록 물/황색 배경의 명확한 색 대비, 전경·후경 분리. 실제 조작 UI/타격감/애니메이션 증거 아님; 벨트스크롤, 원작 IP와 미술 복제 금지.",
+        "excludedCount": 1,
+        "candidates": [
+          {
+            "title": "Absolum — official character and environment composition",
+            "imageUrl": "https://a.storyblok.com/f/285332211191230/1920x1080/21c0b97560/layer-39.png/m/fit-in/1920x1080/filters:quality(90)",
+            "sourcePage": "https://playabsolum.com/",
+            "provider": "Firecrawl",
+            "status": "visually reviewed relevant replacement; exact historical identity and rehosting rights not verified",
+            "visualReview": "공식 이미지 직접 열기 확인: 캐릭터 실루엣과 초록 물/황색 배경의 명확한 색 대비, 전경·후경 분리. 실제 조작 UI/타격감/애니메이션 증거 아님; 벨트스크롤, 원작 IP와 미술 복제 금지.",
+            "verifiedOn": "2026-11-30"
+          }
+        ]
+      }
     },
     {
       "id": "D90-IMG08",
@@ -4680,7 +5837,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG09",
@@ -4700,7 +5864,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG10",
@@ -4720,7 +5891,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D90-IMG11",
@@ -4797,7 +5975,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "정지 화면은 타격감 증거 불가. 실제 영상과 게임 입력·접촉 테스트 우선.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D94-IMG03",
@@ -4817,7 +6002,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-redundant-or-unselected",
+        "date": "2026-11-30",
+        "reason": "REF-19/47 발견 단서와 중복.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D94-IMG04",
@@ -4837,7 +6029,17 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a81-3588-742c-8ea4-a42a62703896",
+        "credits": 2,
+        "status": "excluded-uncertain-or-redundant",
+        "reviewNote": "공식 이미지 2개 직접 열기 402; 엔진 손상/연기 표현 미확인.",
+        "excludedCount": 2,
+        "candidates": []
+      }
     },
     {
       "id": "D94-IMG05",
@@ -4857,7 +6059,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D95-IMG01",
@@ -4877,7 +6086,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "음향/음악 기획의 상황 묘사. 정지 이미지로 실제 음향 경험을 설명할 수 없음; 텍스트 기획 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D95-IMG02",
@@ -4897,7 +6113,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "음향/음악 기획의 상황 묘사. 정지 이미지로 실제 음향 경험을 설명할 수 없음; 텍스트 기획 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D95-IMG03",
@@ -4917,7 +6140,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "음향/음악 기획의 상황 묘사. 정지 이미지로 실제 음향 경험을 설명할 수 없음; 텍스트 기획 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D95-IMG04",
@@ -4937,7 +6167,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "음향/음악 기획의 상황 묘사. 정지 이미지로 실제 음향 경험을 설명할 수 없음; 텍스트 기획 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D95-IMG05",
@@ -4957,7 +6194,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "음향/음악 기획의 상황 묘사. 정지 이미지로 실제 음향 경험을 설명할 수 없음; 텍스트 기획 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D96-IMG01",
@@ -4977,7 +6221,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D96-IMG02",
@@ -4997,7 +6248,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D96-IMG03",
@@ -5017,7 +6275,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D96-IMG04",
@@ -5037,7 +6302,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D96-IMG05",
@@ -5057,7 +6329,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG01",
@@ -5220,7 +6499,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG06",
@@ -5240,7 +6526,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG07",
@@ -5260,7 +6553,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG08",
@@ -5280,7 +6580,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG09",
@@ -5300,7 +6607,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D97-IMG10",
@@ -5320,7 +6634,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D98-IMG01",
@@ -5340,7 +6661,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D98-IMG02",
@@ -5360,7 +6688,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D98-IMG03",
@@ -5380,7 +6715,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D98-IMG04",
@@ -5427,7 +6769,14 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D99-IMG02",
@@ -5447,7 +6796,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D99-IMG03",
@@ -5467,7 +6823,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D99-IMG04",
@@ -5487,7 +6850,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-abstract-illustration",
+        "date": "2026-11-30",
+        "reason": "시간 흐름/저장·복구 규칙의 가상 예시. 임의의 우주 이미지로 규칙을 설명하지 않음; 상태 도식/텍스트 유지.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D100-IMG01",
@@ -5550,7 +6920,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D100-IMG03",
@@ -5570,7 +6947,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D100-IMG04",
@@ -5590,7 +6974,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D102-IMG01",
@@ -5637,7 +7028,14 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D102-IMG03",
@@ -5657,7 +7055,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D102-IMG04",
@@ -5677,7 +7082,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "skip-untraceable-illustration",
+        "date": "2026-11-30",
+        "reason": "특정 작품/작가/주소가 없는 가상 예시. 과거 표시 원본 특정 불가; 임의의 스톡/생성 이미지 수집 생략, 기존 상세 기획과 검색 문구 보존.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG01",
@@ -5805,7 +7217,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG06",
@@ -5825,7 +7244,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG07",
@@ -5845,7 +7271,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG08",
@@ -5865,7 +7298,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG09",
@@ -5885,7 +7325,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG10",
@@ -5905,7 +7352,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG11",
@@ -5925,7 +7379,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG12",
@@ -5945,7 +7406,14 @@
       "priority": "normal",
       "displayOrder": 12,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG13",
@@ -5965,7 +7433,14 @@
       "priority": "normal",
       "displayOrder": 13,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG14",
@@ -5985,7 +7460,14 @@
       "priority": "normal",
       "displayOrder": 14,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG15",
@@ -6005,7 +7487,14 @@
       "priority": "normal",
       "displayOrder": 15,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D103-IMG16",
@@ -6025,7 +7514,14 @@
       "priority": "normal",
       "displayOrder": 16,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG01",
@@ -6153,7 +7649,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG06",
@@ -6173,7 +7676,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG07",
@@ -6193,7 +7703,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG08",
@@ -6213,7 +7730,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG09",
@@ -6233,7 +7757,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG10",
@@ -6253,7 +7784,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG11",
@@ -6273,7 +7811,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D104-IMG12",
@@ -6293,7 +7838,14 @@
       "priority": "normal",
       "displayOrder": 12,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG01",
@@ -6421,7 +7973,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG06",
@@ -6441,7 +8000,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG07",
@@ -6461,7 +8027,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG08",
@@ -6481,7 +8054,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG09",
@@ -6501,7 +8081,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG10",
@@ -6521,7 +8108,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG11",
@@ -6541,7 +8135,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG12",
@@ -6561,7 +8162,14 @@
       "priority": "normal",
       "displayOrder": 12,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D105-IMG13",
@@ -6769,7 +8377,14 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG04",
@@ -6789,7 +8404,14 @@
       "priority": "normal",
       "displayOrder": 4,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG05",
@@ -6809,7 +8431,14 @@
       "priority": "normal",
       "displayOrder": 5,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG06",
@@ -6829,7 +8458,14 @@
       "priority": "normal",
       "displayOrder": 6,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG07",
@@ -6849,7 +8485,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG08",
@@ -6869,7 +8512,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG09",
@@ -6889,7 +8539,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG10",
@@ -6909,7 +8566,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D107-IMG11",
@@ -6929,7 +8593,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG01",
@@ -7155,7 +8826,14 @@
       "priority": "normal",
       "displayOrder": 7,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG08",
@@ -7175,7 +8853,14 @@
       "priority": "normal",
       "displayOrder": 8,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG09",
@@ -7195,7 +8880,14 @@
       "priority": "normal",
       "displayOrder": 9,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG10",
@@ -7215,7 +8907,14 @@
       "priority": "normal",
       "displayOrder": 10,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG11",
@@ -7235,7 +8934,14 @@
       "priority": "normal",
       "displayOrder": 11,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D108-IMG12",
@@ -7255,7 +8961,14 @@
       "priority": "normal",
       "displayOrder": 12,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoveryDisposition": {
+        "state": "defer-original-or-original-art",
+        "date": "2026-11-30",
+        "reason": "특정 출처가 없는 캐릭터·함선·환경·카드·UI/동작 아트 요구. 유사한 웹 이미지로 승인 시안을 대신하지 않음; 기존 기획 목적 유지, 사용자 원본 회수 또는 별도 자체 시안 검토 대상.",
+        "originalStatus": "unrecovered",
+        "credits": 0
+      }
     },
     {
       "id": "D109-IMG01",
@@ -10296,16 +12009,24 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "visually reviewed relevant replacement only; unclear images omitted; never historical originals",
-    "searched": 72,
-    "withCandidates": 8,
-    "associations": 8,
-    "uniqueUrls": 8,
-    "excludedAssociations": 138,
-    "credits": 144,
+    "searched": 90,
+    "withCandidates": 15,
+    "associations": 15,
+    "uniqueUrls": 15,
+    "excludedAssociations": 153,
+    "credits": 160,
     "exactOriginals": 0,
-    "remaining": 245,
-    "skippedWithoutSearch": 18,
-    "remainingToReview": 227
+    "remaining": 227,
+    "skippedWithoutSearch": 156,
+    "remainingToReview": 0,
+    "deferredOriginalArt": 71,
+    "classified": 317,
+    "dispositions": {
+      "skip-redundant-or-unselected": 56,
+      "skip-untraceable-illustration": 88,
+      "defer-original-or-original-art": 71,
+      "skip-abstract-illustration": 12
+    }
   },
   "visualReaudit": {
     "date": "2026-11-30",
