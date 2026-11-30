@@ -44,6 +44,7 @@ jobs:
           godot --headless --script tests/test_earned_evasion.gd
           godot --headless --script tests/test_pattern_variation.gd
           godot --headless --script tests/test_deck_edit.gd
+          godot --headless --script tests/test_tactical_link.gd
           godot --headless --script tests/test_regions.gd
           godot --headless --script tests/test_cabin.gd
           godot --headless --script tests/test_crew.gd
@@ -180,11 +181,32 @@ jobs:
         with:
           name: cycle08-deck-edit-comparison
           path: game/build/deck-edit/
+      - name: Render cycle09 tactical link comparison
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: |
+          xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_tactical_link.gd
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("build/tactical-link")
+          a=json.loads((p/"baseline.json").read_text())[-1]
+          b=json.loads((p/"linked.json").read_text())[-1]
+          w=json.loads((p/"whiff.json").read_text())[-1]
+          assert a["hp"]==b["hp"] and a["enemy_hp"]==b["enemy_hp"] and a["gap"]==b["gap"]
+          assert abs(b["energy"]-a["energy"]-0.3)<0.001
+          assert a["link"]==w["link"]==0 and b["link"]==1
+          print("Cycle09 single actual follow-up bonus, no whiff gain")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cycle09-tactical-link-comparison
+          path: game/build/tactical-link/
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-deck-edit-v0.15"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          printf '{"commit":"%s","run":"%s","version":"p0b-tactical-link-v0.16"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
           test -s build/web/index.wasm
           test -s build/web/index.pck

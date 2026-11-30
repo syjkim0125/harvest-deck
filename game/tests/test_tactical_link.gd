@@ -1,0 +1,56 @@
+extends SceneTree
+const G=preload("res://src/surface.gd")
+var fails:=0
+func check(ok:bool,label:String)->void:
+	print(("PASS " if ok else "FAIL ")+label)
+	if not ok:fails+=1
+func fresh(enabled:bool=true)->G:
+	var g:=G.new()
+	g.pos=G.NEST+Vector2(0,55)
+	g.tactics.configure("pressure")
+	g.link_enabled=enabled
+	g.step(1.0/60,Vector2.ZERO)
+	return g
+func tick(g:G,n:int)->void:
+	for i in range(n):g.step(1.0/60,Vector2.ZERO)
+func _initialize()->void:
+	var old:=fresh(false)
+	var g:=fresh()
+	check(old.play_card(0) and g.play_card(0) and g.link_source=="break","actual interrupt opens one link")
+	check(old.attack() and g.attack(),"same manual attack")
+	tick(old,10)
+	tick(g,10)
+	check(g.enemy_hp==old.enemy_hp and g.hp==old.hp and g.link_hits==1 and old.link_hits==0 and is_equal_approx(g.tactics.energy-old.tactics.energy,0.3),"one bounded reward only for actual linked hit")
+	tick(g,30)
+	tick(old,30)
+	check(g.attack() and old.attack(),"second manual attack")
+	tick(g,10)
+	tick(old,10)
+	check(g.link_hits==1 and is_equal_approx(g.tactics.energy-old.tactics.energy,0.3),"one token cannot pay twice")
+	g=fresh()
+	g.play_card(0)
+	g.pos=G.NEST+Vector2(0,150)
+	g.attack()
+	tick(g,10)
+	check(g.last_outcome=="miss" and g.link_hits==0 and g.link_left==0,"whiff consumes opportunity without gain")
+	g=fresh()
+	g.play_card(0)
+	tick(g,60)
+	check(g.link_left==0 and g.link_hits==0,"unused opportunity expires")
+	g=G.new()
+	g.pos=G.NEST+Vector2(0,55)
+	g.step(1.0/60,Vector2.ZERO)
+	check(g.play_card(0) and g.link_left==0,"casting brace alone does not create link")
+	tick(g,65)
+	check(g.link_source=="blocked" and g.hp==5,"actual successful block creates link")
+	g.attack()
+	tick(g,10)
+	check(g.link_hits==1,"manual riposte uses block opportunity")
+	g=fresh()
+	g.play_card(0)
+	g.tactics.energy=5
+	g.attack()
+	tick(g,10)
+	check(g.tactics.energy<=5 and g.link_gain==0,"capped energy, no phantom reward display")
+	print("CYCLE09 TACTICAL LINK: %d failures"%fails)
+	quit(1 if fails else 0)

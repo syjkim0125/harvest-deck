@@ -554,7 +554,7 @@ func paint_deck(sz:Vector2)->void:
 	var y:=sz.y*0.29
 	panel(Rect2(24,y-20,sz.x-48,390),Color("#142c39",0.98))
 	txt("TACTICAL DECK",Vector2(40,y+10),22,WHITE)
-	txt("Tap slots to choose cards / first two start in hand",Vector2(40,y+32),13,MINT)
+	txt("Tap slots / first two open a changed deck",Vector2(40,y+32),13,MINT)
 	for i in range(2):
 		var r:=deck_preset_rect(i)
 		panel(r,Color("#36515b"))
@@ -615,7 +615,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.15",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.16",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)
