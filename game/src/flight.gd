@@ -78,7 +78,9 @@ func _ready() -> void:
 			world.restore(data)
 	cam = world.position
 	if OS.has_feature("web"):
-		web_qa=JavaScriptBridge.eval("new URLSearchParams(location.search).has('qa')")==true
+		var query=JavaScriptBridge.eval("window.location.search",true)
+		web_qa=str(query).contains("qa=1")
+		print("VOID WEB READY / QA=",web_qa)
 	queue_redraw()
 
 func make_sound(loop: bool) -> AudioStreamWAV:
@@ -565,7 +567,8 @@ func web_report_draw()->void:
 	var state:="%s:%s:%s"%[scene_name,paused,context_target()]
 	if state!=web_last_state:
 		web_last_state=state
-		JavaScriptBridge.eval("document.documentElement.dataset.gameState="+JSON.stringify(state))
+		print("VOID WEB STATE / ",state)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")",true)
 
 func _draw() -> void:
 	var sz := get_viewport_rect().size
