@@ -1,10 +1,10 @@
 # VOID CARAVAN
 
-New living-galaxy SF RPG, clean planning-only baseline. Previous runtime is retired, not the new game.
+Living-galaxy SF sandbox RPG: real-time navigation/exploration and **party-based turn-based deckbuilding combat (CR-01)**. The old action combat is rejected and archived; current combat development follows the approved GDD.
 
 - [Approved GDD](docs/LIVING_GALAXY_VISION.md)
 - [Planning resume](docs/planning/SESSION_RESUME.md) · [decisions](docs/planning/DECISION_HISTORY.md)
 - [Roadmap](docs/ROADMAP.md) · [execution contract](docs/DEV_EXECUTION_CONTRACT.md) · [progress](docs/DEV_PROGRESS.md)
 - [Art direction](docs/ART_DIRECTION.md) · [reference gallery](docs/planning/REFERENCE_GALLERY.md) · [theory](docs/planning/THEORY_APPLICATION.md)
 
-M1: fresh Godot project with direct top-down ship navigation and original art, new tests. No prior gameplay code, old assets or old PRs as implementation inputs. Historical Git commits are not force-rewritten. The old Pages build is not a new-game release.
+The playable v0.17.2 baseline still contains legacy action combat; it is not the target combat design. Preserve the [archive branch](https://github.com/syjkim0125/harvest-deck/tree/archive/realtime-combat-v0.17.2), saves and noncombat systems. See progress for current implementation and verified releases; do not infer implementation from approval.
