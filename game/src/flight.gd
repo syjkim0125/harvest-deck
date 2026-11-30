@@ -19,6 +19,8 @@ var world := MODEL.new()
 # QA-only practice is an isolated, disposable world. Never save it as a voyage.
 var voyage_world:MODEL = null
 var practice_active:=false
+var web_qa:=false
+var web_last_state:=""
 var font := ThemeDB.fallback_font
 var finger := -1
 var pending_action := ""
@@ -75,6 +77,10 @@ func _ready() -> void:
 		if data is Dictionary:
 			world.restore(data)
 	cam = world.position
+	if OS.has_feature("web"):
+		var query=JavaScriptBridge.eval("window.location.search",true)
+		web_qa=str(query).contains("qa=1")
+		print("VOID WEB READY / QA=",web_qa)
 	queue_redraw()
 
 func make_sound(loop: bool) -> AudioStreamWAV:
@@ -555,12 +561,22 @@ func edge_hint(id: String,label: String,col: Color) -> void:
 	draw_colored_polygon(PackedVector2Array([q+u*7,q-u*4+u.orthogonal()*4,q-u*4-u.orthogonal()*4]),col)
 	center_txt(label,Rect2(q+Vector2(-43,10),Vector2(86,16)),11,col)
 
+func web_report_draw()->void:
+	if not web_qa:return
+	var scene_name:="practice" if practice_active else ("flight" if world.landed.is_empty() else world.landed)
+	var state:="%s:%s:%s"%[scene_name,paused,context_target()]
+	if state!=web_last_state:
+		web_last_state=state
+		print("VOID WEB STATE / ",state)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")",true)
+
 func _draw() -> void:
 	var sz := get_viewport_rect().size
 	if world.landed=="ship":
 		cabin_view.paint(self,world,sz)
 		if crew_panel: cabin_view.paint_orders(self,world,sz)
 		if paused: paint_pause(sz)
+		web_report_draw()
 		return
 	if world.landed=="moon":
 		if test_mode and has_meta("cycle04_baseline"):
@@ -572,6 +588,7 @@ func _draw() -> void:
 		if practice_active:paint_practice(sz)
 		if deck_panel: paint_deck(sz)
 		if paused: paint_pause(sz)
+		web_report_draw()
 		return
 	draw_texture_rect(SKY,Rect2(Vector2.ZERO,sz),false)
 	for s in stars:
@@ -617,6 +634,7 @@ func _draw() -> void:
 	paint_hud(sz)
 	if not world.landed.is_empty(): paint_arrival(sz)
 	if paused: paint_pause(sz)
+	web_report_draw()
 
 func paint_deck(sz:Vector2)->void:
 	var y:=sz.y*0.29
@@ -696,7 +714,7 @@ func paint_hud(sz: Vector2) -> void:
 	# Thin lower safe-area footer.
 	draw_line(Vector2(25,sz.y-41),Vector2(sz.x-25,sz.y-41),Color("#94b5b6",0.27),1)
 	txt("FIRST LIGHT   /   M3 INTERIOR STUDY",Vector2(25,sz.y-19),11,Color("#b1c8c8"))
-	txt("v0.17.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	txt("v0.17.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_arrival(sz: Vector2) -> void:
 	var r := Rect2(22,sz.y*0.29,sz.x-44,sz.y*0.53)

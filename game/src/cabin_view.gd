@@ -97,7 +97,7 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 	else:
 		n.center_txt("Drag to walk / approach a station",Rect2(0,sz.y-115,sz.x,40),15,WHITE)
 	n.txt("FIRST LIGHT / COURIER",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.17.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.17.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
 
 func paint_orders(n:Node2D,w:WORLD,sz:Vector2)->void:
 	var g:=w.cabin

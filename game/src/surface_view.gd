@@ -2,8 +2,8 @@ extends RefCounted
 const THORN_POSE=preload("res://src/thorn_pose.gd")
 var thorn_pose:=THORN_POSE.new()
 const RIG=preload("res://src/combat_pose.gd")
-const OLD_RIG=preload("res://tests/cycle05_pose.gd")
-var old_rig:=OLD_RIG.new()
+var old_rig:RefCounted
+var visible_rect:=Rect2()
 var rig:=RIG.new()
 const GROUND=preload("res://art/veyra-ground.svg")
 const HOLLOW=preload("res://art/veyra-hollow-ground.svg")
@@ -38,11 +38,14 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
 		var direction:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73).normalized()
 		cam+=direction*sin((1-g.fx_left/0.32)*TAU*2)*minf(3,g.fx_left*16)
+	visible_rect=Rect2(Vector2.ZERO,sz).grow(12)
 	var origin:=proj(Vector2(-800,-1270),cam,sz)
 	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
-	n.draw_texture_rect(GROUND,Rect2(origin,Vector2(1600,1679)),false)
+	var ground_rect:=Rect2(origin,Vector2(1600,1679))
+	if ground_rect.intersects(visible_rect):n.draw_texture_rect(GROUND,ground_rect,false)
 	var north:=proj(Vector2(-600,-2135),cam,sz)
-	n.draw_texture_rect(HOLLOW,Rect2(north,Vector2(1200,1095)),false)
+	var north_rect:=Rect2(north,Vector2(1200,1095))
+	if north_rect.intersects(visible_rect):n.draw_texture_rect(HOLLOW,north_rect,false)
 	if g.danger():
 		ground_ring(n,proj(g.pos,cam,sz),22,MINT)
 		ground_ring(n,proj(g.hostile,cam,sz),29,Color("#f5bf86"))
@@ -99,8 +102,12 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var p:=proj(o["p"],cam,sz)
 		var is_hero:bool=o.get("hero",false)
 		var size:Vector2=o["s"]
+		# Never submit distant actors/large transparent sprites to the mobile GPU.
+		if not Rect2(p-Vector2(size.x*0.5,size.y),size*Vector2(1,1.25)).grow(32).intersects(visible_rect):continue
 		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
-			if n.test_mode and n.has_meta("cycle06_baseline"): old_rig.paint(n,g,p)
+			if n.test_mode and n.has_meta("cycle06_baseline"):
+				if old_rig==null:old_rig=load("res://tests/cycle05_pose.gd").new()
+				old_rig.paint(n,g,p)
 			else: rig.paint(n,g,p)
 			continue
 		if is_hero and g.moving:
@@ -315,4 +322,4 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
 	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
-	n.txt("v0.17.1",Vector2(sz.x-53,sz.y-19),11,GOLD)
+	n.txt("v0.17.2",Vector2(sz.x-53,sz.y-19),11,GOLD)

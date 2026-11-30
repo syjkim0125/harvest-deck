@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: game
@@ -228,11 +228,27 @@ jobs:
       - name: Export Web
         run: |
           mkdir -p build/web
-          godot --headless --export-release Web build/web/index.html
-          printf '{"commit":"%s","run":"%s","version":"p0b-combat-test-v0.17.1"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          touch build/.gdignore
+          godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
+          mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
+          printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
-          test -s build/web/index.wasm
-          test -s build/web/index.pck
+          test -s "build/web/game-$GITHUB_SHA.wasm"
+          test -s "build/web/game-$GITHUB_SHA.pck"
+          du -h "build/web/game-$GITHUB_SHA.pck"
+          test "$(stat -c %s "build/web/game-$GITHUB_SHA.pck")" -lt 16000000
+      - name: Verify exported game landing in Chromium WebGL
+        timeout-minutes: 6
+        run: |
+          npm install --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &
+          node tests/web_landing.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: web-landing-smoke
+          path: game/build/web-smoke/
       - name: Package source
         run: zip -qr /tmp/void-caravan-godot.zip project.godot flight.tscn export_presets.cfg README.md art src tests
       - uses: actions/upload-artifact@v4
@@ -245,7 +261,7 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
