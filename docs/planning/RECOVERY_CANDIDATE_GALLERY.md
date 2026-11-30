@@ -1,5 +1,7 @@
 # 검토 통과 대체 이미지 갤러리
 
+> **CR-01 (2026-11-30)**: 파티 턴제 덱빌딩이 현재 전투 기준이다. 기존 실시간 액션 전투·조작·HUD 예시는 역사 자료이며 구현 승인으로 사용하지 않는다. 탐험·운용·일반 타격 피드백 등 비상충 원리만 유지. [현재 GDD](../LIVING_GALAXY_VISION.md).
+
 실제 화면을 직접 열어 참고 목적이 명확한 이미지만 표시. 과거 채팅 원본 복구 아님. 원본 파일/권리 미확인. [기존 갤러리](REFERENCE_GALLERY.md) · [원본 복구 대기](VISUAL_RECOVERY_QUEUE.md) · [전체 선별 보고](AUDIT_20261130_BULK_REFERENCE_TRIAGE.md).
 
 검색 시도 90/317 · 검토 통과 15개 · 제외 후보 연결 153건 · 검색 생략 156 · 자체 시안/원본 회수 보류 71 · 구체 장면 재검색 대기 0.
@@ -9,7 +11,7 @@
 [결정별 색인](DECISION_VISUAL_INDEX.md#d20)
 
 ### D20-IMG01
-생태 관찰·동일 공간 조우 — 기본 웹 검색 및 직접 열기 확인: 풀숲에 남아 있는 플레이어와 야생 생명체, 실제 지역과 조우 화면의 연결. 턴제 전투·포켓몬 포획 규칙·3D 카메라 제외.
+생태 관찰·동일 공간 조우 — 기본 웹 검색 및 직접 열기 확인: 풀숲에 남아 있는 플레이어와 야생 생명체, 실제 지역과 조우 화면의 연결. 포켓몬 포획 규칙·3D 카메라 복제 제외. 당시 턴제 배제 판단은 역사 기록이며 CR-01이 우선.
 
 ![Pokémon Legends: Arceus — encounter in the environment](<https://images.nintendolife.com/2b03c0ad814c1/graphics.large.jpg>)
 
@@ -121,10 +123,10 @@ C 스타일 참고 — 공식 이미지 직접 열기 확인: 캐릭터 실루�
 
 [결정별 색인](DECISION_VISUAL_INDEX.md#d108)
 
-### D108-IMG05
-액션 덱 C — 실제 전투 화면 재확인: 좌측 주문 순환/하단 선택 카드·마나와 실시간 전투 정보 가독성. 격자 전투·픽셀 스타일 복제 금지.
+### D108-IMG05 — **역사 자료 / 개발 참고 제외**
+액션 덱 C — 과거 비교 화면. CR-01 이후 전투 UI·규칙 참고 제외. 출처만 보존.
 
-![One Step From Eden — action deck combat](<https://i0.wp.com/gideonsgaming.com/wp-content/uploads/2021/11/Violet-fight.jpeg?resize=719%2C404&ssl=1>)
+[과거 액션 덱 전투 이미지 주소](<https://i0.wp.com/gideonsgaming.com/wp-content/uploads/2021/11/Violet-fight.jpeg?resize=719%2C404&ssl=1>)
 
 [출처](<https://gideonsgaming.com/one-step-from-eden-review-stepping-hard/>) · [이미지 URL](<https://i0.wp.com/gideonsgaming.com/wp-content/uploads/2021/11/Violet-fight.jpeg?resize=719%2C404&ssl=1>) · 원본 미확인 대체 참고
 
