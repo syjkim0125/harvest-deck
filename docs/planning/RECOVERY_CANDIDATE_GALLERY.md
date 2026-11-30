@@ -2,7 +2,7 @@
 
 원래 채팅 이미지와 동일성·렌더링·권리·바이트 미검증. 후보는 활성 아트 기준이 아니다. 외부 URL만 참조한다. 중복 URL은 후보 원본 링크를 공유한다.
 
-검색 시도 5/317 · 후보 연결 10 · 고유 URL 8 · 보고된 사용량 10 credits.
+검색 시도 11/317 · 후보 연결 22 · 고유 URL 20 · 보고된 사용량 22 credits.
 
 ## D19
 
@@ -1145,13 +1145,43 @@ Starsector 세계 정보 — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d113) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d113)
 
 ### D113-IMG01
-Kenshi 독립 세계 — 미검색; 과거 원본 미확보.
+Kenshi 독립 세계 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi](<https://i.redd.it/kfzzoc7nbeoc1.jpg>)
+
+[Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi](<https://www.reddit.com/r/Kenshi/comments/1bf1o5y/screenshots_of_my_factions_capital_city_kenshi/>) · [이미지 URL](<https://i.redd.it/kfzzoc7nbeoc1.jpg>) · 1920×1080 · 미검토 후보
+
+![Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi](<https://preview.redd.it/screenshots-of-my-factions-capital-city-kenshi-makes-a-v0-zqjlakhsbeoc1.jpg?width=640&crop=smart&auto=webp&s=8f003d2a555b970aa6b2a99df88cff922759f9ad>)
+
+[Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi](<https://www.reddit.com/r/Kenshi/comments/1bf1o5y/screenshots_of_my_factions_capital_city_kenshi/>) · [이미지 URL](<https://preview.redd.it/screenshots-of-my-factions-capital-city-kenshi-makes-a-v0-zqjlakhsbeoc1.jpg?width=640&crop=smart&auto=webp&s=8f003d2a555b970aa6b2a99df88cff922759f9ad>) · 640×360 · 미검토 후보
 
 ### D113-IMG02
-Bannerlord 세력 전쟁 — 미검색; 과거 원본 미확보.
+Bannerlord 세력 전쟁 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![A guide to founding and growing your own kingdom: 451 Days in - $1.8m, 8  towns, 9 Castles and an unstoppable army. : r/mountandblade](<https://i.redd.it/gno3rmjb1er41.jpg>)
+
+[A guide to founding and growing your own kingdom: 451 Days in - $1.8m, 8  towns, 9 Castles and an unstoppable army. : r/mountandblade](<https://www.reddit.com/r/mountandblade/comments/fwji9f/a_guide_to_founding_and_growing_your_own_kingdom/>) · [이미지 URL](<https://i.redd.it/gno3rmjb1er41.jpg>) · 1493×842 · 미검토 후보
+
+![After more than 500 hours of gameplay, many playthrough do-overs and trying  out mods, I finally completed a native world conquest. : r/Bannerlord](<https://i.redd.it/jegwppog4iuh1.jpg>)
+
+[After more than 500 hours of gameplay, many playthrough do-overs and trying  out mods, I finally completed a native world conquest. : r/Bannerlord](<https://www.reddit.com/r/Bannerlord/comments/1x1w5sd/after_more_than_500_hours_of_gameplay_many/>) · [이미지 URL](<https://i.redd.it/jegwppog4iuh1.jpg>) · 1920×1080 · 미검토 후보
 
 ### D113-IMG03
-Outer Wilds 미스터리 — 미검색; 과거 원본 미확보.
+Outer Wilds 미스터리 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![Outer Wilds - Wikipedia](<https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Outer_Wilds_screenshot_nomai.png/250px-Outer_Wilds_screenshot_nomai.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail>)
+
+[Outer Wilds - Wikipedia](<https://en.wikipedia.org/wiki/Outer_Wilds>) · [이미지 URL](<https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Outer_Wilds_screenshot_nomai.png/250px-Outer_Wilds_screenshot_nomai.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail>) · 250×141 · 미검토 후보
+
+![Outer Wilds Review](<https://sm.ign.com/ign_ap/gallery/o/outer-wild/outer-wilds-review-screenshots_z8ya.jpg>)
+
+[Outer Wilds Review](<https://sea.ign.com/outer-wilds/149774/outer-wilds-review>) · [이미지 URL](<https://sm.ign.com/ign_ap/gallery/o/outer-wild/outer-wilds-review-screenshots_z8ya.jpg>) · 1920×1080 · 미검토 후보
 
 ### D113-IMG04
 사라진 문명 — 미검색; 과거 원본 미확보.
@@ -1170,13 +1200,43 @@ Outer Wilds 미스터리 — 미검색; 과거 원본 미확보.
 [결정별 색인](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114)
 
 ### D114-IMG01
-RDR2 NPC 반응 — 미검색; 과거 원본 미확보.
+RDR2 NPC 반응 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![Find Trelawny and His Family in Saint Denis - Red Dead Redemption 2 Hidden  Encounter](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=682007091062874&get_thumbnail=1>)
+
+[Find Trelawny and His Family in Saint Denis - Red Dead Redemption 2 Hidden  Encounter](<https://www.facebook.com/ArthurMorgan199/videos/find-trelawny-in-saint-denis-for-hidden-dialogue-rdr2/682007091062874/>) · [이미지 URL](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=682007091062874&get_thumbnail=1>) · 2048×1152 · 미검토 후보
+
+![Saint Denis NPC Confronts Arthur Morgan in Red Dead Redemption 2](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1256056816545566&get_thumbnail=1>)
+
+[Saint Denis NPC Confronts Arthur Morgan in Red Dead Redemption 2](<https://www.facebook.com/61575388891631/videos/saint-denis-never-forgot-arthur-rdr2-reddeadredemption2-arthurmorgan-saintdenis-/1256056816545566/>) · [이미지 URL](<https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1256056816545566&get_thumbnail=1>) · 1080×1920 · 미검토 후보
 
 ### D114-IMG02
-RimWorld 기억·관계 — 미검색; 과거 원본 미확보.
+RimWorld 기억·관계 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![I've Played 'RimWorld' for 700 Hours (And I May Never Escape) | WIRED](<https://media.wired.com/photos/5fac6bda4300a8c7fc075165/1:1/w_1080,h_1080,c_limit/games_rimworld.jpg>)
+
+[I've Played 'RimWorld' for 700 Hours (And I May Never Escape) | WIRED](<https://www.wired.com/story/rimworld-game-rave/>) · [이미지 URL](<https://media.wired.com/photos/5fac6bda4300a8c7fc075165/1:1/w_1080,h_1080,c_limit/games_rimworld.jpg>) · 1080×1080 · 미검토 후보
+
+![Character Development has released! Your colonists now have desires, short  and long term. When they achieve their goals, they have new opportunities  to develop as people. Mod compatibility baked in.](<https://preview.redd.it/character-development-has-released-your-colonists-now-have-v0-fwsjbg58qyeh1.png?auto=webp&s=828aec225b2f4cbd31295adcd06936d5c1d6367e>)
+
+[Character Development has released! Your colonists now have desires, short  and long term. When they achieve their goals, they have new opportunities  to develop as people. Mod compatibility baked in.](<https://www.reddit.com/r/RimWorld/comments/1v4aw20/character_development_has_released_your_colonists/>) · [이미지 URL](<https://preview.redd.it/character-development-has-released-your-colonists-now-have-v0-fwsjbg58qyeh1.png?auto=webp&s=828aec225b2f4cbd31295adcd06936d5c1d6367e>) · 640×360 · 미검토 후보
 
 ### D114-IMG03
-Shadow of War 재조우 — 미검색; 과거 원본 미확보.
+Shadow of War 재조우 — candidates-returned; 과거 원본 미확보.
+
+실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지.
+
+![Middle-Earth: Shadow Of War - Nemesis System Complete Guide](<https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5>)
+
+[Middle-Earth: Shadow Of War - Nemesis System Complete Guide](<https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/>) · [이미지 URL](<https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5>) · 825×413 · 미검토 후보
+
+![Nemesis | Middle-earth: Shadow of War Wiki | Fandom](<https://static.wikia.nocookie.net/middleearthshadowofmordor7723/images/3/35/Nemesis_Duel.png/revision/latest?cb=20140617183612>)
+
+[Nemesis | Middle-earth: Shadow of War Wiki | Fandom](<https://shadowofwar.fandom.com/wiki/Nemesis>) · [이미지 URL](<https://static.wikia.nocookie.net/middleearthshadowofmordor7723/images/3/35/Nemesis_Duel.png/revision/latest?cb=20140617183612>) · 1920×1080 · 미검토 후보
 
 ### D114-IMG04
 부상 생명체 구조 — 미검색; 과거 원본 미확보.

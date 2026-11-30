@@ -7348,7 +7348,36 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-356e-741e-81cf-8ab9499a1a6c",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi",
+            "imageUrl": "https://i.redd.it/kfzzoc7nbeoc1.jpg",
+            "sourcePage": "https://www.reddit.com/r/Kenshi/comments/1bf1o5y/screenshots_of_my_factions_capital_city_kenshi/",
+            "width": 1920,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Screenshots of my factions capital city. Kenshi makes a great RTS/RPG  hybrid. : r/Kenshi",
+            "imageUrl": "https://preview.redd.it/screenshots-of-my-factions-capital-city-kenshi-makes-a-v0-zqjlakhsbeoc1.jpg?width=640&crop=smart&auto=webp&s=8f003d2a555b970aa6b2a99df88cff922759f9ad",
+            "sourcePage": "https://www.reddit.com/r/Kenshi/comments/1bf1o5y/screenshots_of_my_factions_capital_city_kenshi/",
+            "width": 640,
+            "height": 360,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D113-IMG02",
@@ -7368,7 +7397,36 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-3602-702d-b2c7-a76d42db1e41",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "A guide to founding and growing your own kingdom: 451 Days in - $1.8m, 8  towns, 9 Castles and an unstoppable army. : r/mountandblade",
+            "imageUrl": "https://i.redd.it/gno3rmjb1er41.jpg",
+            "sourcePage": "https://www.reddit.com/r/mountandblade/comments/fwji9f/a_guide_to_founding_and_growing_your_own_kingdom/",
+            "width": 1493,
+            "height": 842,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "After more than 500 hours of gameplay, many playthrough do-overs and trying  out mods, I finally completed a native world conquest. : r/Bannerlord",
+            "imageUrl": "https://i.redd.it/jegwppog4iuh1.jpg",
+            "sourcePage": "https://www.reddit.com/r/Bannerlord/comments/1x1w5sd/after_more_than_500_hours_of_gameplay_many/",
+            "width": 1920,
+            "height": 1080,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D113-IMG03",
@@ -7388,7 +7446,36 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-3b0b-729f-b1bf-fb8ce38daccd",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Outer Wilds - Wikipedia",
+            "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Outer_Wilds_screenshot_nomai.png/250px-Outer_Wilds_screenshot_nomai.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "sourcePage": "https://en.wikipedia.org/wiki/Outer_Wilds",
+            "width": 250,
+            "height": 141,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Outer Wilds Review",
+            "imageUrl": "https://sm.ign.com/ign_ap/gallery/o/outer-wild/outer-wilds-review-screenshots_z8ya.jpg",
+            "sourcePage": "https://sea.ign.com/outer-wilds/149774/outer-wilds-review",
+            "width": 1920,
+            "height": 1080,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D113-IMG04",
@@ -7488,7 +7575,36 @@
       "priority": "normal",
       "displayOrder": 1,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-33f4-76eb-9388-62835081fd85",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Find Trelawny and His Family in Saint Denis - Red Dead Redemption 2 Hidden  Encounter",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=682007091062874&get_thumbnail=1",
+            "sourcePage": "https://www.facebook.com/ArthurMorgan199/videos/find-trelawny-in-saint-denis-for-hidden-dialogue-rdr2/682007091062874/",
+            "width": 2048,
+            "height": 1152,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Saint Denis NPC Confronts Arthur Morgan in Red Dead Redemption 2",
+            "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1256056816545566&get_thumbnail=1",
+            "sourcePage": "https://www.facebook.com/61575388891631/videos/saint-denis-never-forgot-arthur-rdr2-reddeadredemption2-arthurmorgan-saintdenis-/1256056816545566/",
+            "width": 1080,
+            "height": 1920,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D114-IMG02",
@@ -7508,7 +7624,36 @@
       "priority": "normal",
       "displayOrder": 2,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-3604-758b-8eb8-2884aefc7e95",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "I've Played 'RimWorld' for 700 Hours (And I May Never Escape) | WIRED",
+            "imageUrl": "https://media.wired.com/photos/5fac6bda4300a8c7fc075165/1:1/w_1080,h_1080,c_limit/games_rimworld.jpg",
+            "sourcePage": "https://www.wired.com/story/rimworld-game-rave/",
+            "width": 1080,
+            "height": 1080,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Character Development has released! Your colonists now have desires, short  and long term. When they achieve their goals, they have new opportunities  to develop as people. Mod compatibility baked in. Workshop link",
+            "imageUrl": "https://preview.redd.it/character-development-has-released-your-colonists-now-have-v0-fwsjbg58qyeh1.png?auto=webp&s=828aec225b2f4cbd31295adcd06936d5c1d6367e",
+            "sourcePage": "https://www.reddit.com/r/RimWorld/comments/1v4aw20/character_development_has_released_your_colonists/",
+            "width": 640,
+            "height": 360,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D114-IMG03",
@@ -7528,7 +7673,36 @@
       "priority": "normal",
       "displayOrder": 3,
       "archiveClass": "query_only_chat_reference",
-      "historicalOriginalStatus": "unrecovered"
+      "historicalOriginalStatus": "unrecovered",
+      "recoverySearch": {
+        "provider": "Firecrawl",
+        "date": "2026-11-30",
+        "searchId": "01a22a08-3576-7683-9ddf-634e3a42b0b5",
+        "credits": 2,
+        "status": "candidates-returned",
+        "candidates": [
+          {
+            "title": "Middle-Earth: Shadow Of War - Nemesis System Complete Guide",
+            "imageUrl": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/01/middle-earth-shadow-of-war-nemesis-system-borgu-blood-axe.jpg?q=50&fit=crop&w=825&dpr=1.5",
+            "sourcePage": "https://www.thegamer.com/middle-earth-shadow-of-war-orc-nemesis-system-complete-guide/",
+            "width": 825,
+            "height": 413,
+            "rank": 1,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          },
+          {
+            "title": "Nemesis | Middle-earth: Shadow of War Wiki | Fandom",
+            "imageUrl": "https://static.wikia.nocookie.net/middleearthshadowofmordor7723/images/3/35/Nemesis_Duel.png/revision/latest?cb=20140617183612",
+            "sourcePage": "https://shadowofwar.fandom.com/wiki/Nemesis",
+            "width": 1920,
+            "height": 1080,
+            "rank": 2,
+            "status": "unreviewed replacement candidate; historical identity, rendering, bytes and rehosting rights unverified"
+          }
+        ],
+        "error": null,
+        "reviewNote": "실제 게임 참고 검색 결과; 화면 내용과 기획 목적 일치 및 과거 원본 동일성 검증 전 활성화 금지."
+      }
     },
     {
       "id": "D114-IMG04",
@@ -9031,10 +9205,10 @@
   "recoveryIndex": {
     "path": "docs/planning/RECOVERY_CANDIDATE_GALLERY.md",
     "classification": "search candidates only, not historical originals",
-    "searched": 5,
-    "withCandidates": 5,
-    "associations": 10,
-    "uniqueUrls": 8,
-    "credits": 10
+    "searched": 11,
+    "withCandidates": 11,
+    "associations": 22,
+    "uniqueUrls": 20,
+    "credits": 22
   }
 }
