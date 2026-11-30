@@ -1,4 +1,6 @@
 # VOID CARAVAN — 시각적 설명 도식 아틀라스
+
+> **CR-01 (2026-11-30)**: 파티 턴제 덱빌딩이 현재 전투 기준이다. 기존 실시간 액션 전투·조작·HUD 예시는 역사 자료이며 구현 승인으로 사용하지 않는다. 탐험·운용·일반 타격 피드백 등 비상충 원리만 유지. [현재 GDD](../LIVING_GALAXY_VISION.md).
 > 대화에 표시된 설명용 그림을 기반으로 **새로 재구성한 자체 SVG**. 원본 채팅의 SVG 픽셀 단위 복제나 완성 인게임 콘셉트 아님. 저장소 상대 경로로 보존되어 세션 종료 후에도 조회 가능. 영문 라벨은 이미지 렌더링 호환성 목적. GDD의 승인된 방향과 미결 사항을 설명한다.
 
 [결정별 SVG·이미지 역색인](DECISION_VISUAL_INDEX.md) — 초기 SVG 번호 01–18은 결정 ID와 동일하지 않아 내용에 따라 매핑. 모든 자체 도식과 외부 자료의 연결 및 상태 확인.
@@ -102,7 +104,7 @@
 
 D19 승인 구조 설명. 실제 행성 크기·지도 배치·갱신 규칙 미확정. 지표가 지속되고 일부 공간에 절차적 생성 적용.
 
-## 20. Ground exploration and real-time encounters
+## 20. Ground exploration and real-time encounters — **CR-01 이전 역사 도식**
 
 ![D20 ground encounter](visuals/20-ground-encounter.svg)
 
@@ -110,23 +112,23 @@ D19 승인 구조 설명. 실제 행성 크기·지도 배치·갱신 규칙 미
 
 일반 교전/우회와 실제 유적 입구에 연결된 특수 구역. 자체 재구성 설명 도식이며 인게임 아트가 아님.
 
-## 21. Manual ground controls + assistance
+## 21. Manual ground controls + assistance — **CR-01 이전 역사 도식**
 
 ![D21 manual ground input](visuals/21-ground-input.svg)
 
 연결: [D21](DECISION_VISUAL_INDEX.md#d21).
 
-직접 이동·수동 공격과 제한 조준/연계 보조. 입력 충돌을 검증할 후보 도식이며 최종 UI 아님.
+과거 직접 이동·공격 도식. 현재 턴제 전투 입력 설계에 사용하지 않는다.
 
-## 22. Shared combat basics and differentiated styles
+## 22. Shared combat basics and differentiated styles — **CR-01 이전 역사 도식**
 
 ![D22 ground combat styles](visuals/22-ground-combat-styles.svg)
 
 연결: [D22](DECISION_VISUAL_INDEX.md#d22).
 
-공통 직접 공격·회피와 장비/직업별 대응. 스타일은 후보이며 확정 장비나 UI가 아님.
+과거 액션 대응 도식. 현재 파티·카드 전술 구현의 근거 아님.
 
-## 23. Differentiated impact and responsive input
+## 23. Differentiated impact and responsive input — 일반 명중 연출 원리만 유지
 
 ![D23 combat impact timing](visuals/23-combat-impact-timing.svg)
 
@@ -312,7 +314,7 @@ D19 승인 구조 설명. 실제 행성 크기·지도 배치·갱신 규칙 미
 
 [D53 대응 인터랙션 재구성](prototypes/d53-defense-response.html). 실제 판정·UI 아님.
 
-## 54. Deck and real-time play (D54 구조 승인)
+## 54. Deck and real-time play (D54 구조 승인) — **CR-01 이전 역사 도식**
 ![D54](visuals/54-deck-real-time-proposal.svg)
 [결정·예시](DECISION_VISUAL_INDEX.md#d54). 직접 조작과 전술/운용 시너지의 설명 도식. 실제 카드·UI·아트 아님.
 
@@ -326,28 +328,28 @@ D19 승인 구조 설명. 실제 행성 크기·지도 배치·갱신 규칙 미
 ![D55 비교 및 순환](visuals/55-deck-examples.svg)
 [직업별 덱 인터랙션 재구성](prototypes/d55-deck-builds.html). 실제 UI·효과 아님.
 
-## 56. Tactical card draw (D56 구조 승인)
+## 56. Tactical card draw (D56 구조 승인) — **CR-01 이전 역사 도식**
 ![D56](visuals/56-tactical-draw-proposal.svg)
 [결정·예시](DECISION_VISUAL_INDEX.md#d56). 손패 순환과 직접 조작 유지의 개념 도식. 실제 규칙 미확정.
 
 ![D56 비교 및 기본 조작](visuals/56-card-comparison.svg)
 [손패 순환 인터랙션 재구성](prototypes/d56-card-circulation.html). 실제 전투·드로우 규칙 검증 아님.
 
-## 57. Card activation (D57 구조 승인)
+## 57. Card activation (D57 구조 승인) — **CR-01 이전 역사 도식**
 ![D57](visuals/57-card-activation-proposal.svg)
 [결정·예시](DECISION_VISUAL_INDEX.md#d57). 발동·조준·시간 완화의 후보. 실제 UI·입력 규칙 미확정.
 
 ![D57 비교 및 시간 완화](visuals/57-activation-examples.svg)
 [보호막·중력 제어 인터랙션 재구성](prototypes/d57-activation-examples.html). 실제 입력·시간·전투 검증 아님.
 
-## 58. Card cost (D58 구조 승인)
+## 58. Card cost (D58 구조 승인) — **CR-01 이전 역사 도식**
 ![D58](visuals/58-card-cost-proposal.svg)
 [결정·예시](DECISION_VISUAL_INDEX.md#d58). 공통 발동 자원과 기본 행동 독립의 개념. 실제 수치·UI 미확정.
 
 ![D58 비교 및 조건부 카드](visuals/58-cost-examples.svg)
 [전술 에너지·손패 순환 인터랙션 재구성](prototypes/d58-card-energy.html). 실제 전투·회복 규칙 검증 아님.
 
-## 59. Energy recovery (D59 구조 승인)
+## 59. Energy recovery (D59 구조 승인) — **CR-01 이전 역사 도식**
 ![D59](visuals/59-energy-recovery-proposal.svg)
 [결정·예시](DECISION_VISUAL_INDEX.md#d59). 기본 회복과 유효 행동 보너스의 개념. 실제 수치·UI 미확정.
 
