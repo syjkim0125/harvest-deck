@@ -45,7 +45,7 @@ var plate: TextureRect
 var caption: Label
 var status: Label
 var gradient: TextureRect
-var skip_panel: Control
+var skip_panel: SKIP_CUE
 var cue_opacity := 0.0
 var ui_font: Font
 var qa := false
@@ -158,9 +158,9 @@ func _layout() -> void:
 func _refresh_controls(dt: float = 0.0) -> void:
 	var shown := not finished and (controls_left > 0.0 or pointer_id != -999 or keyboard_hold)
 	# Input reveal is immediate; visibility opacity eases without moving the touch target.
-	if reduced or dt <= 0.0:
+	if reduced:
 		cue_opacity = 1.0 if shown else 0.0
-	else:
+	elif dt > 0.0:
 		cue_opacity = move_toward(cue_opacity,1.0 if shown else 0.0,dt/UI.REVEAL_SECONDS)
 	skip_panel.visible = shown or cue_opacity > 0.0
 	skip_panel.update_cue(tr("OPENING_SKIP"),hold/HOLD_SECONDS,cue_opacity)
