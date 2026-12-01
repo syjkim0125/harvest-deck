@@ -1,7 +1,7 @@
 extends Control
 ## STEP 02 only: six art plates, independent translated labels, optional OS TTS.
 const L = preload("res://src/opening_locale.gd")
-const UI = preload("res://src/ui/visual_tokens.gd")
+const UI = preload("res://src/ui/opening_style.gd")
 const SKIP_CUE = preload("res://src/ui/cinematic_skip.gd")
 const COUNT := 6
 const SILENT_SECONDS := 5.0

@@ -1,6 +1,6 @@
 extends Control
-## UI-DNA / cinematic navigation cue. Text and an orbit dial, not a web pill.
-const UI = preload("res://src/ui/visual_tokens.gd")
+## Approved opening-only cinematic navigation cue.
+const UI = preload("res://src/ui/opening_style.gd")
 var caption_font: Font = ThemeDB.fallback_font
 var cue := ""
 var fraction := 0.0
