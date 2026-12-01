@@ -227,6 +227,12 @@ func _launch(expected: String) -> void:
 	launching = true
 	if is_instance_valid(music):
 		music.stop()
+	# Finish the input dispatch while this scene is still attached to the tree.
+	call_deferred("_finish_launch")
+
+func _finish_launch() -> void:
+	if not is_inside_tree():
+		return
 	# STEP 02 is locked. Bridge only to the existing flight baseline; no opening or world changes.
 	var error := get_tree().change_scene_to_file("res://flight.tscn")
 	if error != OK:
