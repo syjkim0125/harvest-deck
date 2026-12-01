@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 138건 / 미결 D139. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 139건 / 미결 D140. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 346건: 검색 문구 확인 318건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 353건: 검색 문구 확인 325건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -453,4 +453,13 @@
 - [D138-IMG06](REFERENCE_GALLERY.md#d138-img06) · `ancient giant abandoned alien mechanical guardian robot glowing core painterly science fiction fantasy boss concept art` — 문구 확인; 원본 미확보.
 - [D138-IMG07](REFERENCE_GALLERY.md#d138-img07) · `giant mysterious cosmic jellyfish creature glowing stars purple nebula hand painted fantasy science fiction creature art` — 문구 확인; 원본 미확보.
 - [D138-IMG08](REFERENCE_GALLERY.md#d138-img08) · `huge adorable ancient moss covered horned forest spirit glowing eyes bioluminescent alien woodland painterly fantasy game boss battle environment` — 문구 확인; 원본 미확보.
+
+## D139
+- [D139-IMG01](REFERENCE_GALLERY.md#d139-img01) · `Across the Obelisk battle gameplay full UI four heroes cards enemies status effects` — 문구 확인; 원본 미확보.
+- [D139-IMG02](REFERENCE_GALLERY.md#d139-img02) · `Child of Light beautiful battle gameplay minimal interface Aurora companions painted background` — 문구 확인; 원본 미확보.
+- [D139-IMG03](REFERENCE_GALLERY.md#d139-img03) · `Wildfrost gameplay battle cards hand adorable characters clean user interface snowy battlefield` — 문구 확인; 원본 미확보.
+- [D139-IMG04](REFERENCE_GALLERY.md#d139-img04) · `Slay the Spire combat card targeting arrow enemy intent gameplay` — 문구 확인; 원본 미확보.
+- [D139-IMG05](REFERENCE_GALLERY.md#d139-img05) · `Wildfrost game battle cute character cards UI design screenshot` — 문구 확인; 원본 미확보.
+- [D139-IMG06](REFERENCE_GALLERY.md#d139-img06) · `Dragon's Crown Vanillaware beautiful painted side view combat screenshot` — 문구 확인; 원본 미확보.
+- [D139-IMG07](REFERENCE_GALLERY.md#d139-img07) · `Darkest Dungeon 2 combat character inspection status tokens gameplay UI` — 문구 확인; 원본 미확보.
 

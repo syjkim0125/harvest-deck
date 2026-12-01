@@ -615,3 +615,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![보스 단계별 전술 대응](visuals/138-contextual-boss-encounters.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d138).
+
+## D139 — 턴제 전투 화면과 카드 조작
+![턴제 전투 UI 대상 지정](visuals/139-combat-ui-targeting.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d139).
