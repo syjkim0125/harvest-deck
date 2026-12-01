@@ -1,7 +1,7 @@
 extends Control
-const LANDSCAPE = preload("res://art/title/title-landscape.webp")
-const PORTRAIT = preload("res://art/title/title-portrait.webp")
-const LOGO = preload("res://art/title/title-logo.webp")
+## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
+const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
+const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
@@ -139,7 +139,7 @@ func menu_rect(index: int, sz: Vector2) -> Rect2:
 	var h := clampf(sz.y*0.065,46.0,62.0)
 	var gap := h * 0.19
 	var count := rows().size()
-	var y := sz.y*0.52 if wide else sz.y*0.69
+	var y := sz.y*0.58 if wide else sz.y*0.69
 	if panel_name != "main":
 		center = sz.x*0.5
 		w = minf(390.0,sz.x*0.80)
@@ -367,11 +367,6 @@ func _draw() -> void:
 			var y := fposmod(phase*2.37-elapsed*0.004,1.0)*sz.y
 			var a := 0.13+0.13*sin(phase*TAU+elapsed*0.7)
 			draw_circle(Vector2(x,y),1.1+float(i%3)*0.35,Color(1,0.86,0.59,a))
-	var lw := minf(sz.x*(0.47 if wide else 0.93),sz.y*1.10)
-	var ls := Vector2(lw,lw*LOGO.get_height()/LOGO.get_width())
-	var cx := sz.x*(0.755 if wide else 0.5)
-	var ly := sz.y*(0.16 if wide else 0.082)
-	draw_texture_rect(LOGO,Rect2(Vector2(cx-lw/2,ly),ls),false)
 	if panel_name != "main":
 		draw_rect(Rect2(Vector2.ZERO,sz),Color(0.035,0.045,0.085,0.90))
 		var heading := "Settings" if panel_name == "settings" else ("Start another journey" if panel_name == "confirm" else "Journey recovery")
