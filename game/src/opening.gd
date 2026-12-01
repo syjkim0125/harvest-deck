@@ -1,15 +1,17 @@
 extends Control
 ## STEP 02 only: six art plates, independent translated labels, optional OS TTS.
 const L = preload("res://src/opening_locale.gd")
+const UI = preload("res://src/ui/visual_tokens.gd")
+const SKIP_CUE = preload("res://src/ui/cinematic_skip.gd")
 const COUNT := 6
 const SILENT_SECONDS := 5.0
 const MIN_VOICE_SECONDS := 1.0
 const VOICE_START_TIMEOUT := 3.0
 const VOICE_MAX_SECONDS := 40.0
-const HOLD_SECONDS := 1.0
-const FADE_OUT_SECONDS := 0.55
-const FADE_IN_SECONDS := 0.65
-const SKIP_FADE_SECONDS := 0.30
+const HOLD_SECONDS := UI.HOLD_SECONDS
+const FADE_OUT_SECONDS := UI.FADE_OUT_SECONDS
+const FADE_IN_SECONDS := UI.FADE_IN_SECONDS
+const SKIP_FADE_SECONDS := UI.SKIP_EXIT_SECONDS
 const LOAD_TIMEOUT := 8.0
 const SAVE := "user://first_light_v1.json"
 var test_mode := false
@@ -43,11 +45,8 @@ var plate: TextureRect
 var caption: Label
 var status: Label
 var gradient: TextureRect
-var skip_panel: Panel
-var skip_label: Label
-var progress: ColorRect
-var skip_icon: Label
-var progress_track: ColorRect
+var skip_panel: Control
+var cue_opacity := 0.0
 var ui_font: Font
 var qa := false
 
@@ -86,7 +85,7 @@ func _label() -> Label:
 	var node := Label.new()
 	node.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	node.add_theme_font_override("font",ui_font)
-	node.add_theme_color_override("font_color",Color("#fff8eb"))
+	node.add_theme_color_override("font_color",UI.IVORY)
 	node.add_theme_color_override("font_shadow_color",Color(0,0,0,0.85))
 	node.add_theme_constant_override("shadow_offset_x",1)
 	node.add_theme_constant_override("shadow_offset_y",2)
@@ -105,7 +104,7 @@ func _panel() -> ColorRect:
 
 func _build_ui() -> void:
 	var bg := _panel()
-	bg.color = Color("#101322")
+	bg.color = UI.INK
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	plate = TextureRect.new()
 	plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -129,26 +128,12 @@ func _build_ui() -> void:
 	caption = _label()
 	# This single full-frame layer fades artwork, gradient and subtitle together.
 	transition = _panel()
-	transition.color = Color("#101322")
+	transition.color = UI.INK
 	transition.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	status = _label()
-	skip_panel = Panel.new()
-	skip_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var style := StyleBoxFlat.new()
-	style.bg_color = Color(0.035,0.05,0.10,0.76)
-	style.border_color = Color(0.90,0.76,0.55,0.36)
-	style.set_border_width_all(1)
-	style.set_corner_radius_all(25)
-	skip_panel.add_theme_stylebox_override("panel",style)
+	skip_panel = SKIP_CUE.new()
+	skip_panel.caption_font = ui_font
 	add_child(skip_panel)
-	progress_track = _panel()
-	progress_track.color = Color(1,1,1,0.15)
-	progress = _panel()
-	progress.color = Color("#e6c18b")
-	skip_icon = _label()
-	skip_icon.text = "»"
-	skip_icon.add_theme_color_override("font_color",Color("#e6c18b"))
-	skip_label = _label()
 	_layout()
 
 func _layout() -> void:
@@ -166,29 +151,19 @@ func _layout() -> void:
 	status.add_theme_font_size_override("font_size",18)
 	status.position = Vector2(0,sz.y*0.42)
 	status.size = Vector2(sz.x,50)
-	var button_width := minf(208,sz.x*0.49)
-	skip_panel.position = Vector2(sz.x-button_width-14,14)
-	skip_panel.size = Vector2(button_width,50)
-	skip_icon.position = skip_panel.position+Vector2(8,0)
-	skip_icon.size = Vector2(28,46)
-	skip_icon.add_theme_font_size_override("font_size",22)
-	skip_label.position = skip_panel.position+Vector2(36,0)
-	skip_label.size = Vector2(button_width-48,44)
-	skip_label.add_theme_font_size_override("font_size",15)
-	progress_track.position = skip_panel.position+Vector2(40,40)
-	progress_track.size = Vector2(button_width-56,2)
-	progress.position = progress_track.position
-	progress.size = Vector2(progress_track.size.x*clampf(hold/HOLD_SECONDS,0,1),2)
+	var button_width := minf(236.0,sz.x*0.70)
+	skip_panel.position = Vector2(sz.x-button_width-UI.EDGE_MARGIN,UI.EDGE_MARGIN)
+	skip_panel.size = Vector2(button_width,UI.MIN_TOUCH+4.0)
 
-func _refresh_controls() -> void:
-	var shown := controls_left > 0.0 or pointer_id != -999 or keyboard_hold
-	skip_panel.visible = shown
-	skip_label.visible = shown
-	progress.visible = shown
-	progress_track.visible = shown
-	skip_icon.visible = shown
-	skip_label.text = tr("OPENING_SKIP")
-	progress.size.x = progress_track.size.x*clampf(hold/HOLD_SECONDS,0,1)
+func _refresh_controls(dt: float = 0.0) -> void:
+	var shown := not finished and (controls_left > 0.0 or pointer_id != -999 or keyboard_hold)
+	# Input reveal is immediate; visibility opacity eases without moving the touch target.
+	if reduced or dt <= 0.0:
+		cue_opacity = 1.0 if shown else 0.0
+	else:
+		cue_opacity = move_toward(cue_opacity,1.0 if shown else 0.0,dt/UI.REVEAL_SECONDS)
+	skip_panel.visible = shown or cue_opacity > 0.0
+	skip_panel.update_cue(tr("OPENING_SKIP"),hold/HOLD_SECONDS,cue_opacity)
 
 func _request_art(n: int) -> void:
 	if n >= COUNT or requested.has(n) or textures.has(n):
@@ -324,7 +299,7 @@ func _process(dt: float) -> void:
 			controls_left = 0.0
 			_begin_exit()
 			return
-	_refresh_controls()
+	_refresh_controls(dt)
 	if fading_out:
 		fade_elapsed += dt
 		var ratio := clampf(fade_elapsed/fade_duration,0.0,1.0)
@@ -404,7 +379,7 @@ func _report() -> void:
 
 func _pointer(id: int, down: bool, pos: Vector2) -> void:
 	if down:
-		var was_visible := skip_panel.visible
+		var was_visible := controls_left > 0.0
 		controls_left = 5.0
 		if was_visible and pointer_id == -999 and skip_panel.get_rect().has_point(pos):
 			pointer_id = id
