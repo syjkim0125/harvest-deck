@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 145건 / 미결 D146. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 146건 / 미결 D147. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -841,7 +841,13 @@
 - 대화 이미지: [D145-IMG01](REFERENCE_GALLERY.md#d145-img01) 엔진 손상 · [D145-IMG02](REFERENCE_GALLERY.md#d145-img02) 무장 모듈 손상 · [D145-IMG03](REFERENCE_GALLERY.md#d145-img03) 승무원 행동 불능.
 
 ## D146
-**함선 전투의 턴 진행과 행동 예고** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d146).
+**C. 플레이어 함선 턴 + 읽기 쉬운 적 행동 예고·조건부 반응 + 명확한 해결 순서** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d146).
+
+- 자체 설명 도식: [SVG-D146: 턴 진행과 행동 예고](visuals/146-ship-turn-and-intent.svg). 실제 아트 아님.
+- 대화 이미지: [D146-IMG01](REFERENCE_GALLERY.md#d146-img01) 고정 사격 · [D146-IMG02](REFERENCE_GALLERY.md#d146-img02) 추적 공격 · [D146-IMG03](REFERENCE_GALLERY.md#d146-img03) 공간 제어 · [D146-IMG04](REFERENCE_GALLERY.md#d146-img04) 방어 및 반격.
+
+## D147
+**함선 피해와 모듈 손상** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d147).
 
 - 연결 개별 자료 없음.
 

@@ -650,3 +650,8 @@ C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정
 ![함선 손패 순환](visuals/145-ship-hand-circulation.svg)
 
 C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d145).
+
+## D146 — 함선 전투의 턴 진행과 행동 예고
+![함선 턴 진행과 행동 예고](visuals/146-ship-turn-and-intent.svg)
+
+C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d146).
