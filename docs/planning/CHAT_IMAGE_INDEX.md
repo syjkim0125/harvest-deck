@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 146건 / 미결 D147. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 150건 / 미결 D151. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 388건: 검색 문구 확인 360건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 401건: 검색 문구 확인 373건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -509,4 +509,23 @@
 - [D146-IMG02](REFERENCE_GALLERY.md#d146-img02) · `science fiction spaceship homing missile trails space battle concept art` — 문구 확인; 원본 미확보.
 - [D146-IMG03](REFERENCE_GALLERY.md#d146-img03) · `science fiction space minefield floating mines asteroid field painted video game concept art` — 문구 확인; 원본 미확보.
 - [D146-IMG04](REFERENCE_GALLERY.md#d146-img04) · `spaceship glowing blue energy shield activation science fiction painted game concept art` — 문구 확인; 원본 미확보.
+
+## D148
+- [D148-IMG01](REFERENCE_GALLERY.md#d148-img01) · `Cobalt Core spaceship battle damaged ship hull repair cards gameplay` — 문구 확인; 원본 미확보.
+- [D148-IMG02](REFERENCE_GALLERY.md#d148-img02) · `FTL Faster Than Light gameplay crew repairing damaged spaceship rooms fire` — 문구 확인; 원본 미확보.
+- [D148-IMG03](REFERENCE_GALLERY.md#d148-img03) · `Space Haven spaceship crew engineering maintenance ship interior gameplay` — 문구 확인; 원본 미확보.
+- [D148-IMG04](REFERENCE_GALLERY.md#d148-img04) · `science fiction engineering repair wrench glowing spaceship module card illustration` — 문구 확인; 원본 미확보.
+- [D148-IMG05](REFERENCE_GALLERY.md#d148-img05) · `science fiction glowing reactor energy rerouting spaceship game card illustration` — 문구 확인; 원본 미확보.
+- [D148-IMG06](REFERENCE_GALLERY.md#d148-img06) · `science fiction cute alien engineer repairing spaceship machine painted game illustration` — 문구 확인; 원본 미확보.
+
+## D149
+- [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) · `Cobalt Core spaceship combat enemy ship explosion gameplay` — 문구 확인; 원본 미확보.
+- [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) · `FTL Faster Than Light spaceship tactical combat boarding enemy ship gameplay` — 문구 확인; 원본 미확보.
+- [D149-IMG03](REFERENCE_GALLERY.md#d149-img03) · `science fiction spaceship escort damaged civilian cargo ship space battle cinematic game art` — 문구 확인; 원본 미확보.
+
+## D150
+- [D150-IMG01](REFERENCE_GALLERY.md#d150-img01) · `Cobalt Core game spaceship escape combat gameplay` — 문구 확인; 원본 미확보.
+- [D150-IMG02](REFERENCE_GALLERY.md#d150-img02) · `FTL Faster Than Light damaged spaceship hull critical jump escape gameplay` — 문구 확인; 원본 미확보.
+- [D150-IMG03](REFERENCE_GALLERY.md#d150-img03) · `science fiction damaged small spaceship rescued by friendly towing spaceship colorful painted space game concept art` — 문구 확인; 원본 미확보.
+- [D150-IMG04](REFERENCE_GALLERY.md#d150-img04) · `damaged cute stylized science fiction exploration spaceship drifting asteroid field sparks engine smoke painterly 2d indie game concept` — 문구 확인; 원본 미확보.
 

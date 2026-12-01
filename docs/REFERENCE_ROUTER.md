@@ -10,8 +10,8 @@
 | 탐험 | Zelda BOTW/TOTK | 시각적 단서·부분 정보·연쇄 발견·시스템 조합 |
 | 함내·거점·동료 | RimWorld | 배치·자율 작업·개인 서사 |
 | 지상 탐험 | Tunic + Zelda | 쿼터뷰 숨은 길·가림·환경 단서 (D18) |
-| 지상 턴제 전투 (CR-01) | Slay the Spire / Darkest Dungeon / Across the Obelisk / Wildfrost | 적 의도·카드 선택·파티 진형·동료 시너지; 구체 규칙 미결 |
-| 함선 전술·피해·승선 | Cobalt Core (전투 검토) / FTL / Black Flag | 승무원·모듈 카드 전술 후보, 핵심 기능 손상·승선·함대 유지; 교전 세부 미결 |
+| 지상 턴제 전투 (CR-01) | Slay the Spire / Darkest Dungeon / Across the Obelisk / Wildfrost | 적 의도·카드 선택·파티 진형·동료 시너지; D119–140 방향 승인, 정확한 수치·UI 미결 |
+| 함선 전술·피해·승선 | Cobalt Core (전술 원리) / FTL / Black Flag | 승무원·모듈 카드 전술 D141–150 승인, 핵심 기능 손상·승선·함대 유지; 세부 수치·시간·다함선 미결 |
 | 시각 표현 | Vanillaware | 회화적 레이어·실루엣·광원 |
 | 모바일 조작 | Cut the Rope / Where's My Water? (비교 후보) | 설명 최소화·직관적 입력 |
 
