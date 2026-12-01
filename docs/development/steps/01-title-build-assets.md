@@ -3,3 +3,7 @@ B-3 approved background from Library libfile_f6e972547bfc8191af08490920bbec2c; l
 
 ## Wallpaper 03 trial (2026-12-01)
 User explicitly requested applying and deploying wallpaper #3 as the actual title screen. Source original generation f2655e10-bba6-42fd-90d1-4441ccc7dd33 (1672×941). Landscape 1440×810 WebP preserves composition and embedded title; portrait 768×1366 preserves the complete illustration in a soft extended composition (provisional). Do not overlay the separate B-3 logo again. Existing B-3 landscape/portrait/logo assets retained unmodified for rollback; no permanent art selection assumed. Existing menu, saves, motion and audio behavior retained. Exact web CI and published SHA required for play acceptance. STEP 02 locked.
+
+
+## HQ follow-up
+See [TITLE-HQ-01](01-title-hq.md) and [ART-POLICY-01](../ART_ASSET_PIPELINE.md). Previous derived files are historical baseline; do not describe them as lossless or 4K. Future derivatives must record SHA256, exact dimensions, bytes, decoded lossless verification and source lineage.

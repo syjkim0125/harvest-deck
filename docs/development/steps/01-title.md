@@ -71,3 +71,7 @@ C. 상황 적응형 안전 진입(추천): 저장 없으면 새 게임 즉시 �
 
 ## 구현 후보 (2026-12-01)
 PR #40, branch feature/step01-title-first-light, exact head 2cb7ef85465211a9b20007987303e46fb3fe437a; CI run 46559192760 in_progress as observed. B-3 landscape/portrait derivatives and DEV-003 extracted logo binaries verified by matching Git blob hashes. Actual Godot title code, adaptive menu, save guard, motion/music candidate, tests/capture/web tests committed. No merge/deployment; actual render and audio acceptance not yet verified. STEP 02 remains locked. Existing save + New Journey blocked until safe separate save path exists. Flight is temporary existing baseline entry, not new opening.
+
+
+## 2026-12-01 — TITLE-HQ-01 품질 개선 (사용자 승인)
+PR #40 공개 배포 성공 및 사용자 실제 타이틀 실행 확인 후 선명도 개선 요청. [공통 ART-POLICY-01](../ART_ASSET_PIPELINE.md)과 [TITLE-HQ-01 실행 명세](01-title-hq.md)를 따른다. 기존 3번 그림/로고 유지, B-3 보존, 저장 및 타이틀 UX 유지. HQ 구현은 아직 미착수, STEP 02 잠금.

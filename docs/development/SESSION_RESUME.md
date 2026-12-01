@@ -8,8 +8,8 @@
 - DEV-006 승인: C 신비로운 우주 + 따뜻한 여행 테마.
 - DEV-007 승인: C 상황 적응형 안전 진입.
 - DEV-001~007 핵심 설계 승인 완료. STEP 01만 구현 가능.
-- 상태: DEPLOYMENT_PENDING.
-- 구현/PR/CI/배포: 2026-12-01 사용자: 일반 게임 신규 실행/브라우저 새로고침은 항상 타이틀 먼저 표시; 기존 저장은 Continue 명시 선택으로만 진입. 저장 삭제/강제 재시작 금지. 앱 포커스 복귀는 현재 게임 유지. 명시적 개발 QA 경로만 예외. PR #40 head 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 CI 46569188221 success; 실제 가로/세로 및 Chromium 캡처 검토 완료. main merge f646a087ff40c0b9a3b2120fcaa294ad56607090, deployment workflow 46570043927 in_progress; published SHA 미확인. 3번 배경 시험 적용, B-3 보존. STEP 02 잠금.
-- 다음 행동: 배포 workflow 46570043927 결과 및 공개 build-info.json SHA 확인. 공개 URL 일반 실행에서 타이틀 먼저 표시/Continue 검증. 통과 후 사용자 플레이 피드백 대기. 중복 PR 금지, STEP 02 잠금.
+- 상태: READY_FOR_IMPLEMENTATION — TITLE-HQ-01 (STEP 01 화질 개선).
+- 구현/PR/CI/배포: PR #40 main merge f646a087ff40c0b9a3b2120fcaa294ad56607090 / deploy 46570043927 success. 사용자 타이틀 실행 확인 후 화질 저하 피드백. 3번 이미지 유지, B-3 보존. ART-POLICY-01 및 TITLE-HQ-01 문서 승인; HQ 구현/CI/배포 NOT_RUN.
+- 다음 행동: [공통 아트 표준](ART_ASSET_PIPELINE.md) 및 [TITLE-HQ-01](steps/01-title-hq.md)을 읽고 원본 확보 → 4K급/모바일 무손실 파생 → 선택 다운로드 및 hiDPI → 동일 조건 QA → 정확한 공개 SHA/실제 타이틀 확인. 관련 PR 확인 후 중복 금지. 사용자 플레이 승인 전 STEP 02 잠금.
 - 단계 완료는 실제 플레이 링크·검증 근거와 사용자 수용 기록 필수. 다음 단계 자동 진입 금지.
 - GDD/기획 승인 위치는 매번 ../planning/SESSION_RESUME.md와 DECISION_HISTORY.md 확인. DEV 번호는 GDD D번호를 대체하지 않는다.
