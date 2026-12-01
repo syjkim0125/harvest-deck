@@ -8,3 +8,5 @@
 | 2026-11-30 | STEP 01 | 없음 | NOT_RUN | 없음 | DEV-002/003 시안 승인(플레이 수용 아님) | DEV-004 메뉴 선택 |
 
 | 2026-11-30 | STEP 01 | 없음 | NOT_RUN | 없음 | DEV-001~007 핵심 설계 승인; 실제 플레이 미실시 | 타이틀 구현 및 기술 검증, 사용자 수용 대기 |
+
+| 2026-12-01 | STEP 01 | feature/step01-title-foundation | isolated title scene, read-only save gate and fixture tests authored; engine/browser NOT_RUN | not deployed | not requested | transfer exact B-3/logo assets, finish title audio and integration, run exact-head checks; default entry remains flight |

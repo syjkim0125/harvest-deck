@@ -51,6 +51,8 @@ var ambient: AudioStreamPlayer
 var muted := false
 var paused := false
 var test_mode := false
+# A title-validated snapshot is consumed before any legacy auto-load.
+var title_resume_data: Dictionary = {}
 
 func _ready() -> void:
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
@@ -72,7 +74,10 @@ func _ready() -> void:
 	add_child(ambient)
 	ambient.stream = make_sound(true)
 	ambient.volume_db = -24.0
-	if not test_mode and FileAccess.file_exists(SAVE):
+	if not title_resume_data.is_empty():
+		world.restore(title_resume_data)
+		title_resume_data.clear()
+	elif not test_mode and FileAccess.file_exists(SAVE):
 		var data = JSON.parse_string(FileAccess.get_file_as_string(SAVE))
 		if data is Dictionary:
 			world.restore(data)
