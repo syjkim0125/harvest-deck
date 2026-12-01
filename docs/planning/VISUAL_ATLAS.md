@@ -705,3 +705,8 @@ C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예
 ![함대 지휘](visuals/156-fleet-command.svg)
 
 C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d156).
+
+## D157 — 함선 전투 중 세계 시간과 항해 복귀
+![시간 흐름](visuals/157-ship-world-time.svg)
+
+C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d157).
