@@ -1,5 +1,5 @@
 # STEP 01 — 타이틀 화면과 게임 첫 실행
-상태: READY_FOR_IMPLEMENTATION. DEV-001~007 핵심 설계 승인. 실제 플레이 수용 대기 전 개발·검증 필요.
+상태: IMPLEMENTATION_IN_PROGRESS. DEV-001~007 핵심 설계 승인. PR #40 구현 후보 제출, CI 및 실제 렌더 검토 필요.
 
 ## 목표
 첫 화면만으로 신비로운 SF 모험과 동료 여행의 정체성을 느끼게 한다. 세로 모바일을 우선 고려하며, 상위 아트 원칙의 회화적 깊이와 캐릭터 친근함을 유지. 기존 공개 빌드/세이브 보존.
@@ -67,3 +67,7 @@ C. 상황 적응형 안전 진입(추천): 저장 없으면 새 게임 즉시 �
 
 ## 수용 기준 초안
 실제 게임 실행 시 첫 화면이 안정적으로 렌더링; 시작/기존 저장 이어하기/설정 등 필요한 메뉴는 추후 검토한 구조에 맞춰 동작; 터치/키보드 입력·화면 비율·가독성·로딩 실패 대응·감소 모션·음소거 검증. 기존 세이브를 덮어쓰지 않음. 원본 아트와 실제 화면 캡처, 정확한 PR head CI, 공개 SHA, 사용자 플레이 평가. 첫 화면 승인 전 오프닝·캐릭터 생성·전투 신규 개발 금지.
+
+
+## 구현 후보 (2026-12-01)
+PR #40, branch feature/step01-title-first-light, exact head 2cb7ef85465211a9b20007987303e46fb3fe437a; CI run 46559192760 in_progress as observed. B-3 landscape/portrait derivatives and DEV-003 extracted logo binaries verified by matching Git blob hashes. Actual Godot title code, adaptive menu, save guard, motion/music candidate, tests/capture/web tests committed. No merge/deployment; actual render and audio acceptance not yet verified. STEP 02 remains locked. Existing save + New Journey blocked until safe separate save path exists. Flight is temporary existing baseline entry, not new opening.
