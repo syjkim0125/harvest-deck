@@ -660,3 +660,8 @@ C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정
 ![함선 피해 구조](visuals/147-ship-damage.svg)
 
 C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d147).
+
+## D148 — 함선 전투 중 긴급 수리와 전투 후 복구
+![복구 흐름](visuals/148-ship-repair.svg)
+
+C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d148).

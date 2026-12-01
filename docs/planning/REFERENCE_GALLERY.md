@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 147건 / 미결 D148. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 148건 / 미결 D149. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 149개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 150개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 388건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 394건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1495,3 +1495,17 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 - **Space Haven update notes**: [공식/PR](https://store.steampowered.com/oldnews/?appgroupname=Space+Haven&appids=979110&enddate=1775026800&feed=steam_community_announcements) — 업무 우선순위 AI 변경 공식 기록; 원본 영상 미재생.
 
 공개 재호스팅 권리 확인 후만 파일 추가. [출처 증거](REFERENCE_EVIDENCE.md) · [연구](REFERENCES.md).
+
+## D148 대화 이미지 (원본 미확보)
+<a id="d148-img01"></a>
+- **D148-IMG01** — A안 일괄 정비 비교; alternative. 검색 문구: Cobalt Core spaceship battle damaged ship hull repair cards gameplay. 원본/URL 미확보.
+<a id="d148-img02"></a>
+- **D148-IMG02** — B안 내부 수리 비교; alternative. 검색 문구: FTL Faster Than Light gameplay crew repairing damaged spaceship rooms fire. 원본/URL 미확보.
+<a id="d148-img03"></a>
+- **D148-IMG03** — C안 정비 및 위임 참고; selected-example. 검색 문구: Space Haven spaceship crew engineering maintenance ship interior gameplay. 원본/URL 미확보.
+<a id="d148-img04"></a>
+- **D148-IMG04** — 긴급 수리 카드 예시; selected-example. 검색 문구: science fiction engineering repair wrench glowing spaceship module card illustration. 원본/URL 미확보.
+<a id="d148-img05"></a>
+- **D148-IMG05** — 비상 전력 카드 예시; selected-example. 검색 문구: science fiction glowing reactor energy rerouting spaceship game card illustration. 원본/URL 미확보.
+<a id="d148-img06"></a>
+- **D148-IMG06** — 기관사 지원 카드 예시; selected-example. 검색 문구: science fiction cute alien engineer repairing spaceship machine painted game illustration. 원본/URL 미확보.
