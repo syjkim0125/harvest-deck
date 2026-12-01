@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 148건 / 미결 D149. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 149건 / 미결 D150. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -858,7 +858,13 @@
 - 대화 이미지: [D148-IMG01](REFERENCE_GALLERY.md#d148-img01) A안 일괄 정비 비교 · [D148-IMG02](REFERENCE_GALLERY.md#d148-img02) B안 내부 수리 비교 · [D148-IMG03](REFERENCE_GALLERY.md#d148-img03) C안 정비 및 위임 참고 · [D148-IMG04](REFERENCE_GALLERY.md#d148-img04) 긴급 수리 카드 예시 · [D148-IMG05](REFERENCE_GALLERY.md#d148-img05) 비상 전력 카드 예시 · [D148-IMG06](REFERENCE_GALLERY.md#d148-img06) 기관사 지원 카드 예시. 표시 원본 미확보.
 
 ## D149
-**함선 전투 목표와 종료 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d149).
+**C. 적 함선 제압 기본 + 상황별 호위·구조·탈출·항복·협상 등 대안 목표와 실제 결과 보존** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d149).
+
+- 자체 설명 도식: [SVG-D149: 함선 전투 목표](visuals/149-ship-objectives.svg). 실제 아트 아님.
+- 대화 이미지: [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) A안 격침 비교 · [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) B안 복합 임무 비교 · [D149-IMG03](REFERENCE_GALLERY.md#d149-img03) C안 호위·구조 예시. 표시 원본 미확보.
+
+## D150
+**함선 전투 철수와 패배 처리** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).
 
 - 연결 개별 자료 없음.
 

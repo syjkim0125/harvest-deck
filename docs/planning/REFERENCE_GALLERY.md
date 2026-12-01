@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 148건 / 미결 D149. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 149건 / 미결 D150. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 150개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 151개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 394건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 397건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1509,3 +1509,11 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 - **D148-IMG05** — 비상 전력 카드 예시; selected-example. 검색 문구: science fiction glowing reactor energy rerouting spaceship game card illustration. 원본/URL 미확보.
 <a id="d148-img06"></a>
 - **D148-IMG06** — 기관사 지원 카드 예시; selected-example. 검색 문구: science fiction cute alien engineer repairing spaceship machine painted game illustration. 원본/URL 미확보.
+
+## D149 대화 이미지 (원본 미확보)
+<a id="d149-img01"></a>
+- **D149-IMG01** — A안 격침 비교; alternative. 검색 문구: Cobalt Core spaceship combat enemy ship explosion gameplay. 원본/URL 미확보.
+<a id="d149-img02"></a>
+- **D149-IMG02** — B안 복합 임무 비교; alternative. 검색 문구: FTL Faster Than Light spaceship tactical combat boarding enemy ship gameplay. 원본/URL 미확보.
+<a id="d149-img03"></a>
+- **D149-IMG03** — C안 호위·구조 예시; selected-example. 검색 문구: science fiction spaceship escort damaged civilian cargo ship space battle cinematic game art. 원본/URL 미확보.

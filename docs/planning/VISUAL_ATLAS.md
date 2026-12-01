@@ -665,3 +665,8 @@ C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상
 ![복구 흐름](visuals/148-ship-repair.svg)
 
 C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d148).
+
+## D149 — 함선 전투 목표와 종료 조건
+![조우 목표](visuals/149-ship-objectives.svg)
+
+C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d149).

@@ -1,12 +1,13 @@
 # 원본 및 캡처 복구 대기
 
-> 승인 148건 / 미결 D149. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 149건 / 미결 D150. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 394건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증. 비공개 사용자 제공 원본 1건은 [갤러리](REFERENCE_GALLERY.md)에서 별도 관리하며 개별 표시 이미지 원본 복구로 계산하지 않는다.
+**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 397건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증. 비공개 사용자 제공 원본 1건은 [갤러리](REFERENCE_GALLERY.md)에서 별도 관리하며 개별 표시 이미지 원본 복구로 계산하지 않는다.
 
 ## 대화 이미지 원본
+- [ ] [D149](DECISION_VISUAL_INDEX.md#d149): [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) · [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) · [D149-IMG03](REFERENCE_GALLERY.md#d149-img03)
 - [ ] [D148](DECISION_VISUAL_INDEX.md#d148): [D148-IMG01](REFERENCE_GALLERY.md#d148-img01) · [D148-IMG02](REFERENCE_GALLERY.md#d148-img02) · [D148-IMG03](REFERENCE_GALLERY.md#d148-img03) · [D148-IMG04](REFERENCE_GALLERY.md#d148-img04) · [D148-IMG05](REFERENCE_GALLERY.md#d148-img05) · [D148-IMG06](REFERENCE_GALLERY.md#d148-img06)
 - [ ] [D19](DECISION_VISUAL_INDEX.md#d19): [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · [D19-IMG02](REFERENCE_GALLERY.md#d19-img02) · [D19-IMG03](REFERENCE_GALLERY.md#d19-img03) · [D19-IMG04](REFERENCE_GALLERY.md#d19-img04).
 - [ ] [D20](DECISION_VISUAL_INDEX.md#d20): [D20-IMG01](REFERENCE_GALLERY.md#d20-img01) · [D20-IMG02](REFERENCE_GALLERY.md#d20-img02) · [D20-IMG03](REFERENCE_GALLERY.md#d20-img03).
