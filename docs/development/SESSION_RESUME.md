@@ -8,8 +8,8 @@
 - DEV-006 승인: C 신비로운 우주 + 따뜻한 여행 테마.
 - DEV-007 승인: C 상황 적응형 안전 진입.
 - DEV-001~007 핵심 설계 승인 완료. STEP 01만 구현 가능.
-- 상태: IMPLEMENTATION_IN_PROGRESS.
-- 구현/PR/CI/배포: PR #40 / feature/step01-title-first-light / head 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 / CI 46569188221 in progress. Previous B-3 head fbf6c3e648c9c2748214d9ce503a8b0a1a24f3e8 CI 46568158146 passed. User explicitly requested wallpaper #3 trial as actual game title and deployment; B-3 retained; two new art blobs verified; no duplicate logo. No merge/deployment yet. STEP 02 remains locked.
-- 다음 행동: 기존 PR #40만 이어서 처리. 정확한 head CI 확인, 실패 로그 수정·재검증, 실제 양 화면 캡처/브라우저/저장 회귀 검토 및 청취. 성공·충돌 없음 확인 전 병합/배포 금지. 실제 플레이 사용자 승인 전 STEP 02 잠금. 새 중복 PR 금지.
+- 상태: DEPLOYMENT_PENDING.
+- 구현/PR/CI/배포: 2026-12-01 사용자: 일반 게임 신규 실행/브라우저 새로고침은 항상 타이틀 먼저 표시; 기존 저장은 Continue 명시 선택으로만 진입. 저장 삭제/강제 재시작 금지. 앱 포커스 복귀는 현재 게임 유지. 명시적 개발 QA 경로만 예외. PR #40 head 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 CI 46569188221 success; 실제 가로/세로 및 Chromium 캡처 검토 완료. main merge f646a087ff40c0b9a3b2120fcaa294ad56607090, deployment workflow 46570043927 in_progress; published SHA 미확인. 3번 배경 시험 적용, B-3 보존. STEP 02 잠금.
+- 다음 행동: 배포 workflow 46570043927 결과 및 공개 build-info.json SHA 확인. 공개 URL 일반 실행에서 타이틀 먼저 표시/Continue 검증. 통과 후 사용자 플레이 피드백 대기. 중복 PR 금지, STEP 02 잠금.
 - 단계 완료는 실제 플레이 링크·검증 근거와 사용자 수용 기록 필수. 다음 단계 자동 진입 금지.
 - GDD/기획 승인 위치는 매번 ../planning/SESSION_RESUME.md와 DECISION_HISTORY.md 확인. DEV 번호는 GDD D번호를 대체하지 않는다.
