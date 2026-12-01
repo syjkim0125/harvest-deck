@@ -29,11 +29,17 @@ jobs:
           curl -fL --retry 3 -o /tmp/templates.tpz https://github.com/godotengine/godot-builds/releases/download/4.6.3-stable/Godot_v4.6.3-stable_export_templates.tpz
           mkdir -p "$HOME/.local/share/godot/export_templates/4.6.3.stable"
           unzip -j -q /tmp/templates.tpz 'templates/web*' -d "$HOME/.local/share/godot/export_templates/4.6.3.stable"
+      - name: Prepare opening font
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-fonttools
+          python3 tools/prepare_opening_font.py
       - name: Import, test, run
         run: |
           godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/godot-import.log; then exit 1; fi
           godot --headless --script tests/test_title.gd
+          godot --headless --script tests/test_opening.gd
           godot --headless --script tests/test_world.gd
           godot --headless --script tests/test_surface.gd
           godot --headless --script tests/test_landing_input.gd
@@ -242,6 +248,10 @@ jobs:
           godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
           mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
           printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          mkdir -p build/web/opening
+          for f in art/opening/op-*.webp; do if [ -f "$f" ]; then cp "$f" build/web/opening/; fi; done
+          # A draft can run code CI without assets; public main must have all six.
+          if [ "$GITHUB_REF" = refs/heads/main ]; then for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done; fi
           touch build/web/.nojekyll
           test -s "build/web/game-$GITHUB_SHA.wasm"
           test -s "build/web/game-$GITHUB_SHA.pck"
@@ -260,7 +270,7 @@ jobs:
           name: web-landing-smoke
           path: game/build/web-smoke/
       - name: Package source
-        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn flight.tscn export_presets.cfg README.md art src tests
+        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn opening.tscn flight.tscn export_presets.cfg README.md art src tests tools
       - uses: actions/upload-artifact@v4
         with:
           name: void-caravan-godot

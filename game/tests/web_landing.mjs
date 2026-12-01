@@ -42,6 +42,9 @@ try{
   await tap(240,685); await state('title:empty:settings');
   await page.keyboard.press('Escape'); await state('title:empty:main');
   await tap(240,618);
+  await state('opening:1:');
+  await tap(240,400); // reveal controls
+  await touch('touchStart',360,35);await page.waitForTimeout(1300);await touch('touchEnd',360,35);
   await state('flight:');
   if((await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await touch('touchStart',205,420);await touch('touchMove',270,358);await page.waitForTimeout(800);await touch('touchEnd',270,358);
