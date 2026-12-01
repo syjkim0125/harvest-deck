@@ -247,6 +247,10 @@ jobs:
           test -s "build/web/game-$GITHUB_SHA.pck"
           du -h "build/web/game-$GITHUB_SHA.pck"
           test "$(stat -c %s "build/web/game-$GITHUB_SHA.pck")" -lt 16000000
+      - name: Generate and verify external title HQ derivatives
+        run: |
+          python3 -m pip install --break-system-packages Pillow==11.3.0
+          python3 tools/build_title_hq.py
       - name: Verify exported game landing in Chromium WebGL
         timeout-minutes: 6
         run: |
@@ -254,11 +258,19 @@ jobs:
           npx playwright install --with-deps chromium
           python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &
           node tests/web_landing.mjs
+          node tests/web_title_hq.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: web-landing-smoke
           path: game/build/web-smoke/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: title-hq-evidence
+          path: |
+            game/build/title-hq-qa/
+            game/build/web/title-hq/manifest.json
       - name: Package source
         run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn flight.tscn export_presets.cfg README.md art src tests
       - uses: actions/upload-artifact@v4

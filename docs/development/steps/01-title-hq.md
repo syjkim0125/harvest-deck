@@ -19,3 +19,7 @@
 
 ## 완료 조건
 공통 표준의 모든 필수 게이트 충족. 사용자가 이전 버전보다 선명해졌는지 직접 확인해야 한다. 4K/Retina와 로딩 개선은 실측 후에만 완료로 표시. STEP 02 및 다른 기능 변경 금지. 현재 문서 등록 단계이며 HQ 이미지/코드/테스트/배포 아직 NOT_RUN.
+
+
+## 구현 후보
+원본 PNG SHA256 7edc948ea76515f9ed68799cab72e1d41545d7c51550d9d87ec0878c7651ed50; 픽셀 동일 lossless WebP source SHA256 79666dbe1647b519dcd10059b2070892529babdc1b20e8f2fed59cd0f5b122d0, Git blob d01523f63c8f46c01256cbbae66dde0e83bc7a8f. 재현 가능한 Pillow Lanczos 파생 생성 및 decoded pixel 비교, PCK 밖 선택 다운로드 구현 후보. 원본 기반 보간으로 네이티브 4K 디테일은 아님. 실기기 Retina, baseline/cold/warm 반복 계측, 실제 CI/배포 검증은 아직 미완료.

@@ -1,7 +1,16 @@
 extends Control
 ## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
-const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
-const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
+const LANDSCAPE_PATH = "res://art/title/variant3-landscape.webp"
+const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
+var background: Texture2D
+var background_wide: bool = false
+var asset_request: HTTPRequest
+var manifest_request: HTTPRequest
+var hq_manifest: Array = []
+var hq_url: String = ""
+var desired_url: String = ""
+var hq_state: String = "fallback"
+var resize_delay: float = -1.0
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
@@ -98,14 +107,119 @@ func _ready() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = -14.0
 	add_child(music)
-	get_viewport().size_changed.connect(queue_redraw)
+	get_viewport().size_changed.connect(on_title_resize)
+	select_fallback()
+	if OS.has_feature("web") and not test_mode:
+		call_deferred("request_manifest")
 	report()
 	queue_redraw()
+
+func select_fallback() -> void:
+	var wide := is_wide(get_viewport_rect().size)
+	if background == null or wide != background_wide:
+		background_wide = wide
+		background = load(LANDSCAPE_PATH if wide else PORTRAIT_PATH) as Texture2D
+		hq_url = ""
+		desired_url = ""
+		hq_state = "fallback"
+		if is_instance_valid(asset_request):
+			asset_request.cancel_request()
+		queue_redraw()
+
+func on_title_resize() -> void:
+	select_fallback()
+	resize_delay = 0.25
+	queue_redraw()
+
+func absolute_url(relative: String) -> String:
+	return str(JavaScriptBridge.eval("new URL("+JSON.stringify(relative)+",window.location.href).href",true))
+
+func request_manifest() -> void:
+	if launching or not is_inside_tree():
+		return
+	manifest_request = HTTPRequest.new()
+	manifest_request.timeout = 12.0
+	add_child(manifest_request)
+	manifest_request.request_completed.connect(on_manifest)
+	if manifest_request.request(absolute_url("title-hq/manifest.json")) != OK:
+		hq_state = "fallback"
+		report()
+
+func on_manifest(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+	if launching or result != HTTPRequest.RESULT_SUCCESS or code != 200:
+		return
+	var parsed: Variant = JSON.parse_string(body.get_string_from_utf8())
+	if parsed is Dictionary and parsed.get("assets") is Array:
+		hq_manifest = parsed["assets"]
+		select_hq()
+
+static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, save_data: bool) -> Dictionary:
+	var orientation := "landscape" if wide else "portrait"
+	var chosen: Dictionary = {}
+	for entry in assets:
+		if not entry is Dictionary or entry.get("orientation") != orientation:
+			continue
+		var w := int(entry.get("width",0))
+		var h := int(entry.get("height",0))
+		if w <= 0 or h <= 0 or maxi(w,h) > limit:
+			continue
+		chosen = entry
+		if save_data or (w >= physical.x and h >= physical.y):
+			break
+	return chosen
+
+func select_hq() -> void:
+	if launching or hq_manifest.is_empty() or not OS.has_feature("web"):
+		return
+	var physical := Vector2(
+		float(JavaScriptBridge.eval("document.querySelector('canvas').width",true)),
+		float(JavaScriptBridge.eval("document.querySelector('canvas').height",true)))
+	var limit := int(JavaScriptBridge.eval("(function(){var c=document.querySelector('canvas');var g=c.getContext('webgl2');return g?g.getParameter(g.MAX_TEXTURE_SIZE):2048})()",true))
+	var save_data: bool = JavaScriptBridge.eval("!!(navigator.connection && navigator.connection.saveData)",true) == true
+	var selected := pick_tier(hq_manifest,background_wide,physical,maxi(1,limit),save_data)
+	if selected.is_empty():
+		return
+	var url := str(selected.get("url",""))
+	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
+		return
+	if url == desired_url:
+		return
+	if is_instance_valid(asset_request):
+		asset_request.cancel_request()
+		asset_request.queue_free()
+	desired_url = url
+	if url == hq_url:
+		hq_state = "ready"
+		return
+	asset_request = HTTPRequest.new()
+	asset_request.timeout = 30.0
+	asset_request.body_size_limit = 24*1024*1024
+	add_child(asset_request)
+	asset_request.request_completed.connect(on_hq.bind(url,selected))
+	hq_state = "loading"
+	report()
+	if asset_request.request(absolute_url(url)) != OK:
+		hq_state = "fallback"
+		report()
+
+func on_hq(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray, url: String, selected: Dictionary) -> void:
+	if launching or url != desired_url:
+		return
+	hq_state = "fallback"
+	if result == HTTPRequest.RESULT_SUCCESS and code == 200:
+		var image := Image.new()
+		if image.load_webp_from_buffer(body) == OK and image.get_width() == int(selected["width"]) and image.get_height() == int(selected["height"]):
+			background = ImageTexture.create_from_image(image)
+			hq_url = url
+			hq_state = "ready"
+	queue_redraw()
+	report()
 
 func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(hq_state)+");window.document.documentElement.setAttribute('data-title-asset',"+JSON.stringify(hq_url)+")",true)
 
 func save_settings() -> void:
 	if test_mode:
@@ -322,6 +436,10 @@ func pointer(id: int, down: bool, p: Vector2) -> void:
 	get_viewport().set_input_as_handled()
 
 func _process(dt: float) -> void:
+	if resize_delay >= 0.0:
+		resize_delay -= dt
+		if resize_delay < 0.0:
+			select_hq()
 	if not reduced:
 		elapsed = fmod(elapsed+dt,120.0)
 		queue_redraw()
@@ -357,7 +475,8 @@ func _draw() -> void:
 		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
-	cover(LANDSCAPE if wide else PORTRAIT,sz)
+	if background != null:
+		cover(background,sz)
 	shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.
