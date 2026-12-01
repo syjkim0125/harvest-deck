@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 134건 / 미결 D135. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 135건 / 미결 D136. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 323건: 검색 문구 확인 295건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 327건: 검색 문구 확인 299건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -422,4 +422,10 @@
 - [D132-IMG04](REFERENCE_GALLERY.md#d132-img04) · `beautiful hand painted 2D fantasy science fiction icy alien cavern cute glowing crystal creatures atmospheric RPG environment` — 문구 확인; 원본 미확보.
 - [D132-IMG05](REFERENCE_GALLERY.md#d132-img05) · `blue ice crystal RPG game inventory item icon` — 문구 확인; 원본 미확보.
 - [D132-IMG06](REFERENCE_GALLERY.md#d132-img06) · `fantasy RPG blue alien monster scale material inventory icon` — 문구 확인; 원본 미확보.
+
+## D135
+- [D135-IMG01](REFERENCE_GALLERY.md#d135-img01) · `Slay the Spire normal encounter battle starting hand gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D135-IMG02](REFERENCE_GALLERY.md#d135-img02) · `Divinity Original Sin 2 tactical combat high ground environmental positioning gameplay` — 문구 확인; 원본 미확보.
+- [D135-IMG03](REFERENCE_GALLERY.md#d135-img03) · `Persona 5 Royal enemy ambush battle encounter first strike gameplay` — 문구 확인; 원본 미확보.
+- [D135-IMG04](REFERENCE_GALLERY.md#d135-img04) · `painterly fantasy science fiction RPG alien forest bioluminescent plants adorable alien creatures explorers mysterious atmospheric landscape` — 문구 확인; 원본 미확보.
 

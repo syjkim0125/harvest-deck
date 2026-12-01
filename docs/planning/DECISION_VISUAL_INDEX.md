@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 134건 / 미결 D135. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 135건 / 미결 D136. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -776,7 +776,13 @@
 - 자체 설명 도식: [SVG-D134: 전투 중 세계 시간 A/B/C 비교 및 탐험 복귀 예시](visuals/134-combat-world-time.svg). 실제 아트 아님.
 
 ## D135
-**전투 진입과 초기 전술 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d135).
+**C. 일관된 기본 전투 진입 + 정찰·접근·환경·동료 상태에 따른 초기 전술 차이** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d135).
+
+- 자체 설명 도식: [SVG-D135: 조우 방식과 초기 전술 조건 비교](visuals/135-encounter-entry.svg). 실제 아트 아님.
+- 대화 이미지: [D135-IMG01](REFERENCE_GALLERY.md#d135-img01) 기본 전투 구조 · [D135-IMG02](REFERENCE_GALLERY.md#d135-img02) 환경과 준비 · [D135-IMG03](REFERENCE_GALLERY.md#d135-img03) 조우 초기 유불리 · [D135-IMG04](REFERENCE_GALLERY.md#d135-img04) 외계 숲 조우 예시.
+
+## D136
+**전투 환경과 지형 활용** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d136).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

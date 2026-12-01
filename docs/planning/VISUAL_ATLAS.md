@@ -595,3 +595,8 @@ C 구조 승인. 이전 상호작용 예시를 정적 도식으로 재구성; �
 ![전투와 세계 시간 비교](visuals/134-combat-world-time.svg)
 
 C 구조 승인. 이전 그래프 및 상호작용 예시를 정적 도식으로 재구성; 턴당 시간 비용·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d134).
+
+## D135 — 전투 진입과 초기 전술 조건
+![조우 방식 비교](visuals/135-encounter-entry.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d135).
