@@ -46,3 +46,7 @@
 
 ## 8. 새 개발 채팅용 지시
 VOID CARAVAN 개발을 이어서 진행해. GitHub syjkim0125/harvest-deck main의 docs/development/GDD_V1_HANDOFF.md 및 SESSION_RESUME.md, DEV_EXECUTION_CONTRACT.md, LIVING_GALAXY_VISION.md를 읽고 최신 승인 단계·관련 PR·CI·배포 SHA를 확인해. D01–D158/IR-01–05/CR-01의 GDD v1.0 기준을 지키고 현재 승인 범위만 작업해. 미결 세부는 시안과 선택지로 제시하고 승인 후 구현. 실제 플레이·기술·사용자 수용을 분리하며 불합격이면 현재 단계 개선. 폐기 기획 재도입·중복 작업·자동 단계 진입 금지.
+
+
+## 디자인 시스템 기획 (2026-12-01)
+[Design System v1.0 기획](../design-system/DESIGN_SYSTEM.md) 진행 중. DS-01 비주얼 아이덴티티 A/B/C 선택 대기. 승인된 기존 타이틀·GDD·아트 방향 및 DEV 게이트 유지. 디자인 시스템 미승인 시안은 구현 요구사항이 아니다. 다음 기획/승인 상태는 해당 인덱스 우선.
