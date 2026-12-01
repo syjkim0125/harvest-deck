@@ -18,3 +18,6 @@
 - DEV-008 C: 시네마틱 일러스트 + 자연스러운 플레이 연결형 승인.
 - DEV-009 C: 아직 쓰이지 않은 항해록 (An Unwritten Voyage) 이야기 방향 승인. [6컷 대본/아트 계획/수용 기준](steps/02-opening-world-intro.md); 기존 생성 시안 1장과 신규 5장 제작 계획. 최종 대본·아트·오디오·모션·세부 UX 미결.
 - 디자인 기록은 STEP 01 완료나 STEP 02 구현 승인/잠금 해제가 아니다. TITLE-HQ-01 검증·사용자 수용을 우선하고, 다음 단계 활성화 시 위 명세부터 이어서 검토한다. STEP 03 잠금 유지.
+
+## STEP 02 구현 착수 승인 — DEV-010 (2026-12-01)
+사용자가 지금 구현을 명시 요청. 별도 feature 브랜치 [PR #42](https://github.com/syjkim0125/harvest-deck/pull/42)에서 구현 후보 커밋 3d616b115bef0e53fd974f769eb673cad144046e, Godot 테스트 및 브라우저 검증 시작. main 공개 배포 잠금 유지: TITLE-HQ-01 PR #41 통합/검증, 6개 무자막 무손실 WebP 바이너리 전송(브랜치 game/art/opening/README.md 해시), 실제 ko/en 글꼴/TTS/전체 재생/스킵/저장 보호 검증 필요. 실제 STEP 03은 잠금; 완료 및 스킵은 기존 flight 브리지. 중복 구현 금지.
