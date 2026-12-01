@@ -10,3 +10,5 @@
 | 2026-11-30 | STEP 01 | 없음 | NOT_RUN | 없음 | DEV-001~007 핵심 설계 승인; 실제 플레이 미실시 | 타이틀 구현 및 기술 검증, 사용자 수용 대기 |
 
 | 2026-12-01 | STEP 01 | [PR #40](https://github.com/syjkim0125/harvest-deck/pull/40) / 2cb7ef85465211a9b20007987303e46fb3fe437a | [CI 46559192760](https://github.com/syjkim0125/harvest-deck/actions/runs/46559192760) 진행 중; 원본 파생 에셋 해시 확인, 렌더·브라우저 미확인 | 없음 | 미실시 | 기존 PR 검증/수정, 통과 후 병합·배포 검토 |
+
+| 2026-12-01 | STEP 01 wallpaper #3 trial | [PR #40](https://github.com/syjkim0125/harvest-deck/pull/40) / 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 | [CI 46569188221](https://github.com/syjkim0125/harvest-deck/actions/runs/46569188221) 진행 중; 이전 B-3 head CI 통과 | 미배포 | 3번 시안 시험 적용 요청, 최종 수용 아님 | exact-head 검증 후 병합 및 공개 SHA 확인 |
