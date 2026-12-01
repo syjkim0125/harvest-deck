@@ -1,10 +1,10 @@
 # 원본 및 캡처 복구 대기
 
-> 승인 154건 / 미결 D155. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 155건 / 미결 D156. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 424건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증. 비공개 사용자 제공 원본 1건은 [갤러리](REFERENCE_GALLERY.md)에서 별도 관리하며 개별 표시 이미지 원본 복구로 계산하지 않는다.
+**연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 426건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증. 비공개 사용자 제공 원본 1건은 [갤러리](REFERENCE_GALLERY.md)에서 별도 관리하며 개별 표시 이미지 원본 복구로 계산하지 않는다.
 
 ## 대화 이미지 원본
 - [ ] [D19](DECISION_VISUAL_INDEX.md#d19): [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · [D19-IMG02](REFERENCE_GALLERY.md#d19-img02) · [D19-IMG03](REFERENCE_GALLERY.md#d19-img03) · [D19-IMG04](REFERENCE_GALLERY.md#d19-img04).
@@ -72,6 +72,7 @@
 - [ ] [D151](DECISION_VISUAL_INDEX.md#d151): [D151-IMG01](REFERENCE_GALLERY.md#d151-img01) · [D151-IMG02](REFERENCE_GALLERY.md#d151-img02) · [D151-IMG03](REFERENCE_GALLERY.md#d151-img03) · [D151-IMG04](REFERENCE_GALLERY.md#d151-img04) · [D151-IMG05](REFERENCE_GALLERY.md#d151-img05) · [D151-IMG06](REFERENCE_GALLERY.md#d151-img06) · [D151-IMG07](REFERENCE_GALLERY.md#d151-img07) · [D151-IMG08](REFERENCE_GALLERY.md#d151-img08) · [D151-IMG09](REFERENCE_GALLERY.md#d151-img09) · [D151-IMG10](REFERENCE_GALLERY.md#d151-img10) · [D151-IMG11](REFERENCE_GALLERY.md#d151-img11) · [D151-IMG12](REFERENCE_GALLERY.md#d151-img12).
 - [ ] [D153](DECISION_VISUAL_INDEX.md#d153): [D153-IMG01](REFERENCE_GALLERY.md#d153-img01) · [D153-IMG02](REFERENCE_GALLERY.md#d153-img02) · [D153-IMG03](REFERENCE_GALLERY.md#d153-img03) · [D153-IMG04](REFERENCE_GALLERY.md#d153-img04) · [D153-IMG05](REFERENCE_GALLERY.md#d153-img05) · [D153-IMG06](REFERENCE_GALLERY.md#d153-img06) · [D153-IMG07](REFERENCE_GALLERY.md#d153-img07).
 - [ ] [D154](DECISION_VISUAL_INDEX.md#d154): [D154-IMG01](REFERENCE_GALLERY.md#d154-img01) · [D154-IMG02](REFERENCE_GALLERY.md#d154-img02) · [D154-IMG03](REFERENCE_GALLERY.md#d154-img03) · [D154-IMG04](REFERENCE_GALLERY.md#d154-img04).
+- [ ] [D155](DECISION_VISUAL_INDEX.md#d155): [D155-IMG01](REFERENCE_GALLERY.md#d155-img01) · [D155-IMG02](REFERENCE_GALLERY.md#d155-img02).
 
 ## 이전 대화 및 캡처
 - [ ] D01–D18 원문/이미지 목록 — [색인](DECISION_VISUAL_INDEX.md). 개별 연결 없음: D02, D06, D09.

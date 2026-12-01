@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 154건 / 미결 D155. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 155건 / 미결 D156. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 424건: 검색 문구 확인 396건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 426건: 검색 문구 확인 398건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -557,4 +557,8 @@
 - [D154-IMG02](REFERENCE_GALLERY.md#d154-img02) · `stylized heavy armored military blue gray spaceship painterly 2d science fiction game concept art` — 문구 확인; 원본 미확보.
 - [D154-IMG03](REFERENCE_GALLERY.md#d154-img03) · `mysterious ancient alien biomechanical green glowing spaceship organic painterly 2d concept art` — 문구 확인; 원본 미확보.
 - [D154-IMG04](REFERENCE_GALLERY.md#d154-img04) · `ancient autonomous robotic drone spaceship yellow glowing mechanical stylized painterly 2d game art` — 문구 확인; 원본 미확보.
+
+## D155
+- [D155-IMG01](REFERENCE_GALLERY.md#d155-img01) · `enormous ancient alien capital spaceship with glowing exposed energy core hand painted 2d science fiction game boss concept art` — 문구 확인; 원본 미확보.
+- [D155-IMG02](REFERENCE_GALLERY.md#d155-img02) · `tiny explorer spaceship facing gigantic heavily armored space battleship colorful painterly science fiction game concept art` — 문구 확인; 원본 미확보.
 

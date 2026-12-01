@@ -695,3 +695,8 @@ C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예
 ![적 구성](visuals/154-ship-enemy-diversity.svg)
 
 C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d154).
+
+## D155 — 강력한 함선과 대형 교전
+![대형 함선 공략](visuals/155-ship-boss.svg)
+
+C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d155).
