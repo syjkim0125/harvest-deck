@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 140건 / 미결 D141. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 141건 / 미결 D142. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 357건: 검색 문구 확인 329건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 368건: 검색 문구 확인 340건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -468,4 +468,17 @@
 - [D140-IMG02](REFERENCE_GALLERY.md#d140-img02) · `Star Renegades turn based RPG ranged laser combat attack effects gameplay` — 문구 확인; 원본 미확보.
 - [D140-IMG03](REFERENCE_GALLERY.md#d140-img03) · `Odin Sphere Leifthrasir Vanillaware magical attack beautiful colorful combat effects` — 문구 확인; 원본 미확보.
 - [D140-IMG04](REFERENCE_GALLERY.md#d140-img04) · `Persona 5 Royal all out attack finishing special animation gameplay` — 문구 확인; 원본 미확보.
+
+## D141
+- [D141-IMG01](REFERENCE_GALLERY.md#d141-img01) · `Slay the Spire combat gameplay cards enemies battle interface` — 문구 확인; 원본 미확보.
+- [D141-IMG02](REFERENCE_GALLERY.md#d141-img02) · `FTL Faster Than Light spaceship combat ship interior crew systems enemy ship gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D141-IMG03](REFERENCE_GALLERY.md#d141-img03) · `Cobalt Core spaceship roguelike deckbuilding combat ships dodge missiles cards gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D141-IMG04](REFERENCE_GALLERY.md#d141-img04) · `beautiful hand painted cozy science fiction spaceship cockpit interior pilot controls stars game environment` — 문구 확인; 원본 미확보.
+- [D141-IMG05](REFERENCE_GALLERY.md#d141-img05) · `science fiction spaceship engine room glowing reactor cozy hand painted game environment` — 문구 확인; 원본 미확보.
+- [D141-IMG06](REFERENCE_GALLERY.md#d141-img06) · `hand painted sci fi spaceship weapons turret modular cannon concept art game` — 문구 확인; 원본 미확보.
+- [D141-IMG07](REFERENCE_GALLERY.md#d141-img07) · `cute alien creatures helping repair spaceship machinery hand painted cozy fantasy science fiction game art` — 문구 확인; 원본 미확보.
+- [D141-IMG08](REFERENCE_GALLERY.md#d141-img08) · `Cobalt Core spaceship combat cards tactical positioning gameplay` — 문구 확인; 원본 미확보.
+- [D141-IMG09](REFERENCE_GALLERY.md#d141-img09) · `FTL Faster Than Light spaceship crew systems combat gameplay` — 문구 확인; 원본 미확보.
+- [D141-IMG10](REFERENCE_GALLERY.md#d141-img10) · `Space Haven spaceship interior crew working isometric game screenshot` — 문구 확인; 원본 미확보.
+- [D141-IMG11](REFERENCE_GALLERY.md#d141-img11) · `Into the Breach tactical combat enemy attack telegraph positioning gameplay` — 문구 확인; 원본 미확보.
 

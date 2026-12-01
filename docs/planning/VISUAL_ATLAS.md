@@ -625,3 +625,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![행동별 연출 강도와 속도](visuals/140-combat-impact-pacing.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d140).
+
+## D141 — 함선 턴제 전투의 기본 구조
+![함선 전투 구조](visuals/141-ship-combat-foundation.svg)
+
+C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d141).

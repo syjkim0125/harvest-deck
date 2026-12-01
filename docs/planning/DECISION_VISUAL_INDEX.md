@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 140건 / 미결 D141. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 141건 / 미결 D142. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -812,7 +812,13 @@
 - 대화 이미지: [D140-IMG01](REFERENCE_GALLERY.md#d140-img01) 근접 공격 연출 · [D140-IMG02](REFERENCE_GALLERY.md#d140-img02) 원거리 공격 연출 · [D140-IMG03](REFERENCE_GALLERY.md#d140-img03) 특수 능력 연출 · [D140-IMG04](REFERENCE_GALLERY.md#d140-img04) 특별한 연계·마무리.
 
 ## D141
-**함선 턴제 전투의 기본 구조** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d141).
+**C. 공통 카드 전투 언어 + 함선 모듈·승무원·거리 및 위치에 특화된 전술 구조** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d141).
+
+- 자체 설명 도식: [SVG-D141: 함선 전투 사격선·기동 및 모듈/승무원 카드 예시](visuals/141-ship-combat-foundation.svg). 실제 아트 아님.
+- 대화 이미지: [D141-IMG01](REFERENCE_GALLERY.md#d141-img01) 공통 카드 전투 비교 · [D141-IMG02](REFERENCE_GALLERY.md#d141-img02) 함선 시스템 비교 · [D141-IMG03](REFERENCE_GALLERY.md#d141-img03) 위치와 카드 전투 · [D141-IMG04](REFERENCE_GALLERY.md#d141-img04) 조종실 · [D141-IMG05](REFERENCE_GALLERY.md#d141-img05) 기관실 · [D141-IMG06](REFERENCE_GALLERY.md#d141-img06) 무장 모듈 · [D141-IMG07](REFERENCE_GALLERY.md#d141-img07) 특수 동료 · [D141-IMG08](REFERENCE_GALLERY.md#d141-img08) 함선 기동 전술 · [D141-IMG09](REFERENCE_GALLERY.md#d141-img09) 승무원 및 시스템 손상 · [D141-IMG10](REFERENCE_GALLERY.md#d141-img10) 생활형 함선 · [D141-IMG11](REFERENCE_GALLERY.md#d141-img11) 적 예고와 위치 대응.
+
+## D142
+**함선 전장의 위치와 기동** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d142).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 
