@@ -20,3 +20,7 @@
 실제 이미지/출처 확인 수준: [REFERENCE_EVIDENCE](planning/REFERENCE_EVIDENCE.md). 이론 연결: [THEORY_APPLICATION](planning/THEORY_APPLICATION.md).
 
 이전 하데스·압솔룸의 액션 전투 설계는 폐기. 일반 연출 연구만 역사 참고.
+
+
+## 밥따뚜 게임 개발 연구 (2026-12-01)
+[24개 주제 전수 목록 및 적용 후보](planning/BOBTHIEF_GAMEDEV_RESEARCH.md). 우선 참조 14, 조건부 7, 보류 3. 실제 월드 상태/동료 AI/생성 맵/선택적 길 안내/턴제 예고와 타격 연출에 참고. 승인된 GDD/CR-01/DEV 게이트 우선; 자동 구현 지시 아님.
