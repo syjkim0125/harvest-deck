@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 152건 / 미결 D153. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 153건 / 미결 D154. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 413건: 검색 문구 확인 385건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 420건: 검색 문구 확인 392건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -542,4 +542,13 @@
 - [D151-IMG10](REFERENCE_GALLERY.md#d151-img10) · `Star Citizen spaceship wreck salvage exploration debris gameplay` — 문구 확인; 원본 미확보.
 - [D151-IMG11](REFERENCE_GALLERY.md#d151-img11) · `Dredge game salvage cargo inventory treasure recovery gameplay` — 문구 확인; 원본 미확보.
 - [D151-IMG12](REFERENCE_GALLERY.md#d151-img12) · `painterly colorful 2d science fiction game abandoned alien spaceship wreck in purple blue nebula with small exploration spaceship` — 문구 확인; 원본 미확보.
+
+## D153
+- [D153-IMG01](REFERENCE_GALLERY.md#d153-img01) · `Cobalt Core game spaceship turn based combat standard battlefield gameplay` — 문구 확인; 원본 미확보.
+- [D153-IMG02](REFERENCE_GALLERY.md#d153-img02) · `Nebulous Fleet Command space combat asteroid terrain tactical simulation gameplay` — 문구 확인; 원본 미확보.
+- [D153-IMG03](REFERENCE_GALLERY.md#d153-img03) · `FTL Faster Than Light game asteroid field environmental hazard combat gameplay` — 문구 확인; 원본 미확보.
+- [D153-IMG04](REFERENCE_GALLERY.md#d153-img04) · `beautiful painterly 2d science fiction asteroid field floating rocks colorful space environment game background` — 문구 확인; 원본 미확보.
+- [D153-IMG05](REFERENCE_GALLERY.md#d153-img05) · `purple blue mysterious dense nebula painterly science fiction spaceship game background` — 문구 확인; 원본 미확보.
+- [D153-IMG06](REFERENCE_GALLERY.md#d153-img06) · `giant glowing orange sun solar flare small spaceship painterly science fiction game environment` — 문구 확인; 원본 미확보.
+- [D153-IMG07](REFERENCE_GALLERY.md#d153-img07) · `abandoned spaceship graveyard wreckage floating in colorful deep space painted indie game environment` — 문구 확인; 원본 미확보.
 
