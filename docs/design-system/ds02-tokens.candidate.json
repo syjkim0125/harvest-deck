@@ -1,0 +1,67 @@
+{
+  "status": "design_direction_approved__runtime_values_provisional",
+  "source": "DS-01 B-3 + DEV-003; DS-02 approved direction",
+  "palette": {
+    "inkNight": "#1C1D2A",
+    "twilight": "#808CC6",
+    "duskLilac": "#C3ABCA",
+    "petViolet": "#896791",
+    "scarfRust": "#843332",
+    "leather": "#603426",
+    "mapLight": "#F9BC94",
+    "brushGold": "#F8CB8C",
+    "logoIvory": "#FAE1BD",
+    "sunlight": "#FDF5D4",
+    "brassSample": "#956647"
+  },
+  "roleCandidates": {
+    "canvas": "#1C1D2A",
+    "surface": "#252330",
+    "textPrimary": "#FAE1BD",
+    "textSecondary": "#C3ABCA",
+    "selectedBackground": "#F8CB8C",
+    "selectedText": "#1C1D2A",
+    "dangerText": "#E6A19B",
+    "divider": "#956647"
+  },
+  "derivedColors": [
+    "surface",
+    "dangerText"
+  ],
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "typeCandidates": {
+    "display": {
+      "size": 32,
+      "lineHeight": 40
+    },
+    "title": {
+      "size": 24,
+      "lineHeight": 32
+    },
+    "subtitle": {
+      "size": 18,
+      "lineHeight": 26
+    },
+    "body": {
+      "size": 16,
+      "lineHeight": 24
+    },
+    "caption": {
+      "size": 13,
+      "lineHeight": 20
+    }
+  },
+  "typeRoles": {
+    "heading": "serif",
+    "body": "sans",
+    "numeric": "sans"
+  },
+  "note": "Not a Godot theme, not runtime approval; validate device, localization, contrast and actual font licenses."
+}
