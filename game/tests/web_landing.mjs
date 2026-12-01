@@ -36,7 +36,12 @@ async function touch(type,x,y){
 }
 async function tap(x,y){await touch('touchStart',x,y);await touch('touchEnd',x,y);}
 try{
-  await page.goto(base+'?qa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await state('title:empty:main');
+  await pixels('title-portrait');
+  await tap(240,685); await state('title:empty:settings');
+  await page.keyboard.press('Escape'); await state('title:empty:main');
+  await tap(240,618);
   await state('flight:');
   if((await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await touch('touchStart',205,420);await touch('touchMove',270,358);await page.waitForTimeout(800);await touch('touchEnd',270,358);
@@ -46,7 +51,10 @@ try{
   await pixels('landing');
   // Persist landed state and test reload rather than just headless model state.
   await page.waitForTimeout(10000);
-  await page.reload({waitUntil:'domcontentloaded'});await state('moon:');
+  await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
+  await tap(240,662); await state('title:valid:confirm');
+  await page.keyboard.press('Escape'); await state('title:valid:main');
+  await tap(240,596); await state('moon:');
   await pixels('saved-landing');
   if(!(await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await state('moon:true:');
