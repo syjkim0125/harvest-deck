@@ -630,3 +630,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![함선 전투 구조](visuals/141-ship-combat-foundation.svg)
 
 C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d141).
+
+## D142 — 함선 전장의 위치와 기동
+![함선 위치와 기동](visuals/142-ship-position-and-maneuver.svg)
+
+C 구조 승인. 이전 SVG 및 상호작용 예시를 정적 도식으로 재구성. 슬롯·거리·무기 수치·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d142).
