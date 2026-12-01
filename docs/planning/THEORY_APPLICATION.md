@@ -113,3 +113,7 @@ NPC의 실제 업무와 전문성 변화 및 생명체 종별 능력·교감 성
 
 ## 2026-11-29 실제 사용자 피드백 기반 검증 보강
 [재미 중심 설계 보강](FUN_FIRST_DESIGN_STUDY.md) — CR-01 D23/D94/D106 카드 행동 해결·명중/방어/실패·연속 렌더와 선택 결과 검증, P1 D11/D19/D25/D29/D101 환경 단서→활용 가능한 정보→다른 선택, P2 D42–49/D102 실제 업무 산출·우선순위·기회비용, P3 D28/D50 탐험→본거지 활용→다음 탐험. [Koster 2025](https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/), [Lin et al. 2022](https://arxiv.org/abs/2208.06155), [Nintendo GDC](https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions), [Subnautica GDC](https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann), [MINTROCKET PR](https://pressmintrocket.oopy.io/dave_the_diver), Bugbyte 공식 업데이트. 이미지에서 움직임/실제 인과 추정 금지. 인간 재미 평가 실패를 기록, 기존 연구 및 D 승인 유지. 구체 실험 값은 후보.
+
+
+## BOB-01–24 — 밥따뚜 개발 사례 (2026-12-01)
+[24개 상세 페이지 연구 및 D/STEP/DS 적용·검증 지도](BOBTHIEF_GAMEDEV_RESEARCH.md). 출처의 실험값은 해당 데모 조건 한정. 월드 상태→실제 퀘스트/재고, 시설 기반 자율 NPC/정보망, 시드/접근성 검사, 턴제 예고와 결과 일치, 국소 타격 연출, 선택적 길 안내를 가설로 비교. 실제 데모/우리 게임 검증 NOT_RUN. 기존 승인 변경 없음.
