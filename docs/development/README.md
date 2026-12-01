@@ -7,6 +7,7 @@
 - [시각 레퍼런스 및 시안](VISUAL_REFERENCES.md) — 출처·시안·선택·제외 사유.
 - [플레이 검증 기록](PLAYTEST_LOG.md) — 실제 PR/commit/CI/배포/캡처/피드백/재검증.
 - [STEP 01 — 타이틀](steps/01-title.md) — 첫 개발 명세.
+- [STEP 02 — 오프닝/세계관](steps/02-opening-world-intro.md) — DEV-008/009 C안 승인, 6컷 대본 및 아트 계획; 구현 잠금.
 
 - [ART-POLICY-01 — 공통 아트 에셋 제작·최적화 실행 표준](ART_ASSET_PIPELINE.md) — 신규/변경 에셋 필수.
 - [TITLE-HQ-01 — 타이틀 고화질·로딩 최적화 구현 명세](steps/01-title-hq.md) — 현재 승인된 수정 작업.
