@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 151건 / 미결 D152. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 152건 / 미결 D153. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -876,7 +876,12 @@
 - 대화 이미지: [D151-IMG01](REFERENCE_GALLERY.md#d151-img01) 첫 A안 자동 보상 비교 · [D151-IMG02](REFERENCE_GALLERY.md#d151-img02) 첫 B안 직접 회수 비교 · [D151-IMG03](REFERENCE_GALLERY.md#d151-img03) 첫 C안 간편 회수 비교 · [D151-IMG04](REFERENCE_GALLERY.md#d151-img04) 첫 잔해 화면 예시 · [D151-IMG05](REFERENCE_GALLERY.md#d151-img05) 합금 부품 예시 · [D151-IMG06](REFERENCE_GALLERY.md#d151-img06) 손상 무장 예시 · [D151-IMG07](REFERENCE_GALLERY.md#d151-img07) 외계 유물 예시 · [D151-IMG08](REFERENCE_GALLERY.md#d151-img08) 항해 기록 예시 · [D151-IMG09](REFERENCE_GALLERY.md#d151-img09) 재개 A안 자동 보상 비교 · [D151-IMG10](REFERENCE_GALLERY.md#d151-img10) 재개 B안 직접 회수 비교 · [D151-IMG11](REFERENCE_GALLERY.md#d151-img11) 재개 C안 간편 회수 비교 · [D151-IMG12](REFERENCE_GALLERY.md#d151-img12) 재개 잔해 화면 예시.
 
 ## D152
-**함선 교전 진입과 초기 전술 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d152).
+**C. 일관된 기본 진입 + 실제 항해·정찰·접근·환경·함선 상태에 따른 제한적 초기 전술 차이** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d152).
+
+- 자체 설명 도식: [SVG-D152: 실시간 항해 접근과 초기 턴제 교전 조건](visuals/152-ship-entry.svg). 실제 아트 아님.
+
+## D153
+**함선 전투의 환경과 전장 효과** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d153).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

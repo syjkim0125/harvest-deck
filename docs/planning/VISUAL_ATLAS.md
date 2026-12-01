@@ -680,3 +680,8 @@ C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상
 ![회수 구조](visuals/151-ship-salvage.svg)
 
 C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d151).
+
+## D152 — 함선 교전 진입과 초기 전술 조건
+![교전 진입](visuals/152-ship-entry.svg)
+
+C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d152).
