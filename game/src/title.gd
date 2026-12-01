@@ -83,12 +83,13 @@ func _ready() -> void:
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	if OS.has_feature("web") and not test_mode:
 		# Preserve explicit legacy landing regression harness. Normal launches never bypass the title.
-		var qa: Variant = JavaScriptBridge.eval("new URLSearchParams(location.search).get('qa') === '1'", true)
-		if qa == true:
+		var query := str(JavaScriptBridge.eval("window.location.search", true)).trim_prefix("?").split("&")
+		report_qa = query.has("titleqa=1")
+		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
+		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
 				call_deferred("_launch", probe())
 				return
-		report_qa = JavaScriptBridge.eval("new URLSearchParams(location.search).get('titleqa') === '1'",true) == true
 	var cfg := ConfigFile.new()
 	if not test_mode and FileAccess.file_exists(SETTINGS) and cfg.load(SETTINGS) == OK:
 		muted = bool(cfg.get_value("audio","muted",false))
@@ -104,7 +105,7 @@ func _ready() -> void:
 func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
-		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
 
 func save_settings() -> void:
 	if test_mode:
@@ -329,21 +330,25 @@ func centered(s: String,r: Rect2,px: int,color: Color) -> void:
 	var w := font.get_string_size(s,HORIZONTAL_ALIGNMENT_LEFT,-1,px).x
 	draw_string(font,Vector2(r.get_center().x-w/2,r.get_center().y+px*0.34),s,HORIZONTAL_ALIGNMENT_LEFT,-1,px,color)
 
+func gradient_quad(r: Rect2, tl: Color, tr: Color, br: Color, bl: Color) -> void:
+	draw_polygon(PackedVector2Array([r.position,Vector2(r.end.x,r.position.y),r.end,Vector2(r.position.x,r.end.y)]),PackedColorArray([tl,tr,br,bl]))
+
 func shade(sz: Vector2,wide: bool) -> void:
-	for i in range(32):
-		var q := float(i)/31.0
-		if wide:
-			var x := sz.x*(0.48+q*0.52)
-			draw_rect(Rect2(x,0,sz.x*0.52/31+1,sz.y),Color(0.035,0.038,0.09,0.12+0.45*q))
-		else:
-			var y := sz.y*(0.58+q*0.42)
-			draw_rect(Rect2(0,y,sz.x,sz.y*0.42/31+1),Color(0.025,0.035,0.08,0.08+0.74*q))
-	if not wide:
-		for i in range(24):
-			var q := float(i)/23.0
-			draw_rect(Rect2(0,sz.y*q*0.30,sz.x,sz.y*0.30/23+1),Color(0.045,0.05,0.11,0.55*(1-q)))
+	if wide:
+		var a := Color(0.035,0.038,0.09,0.0)
+		var b := Color(0.035,0.038,0.09,0.56)
+		gradient_quad(Rect2(sz.x*0.42,0,sz.x*0.58,sz.y),a,b,b,a)
+	else:
+		var a := Color(0.025,0.035,0.08,0.0)
+		var b := Color(0.025,0.035,0.08,0.80)
+		gradient_quad(Rect2(0,sz.y*0.55,sz.x,sz.y*0.45),a,a,b,b)
+		var top := Color(0.045,0.05,0.11,0.52)
+		var clear := Color(0.045,0.05,0.11,0.0)
+		gradient_quad(Rect2(0,0,sz.x,sz.y*0.32),top,top,clear,clear)
 
 func _draw() -> void:
+	if report_qa:
+		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
 	cover(LANDSCAPE if wide else PORTRAIT,sz)
