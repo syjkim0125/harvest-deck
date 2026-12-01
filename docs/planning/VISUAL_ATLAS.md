@@ -675,3 +675,8 @@ C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상
 ![철수와 패배](visuals/150-ship-retreat.svg)
 
 C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).
+
+## D151 — 함선 전투 보상과 전리품 처리
+![회수 구조](visuals/151-ship-salvage.svg)
+
+C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d151).

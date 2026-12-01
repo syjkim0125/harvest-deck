@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 150건 / 미결 D151. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 151건 / 미결 D152. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 152개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 153개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 401건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 413건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1281,6 +1281,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D114-IMG08
 지원 후 정거장. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d114) · [검색 기록](CHAT_IMAGE_INDEX.md#d114). 원본/캡처 미확보.
+
 ### D132-IMG01
 선택형 카드 보상 비교. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
 
@@ -1298,6 +1299,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D132-IMG06
 냉기 저항 외피 아이콘 예시. [D132](DECISION_VISUAL_INDEX.md#d132) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d132) · [검색 기록](CHAT_IMAGE_INDEX.md#d132). 원본/캡처 미확보.
+
 ### D135-IMG01
 기본 전투 구조. [D135](DECISION_VISUAL_INDEX.md#d135) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d135) · [검색 기록](CHAT_IMAGE_INDEX.md#d135). 원본/캡처 미확보.
 
@@ -1309,6 +1311,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D135-IMG04
 외계 숲 조우 예시. [D135](DECISION_VISUAL_INDEX.md#d135) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d135) · [검색 기록](CHAT_IMAGE_INDEX.md#d135). 원본/캡처 미확보.
+
 ### D136-IMG01
 배경 중심 전장 비교. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
 
@@ -1329,6 +1332,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D136-IMG07
 정거장 예시. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
 ### D137-IMG01
 생명체 가족. [D137](DECISION_VISUAL_INDEX.md#d137) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d137) · [검색 기록](CHAT_IMAGE_INDEX.md#d137). 원본/캡처 미확보.
 
@@ -1340,6 +1344,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D137-IMG04
 기계 군집. [D137](DECISION_VISUAL_INDEX.md#d137) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d137) · [검색 기록](CHAT_IMAGE_INDEX.md#d137). 원본/캡처 미확보.
+
 ### D138-IMG01
 높은 능력치 중심 비교. [D138](DECISION_VISUAL_INDEX.md#d138) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d138) · [검색 기록](CHAT_IMAGE_INDEX.md#d138). 원본/캡처 미확보.
 
@@ -1363,6 +1368,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D138-IMG08
 숲 수호자 전술 예시. [D138](DECISION_VISUAL_INDEX.md#d138) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d138) · [검색 기록](CHAT_IMAGE_INDEX.md#d138). 원본/캡처 미확보.
+
 ### D139-IMG01
 상시 전술 정보 비교. [D139](DECISION_VISUAL_INDEX.md#d139) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d139) · [검색 기록](CHAT_IMAGE_INDEX.md#d139). 원본/캡처 미확보.
 
@@ -1383,6 +1389,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D139-IMG07
 진형과 상태 표현. [D139](DECISION_VISUAL_INDEX.md#d139) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d139) · [검색 기록](CHAT_IMAGE_INDEX.md#d139). 원본/캡처 미확보.
+
 ### D140-IMG01
 근접 공격 연출. [D140](DECISION_VISUAL_INDEX.md#d140) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d140) · [검색 기록](CHAT_IMAGE_INDEX.md#d140). 원본/캡처 미확보.
 
@@ -1394,6 +1401,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D140-IMG04
 특별한 연계·마무리. [D140](DECISION_VISUAL_INDEX.md#d140) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d140) · [검색 기록](CHAT_IMAGE_INDEX.md#d140). 원본/캡처 미확보.
+
 ### D141-IMG01
 공통 카드 전투 비교. [D141](DECISION_VISUAL_INDEX.md#d141) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d141) · [검색 기록](CHAT_IMAGE_INDEX.md#d141). 원본/캡처 미확보.
 
@@ -1426,6 +1434,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D141-IMG11
 적 예고와 위치 대응. [D141](DECISION_VISUAL_INDEX.md#d141) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d141) · [검색 기록](CHAT_IMAGE_INDEX.md#d141). 원본/캡처 미확보.
+
 ### D143-IMG01
 공용 행동 자원 비교. [D143](DECISION_VISUAL_INDEX.md#d143) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d143) · [검색 기록](CHAT_IMAGE_INDEX.md#d143). 원본/캡처 미확보.
 
@@ -1443,6 +1452,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D143-IMG06
 전기형 생명체. [D143](DECISION_VISUAL_INDEX.md#d143) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d143) · [검색 기록](CHAT_IMAGE_INDEX.md#d143). 원본/캡처 미확보.
+
 ### D144-IMG01
 승무원 영입 및 성장. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
 
@@ -1463,6 +1473,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D144-IMG07
 장비와 함선 구성. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
 ### D145-IMG01
 엔진 손상. [D145](DECISION_VISUAL_INDEX.md#d145) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d145) · [검색 기록](CHAT_IMAGE_INDEX.md#d145). 원본/캡처 미확보.
 
@@ -1471,6 +1482,7 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D145-IMG03
 승무원 행동 불능. [D145](DECISION_VISUAL_INDEX.md#d145) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d145) · [검색 기록](CHAT_IMAGE_INDEX.md#d145). 원본/캡처 미확보.
+
 ### D146-IMG01
 고정 사격. [D146](DECISION_VISUAL_INDEX.md#d146) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d146) · [검색 기록](CHAT_IMAGE_INDEX.md#d146). 원본/캡처 미확보.
 
@@ -1482,6 +1494,81 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D146-IMG04
 방어 및 반격. [D146](DECISION_VISUAL_INDEX.md#d146) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d146) · [검색 기록](CHAT_IMAGE_INDEX.md#d146). 원본/캡처 미확보.
+
+### D148-IMG01
+A안 일괄 정비 비교. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D148-IMG02
+B안 내부 수리 비교. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D148-IMG03
+C안 정비 및 위임 참고. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D148-IMG04
+긴급 수리 카드 예시. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D148-IMG05
+비상 전력 카드 예시. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D148-IMG06
+기관사 지원 카드 예시. [D148](DECISION_VISUAL_INDEX.md#d148) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d148) · [검색 기록](CHAT_IMAGE_INDEX.md#d148). 원본/캡처 미확보.
+
+### D149-IMG01
+A안 격침 비교. [D149](DECISION_VISUAL_INDEX.md#d149) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d149) · [검색 기록](CHAT_IMAGE_INDEX.md#d149). 원본/캡처 미확보.
+
+### D149-IMG02
+B안 복합 임무 비교. [D149](DECISION_VISUAL_INDEX.md#d149) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d149) · [검색 기록](CHAT_IMAGE_INDEX.md#d149). 원본/캡처 미확보.
+
+### D149-IMG03
+C안 호위·구조 예시. [D149](DECISION_VISUAL_INDEX.md#d149) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d149) · [검색 기록](CHAT_IMAGE_INDEX.md#d149). 원본/캡처 미확보.
+
+### D150-IMG01
+A안 간편 철수 비교. [D150](DECISION_VISUAL_INDEX.md#d150) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d150) · [검색 기록](CHAT_IMAGE_INDEX.md#d150). 원본/캡처 미확보.
+
+### D150-IMG02
+B안 엄격 탈출 비교. [D150](DECISION_VISUAL_INDEX.md#d150) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d150) · [검색 기록](CHAT_IMAGE_INDEX.md#d150). 원본/캡처 미확보.
+
+### D150-IMG03
+C안 구조와 조건부 철수. [D150](DECISION_VISUAL_INDEX.md#d150) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d150) · [검색 기록](CHAT_IMAGE_INDEX.md#d150). 원본/캡처 미확보.
+
+### D150-IMG04
+위기 함선 화면 예시. [D150](DECISION_VISUAL_INDEX.md#d150) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d150) · [검색 기록](CHAT_IMAGE_INDEX.md#d150). 원본/캡처 미확보.
+
+### D151-IMG01
+첫 A안 자동 보상 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG02
+첫 B안 직접 회수 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG03
+첫 C안 간편 회수 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG04
+첫 잔해 화면 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG05
+합금 부품 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG06
+손상 무장 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG07
+외계 유물 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG08
+항해 기록 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG09
+재개 A안 자동 보상 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG10
+재개 B안 직접 회수 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG11
+재개 C안 간편 회수 비교. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
+
+### D151-IMG12
+재개 잔해 화면 예시. [D151](DECISION_VISUAL_INDEX.md#d151) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d151) · [검색 기록](CHAT_IMAGE_INDEX.md#d151). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.
@@ -1495,35 +1582,3 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 - **Space Haven update notes**: [공식/PR](https://store.steampowered.com/oldnews/?appgroupname=Space+Haven&appids=979110&enddate=1775026800&feed=steam_community_announcements) — 업무 우선순위 AI 변경 공식 기록; 원본 영상 미재생.
 
 공개 재호스팅 권리 확인 후만 파일 추가. [출처 증거](REFERENCE_EVIDENCE.md) · [연구](REFERENCES.md).
-
-## D148 대화 이미지 (원본 미확보)
-<a id="d148-img01"></a>
-- **D148-IMG01** — A안 일괄 정비 비교; alternative. 검색 문구: Cobalt Core spaceship battle damaged ship hull repair cards gameplay. 원본/URL 미확보.
-<a id="d148-img02"></a>
-- **D148-IMG02** — B안 내부 수리 비교; alternative. 검색 문구: FTL Faster Than Light gameplay crew repairing damaged spaceship rooms fire. 원본/URL 미확보.
-<a id="d148-img03"></a>
-- **D148-IMG03** — C안 정비 및 위임 참고; selected-example. 검색 문구: Space Haven spaceship crew engineering maintenance ship interior gameplay. 원본/URL 미확보.
-<a id="d148-img04"></a>
-- **D148-IMG04** — 긴급 수리 카드 예시; selected-example. 검색 문구: science fiction engineering repair wrench glowing spaceship module card illustration. 원본/URL 미확보.
-<a id="d148-img05"></a>
-- **D148-IMG05** — 비상 전력 카드 예시; selected-example. 검색 문구: science fiction glowing reactor energy rerouting spaceship game card illustration. 원본/URL 미확보.
-<a id="d148-img06"></a>
-- **D148-IMG06** — 기관사 지원 카드 예시; selected-example. 검색 문구: science fiction cute alien engineer repairing spaceship machine painted game illustration. 원본/URL 미확보.
-
-## D149 대화 이미지 (원본 미확보)
-<a id="d149-img01"></a>
-- **D149-IMG01** — A안 격침 비교; alternative. 검색 문구: Cobalt Core spaceship combat enemy ship explosion gameplay. 원본/URL 미확보.
-<a id="d149-img02"></a>
-- **D149-IMG02** — B안 복합 임무 비교; alternative. 검색 문구: FTL Faster Than Light spaceship tactical combat boarding enemy ship gameplay. 원본/URL 미확보.
-<a id="d149-img03"></a>
-- **D149-IMG03** — C안 호위·구조 예시; selected-example. 검색 문구: science fiction spaceship escort damaged civilian cargo ship space battle cinematic game art. 원본/URL 미확보.
-
-## D150 대화 이미지 (원본 미확보)
-<a id="d150-img01"></a>
-- **D150-IMG01** — A안 간편 철수 비교; alternative. 검색 문구: Cobalt Core game spaceship escape combat gameplay. 원본/URL 미확보.
-<a id="d150-img02"></a>
-- **D150-IMG02** — B안 엄격 탈출 비교; alternative. 검색 문구: FTL Faster Than Light damaged spaceship hull critical jump escape gameplay. 원본/URL 미확보.
-<a id="d150-img03"></a>
-- **D150-IMG03** — C안 구조와 조건부 철수; selected-example. 검색 문구: science fiction damaged small spaceship rescued by friendly towing spaceship colorful painted space game concept art. 원본/URL 미확보.
-<a id="d150-img04"></a>
-- **D150-IMG04** — 위기 함선 화면 예시; selected-example. 검색 문구: damaged cute stylized science fiction exploration spaceship drifting asteroid field sparks engine smoke painterly 2d indie game concept. 원본/URL 미확보.

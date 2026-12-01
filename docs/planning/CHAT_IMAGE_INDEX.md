@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 150건 / 미결 D151. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 151건 / 미결 D152. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 401건: 검색 문구 확인 373건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 413건: 검색 문구 확인 385건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -528,4 +528,18 @@
 - [D150-IMG02](REFERENCE_GALLERY.md#d150-img02) · `FTL Faster Than Light damaged spaceship hull critical jump escape gameplay` — 문구 확인; 원본 미확보.
 - [D150-IMG03](REFERENCE_GALLERY.md#d150-img03) · `science fiction damaged small spaceship rescued by friendly towing spaceship colorful painted space game concept art` — 문구 확인; 원본 미확보.
 - [D150-IMG04](REFERENCE_GALLERY.md#d150-img04) · `damaged cute stylized science fiction exploration spaceship drifting asteroid field sparks engine smoke painterly 2d indie game concept` — 문구 확인; 원본 미확보.
+
+## D151
+- [D151-IMG01](REFERENCE_GALLERY.md#d151-img01) · `Cobalt Core post battle reward card selection gameplay` — 문구 확인; 원본 미확보.
+- [D151-IMG02](REFERENCE_GALLERY.md#d151-img02) · `Star Citizen spaceship wreck salvage debris field gameplay` — 문구 확인; 원본 미확보.
+- [D151-IMG03](REFERENCE_GALLERY.md#d151-img03) · `DREDGE game wreck salvage treasure recovery cargo inventory gameplay` — 문구 확인; 원본 미확보.
+- [D151-IMG04](REFERENCE_GALLERY.md#d151-img04) · `abandoned wrecked spaceship floating among colorful nebula debris painterly stylized 2d science fiction indie game environment` — 문구 확인; 원본 미확보.
+- [D151-IMG05](REFERENCE_GALLERY.md#d151-img05) · `sci fi alloy scrap metal resource game inventory icon` — 문구 확인; 원본 미확보.
+- [D151-IMG06](REFERENCE_GALLERY.md#d151-img06) · `science fiction spaceship plasma cannon equipment game icon` — 문구 확인; 원본 미확보.
+- [D151-IMG07](REFERENCE_GALLERY.md#d151-img07) · `mysterious glowing alien artifact game inventory icon` — 문구 확인; 원본 미확보.
+- [D151-IMG08](REFERENCE_GALLERY.md#d151-img08) · `futuristic holographic navigation data chip game inventory icon` — 문구 확인; 원본 미확보.
+- [D151-IMG09](REFERENCE_GALLERY.md#d151-img09) · `Cobalt Core game post combat card reward selection` — 문구 확인; 원본 미확보.
+- [D151-IMG10](REFERENCE_GALLERY.md#d151-img10) · `Star Citizen spaceship wreck salvage exploration debris gameplay` — 문구 확인; 원본 미확보.
+- [D151-IMG11](REFERENCE_GALLERY.md#d151-img11) · `Dredge game salvage cargo inventory treasure recovery gameplay` — 문구 확인; 원본 미확보.
+- [D151-IMG12](REFERENCE_GALLERY.md#d151-img12) · `painterly colorful 2d science fiction game abandoned alien spaceship wreck in purple blue nebula with small exploration spaceship` — 문구 확인; 원본 미확보.
 

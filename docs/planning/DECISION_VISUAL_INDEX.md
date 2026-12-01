@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 150건 / 미결 D151. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 151건 / 미결 D152. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -820,57 +820,63 @@
 ## D142
 **C. 읽기 쉬운 횡방향 위치·상대 거리 구간 + 카드 기반 기동·상황별 공간 효과** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d142).
 
-- 자체 설명 도식: [SVG-D142: 위치·거리·기동과 무기 조건](visuals/142-ship-position-and-maneuver.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D142: 횡방향 위치·상대 거리·기동과 무기 조건 비교](visuals/142-ship-position-and-maneuver.svg). 실제 아트 아님.
 
 ## D143
 **C. 공용 행동 자원 + 읽기 쉬운 모듈 전력 배분 + 조건부 특수 자원** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d143).
 
-- 자체 설명 도식: [SVG-D143: 행동 자원과 전력 배분](visuals/143-ship-power-allocation.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D143: 행동 자원과 함선 전력의 분리 및 배분 예시](visuals/143-ship-power-allocation.svg). 실제 아트 아님.
 - 대화 이미지: [D143-IMG01](REFERENCE_GALLERY.md#d143-img01) 공용 행동 자원 비교 · [D143-IMG02](REFERENCE_GALLERY.md#d143-img02) 전력 배분 비교 · [D143-IMG03](REFERENCE_GALLERY.md#d143-img03) 기관사 · [D143-IMG04](REFERENCE_GALLERY.md#d143-img04) 조종사 · [D143-IMG05](REFERENCE_GALLERY.md#d143-img05) 무장 전문가 · [D143-IMG06](REFERENCE_GALLERY.md#d143-img06) 전기형 생명체.
 
 ## D144
 **C. 함선 공용 손패·덱 + 승무원·모듈·장비별 카드 출처 및 발동 조건** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d144).
 
-- 자체 설명 도식: [SVG-D144: 카드 출처와 공용 덱](visuals/144-ship-deck-ownership.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D144: 함선 공용 덱과 승무원·모듈·생명체 카드 소유권](visuals/144-ship-deck-ownership.svg). 실제 아트 아님.
 - 대화 이미지: [D144-IMG01](REFERENCE_GALLERY.md#d144-img01) 승무원 영입 및 성장 · [D144-IMG02](REFERENCE_GALLERY.md#d144-img02) 함선 모듈 및 장비 · [D144-IMG03](REFERENCE_GALLERY.md#d144-img03) 외계 생명체 · [D144-IMG04](REFERENCE_GALLERY.md#d144-img04) 연구 및 발견 · [D144-IMG05](REFERENCE_GALLERY.md#d144-img05) 승무원 카드와 시너지 · [D144-IMG06](REFERENCE_GALLERY.md#d144-img06) 카드 전문화와 파티 구성 · [D144-IMG07](REFERENCE_GALLERY.md#d144-img07) 장비와 함선 구성.
 
 ## D145
 **C. 공용 드로우 + 출처·상황 다양성 보정 + 제한적 유지·교체 및 비활성 카드 처리** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d145).
 
-- 자체 설명 도식: [SVG-D145: 함선 손패 순환과 비활성 카드](visuals/145-ship-hand-circulation.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D145: 함선 손패 순환과 모듈 손상에 따른 비활성 카드](visuals/145-ship-hand-circulation.svg). 실제 아트 아님.
 - 대화 이미지: [D145-IMG01](REFERENCE_GALLERY.md#d145-img01) 엔진 손상 · [D145-IMG02](REFERENCE_GALLERY.md#d145-img02) 무장 모듈 손상 · [D145-IMG03](REFERENCE_GALLERY.md#d145-img03) 승무원 행동 불능.
 
 ## D146
 **C. 플레이어 함선 턴 + 읽기 쉬운 적 행동 예고·조건부 반응 + 명확한 해결 순서** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d146).
 
-- 자체 설명 도식: [SVG-D146: 턴 진행과 행동 예고](visuals/146-ship-turn-and-intent.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D146: 함선 턴 진행과 적 행동 예고 및 대응](visuals/146-ship-turn-and-intent.svg). 실제 아트 아님.
 - 대화 이미지: [D146-IMG01](REFERENCE_GALLERY.md#d146-img01) 고정 사격 · [D146-IMG02](REFERENCE_GALLERY.md#d146-img02) 추적 공격 · [D146-IMG03](REFERENCE_GALLERY.md#d146-img03) 공간 제어 · [D146-IMG04](REFERENCE_GALLERY.md#d146-img04) 방어 및 반격.
 
 ## D147
 **C. 읽기 쉬운 보호막·선체 + 의미 있는 모듈 기능 손상·조건부 승무원 및 내부 영향** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d147).
 
-- 자체 설명 도식: [SVG-D147: 함선 피해 구조](visuals/147-ship-damage.svg). 실제 아트 아님.
+- 자체 설명 도식: [SVG-D147: 보호막·선체·모듈 손상과 조건부 내부 영향](visuals/147-ship-damage.svg). 실제 아트 아님.
 
 ## D148
 **C. 제한된 전술적 긴급 복구 + 실제 손상 보존·동료 위임 및 조건부 전문 정비** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d148).
 
-- 자체 설명 도식: [SVG-D148: 전투와 정비](visuals/148-ship-repair.svg). 실제 아트 아님.
-- 대화 이미지: [D148-IMG01](REFERENCE_GALLERY.md#d148-img01) A안 일괄 정비 비교 · [D148-IMG02](REFERENCE_GALLERY.md#d148-img02) B안 내부 수리 비교 · [D148-IMG03](REFERENCE_GALLERY.md#d148-img03) C안 정비 및 위임 참고 · [D148-IMG04](REFERENCE_GALLERY.md#d148-img04) 긴급 수리 카드 예시 · [D148-IMG05](REFERENCE_GALLERY.md#d148-img05) 비상 전력 카드 예시 · [D148-IMG06](REFERENCE_GALLERY.md#d148-img06) 기관사 지원 카드 예시. 표시 원본 미확보.
+- 자체 설명 도식: [SVG-D148: 전투 중 긴급 복구와 전투 후 실제 정비](visuals/148-ship-repair.svg). 실제 아트 아님.
+- 대화 이미지: [D148-IMG01](REFERENCE_GALLERY.md#d148-img01) A안 일괄 정비 비교 · [D148-IMG02](REFERENCE_GALLERY.md#d148-img02) B안 내부 수리 비교 · [D148-IMG03](REFERENCE_GALLERY.md#d148-img03) C안 정비 및 위임 참고 · [D148-IMG04](REFERENCE_GALLERY.md#d148-img04) 긴급 수리 카드 예시 · [D148-IMG05](REFERENCE_GALLERY.md#d148-img05) 비상 전력 카드 예시 · [D148-IMG06](REFERENCE_GALLERY.md#d148-img06) 기관사 지원 카드 예시.
 
 ## D149
 **C. 적 함선 제압 기본 + 상황별 호위·구조·탈출·항복·협상 등 대안 목표와 실제 결과 보존** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d149).
 
-- 자체 설명 도식: [SVG-D149: 함선 전투 목표](visuals/149-ship-objectives.svg). 실제 아트 아님.
-- 대화 이미지: [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) A안 격침 비교 · [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) B안 복합 임무 비교 · [D149-IMG03](REFERENCE_GALLERY.md#d149-img03) C안 호위·구조 예시. 표시 원본 미확보.
+- 자체 설명 도식: [SVG-D149: 민간 수송선 호위와 대안 전투 목표](visuals/149-ship-objectives.svg). 실제 아트 아님.
+- 대화 이미지: [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) A안 격침 비교 · [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) B안 복합 임무 비교 · [D149-IMG03](REFERENCE_GALLERY.md#d149-img03) C안 호위·구조 예시.
 
 ## D150
 **C. 명시적 철수 선택 + 함선·환경·적 상태에 따른 조건부 탈출과 구조 + 실제 결과 보존** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).
 
-- 자체 설명 도식: [SVG-D150: 함선 철수와 패배](visuals/150-ship-retreat.svg). 실제 아트 아님.
-- 대화 이미지: [D150-IMG01](REFERENCE_GALLERY.md#d150-img01) A안 간편 철수 비교 · [D150-IMG02](REFERENCE_GALLERY.md#d150-img02) B안 엄격 탈출 비교 · [D150-IMG03](REFERENCE_GALLERY.md#d150-img03) C안 구조와 조건부 철수 · [D150-IMG04](REFERENCE_GALLERY.md#d150-img04) 위기 함선 화면 예시. 표시 원본 미확보.
+- 자체 설명 도식: [SVG-D150: 위기 함선의 조건부 탈출·구조와 결과 지속](visuals/150-ship-retreat.svg). 실제 아트 아님.
+- 대화 이미지: [D150-IMG01](REFERENCE_GALLERY.md#d150-img01) A안 간편 철수 비교 · [D150-IMG02](REFERENCE_GALLERY.md#d150-img02) B안 엄격 탈출 비교 · [D150-IMG03](REFERENCE_GALLERY.md#d150-img03) C안 구조와 조건부 철수 · [D150-IMG04](REFERENCE_GALLERY.md#d150-img04) 위기 함선 화면 예시.
 
 ## D151
-**함선 전투 보상과 전리품 처리** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d151).
+**C. 실제 전투 결과 기반 전리품 + 간편 회수·선택적 정밀 조사 + 화물·위험·전문 능력 조건** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d151).
 
-- 연결 개별 자료 없음.
+- 자체 설명 도식: [SVG-D151: 전투 결과 기반 전리품과 선택적 조사](visuals/151-ship-salvage.svg). 실제 아트 아님.
+- 대화 이미지: [D151-IMG01](REFERENCE_GALLERY.md#d151-img01) 첫 A안 자동 보상 비교 · [D151-IMG02](REFERENCE_GALLERY.md#d151-img02) 첫 B안 직접 회수 비교 · [D151-IMG03](REFERENCE_GALLERY.md#d151-img03) 첫 C안 간편 회수 비교 · [D151-IMG04](REFERENCE_GALLERY.md#d151-img04) 첫 잔해 화면 예시 · [D151-IMG05](REFERENCE_GALLERY.md#d151-img05) 합금 부품 예시 · [D151-IMG06](REFERENCE_GALLERY.md#d151-img06) 손상 무장 예시 · [D151-IMG07](REFERENCE_GALLERY.md#d151-img07) 외계 유물 예시 · [D151-IMG08](REFERENCE_GALLERY.md#d151-img08) 항해 기록 예시 · [D151-IMG09](REFERENCE_GALLERY.md#d151-img09) 재개 A안 자동 보상 비교 · [D151-IMG10](REFERENCE_GALLERY.md#d151-img10) 재개 B안 직접 회수 비교 · [D151-IMG11](REFERENCE_GALLERY.md#d151-img11) 재개 C안 간편 회수 비교 · [D151-IMG12](REFERENCE_GALLERY.md#d151-img12) 재개 잔해 화면 예시.
+
+## D152
+**함선 교전 진입과 초기 전술 조건** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d152).
+
+- 연결 개별 자료 없음; 이전 원문 미확보.
 
