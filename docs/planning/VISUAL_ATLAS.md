@@ -620,3 +620,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![턴제 전투 UI 대상 지정](visuals/139-combat-ui-targeting.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d139).
+
+## D140 — 턴제 전투의 타격감과 연출 속도
+![행동별 연출 강도와 속도](visuals/140-combat-impact-pacing.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d140).

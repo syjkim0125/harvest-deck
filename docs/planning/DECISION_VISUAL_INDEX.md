@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 139건 / 미결 D140. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 140건 / 미결 D141. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -806,7 +806,13 @@
 - 대화 이미지: [D139-IMG01](REFERENCE_GALLERY.md#d139-img01) 상시 전술 정보 비교 · [D139-IMG02](REFERENCE_GALLERY.md#d139-img02) 최소 HUD 비교 · [D139-IMG03](REFERENCE_GALLERY.md#d139-img03) 핵심 정보 중심 화면 · [D139-IMG04](REFERENCE_GALLERY.md#d139-img04) 대상 지정과 적 예고 · [D139-IMG05](REFERENCE_GALLERY.md#d139-img05) 귀여운 캐릭터와 가독성 · [D139-IMG06](REFERENCE_GALLERY.md#d139-img06) 회화적 배경과 전투 연출 · [D139-IMG07](REFERENCE_GALLERY.md#d139-img07) 진형과 상태 표현.
 
 ## D140
-**턴제 전투의 타격감과 연출 속도** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d140).
+**C. 즉각적인 입력·읽기 쉬운 결과 + 행동별 차등 연출·선택적 강조 + 속도·접근성 제어** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d140).
+
+- 자체 설명 도식: [SVG-D140: 행동별 타격 연출 강도와 속도·접근성 비교](visuals/140-combat-impact-pacing.svg). 실제 아트 아님.
+- 대화 이미지: [D140-IMG01](REFERENCE_GALLERY.md#d140-img01) 근접 공격 연출 · [D140-IMG02](REFERENCE_GALLERY.md#d140-img02) 원거리 공격 연출 · [D140-IMG03](REFERENCE_GALLERY.md#d140-img03) 특수 능력 연출 · [D140-IMG04](REFERENCE_GALLERY.md#d140-img04) 특별한 연계·마무리.
+
+## D141
+**함선 턴제 전투의 기본 구조** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d141).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

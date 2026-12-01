@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 139건 / 미결 D140. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 140건 / 미결 D141. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 353건: 검색 문구 확인 325건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 357건: 검색 문구 확인 329건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -462,4 +462,10 @@
 - [D139-IMG05](REFERENCE_GALLERY.md#d139-img05) · `Wildfrost game battle cute character cards UI design screenshot` — 문구 확인; 원본 미확보.
 - [D139-IMG06](REFERENCE_GALLERY.md#d139-img06) · `Dragon's Crown Vanillaware beautiful painted side view combat screenshot` — 문구 확인; 원본 미확보.
 - [D139-IMG07](REFERENCE_GALLERY.md#d139-img07) · `Darkest Dungeon 2 combat character inspection status tokens gameplay UI` — 문구 확인; 원본 미확보.
+
+## D140
+- [D140-IMG01](REFERENCE_GALLERY.md#d140-img01) · `Darkest Dungeon II melee sword attack combat animation impact screenshot` — 문구 확인; 원본 미확보.
+- [D140-IMG02](REFERENCE_GALLERY.md#d140-img02) · `Star Renegades turn based RPG ranged laser combat attack effects gameplay` — 문구 확인; 원본 미확보.
+- [D140-IMG03](REFERENCE_GALLERY.md#d140-img03) · `Odin Sphere Leifthrasir Vanillaware magical attack beautiful colorful combat effects` — 문구 확인; 원본 미확보.
+- [D140-IMG04](REFERENCE_GALLERY.md#d140-img04) · `Persona 5 Royal all out attack finishing special animation gameplay` — 문구 확인; 원본 미확보.
 
