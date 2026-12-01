@@ -7,6 +7,9 @@ const MIN_VOICE_SECONDS := 1.0
 const VOICE_START_TIMEOUT := 3.0
 const VOICE_MAX_SECONDS := 40.0
 const HOLD_SECONDS := 1.0
+const FADE_OUT_SECONDS := 0.55
+const FADE_IN_SECONDS := 0.65
+const SKIP_FADE_SECONDS := 0.30
 const LOAD_TIMEOUT := 8.0
 const SAVE := "user://first_light_v1.json"
 var test_mode := false
@@ -14,6 +17,12 @@ var index := 0
 var elapsed := 0.0
 var load_elapsed := 0.0
 var playing := false
+var fading_out := false
+var fade_elapsed := 0.0
+var fade_duration := FADE_OUT_SECONDS
+var fade_start_alpha := 0.0
+var fade_target := 0
+var transition: ColorRect
 var finished := false
 var voice_pending := false
 var voice_started := false
@@ -34,11 +43,11 @@ var plate: TextureRect
 var caption: Label
 var status: Label
 var gradient: TextureRect
-var skip_panel: ColorRect
+var skip_panel: Panel
 var skip_label: Label
 var progress: ColorRect
-var language_panel: ColorRect
-var language_label: Label
+var skip_icon: Label
+var progress_track: ColorRect
 var ui_font: Font
 var qa := false
 
@@ -118,13 +127,28 @@ func _build_ui() -> void:
 	gradient.texture = tex
 	add_child(gradient)
 	caption = _label()
+	# This single full-frame layer fades artwork, gradient and subtitle together.
+	transition = _panel()
+	transition.color = Color("#101322")
+	transition.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	status = _label()
-	skip_panel = _panel()
+	skip_panel = Panel.new()
+	skip_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color(0.035,0.05,0.10,0.76)
+	style.border_color = Color(0.90,0.76,0.55,0.36)
+	style.set_border_width_all(1)
+	style.set_corner_radius_all(25)
+	skip_panel.add_theme_stylebox_override("panel",style)
+	add_child(skip_panel)
+	progress_track = _panel()
+	progress_track.color = Color(1,1,1,0.15)
 	progress = _panel()
 	progress.color = Color("#e6c18b")
+	skip_icon = _label()
+	skip_icon.text = "»"
+	skip_icon.add_theme_color_override("font_color",Color("#e6c18b"))
 	skip_label = _label()
-	language_panel = _panel()
-	language_label = _label()
 	_layout()
 
 func _layout() -> void:
@@ -142,30 +166,29 @@ func _layout() -> void:
 	status.add_theme_font_size_override("font_size",18)
 	status.position = Vector2(0,sz.y*0.42)
 	status.size = Vector2(sz.x,50)
-	var button_width := minf(220,sz.x*0.49)
+	var button_width := minf(208,sz.x*0.49)
 	skip_panel.position = Vector2(sz.x-button_width-14,14)
-	skip_panel.size = Vector2(button_width,48)
-	skip_label.position = skip_panel.position
-	skip_label.size = skip_panel.size
-	skip_label.add_theme_font_size_override("font_size",16)
-	progress.position = skip_panel.position+Vector2(0,44)
-	progress.size = Vector2(button_width*clampf(hold/HOLD_SECONDS,0,1),4)
-	language_panel.position = Vector2(14,14)
-	language_panel.size = Vector2(minf(150,sz.x*0.35),48)
-	language_label.position = language_panel.position
-	language_label.size = language_panel.size
-	language_label.add_theme_font_size_override("font_size",15)
+	skip_panel.size = Vector2(button_width,50)
+	skip_icon.position = skip_panel.position+Vector2(8,0)
+	skip_icon.size = Vector2(28,46)
+	skip_icon.add_theme_font_size_override("font_size",22)
+	skip_label.position = skip_panel.position+Vector2(36,0)
+	skip_label.size = Vector2(button_width-48,44)
+	skip_label.add_theme_font_size_override("font_size",15)
+	progress_track.position = skip_panel.position+Vector2(40,40)
+	progress_track.size = Vector2(button_width-56,2)
+	progress.position = progress_track.position
+	progress.size = Vector2(progress_track.size.x*clampf(hold/HOLD_SECONDS,0,1),2)
 
 func _refresh_controls() -> void:
 	var shown := controls_left > 0.0 or pointer_id != -999 or keyboard_hold
 	skip_panel.visible = shown
 	skip_label.visible = shown
 	progress.visible = shown
-	language_panel.visible = shown
-	language_label.visible = shown
+	progress_track.visible = shown
+	skip_icon.visible = shown
 	skip_label.text = tr("OPENING_SKIP")
-	language_label.text = tr("OPENING_LANGUAGE")
-	progress.size.x = skip_panel.size.x*clampf(hold/HOLD_SECONDS,0,1)
+	progress.size.x = progress_track.size.x*clampf(hold/HOLD_SECONDS,0,1)
 
 func _request_art(n: int) -> void:
 	if n >= COUNT or requested.has(n) or textures.has(n):
@@ -202,8 +225,7 @@ func _art_received(result: int, code: int, _headers: PackedStringArray, body: Pa
 		var img := Image.new()
 		if img.load_webp_from_buffer(body) == OK:
 			textures[n] = ImageTexture.create_from_image(img)
-			if n == index and playing:
-				plate.texture = textures[n]
+			# Never hard-cut late artwork into a playing fallback scene.
 			return
 	failed[n] = true
 
@@ -212,6 +234,9 @@ func _show_scene(n: int) -> void:
 		return
 	_stop_voice()
 	index = n
+	fading_out = false
+	fade_elapsed = 0.0
+	transition.color.a = 0.0 if reduced else 1.0
 	elapsed = 0
 	load_elapsed = 0
 	playing = false
@@ -237,7 +262,8 @@ func _begin_playback() -> void:
 	if textures.has(index):
 		plate.texture = textures[index]
 	caption.text = tr(L.KEYS[index])
-	caption.modulate.a = 1.0 if reduced else 0.0
+	caption.modulate.a = 1.0
+	transition.color.a = 0.0 if reduced else 1.0
 	_start_voice()
 	_report()
 
@@ -292,9 +318,24 @@ func _process(dt: float) -> void:
 	if pointer_id != -999 or keyboard_hold:
 		hold += dt
 		if hold >= HOLD_SECONDS:
-			_finish()
+			pointer_id = -999
+			keyboard_hold = false
+			hold = 0.0
+			controls_left = 0.0
+			_begin_exit()
 			return
 	_refresh_controls()
+	if fading_out:
+		fade_elapsed += dt
+		var ratio := clampf(fade_elapsed/fade_duration,0.0,1.0)
+		transition.color.a = lerpf(fade_start_alpha,1.0,smoothstep(0.0,1.0,ratio))
+		if ratio >= 1.0:
+			fading_out = false
+			if fade_target >= COUNT:
+				_finish()
+			else:
+				_show_scene(fade_target)
+		return
 	if not playing:
 		load_elapsed += dt
 		if textures.has(index) or failed.has(index) or load_elapsed >= LOAD_TIMEOUT:
@@ -302,7 +343,7 @@ func _process(dt: float) -> void:
 		return
 	elapsed += dt
 	if not reduced:
-		caption.modulate.a = clampf(elapsed/0.5,0,1)
+		transition.color.a = 1.0-smoothstep(0.0,1.0,clampf(elapsed/FADE_IN_SECONDS,0.0,1.0))
 	if voice_pending and ((not voice_started and elapsed >= VOICE_START_TIMEOUT) or elapsed >= VOICE_MAX_SECONDS):
 		_stop_voice()
 	if pointer_id != -999 or keyboard_hold:
@@ -313,10 +354,29 @@ func _process(dt: float) -> void:
 		_advance()
 
 func _advance() -> void:
-	if index+1 >= COUNT:
-		_finish()
-	else:
-		_show_scene(index+1)
+	if fading_out or finished:
+		return
+	_begin_fade(index+1,FADE_OUT_SECONDS)
+
+func _begin_exit() -> void:
+	if finished:
+		return
+	_stop_voice()
+	_begin_fade(COUNT,SKIP_FADE_SECONDS)
+
+func _begin_fade(target: int, seconds: float) -> void:
+	if reduced:
+		if target >= COUNT:
+			_finish()
+		else:
+			_show_scene(target)
+		return
+	fade_target = target
+	fade_elapsed = 0.0
+	fade_duration = seconds
+	fade_start_alpha = transition.color.a
+	fading_out = true
+	status.hide()
 
 func _finish() -> void:
 	if finished:
@@ -349,8 +409,6 @@ func _pointer(id: int, down: bool, pos: Vector2) -> void:
 		if was_visible and pointer_id == -999 and skip_panel.get_rect().has_point(pos):
 			pointer_id = id
 			hold = 0.0
-		elif was_visible and language_panel.get_rect().has_point(pos):
-			_switch_language()
 	elif id == pointer_id:
 		pointer_id = -999
 		hold = 0
@@ -380,8 +438,6 @@ func _input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 		elif event.pressed:
 			controls_left = 5.0
-			if event.keycode == KEY_L:
-				_switch_language()
 	_refresh_controls()
 
 func _notification(what: int) -> void:
