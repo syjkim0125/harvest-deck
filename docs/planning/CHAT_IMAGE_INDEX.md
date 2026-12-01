@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 136건 / 미결 D137. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 137건 / 미결 D138. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 334건: 검색 문구 확인 306건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 338건: 검색 문구 확인 310건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -437,4 +437,10 @@
 - [D136-IMG05](REFERENCE_GALLERY.md#d136-img05) · `hand painted fantasy science fiction volcanic alien planet lava cavern glowing red orange RPG environment` — 문구 확인; 원본 미확보.
 - [D136-IMG06](REFERENCE_GALLERY.md#d136-img06) · `beautiful painterly bioluminescent alien mushroom forest colorful cute fantasy game environment` — 문구 확인; 원본 미확보.
 - [D136-IMG07](REFERENCE_GALLERY.md#d136-img07) · `painterly science fiction abandoned space station interior electrical machinery blue atmospheric game background` — 문구 확인; 원본 미확보.
+
+## D137
+- [D137-IMG01](REFERENCE_GALLERY.md#d137-img01) · `cute fantasy alien woodland creatures family parent baby mushroom creatures hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D137-IMG02](REFERENCE_GALLERY.md#d137-img02) · `cute alien symbiotic creatures bioluminescent mushroom forest fantasy creature concept art` — 문구 확인; 원본 미확보.
+- [D137-IMG03](REFERENCE_GALLERY.md#d137-img03) · `stylized painterly science fiction space pirate crew colorful character concept art` — 문구 확인; 원본 미확보.
+- [D137-IMG04](REFERENCE_GALLERY.md#d137-img04) · `cute science fiction robots maintenance repair drone squad colorful painted game concept art` — 문구 확인; 원본 미확보.
 

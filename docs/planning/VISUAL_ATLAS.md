@@ -605,3 +605,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![환경 전술 비교](visuals/136-battlefield-environment.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d136).
+
+## D137 — 적 구성과 조우 다양성
+![생태적 적 무리와 협력](visuals/137-ecological-enemy-groups.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d137).
