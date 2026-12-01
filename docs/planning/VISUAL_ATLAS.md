@@ -670,3 +670,8 @@ C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상
 ![조우 목표](visuals/149-ship-objectives.svg)
 
 C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d149).
+
+## D150 — 함선 전투 철수와 패배 처리
+![철수와 패배](visuals/150-ship-retreat.svg)
+
+C 구조 승인. 신규 자체 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).

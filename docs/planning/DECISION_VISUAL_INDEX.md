@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 149건 / 미결 D150. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 150건 / 미결 D151. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -864,7 +864,13 @@
 - 대화 이미지: [D149-IMG01](REFERENCE_GALLERY.md#d149-img01) A안 격침 비교 · [D149-IMG02](REFERENCE_GALLERY.md#d149-img02) B안 복합 임무 비교 · [D149-IMG03](REFERENCE_GALLERY.md#d149-img03) C안 호위·구조 예시. 표시 원본 미확보.
 
 ## D150
-**함선 전투 철수와 패배 처리** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).
+**C. 명시적 철수 선택 + 함선·환경·적 상태에 따른 조건부 탈출과 구조 + 실제 결과 보존** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d150).
+
+- 자체 설명 도식: [SVG-D150: 함선 철수와 패배](visuals/150-ship-retreat.svg). 실제 아트 아님.
+- 대화 이미지: [D150-IMG01](REFERENCE_GALLERY.md#d150-img01) A안 간편 철수 비교 · [D150-IMG02](REFERENCE_GALLERY.md#d150-img02) B안 엄격 탈출 비교 · [D150-IMG03](REFERENCE_GALLERY.md#d150-img03) C안 구조와 조건부 철수 · [D150-IMG04](REFERENCE_GALLERY.md#d150-img04) 위기 함선 화면 예시. 표시 원본 미확보.
+
+## D151
+**함선 전투 보상과 전리품 처리** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d151).
 
 - 연결 개별 자료 없음.
 
