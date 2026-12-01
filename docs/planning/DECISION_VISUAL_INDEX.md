@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 142건 / 미결 D143. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 143건 / 미결 D144. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -823,7 +823,13 @@
 - 자체 설명 도식: [SVG-D142: 위치·거리·기동과 무기 조건](visuals/142-ship-position-and-maneuver.svg). 실제 아트 아님.
 
 ## D143
-**함선 전투의 행동 자원과 전력 운용** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d143).
+**C. 공용 행동 자원 + 읽기 쉬운 모듈 전력 배분 + 조건부 특수 자원** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d143).
+
+- 자체 설명 도식: [SVG-D143: 행동 자원과 전력 배분](visuals/143-ship-power-allocation.svg). 실제 아트 아님.
+- 대화 이미지: [D143-IMG01](REFERENCE_GALLERY.md#d143-img01) 공용 행동 자원 비교 · [D143-IMG02](REFERENCE_GALLERY.md#d143-img02) 전력 배분 비교 · [D143-IMG03](REFERENCE_GALLERY.md#d143-img03) 기관사 · [D143-IMG04](REFERENCE_GALLERY.md#d143-img04) 조종사 · [D143-IMG05](REFERENCE_GALLERY.md#d143-img05) 무장 전문가 · [D143-IMG06](REFERENCE_GALLERY.md#d143-img06) 전기형 생명체.
+
+## D144
+**함선 전투 덱의 구성과 카드 소유권** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d144).
 
 - 연결 개별 자료 없음.
 

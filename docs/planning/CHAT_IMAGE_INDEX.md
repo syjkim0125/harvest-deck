@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 142건 / 미결 D143. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 143건 / 미결 D144. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 368건: 검색 문구 확인 340건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 374건: 검색 문구 확인 346건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -481,4 +481,12 @@
 - [D141-IMG09](REFERENCE_GALLERY.md#d141-img09) · `FTL Faster Than Light spaceship crew systems combat gameplay` — 문구 확인; 원본 미확보.
 - [D141-IMG10](REFERENCE_GALLERY.md#d141-img10) · `Space Haven spaceship interior crew working isometric game screenshot` — 문구 확인; 원본 미확보.
 - [D141-IMG11](REFERENCE_GALLERY.md#d141-img11) · `Into the Breach tactical combat enemy attack telegraph positioning gameplay` — 문구 확인; 원본 미확보.
+
+## D143
+- [D143-IMG01](REFERENCE_GALLERY.md#d143-img01) · `Cobalt Core gameplay energy action cards spaceship combat screenshot` — 문구 확인; 원본 미확보.
+- [D143-IMG02](REFERENCE_GALLERY.md#d143-img02) · `FTL Faster Than Light reactor power allocation engine shields weapons system gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D143-IMG03](REFERENCE_GALLERY.md#d143-img03) · `cute hand painted science fiction spaceship alien engineer character repairing glowing reactor game concept art` — 문구 확인; 원본 미확보.
+- [D143-IMG04](REFERENCE_GALLERY.md#d143-img04) · `cute stylized science fiction spaceship pilot character goggles hand painted fantasy game concept art` — 문구 확인; 원본 미확보.
+- [D143-IMG05](REFERENCE_GALLERY.md#d143-img05) · `stylized cute science fiction spaceship gunner character colorful hand painted game concept art` — 문구 확인; 원본 미확보.
+- [D143-IMG06](REFERENCE_GALLERY.md#d143-img06) · `adorable glowing electric alien creature round soft body bioluminescent painterly game creature concept art` — 문구 확인; 원본 미확보.
 
