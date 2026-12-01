@@ -640,3 +640,8 @@ C 구조 승인. 이전 SVG 및 상호작용 예시를 정적 도식으로 재�
 ![행동 자원과 전력 배분](visuals/143-ship-power-allocation.svg)
 
 C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d143).
+
+## D144 — 함선 전투 덱의 구성과 카드 소유권
+![카드 출처와 공용 덱](visuals/144-ship-deck-ownership.svg)
+
+C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d144).

@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 143건 / 미결 D144. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 144건 / 미결 D145. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 145개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 146개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 374건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 381건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1443,6 +1443,26 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D143-IMG06
 전기형 생명체. [D143](DECISION_VISUAL_INDEX.md#d143) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d143) · [검색 기록](CHAT_IMAGE_INDEX.md#d143). 원본/캡처 미확보.
+### D144-IMG01
+승무원 영입 및 성장. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG02
+함선 모듈 및 장비. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG03
+외계 생명체. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG04
+연구 및 발견. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG05
+승무원 카드와 시너지. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG06
+카드 전문화와 파티 구성. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
+
+### D144-IMG07
+장비와 함선 구성. [D144](DECISION_VISUAL_INDEX.md#d144) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d144) · [검색 기록](CHAT_IMAGE_INDEX.md#d144). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

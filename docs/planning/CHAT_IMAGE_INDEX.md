@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 143건 / 미결 D144. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 144건 / 미결 D145. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 374건: 검색 문구 확인 346건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 381건: 검색 문구 확인 353건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -489,4 +489,13 @@
 - [D143-IMG04](REFERENCE_GALLERY.md#d143-img04) · `cute stylized science fiction spaceship pilot character goggles hand painted fantasy game concept art` — 문구 확인; 원본 미확보.
 - [D143-IMG05](REFERENCE_GALLERY.md#d143-img05) · `stylized cute science fiction spaceship gunner character colorful hand painted game concept art` — 문구 확인; 원본 미확보.
 - [D143-IMG06](REFERENCE_GALLERY.md#d143-img06) · `adorable glowing electric alien creature round soft body bioluminescent painterly game creature concept art` — 문구 확인; 원본 미확보.
+
+## D144
+- [D144-IMG01](REFERENCE_GALLERY.md#d144-img01) · `cute hand painted science fiction spaceship pilot adventurer character portrait fantasy RPG concept art` — 문구 확인; 원본 미확보.
+- [D144-IMG02](REFERENCE_GALLERY.md#d144-img02) · `hand painted science fiction spaceship modular weapons laser cannons equipment concept art` — 문구 확인; 원본 미확보.
+- [D144-IMG03](REFERENCE_GALLERY.md#d144-img03) · `adorable glowing electric alien creature cute fantasy space creature hand painted concept art` — 문구 확인; 원본 미확보.
+- [D144-IMG04](REFERENCE_GALLERY.md#d144-img04) · `mysterious ancient alien technology artifact glowing blue crystalline device hand painted science fiction concept art` — 문구 확인; 원본 미확보.
+- [D144-IMG05](REFERENCE_GALLERY.md#d144-img05) · `Cobalt Core multiple crew members character selection deckbuilding cards gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D144-IMG06](REFERENCE_GALLERY.md#d144-img06) · `Across the Obelisk party character deck cards deckbuilding gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D144-IMG07](REFERENCE_GALLERY.md#d144-img07) · `FTL Faster Than Light ship equipment weapons augmentations customization gameplay screenshot` — 문구 확인; 원본 미확보.
 
