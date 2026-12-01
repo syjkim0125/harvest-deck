@@ -12,6 +12,14 @@ func check(condition: bool, label: String) -> void:
 func write_fixture(raw: String) -> void:
 	var file := FileAccess.open(path, FileAccess.WRITE)
 	file.store_string(raw)
+func tap(button: BaseButton) -> void:
+	for down in [true, false]:
+		var event := InputEventScreenTouch.new()
+		event.index = 0
+		event.pressed = down
+		event.position = button.get_global_rect().get_center()
+		root.push_input(event, true)
+
 func run() -> void:
 	if FileAccess.file_exists(path):
 		print("Fixture already exists; refusing to overwrite.")
@@ -23,7 +31,8 @@ func run() -> void:
 	root.add_child(title)
 	await process_frame
 	check(not title.continue_button.visible and not title.new_button.disabled, "fresh menu")
-	title.new_button.pressed.emit()
+	check(title.new_button.has_focus(), "primary keyboard focus")
+	tap(title.new_button)
 	check(title.page == "handoff" and not FileAccess.file_exists(path), "new entry does not save")
 	title.back_button.pressed.emit()
 	title.settings_button.pressed.emit()

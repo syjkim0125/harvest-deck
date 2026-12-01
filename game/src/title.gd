@@ -19,7 +19,7 @@ var page := "title"
 var touch_target: BaseButton
 var touch_index := -1
 var phase := 0.0
-var previous_focus: Control
+var entering := false
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -98,7 +98,6 @@ func _show_title() -> void:
 
 func _settings() -> void:
 	page = "settings"
-	previous_focus = settings_button
 	continue_button.hide()
 	new_button.hide()
 	settings_button.hide()
@@ -125,6 +124,7 @@ func _new_journey() -> void:
 	back_button.grab_focus()
 
 func _continue() -> void:
+	if entering: return
 	var fresh := GATE.inspect(save_path)
 	if fresh.state != GATE.State.VALID or fresh.get("fingerprint") != save_info.get("fingerprint"):
 		_show_title()
@@ -133,6 +133,7 @@ func _continue() -> void:
 	# Never route an isolated test fixture to the live legacy voyage.
 	if save_path != GATE.SAVE:
 		return
+	entering = true
 	var flight = FLIGHT.instantiate()
 	flight.title_resume_data = fresh.data
 	flight.muted = muted

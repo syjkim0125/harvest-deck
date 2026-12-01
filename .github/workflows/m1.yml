@@ -33,6 +33,7 @@ jobs:
         run: |
           godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/godot-import.log; then exit 1; fi
+          godot --headless --script tests/test_title.gd
           godot --headless --script tests/test_world.gd
           godot --headless --script tests/test_surface.gd
           godot --headless --script tests/test_landing_input.gd
