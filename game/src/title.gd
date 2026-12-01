@@ -1,7 +1,16 @@
 extends Control
 ## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
-const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
-const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
+const LANDSCAPE_PATH = "res://art/title/variant3-landscape.webp"
+const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
+var background: Texture2D
+var background_wide: bool = false
+var asset_request: HTTPRequest
+var manifest_request: HTTPRequest
+var hq_manifest: Array = []
+var hq_url: String = ""
+var desired_url: String = ""
+var hq_state: String = "fallback"
+var resize_delay: float = -1.0
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
@@ -20,6 +29,10 @@ var elapsed: float = 0.0
 var music: AudioStreamPlayer
 var unlocked: bool = false
 var launching: bool = false
+var launch_opening: bool = false
+const OPENING_LOCALE = preload("res://src/opening_locale.gd")
+var hq_detail := "initial"
+var hq_decode_callback: JavaScriptObject
 var test_mode: bool = false
 var report_qa: bool = false
 var message: String = ""
@@ -88,7 +101,7 @@ func _ready() -> void:
 		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
 		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
-				call_deferred("_launch", probe())
+				call_deferred("_launch", probe(), true)
 				return
 	var cfg := ConfigFile.new()
 	if not test_mode and FileAccess.file_exists(SETTINGS) and cfg.load(SETTINGS) == OK:
@@ -98,19 +111,163 @@ func _ready() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = -14.0
 	add_child(music)
-	get_viewport().size_changed.connect(queue_redraw)
+	get_viewport().size_changed.connect(on_title_resize)
+	select_fallback()
+	if OS.has_feature("web") and not test_mode:
+		call_deferred("request_manifest")
 	report()
 	queue_redraw()
+
+func select_fallback() -> void:
+	var wide := is_wide(get_viewport_rect().size)
+	if background == null or wide != background_wide:
+		background_wide = wide
+		background = load(LANDSCAPE_PATH if wide else PORTRAIT_PATH) as Texture2D
+		hq_url = ""
+		desired_url = ""
+		hq_state = "fallback"
+		if is_instance_valid(asset_request):
+			asset_request.cancel_request()
+		queue_redraw()
+
+func on_title_resize() -> void:
+	select_fallback()
+	resize_delay = 0.25
+	queue_redraw()
+
+func absolute_url(relative: String) -> String:
+	return str(JavaScriptBridge.eval("new URL("+JSON.stringify(relative)+",window.location.href).href",true))
+
+func request_manifest() -> void:
+	if launching or not is_inside_tree():
+		return
+	manifest_request = HTTPRequest.new()
+	manifest_request.timeout = 12.0
+	add_child(manifest_request)
+	manifest_request.request_completed.connect(on_manifest)
+	if manifest_request.request(absolute_url("title-hq/manifest.json")) != OK:
+		hq_state = "fallback"
+		report()
+
+func on_manifest(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+	if launching:
+		return
+	if result != HTTPRequest.RESULT_SUCCESS or code != 200:
+		hq_detail = "manifest:%d:%d" % [result,code]
+		report()
+		return
+	var parsed: Variant = JSON.parse_string(body.get_string_from_utf8())
+	if parsed is Dictionary and parsed.get("assets") is Array:
+		hq_manifest = parsed["assets"]
+		select_hq()
+
+static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, save_data: bool) -> Dictionary:
+	var orientation := "landscape" if wide else "portrait"
+	var chosen: Dictionary = {}
+	for entry in assets:
+		if not entry is Dictionary or entry.get("orientation") != orientation:
+			continue
+		var w := int(entry.get("width",0))
+		var h := int(entry.get("height",0))
+		if w <= 0 or h <= 0 or maxi(w,h) > limit:
+			continue
+		chosen = entry
+		if save_data or (w >= physical.x and h >= physical.y):
+			break
+	return chosen
+
+func select_hq() -> void:
+	if launching or hq_manifest.is_empty() or not OS.has_feature("web"):
+		return
+	var physical := Vector2(
+		float(JavaScriptBridge.eval("document.querySelector('canvas').width",true)),
+		float(JavaScriptBridge.eval("document.querySelector('canvas').height",true)))
+	var limit := int(JavaScriptBridge.eval("(function(){var c=document.querySelector('canvas');var g=c.getContext('webgl2');return g?g.getParameter(g.MAX_TEXTURE_SIZE):2048})()",true))
+	var save_data: bool = JavaScriptBridge.eval("!!(navigator.connection && navigator.connection.saveData)",true) == true
+	var selected := pick_tier(hq_manifest,background_wide,physical,maxi(1,limit),save_data)
+	if selected.is_empty():
+		hq_detail = "no-tier:%s:%d" % [str(physical),limit]
+		report()
+		return
+	var url := str(selected.get("url",""))
+	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
+		return
+	if url == desired_url:
+		return
+	if is_instance_valid(asset_request):
+		asset_request.cancel_request()
+		asset_request.queue_free()
+	desired_url = url
+	if url == hq_url:
+		hq_state = "ready"
+		return
+	asset_request = HTTPRequest.new()
+	asset_request.timeout = 30.0
+	asset_request.body_size_limit = 24*1024*1024
+	add_child(asset_request)
+	asset_request.request_completed.connect(on_hq.bind(url,selected))
+	hq_state = "loading"
+	hq_detail = "request:" + url
+	report()
+	if asset_request.request(absolute_url(url)) != OK:
+		hq_state = "fallback"
+		report()
+
+func on_hq(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray, url: String, selected: Dictionary) -> void:
+	if launching or url != desired_url:
+		return
+	hq_state = "fallback"
+	hq_detail = "http:%d:%d:%d" % [result,code,body.size()]
+	if result == HTTPRequest.RESULT_SUCCESS and code == 200:
+		var image := Image.new()
+		var decoded := image.load_webp_from_buffer(body)
+		if decoded == OK and image.get_width() == int(selected["width"]) and image.get_height() == int(selected["height"]):
+			_apply_hq_image(image,url)
+			return
+		hq_detail = "webp-decode:%d" % decoded
+		# Independent browser decoder fallback for the same verified derivative.
+		hq_decode_callback = JavaScriptBridge.create_callback(_on_browser_hq)
+		JavaScriptBridge.eval("window.__vcDecodeTitle = function(url,w,h,done){fetch(url).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.blob()}).then(b=>createImageBitmap(b)).then(im=>{if(im.width!==w||im.height!==h){im.close();throw Error('dimensions')}const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(im,0,0);im.close();return ctx.getImageData(0,0,w,h).data}).then(data=>done(url,w,h,new Uint8Array(data.buffer))).catch(e=>done(url,0,0,String(e)));}",true)
+		hq_state = "loading"
+		JavaScriptBridge.get_interface("window").__vcDecodeTitle(absolute_url(url),int(selected["width"]),int(selected["height"]),hq_decode_callback)
+	queue_redraw()
+	report()
+
+func _on_browser_hq(args: Array) -> void:
+	if launching or args.size()!=4 or str(args[0]) != absolute_url(desired_url):
+		return
+	var w := int(args[1])
+	var h := int(args[2])
+	hq_state = "fallback"
+	if w>0 and h>0:
+		var rgba := JavaScriptBridge.js_buffer_to_packed_byte_array(args[3])
+		if rgba.size()==w*h*4:
+			var image := Image.create_from_data(w,h,false,Image.FORMAT_RGBA8,rgba)
+			if image != null:
+				_apply_hq_image(image,desired_url)
+				return
+	hq_detail = "browser-decode-failed"
+	report()
+
+func _apply_hq_image(image: Image, url: String) -> void:
+	background = ImageTexture.create_from_image(image)
+	hq_url = url
+	hq_state = "ready"
+	hq_detail = "ready:%dx%d" % [image.get_width(),image.get_height()]
+	queue_redraw()
+	report()
 
 func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(hq_state)+");window.document.documentElement.setAttribute('data-title-asset',"+JSON.stringify(hq_url)+");window.document.documentElement.setAttribute('data-title-hq-detail',"+JSON.stringify(hq_detail)+")",true)
 
 func save_settings() -> void:
 	if test_mode:
 		return
 	var cfg := ConfigFile.new()
+	cfg.load(SETTINGS)
 	cfg.set_value("audio","muted",muted)
 	cfg.set_value("accessibility","reduced_motion",reduced)
 	if cfg.save(SETTINGS) != OK:
@@ -118,7 +275,7 @@ func save_settings() -> void:
 
 func rows() -> Array[String]:
 	if panel_name == "settings":
-		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Back"]
+		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Language: " + ("한국어" if OPENING_LOCALE.saved_locale()=="ko" else "English"), "Back"]
 	if panel_name == "confirm":
 		return ["Back"]
 	if panel_name == "recovery":
@@ -185,6 +342,8 @@ func activate(index: int) -> void:
 		elif index == 1:
 			reduced = not reduced
 			save_settings()
+		elif index == 2:
+			OPENING_LOCALE.select_locale("en" if OPENING_LOCALE.saved_locale()=="ko" else "ko",not test_mode)
 		else:
 			switch_panel("main")
 	elif panel_name == "confirm":
@@ -215,7 +374,7 @@ func activate(index: int) -> void:
 					_launch("empty")
 	queue_redraw()
 
-func _launch(expected: String) -> void:
+func _launch(expected: String, legacy_qa: bool = false) -> void:
 	if launching:
 		return
 	var actual := probe()
@@ -225,6 +384,7 @@ func _launch(expected: String) -> void:
 		message = "Save status changed. Please choose again."
 		return
 	launching = true
+	launch_opening = actual == "empty" and not legacy_qa
 	if is_instance_valid(music):
 		music.stop()
 	# Finish the input dispatch while this scene is still attached to the tree.
@@ -233,8 +393,8 @@ func _launch(expected: String) -> void:
 func _finish_launch() -> void:
 	if not is_inside_tree():
 		return
-	# STEP 02 is locked. Bridge only to the existing flight baseline; no opening or world changes.
-	var error := get_tree().change_scene_to_file("res://flight.tscn")
+	# New journeys show the opening; Continue and legacy QA retain flight.
+	var error := get_tree().change_scene_to_file("res://opening.tscn" if launch_opening else "res://flight.tscn")
 	if error != OK:
 		launching = false
 		message = "Journey could not be opened. Your save is untouched."
@@ -322,6 +482,10 @@ func pointer(id: int, down: bool, p: Vector2) -> void:
 	get_viewport().set_input_as_handled()
 
 func _process(dt: float) -> void:
+	if resize_delay >= 0.0:
+		resize_delay -= dt
+		if resize_delay < 0.0:
+			select_hq()
 	if not reduced:
 		elapsed = fmod(elapsed+dt,120.0)
 		queue_redraw()
@@ -357,7 +521,8 @@ func _draw() -> void:
 		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
-	cover(LANDSCAPE if wide else PORTRAIT,sz)
+	if background != null:
+		cover(background,sz)
 	shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.
