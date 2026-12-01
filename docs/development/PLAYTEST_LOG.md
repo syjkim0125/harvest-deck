@@ -12,3 +12,5 @@
 | 2026-12-01 | STEP 01 | [PR #40](https://github.com/syjkim0125/harvest-deck/pull/40) / 2cb7ef85465211a9b20007987303e46fb3fe437a | [CI 46559192760](https://github.com/syjkim0125/harvest-deck/actions/runs/46559192760) 진행 중; 원본 파생 에셋 해시 확인, 렌더·브라우저 미확인 | 없음 | 미실시 | 기존 PR 검증/수정, 통과 후 병합·배포 검토 |
 
 | 2026-12-01 | STEP 01 wallpaper #3 trial | [PR #40](https://github.com/syjkim0125/harvest-deck/pull/40) / 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 | [CI 46569188221](https://github.com/syjkim0125/harvest-deck/actions/runs/46569188221) 진행 중; 이전 B-3 head CI 통과 | 미배포 | 3번 시안 시험 적용 요청, 최종 수용 아님 | exact-head 검증 후 병합 및 공개 SHA 확인 |
+
+| 2026-12-01 | STEP 01 wallpaper #3 | PR #40 / 11fa7507c7f9ef7cbcb17c38433a60de6c04f5d3 | CI 46569188221 성공, 실제 가로/세로 및 Chromium 캡처 확인 | main f646a087ff40c0b9a3b2120fcaa294ad56607090 / [배포 46570043927](https://github.com/syjkim0125/harvest-deck/actions/runs/46570043927) 진행 중 | 일반 실행 타이틀 항상 표시 요청, 사용자 수용 미완료 | 공개 SHA 확인 후 플레이 검증 |
