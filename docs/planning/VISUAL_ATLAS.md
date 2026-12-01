@@ -710,3 +710,8 @@ C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예
 ![시간 흐름](visuals/157-ship-world-time.svg)
 
 C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d157).
+
+## D158 — 함선 턴제 전투 화면·조작과 연출
+![전투 화면](visuals/158-ship-combat-ui.svg)
+
+C 방향 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d158).

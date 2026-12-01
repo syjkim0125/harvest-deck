@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 157건 / 미결 D158. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 158건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 426건: 검색 문구 확인 398건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 429건: 검색 문구 확인 401건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -561,4 +561,9 @@
 ## D155
 - [D155-IMG01](REFERENCE_GALLERY.md#d155-img01) · `enormous ancient alien capital spaceship with glowing exposed energy core hand painted 2d science fiction game boss concept art` — 문구 확인; 원본 미확보.
 - [D155-IMG02](REFERENCE_GALLERY.md#d155-img02) · `tiny explorer spaceship facing gigantic heavily armored space battleship colorful painterly science fiction game concept art` — 문구 확인; 원본 미확보.
+
+## D158
+- [D158-IMG01](REFERENCE_GALLERY.md#d158-img01) · `Cobalt Core spaceship turn based deckbuilding combat cards gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D158-IMG02](REFERENCE_GALLERY.md#d158-img02) · `FTL Faster Than Light spaceship combat detailed crew rooms power management gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D158-IMG03](REFERENCE_GALLERY.md#d158-img03) · `beautiful hand painted 2d science fiction spaceship duel colorful nebula side view indie game concept art` — 문구 확인; 원본 미확보.
 

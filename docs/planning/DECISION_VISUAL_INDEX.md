@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 157건 / 미결 D158. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 158건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -909,7 +909,8 @@
 - 자체 설명 도식: [SVG-D157: 전술 판단 시간과 게임 내 시간 분리 및 실제 항해 복귀](visuals/157-ship-world-time.svg). 실제 아트 아님.
 
 ## D158
-**함선 턴제 전투 화면·조작과 연출** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d158).
+**C. 읽기 쉬운 전장·손패·행동 예고 + 맥락별 정보·제한적 지휘와 짧고 명확한 타격 피드백** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d158).
 
-- 연결 개별 자료 없음; 이전 원문 미확보.
+- 자체 설명 도식: [SVG-D158: 읽기 쉬운 함선 턴제 전장·손패·의도 및 전술 효과 미리보기](visuals/158-ship-combat-ui.svg). 실제 아트 아님.
+- 대화 이미지: [D158-IMG01](REFERENCE_GALLERY.md#d158-img01) A안 카드 중심 전투 비교 · [D158-IMG02](REFERENCE_GALLERY.md#d158-img02) B안 상세 관리 비교 · [D158-IMG03](REFERENCE_GALLERY.md#d158-img03) C안 회화적 전장 설명 예시.
 
