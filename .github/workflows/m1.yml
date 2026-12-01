@@ -2,10 +2,10 @@ name: Void Caravan M1
 on:
   pull_request:
     branches: [main]
-    paths: ["game/**", ".github/workflows/m1.yml"]
+    paths: ["game/**", "art-masters/title/**", ".github/workflows/m1.yml"]
   push:
     branches: [main]
-    paths: ["game/**", ".github/workflows/m1.yml"]
+    paths: ["game/**", "art-masters/title/**", ".github/workflows/m1.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,11 +29,20 @@ jobs:
           curl -fL --retry 3 -o /tmp/templates.tpz https://github.com/godotengine/godot-builds/releases/download/4.6.3-stable/Godot_v4.6.3-stable_export_templates.tpz
           mkdir -p "$HOME/.local/share/godot/export_templates/4.6.3.stable"
           unzip -j -q /tmp/templates.tpz 'templates/web*' -d "$HOME/.local/share/godot/export_templates/4.6.3.stable"
+      - name: Build and verify lossless title tiers
+        timeout-minutes: 6
+        run: |
+          mkdir -p build/title-hq
+          touch build/.gdignore
+          python3 -m venv /tmp/void-title-venv
+          /tmp/void-title-venv/bin/pip install Pillow==12.3.0
+          /tmp/void-title-venv/bin/python tools/build_title_hq.py --source ../art-masters/title/wallpaper03.webp --out build/title-hq
       - name: Import, test, run
         run: |
           godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/godot-import.log; then exit 1; fi
           godot --headless --script tests/test_title.gd
+          godot --headless --script tests/test_title_hq.gd
           godot --headless --script tests/test_world.gd
           godot --headless --script tests/test_surface.gd
           godot --headless --script tests/test_landing_input.gd
@@ -243,6 +252,8 @@ jobs:
           mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
           printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
+          cp -r build/title-hq build/web/title-hq
+          test -s build/web/title-hq/manifest.json
           test -s "build/web/game-$GITHUB_SHA.wasm"
           test -s "build/web/game-$GITHUB_SHA.pck"
           du -h "build/web/game-$GITHUB_SHA.pck"
@@ -259,6 +270,16 @@ jobs:
         with:
           name: web-landing-smoke
           path: game/build/web-smoke/
+      - name: Verify responsive title HQ delivery and DPR
+        timeout-minutes: 12
+        run: node tests/web_title_hq.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: title-hq-qa
+          path: |
+            game/build/title-hq/manifest.json
+            game/build/title-hq-qa/
       - name: Package source
         run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn flight.tscn export_presets.cfg README.md art src tests
       - uses: actions/upload-artifact@v4

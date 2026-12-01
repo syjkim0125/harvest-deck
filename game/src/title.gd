@@ -1,7 +1,10 @@
 extends Control
 ## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
-const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
-const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
+const TITLE_ART = preload("res://src/title_art.gd")
+var title_art: Node
+var background: Texture2D
+var first_draw_reported: bool = false
+var qa_hq_off: bool = false
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
@@ -85,6 +88,7 @@ func _ready() -> void:
 		# Preserve explicit legacy landing regression harness. Normal launches never bypass the title.
 		var query := str(JavaScriptBridge.eval("window.location.search", true)).trim_prefix("?").split("&")
 		report_qa = query.has("titleqa=1")
+		qa_hq_off = report_qa and query.has("hq=off")
 		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
 		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
@@ -98,9 +102,28 @@ func _ready() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = -14.0
 	add_child(music)
-	get_viewport().size_changed.connect(queue_redraw)
+	title_art = TITLE_ART.new()
+	title_art.enabled = not test_mode and not qa_hq_off
+	title_art.artwork_changed.connect(artwork_changed)
+	title_art.status_changed.connect(art_status)
+	add_child(title_art)
+	get_viewport().size_changed.connect(title_size_changed)
+	title_size_changed()
 	report()
 	queue_redraw()
+
+func title_size_changed() -> void:
+	if is_instance_valid(title_art):
+		title_art.update_layout(get_viewport_rect().size)
+	queue_redraw()
+
+func artwork_changed(tex: Texture2D, _wide: bool) -> void:
+	background = tex
+	queue_redraw()
+
+func art_status(status: String, tier: String) -> void:
+	if report_qa:
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(status)+");window.document.documentElement.setAttribute('data-title-tier',"+JSON.stringify(tier)+")",true)
 
 func report() -> void:
 	if report_qa:
@@ -357,7 +380,11 @@ func _draw() -> void:
 		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
-	cover(LANDSCAPE if wide else PORTRAIT,sz)
+	if background != null:
+		cover(background,sz)
+	if report_qa and not first_draw_reported:
+		first_draw_reported = true
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-first-ms',String(window.performance.now()))",true)
 	shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.
