@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 144건 / 미결 D145. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 145건 / 미결 D146. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 381건: 검색 문구 확인 353건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 384건: 검색 문구 확인 356건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -498,4 +498,9 @@
 - [D144-IMG05](REFERENCE_GALLERY.md#d144-img05) · `Cobalt Core multiple crew members character selection deckbuilding cards gameplay screenshot` — 문구 확인; 원본 미확보.
 - [D144-IMG06](REFERENCE_GALLERY.md#d144-img06) · `Across the Obelisk party character deck cards deckbuilding gameplay screenshot` — 문구 확인; 원본 미확보.
 - [D144-IMG07](REFERENCE_GALLERY.md#d144-img07) · `FTL Faster Than Light ship equipment weapons augmentations customization gameplay screenshot` — 문구 확인; 원본 미확보.
+
+## D145
+- [D145-IMG01](REFERENCE_GALLERY.md#d145-img01) · `hand painted science fiction spaceship damaged engine smoke sparks machinery game concept art` — 문구 확인; 원본 미확보.
+- [D145-IMG02](REFERENCE_GALLERY.md#d145-img02) · `damaged spaceship laser turret broken sci fi weapon module sparks painterly game concept art` — 문구 확인; 원본 미확보.
+- [D145-IMG03](REFERENCE_GALLERY.md#d145-img03) · `cute injured astronaut spaceship crew resting medical bay hand painted science fiction RPG concept art` — 문구 확인; 원본 미확보.
 

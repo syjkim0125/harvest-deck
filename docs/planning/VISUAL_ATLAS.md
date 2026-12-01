@@ -645,3 +645,8 @@ C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정
 ![카드 출처와 공용 덱](visuals/144-ship-deck-ownership.svg)
 
 C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d144).
+
+## D145 — 함선 전투의 손패 순환과 비활성 카드
+![함선 손패 순환](visuals/145-ship-hand-circulation.svg)
+
+C 구조 승인. 이전 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d145).
