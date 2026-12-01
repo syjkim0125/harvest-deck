@@ -2,13 +2,13 @@
 
 > CR-01 (2026-11-30): 하데스·압솔룸 및 기존 실시간 액션 HUD/조작 참고는 현재 전투 구현 기준에서 제외. 일반 타격 피드백 연구만 제한적으로 참고. 새로운 턴제 전투는 GDD CR-01의 레퍼런스 기준. 과거 출처·원본 상태 기록은 보존. REF-20/40은 역사 자료로 이동. REF-18은 항해 공간의 방향·거리·실루엣만 참고하며 실시간 공격·범위·회피·HUD 설계 근거로 사용하지 않는다.
 
-> 승인 135건 / 미결 D136. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 136건 / 미결 D137. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
-[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 137개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
+[결정별 찾아보기](DECISION_VISUAL_INDEX.md) · [자체 도식 138개](VISUAL_ATLAS.md) · [복구 대기](VISUAL_RECOVERY_QUEUE.md).
 
-외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 327건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
+외부 URL 48개 중 실제 화면과 참고 목적 재검토 통과 20개만 표시. 제외 자료는 역사 기록이며 개발 참고 금지. 원본 파일·권리·과거 이미지 동일성 미확인. 대화 검색 기록 334건은 이미지가 아님. 사용자 선호는 최종 아트 승인 아님.
 
 ## 사용자 제공 원본 캡처 (1건)
 
@@ -1309,6 +1309,26 @@ Shadow of War 재조우. [D114](DECISION_VISUAL_INDEX.md#d114) · [당시 예시
 
 ### D135-IMG04
 외계 숲 조우 예시. [D135](DECISION_VISUAL_INDEX.md#d135) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d135) · [검색 기록](CHAT_IMAGE_INDEX.md#d135). 원본/캡처 미확보.
+### D136-IMG01
+배경 중심 전장 비교. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG02
+세밀한 환경 상호작용 비교. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG03
+환경 위험 예고와 활용. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG04
+빙하 행성 예시. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG05
+화산 행성 예시. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG06
+포자 행성 예시. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
+
+### D136-IMG07
+정거장 예시. [D136](DECISION_VISUAL_INDEX.md#d136) · [당시 예시](EXAMPLE_ARCHIVE.md#example-d136) · [검색 기록](CHAT_IMAGE_INDEX.md#d136). 원본/캡처 미확보.
 
 ## 공식 미디어
 - **Absolum**: [공식/PR](https://www.dotemu.com/PressKit/project/Games/Absolum) · [압축파일](https://www.dotemu.com/PressKit/cache/Games/Absolum/images.zip) — 공식 이미지 ZIP 링크 확인; 웹 다운로드 403.

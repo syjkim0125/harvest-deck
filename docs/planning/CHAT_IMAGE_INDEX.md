@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 135건 / 미결 D136. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 136건 / 미결 D137. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 327건: 검색 문구 확인 299건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 334건: 검색 문구 확인 306건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -428,4 +428,13 @@
 - [D135-IMG02](REFERENCE_GALLERY.md#d135-img02) · `Divinity Original Sin 2 tactical combat high ground environmental positioning gameplay` — 문구 확인; 원본 미확보.
 - [D135-IMG03](REFERENCE_GALLERY.md#d135-img03) · `Persona 5 Royal enemy ambush battle encounter first strike gameplay` — 문구 확인; 원본 미확보.
 - [D135-IMG04](REFERENCE_GALLERY.md#d135-img04) · `painterly fantasy science fiction RPG alien forest bioluminescent plants adorable alien creatures explorers mysterious atmospheric landscape` — 문구 확인; 원본 미확보.
+
+## D136
+- [D136-IMG01](REFERENCE_GALLERY.md#d136-img01) · `Slay the Spire forest battlefield combat gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D136-IMG02](REFERENCE_GALLERY.md#d136-img02) · `Divinity Original Sin 2 combat elemental surfaces fire poison electrified water gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D136-IMG03](REFERENCE_GALLERY.md#d136-img03) · `Into the Breach environmental hazards lightning ice lava tactical combat gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D136-IMG04](REFERENCE_GALLERY.md#d136-img04) · `Vanillaware inspired hand painted science fiction alien ice cavern glowing blue crystals fantasy RPG landscape` — 문구 확인; 원본 미확보.
+- [D136-IMG05](REFERENCE_GALLERY.md#d136-img05) · `hand painted fantasy science fiction volcanic alien planet lava cavern glowing red orange RPG environment` — 문구 확인; 원본 미확보.
+- [D136-IMG06](REFERENCE_GALLERY.md#d136-img06) · `beautiful painterly bioluminescent alien mushroom forest colorful cute fantasy game environment` — 문구 확인; 원본 미확보.
+- [D136-IMG07](REFERENCE_GALLERY.md#d136-img07) · `painterly science fiction abandoned space station interior electrical machinery blue atmospheric game background` — 문구 확인; 원본 미확보.
 

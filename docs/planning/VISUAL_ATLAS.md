@@ -600,3 +600,8 @@ C 구조 승인. 이전 그래프 및 상호작용 예시를 정적 도식으로
 ![조우 방식 비교](visuals/135-encounter-entry.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d135).
+
+## D136 — 전투 환경과 지형 활용
+![환경 전술 비교](visuals/136-battlefield-environment.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d136).
