@@ -2,7 +2,7 @@
 
 > CR-01 (2026-11-30): 이전 실시간 전투 관련 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108의 시각 자료는 과거 비교 및 비상충 연출 원리 참고에 한정. 전투 규칙·UI의 현재 기준은 [GDD](../LIVING_GALAXY_VISION.md) 및 CR-01. 원래 색인 항목은 역사 기록으로 유지.
 
-> 승인 137건 / 미결 D138. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 138건 / 미결 D139. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
 [재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
 
@@ -794,7 +794,13 @@
 - 대화 이미지: [D137-IMG01](REFERENCE_GALLERY.md#d137-img01) 생명체 가족 · [D137-IMG02](REFERENCE_GALLERY.md#d137-img02) 공생 생명체 · [D137-IMG03](REFERENCE_GALLERY.md#d137-img03) 우주 해적단 · [D137-IMG04](REFERENCE_GALLERY.md#d137-img04) 기계 군집.
 
 ## D138
-**강력한 적과 보스 조우** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d138).
+**C. 세계 맥락에 기반한 고유 적 + 읽기 쉬운 단계적 전술 변화 + 다양한 준비·해결 경로** — 구조 승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d138).
+
+- 자체 설명 도식: [SVG-D138: 세계 맥락별 보스와 단계·대응 경로 비교](visuals/138-contextual-boss-encounters.svg). 실제 아트 아님.
+- 대화 이미지: [D138-IMG01](REFERENCE_GALLERY.md#d138-img01) 높은 능력치 중심 비교 · [D138-IMG02](REFERENCE_GALLERY.md#d138-img02) 고유 기믹 비교 · [D138-IMG03](REFERENCE_GALLERY.md#d138-img03) 생태 기반 조우 · [D138-IMG04](REFERENCE_GALLERY.md#d138-img04) 고대 생태계 수호자 · [D138-IMG05](REFERENCE_GALLERY.md#d138-img05) 해적 지휘관 · [D138-IMG06](REFERENCE_GALLERY.md#d138-img06) 고대 방어 기계 · [D138-IMG07](REFERENCE_GALLERY.md#d138-img07) 우주 거대 생명체 · [D138-IMG08](REFERENCE_GALLERY.md#d138-img08) 숲 수호자 전술 예시.
+
+## D139
+**턴제 전투 화면과 카드 조작** — 미승인. [상세 예시](EXAMPLE_ARCHIVE.md#example-d139).
 
 - 연결 개별 자료 없음; 이전 원문 미확보.
 

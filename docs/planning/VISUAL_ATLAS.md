@@ -610,3 +610,8 @@ C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아
 ![생태적 적 무리와 협력](visuals/137-ecological-enemy-groups.svg)
 
 C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d137).
+
+## D138 — 강력한 적과 보스 조우
+![보스 단계별 전술 대응](visuals/138-contextual-boss-encounters.svg)
+
+C 구조 승인. 이전 상호작용 예시의 정적 재구성; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d138).

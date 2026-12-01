@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 137건 / 미결 D138. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 138건 / 미결 D139. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 338건: 검색 문구 확인 310건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 346건: 검색 문구 확인 318건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -443,4 +443,14 @@
 - [D137-IMG02](REFERENCE_GALLERY.md#d137-img02) · `cute alien symbiotic creatures bioluminescent mushroom forest fantasy creature concept art` — 문구 확인; 원본 미확보.
 - [D137-IMG03](REFERENCE_GALLERY.md#d137-img03) · `stylized painterly science fiction space pirate crew colorful character concept art` — 문구 확인; 원본 미확보.
 - [D137-IMG04](REFERENCE_GALLERY.md#d137-img04) · `cute science fiction robots maintenance repair drone squad colorful painted game concept art` — 문구 확인; 원본 미확보.
+
+## D138
+- [D138-IMG01](REFERENCE_GALLERY.md#d138-img01) · `Slay the Spire giant boss Guardian combat gameplay screenshot` — 문구 확인; 원본 미확보.
+- [D138-IMG02](REFERENCE_GALLERY.md#d138-img02) · `Darkest Dungeon boss fight Shambler tentacle tactical combat gameplay` — 문구 확인; 원본 미확보.
+- [D138-IMG03](REFERENCE_GALLERY.md#d138-img03) · `Monster Hunter World ancient forest large monster environmental encounter gameplay` — 문구 확인; 원본 미확보.
+- [D138-IMG04](REFERENCE_GALLERY.md#d138-img04) · `enormous ancient gentle moss covered alien forest guardian creature tiny explorers beautiful hand painted fantasy game concept art` — 문구 확인; 원본 미확보.
+- [D138-IMG05](REFERENCE_GALLERY.md#d138-img05) · `colorful hand painted science fiction space pirate captain alien commander fantasy game character concept art` — 문구 확인; 원본 미확보.
+- [D138-IMG06](REFERENCE_GALLERY.md#d138-img06) · `ancient giant abandoned alien mechanical guardian robot glowing core painterly science fiction fantasy boss concept art` — 문구 확인; 원본 미확보.
+- [D138-IMG07](REFERENCE_GALLERY.md#d138-img07) · `giant mysterious cosmic jellyfish creature glowing stars purple nebula hand painted fantasy science fiction creature art` — 문구 확인; 원본 미확보.
+- [D138-IMG08](REFERENCE_GALLERY.md#d138-img08) · `huge adorable ancient moss covered horned forest spirit glowing eyes bioluminescent alien woodland painterly fantasy game boss battle environment` — 문구 확인; 원본 미확보.
 
