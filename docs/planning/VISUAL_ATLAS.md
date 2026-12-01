@@ -690,3 +690,8 @@ C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예
 ![환경 효과](visuals/153-ship-environment.svg)
 
 C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d153).
+
+## D154 — 함선 적 구성과 조우 다양성
+![적 구성](visuals/154-ship-enemy-diversity.svg)
+
+C 구조 승인. 신규 설명 도식; 수치·UI·아트 미확정. [상세 예시](EXAMPLE_ARCHIVE.md#example-d154).

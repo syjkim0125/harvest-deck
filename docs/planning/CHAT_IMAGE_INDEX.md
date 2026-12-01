@@ -1,8 +1,8 @@
 # 대화 이미지 검색 기록
 
-> 승인 153건 / 미결 D154. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
+> 승인 154건 / 미결 D155. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-총 420건: 검색 문구 확인 392건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
+총 424건: 검색 문구 확인 396건, 재구성 또는 정확한 원문 미검증 28건. 실제 이미지/생성 프롬프트/확정 출처 아님.
 
 ## D19
 - [D19-IMG01](REFERENCE_GALLERY.md#d19-img01) · `Zelda breath of the wild vast open world landscape mountain forest village exploration gameplay` — 원문 미검증; 원본 미확보.
@@ -551,4 +551,10 @@
 - [D153-IMG05](REFERENCE_GALLERY.md#d153-img05) · `purple blue mysterious dense nebula painterly science fiction spaceship game background` — 문구 확인; 원본 미확보.
 - [D153-IMG06](REFERENCE_GALLERY.md#d153-img06) · `giant glowing orange sun solar flare small spaceship painterly science fiction game environment` — 문구 확인; 원본 미확보.
 - [D153-IMG07](REFERENCE_GALLERY.md#d153-img07) · `abandoned spaceship graveyard wreckage floating in colorful deep space painted indie game environment` — 문구 확인; 원본 미확보.
+
+## D154
+- [D154-IMG01](REFERENCE_GALLERY.md#d154-img01) · `cute stylized small red pirate raider spaceship hand painted 2d science fiction game concept art isolated` — 문구 확인; 원본 미확보.
+- [D154-IMG02](REFERENCE_GALLERY.md#d154-img02) · `stylized heavy armored military blue gray spaceship painterly 2d science fiction game concept art` — 문구 확인; 원본 미확보.
+- [D154-IMG03](REFERENCE_GALLERY.md#d154-img03) · `mysterious ancient alien biomechanical green glowing spaceship organic painterly 2d concept art` — 문구 확인; 원본 미확보.
+- [D154-IMG04](REFERENCE_GALLERY.md#d154-img04) · `ancient autonomous robotic drone spaceship yellow glowing mechanical stylized painterly 2d game art` — 문구 확인; 원본 미확보.
 
