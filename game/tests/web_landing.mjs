@@ -39,6 +39,11 @@ try{
   await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await state('title:empty:main');
   await pixels('title-portrait');
+  await page.waitForFunction(()=>document.documentElement.dataset.titleQuality?.startsWith('ready:mobile'),{},{timeout:60000});
+  await pixels('title-portrait-hq');
+  const hqRequests=await page.evaluate(()=>performance.getEntriesByType('resource').filter(x=>x.name.includes('/title-hq/')).map(x=>({url:x.name,transfer:x.transferSize,duration:x.duration})));
+  if(hqRequests.some(x=>x.url.includes('/desktop')))throw Error('mobile loaded desktop HQ');
+  console.log('TITLE HQ mobile',JSON.stringify(hqRequests));
   await tap(240,685); await state('title:empty:settings');
   await page.keyboard.press('Escape'); await state('title:empty:main');
   await tap(240,618);
@@ -61,6 +66,16 @@ try{
   await tap(240,525);await state('practice:false:');await pixels('practice');
   await tap(440,40);await state('practice:true:');
   await tap(240,576);await state('moon:false:');await pixels('return');
+  const desktop=await browser.newContext({viewport:{width:1920,height:1080},deviceScaleFactor:2});
+  const dp=await desktop.newPage();
+  await dp.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await dp.waitForFunction(()=>document.documentElement.dataset.titleQuality?.startsWith('ready:desktop'),{},{timeout:60000});
+  const metrics=await dp.evaluate(()=>{const c=document.querySelector('canvas'),r=c.getBoundingClientRect();return {dpr:devicePixelRatio,physical:[c.width,c.height],css:[r.width,r.height],quality:document.documentElement.dataset.titleQuality,resources:performance.getEntriesByType('resource').filter(x=>x.name.includes('/title-hq/')).map(x=>({url:x.name,transfer:x.transferSize,duration:x.duration}))}});
+  console.log('RETINA TITLE',JSON.stringify(metrics));
+  if(metrics.resources.some(x=>x.url.includes('/mobile')))throw Error('desktop loaded mobile HQ');
+  if(metrics.physical[0]<metrics.css[0]*1.9)throw Error('Retina canvas resolution insufficient');
+  await dp.locator('canvas').screenshot({path:'build/web-smoke/title-retina.png'});
+  await desktop.close();
   if(errors.length)throw Error(errors.join('\n'));
   console.log('WEB LANDING SMOKE PASS: landing, reload, practice, original voyage restored');
 }catch(e){

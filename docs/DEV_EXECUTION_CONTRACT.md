@@ -24,3 +24,6 @@ CR-01은 D01/D09/D13/D18/D20–23/D54–59/D91/D93/D98/D101/D106/D108 중 실시
 - Wildfrost: https://store.steampowered.com/app/1811990/Wildfrost/ — 동료의 카드 기반 성장과 커스터마이징.
 이전 채팅에 표시된 원본 이미지의 정확한 URL/바이트는 미확보; 검색 문구를 복구 완료로 표시하지 말고 신규 참고와 분리한다. 원작 UI/캐릭터/카드/에셋 복제 금지.
 CR-01 전투 개발은 STEP 09 승인 후 별도 브랜치에서 진행. 기존 액션 캠페인 추가 회차 중단. 매시간 개발은 현재 승인 단계만. 승인된 방향만 확정, 기술 검증과 인간 재미를 구분.
+
+## ASSET-QUALITY-01 (2026-12-01)
+Mandatory for all future art production and asset integration: [common asset quality and delivery guidelines](ASSET_QUALITY_GUIDELINES.md). Current approved step gate remains unchanged.

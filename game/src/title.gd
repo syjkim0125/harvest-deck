@@ -2,6 +2,13 @@ extends Control
 ## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
 const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
 const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
+var hq_texture: ImageTexture
+var hq_key: String = ""
+var hq_request: HTTPRequest
+var hq_generation: int = 0
+var hq_attempted: String = ""
+var hq_status: String = "fallback"
+var hq_start_ms: int = 0
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
@@ -98,7 +105,68 @@ func _ready() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = -14.0
 	add_child(music)
-	get_viewport().size_changed.connect(queue_redraw)
+	get_viewport().size_changed.connect(_title_resized)
+	if OS.has_feature("web") and not test_mode:
+		call_deferred("_request_hq")
+	report()
+	queue_redraw()
+
+func _title_resized() -> void:
+	queue_redraw()
+	if OS.has_feature("web") and not test_mode:
+		call_deferred("_request_hq")
+
+static func quality_key(physical: Vector2, wide: bool) -> String:
+	if wide:
+		return "desktop" if physical.x > 2560.0 or physical.y > 1440.0 else "desktop-2k"
+	return "mobile" if physical.x > 768.0 or physical.y > 1366.0 else "mobile-1x"
+
+func _request_hq() -> void:
+	if launching or not is_inside_tree():
+		return
+	var sz := get_viewport_rect().size
+	var physical := Vector2(get_window().size)
+	var key := quality_key(physical,is_wide(sz))
+	if key == hq_attempted:
+		return
+	hq_attempted = key
+	hq_key = key
+	hq_texture = null
+	hq_status = "loading"
+	hq_generation += 1
+	var generation := hq_generation
+	if is_instance_valid(hq_request):
+		hq_request.cancel_request()
+		hq_request.queue_free()
+	hq_request = HTTPRequest.new()
+	hq_request.timeout = 35.0
+	hq_request.body_size_limit = 12000000
+	add_child(hq_request)
+	var base := str(JavaScriptBridge.eval("new URL('.',window.location.href).href",true))
+	var asset_version := str(JavaScriptBridge.eval("(()=>{let s=[...document.scripts].find(s=>/game-[a-f0-9]+[.]js$/.test(s.src));return s?s.src.match(/game-([a-f0-9]+)[.]js$/)[1]:''})()",true))
+	if asset_version.is_empty() or asset_version == "<null>":
+		hq_status = "fallback"
+		return
+	hq_start_ms = Time.get_ticks_msec()
+	hq_request.request_completed.connect(_hq_finished.bind(generation,key))
+	var err := hq_request.request(base+"title-hq/"+asset_version+"/"+key+".webp")
+	if err != OK:
+		hq_status = "fallback"
+	report()
+
+func _hq_finished(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray, generation: int, key: String) -> void:
+	if generation != hq_generation or launching:
+		return
+	if result == HTTPRequest.RESULT_SUCCESS and response_code == 200:
+		var im := Image.new()
+		if im.load_webp_from_buffer(body) == OK:
+			hq_texture = ImageTexture.create_from_image(im)
+			hq_status = "ready"
+			print("TITLE HQ ",key," ",im.get_size()," bytes=",body.size()," ms=",Time.get_ticks_msec()-hq_start_ms)
+		else:
+			hq_status = "fallback"
+	else:
+		hq_status = "fallback"
 	report()
 	queue_redraw()
 
@@ -106,6 +174,7 @@ func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-quality',"+JSON.stringify(hq_status+":"+hq_key)+")",true)
 
 func save_settings() -> void:
 	if test_mode:
@@ -353,11 +422,12 @@ func shade(sz: Vector2,wide: bool) -> void:
 		gradient_quad(Rect2(0,0,sz.x,sz.y*0.32),top,top,clear,clear)
 
 func _draw() -> void:
-	if report_qa:
-		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
-	cover(LANDSCAPE if wide else PORTRAIT,sz)
+	var background: Texture2D = LANDSCAPE if wide else PORTRAIT
+	if is_instance_valid(hq_texture) and hq_key.begins_with("desktop") == wide:
+		background = hq_texture
+	cover(background,sz)
 	shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.

@@ -141,3 +141,6 @@ D91 승인: 기본은 중간 거리 + 상황별 부드러운 가변 줌. 우주 
 
 ## 플레이 피드백 기반 제작 기준 — CR-01 적용
 [재미 중심 상세 설계와 시각 자료](planning/FUN_FIRST_DESIGN_STUDY.md): 전투 캐릭터 전신의 준비·가속·접촉·피격·회복 포즈, 방향·무게·기준점 일관성, 실제 접촉 기준 사운드/VFX/국소 정지 동기화, 빗맞음 대비, 접근성 및 반응성. 실제 시트/연속 렌더와 같은 적 A/B 검증. 탐험의 시각적 위계는 장식이 아니라 랜드마크·부분 정보·가림·위험·도구를 통한 선택과 결과에 연결; 동료와 시설의 사용·운반·작업 결과는 실제 상태가 읽히도록 한다. REF-39~46은 관찰용 보충 이미지이며 기존 Vanillaware 회화적 표현/Kindchenschema와 D90/D103/D105/D106 유지, 픽셀/원작 복제·최종 디자인 승인 아님.
+
+## Technical art delivery
+Follow mandatory [ASSET-QUALITY-01](ASSET_QUALITY_GUIDELINES.md) for every future asset; preserve approved art identity.

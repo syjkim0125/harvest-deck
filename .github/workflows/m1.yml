@@ -239,6 +239,8 @@ jobs:
         run: |
           mkdir -p build/web
           touch build/.gdignore
+          python3 -m pip install --user Pillow==11.3.0 --break-system-packages
+          python3 tools/build_title_assets.py "build/web/title-hq/$GITHUB_SHA"
           godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
           mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
           printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
@@ -260,7 +262,7 @@ jobs:
           name: web-landing-smoke
           path: game/build/web-smoke/
       - name: Package source
-        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn flight.tscn export_presets.cfg README.md art src tests
+        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn flight.tscn export_presets.cfg README.md art src tests tools
       - uses: actions/upload-artifact@v4
         with:
           name: void-caravan-godot
