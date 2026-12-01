@@ -53,6 +53,13 @@ var paused := false
 var test_mode := false
 
 func _ready() -> void:
+	# Preserve the baseline gameplay viewport; title alone expands to landscape.
+	if not test_mode:
+		get_tree().root.content_scale_aspect = Window.CONTENT_SCALE_ASPECT_KEEP
+		var title_cfg := ConfigFile.new()
+		if FileAccess.file_exists("user://title_settings.cfg") and title_cfg.load("user://title_settings.cfg") == OK:
+			muted = bool(title_cfg.get_value("audio","muted",false))
+			reduce_motion = bool(title_cfg.get_value("accessibility","reduced_motion",false))
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 319

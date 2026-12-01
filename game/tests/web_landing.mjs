@@ -36,6 +36,12 @@ async function touch(type,x,y){
 }
 async function tap(x,y){await touch('touchStart',x,y);await touch('touchEnd',x,y);}
 try{
+  await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await state('title:empty:main');
+  await pixels('title-portrait');
+  await page.keyboard.press('ArrowDown'); await page.keyboard.press('Enter');
+  await state('title:empty:settings');
+  await page.keyboard.press('Escape'); await state('title:empty:main');
   await page.goto(base+'?qa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await state('flight:');
   if((await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
@@ -48,6 +54,11 @@ try{
   await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'});await state('moon:');
   await pixels('saved-landing');
+  await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await state('title:valid:main');
+  await page.keyboard.press('ArrowDown'); await page.keyboard.press('Enter'); await state('title:valid:confirm');
+  await page.keyboard.press('Escape'); await state('title:valid:main');
+  await page.goto(base+'?qa=1',{waitUntil:'domcontentloaded',timeout:60000}); await state('moon:');
   if(!(await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await state('moon:true:');
   await tap(240,525);await state('practice:false:');await pixels('practice');
