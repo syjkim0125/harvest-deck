@@ -1,5 +1,9 @@
 # 현재 개발 위치
 
+## 2026-12-03 캐릭터 디자인 필수 확인
+[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 원문 편입 대기. 기존 승인 및 DEV 게이트 유지.
+
+
 ## GDD v1.0 개발 인계 (2026-12-01)
 - IR-05 C 승인으로 핵심 기획 D01–D158 + IR-01–05 + CR-01 기준선 확정. [필수 인계 문서](GDD_V1_HANDOFF.md) · [통합 GDD](../LIVING_GALAXY_VISION.md) · [통합 검토](../planning/INTEGRATION_REVIEW.md).
 - 기존 순차 개발 승인/잠금 및 DEV-010 제한적 feature 구현 예외 유지. 이 인계는 단계 진입/PR 병합/배포/실제 플레이 통과를 승인하지 않는다. 아래 상태 기록과 실제 PR/CI/공개 SHA를 매번 재확인.

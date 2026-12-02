@@ -1,5 +1,9 @@
 # VOID CARAVAN
 
+## Design session entrypoint
+Read [AGENTS.md](AGENTS.md) at the start of every new repository session. Character, creature, expression, animation and pixel-art work must follow the [character design entrypoint](docs/design-system/CHARACTER_DESIGN_GUIDELINES.md).
+
+
 Living-galaxy SF sandbox RPG: real-time navigation/exploration and **party-based turn-based deckbuilding combat (CR-01)**. The old action combat is rejected and archived; current combat development follows the approved GDD.
 
 - [Approved GDD](docs/LIVING_GALAXY_VISION.md)

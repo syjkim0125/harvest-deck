@@ -1,4 +1,8 @@
 # VOID CARAVAN — Design System v1.0 기획 (승인 방향 확정)
+
+## 2026-12-03 캐릭터 디자인 필수 확인
+[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 원문 편입 대기. 기존 승인 및 DEV 게이트 유지.
+
 2026-12-01. [GDD v1.0](../LIVING_GALAXY_VISION.md) / [아트 방향](../ART_DIRECTION.md) / [에셋 표준](../development/ART_ASSET_PIPELINE.md) / [개발 인계](../development/GDD_V1_HANDOFF.md) 유지.
 이 문서는 기획 진입점. 기존 승인 타이틀/아트를 임의 수정하거나 DEV-POLICY-01 단계/승인 범위를 변경하지 않는다.
 | ID | 영역 | 상태 |

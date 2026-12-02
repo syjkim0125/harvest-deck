@@ -1,0 +1,17 @@
+# VOID CARAVAN — repository instructions
+
+Read this file at the start of every repository session, including design-only work. Do not rely on previous chats. Latest explicit user authorization, GDD and DEV gates govern scope; this file does not authorize implementation, merge, deployment or STEP progression.
+
+## Startup
+Read [development resume](docs/development/SESSION_RESUME.md), [planning resume](docs/planning/SESSION_RESUME.md), [execution contract](docs/DEV_EXECUTION_CONTRACT.md). For design, read [design system](docs/design-system/DESIGN_SYSTEM.md), [execution guide](docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md), [art direction](docs/ART_DIRECTION.md), [visual archive policy](docs/design-system/VISUAL_ARCHIVE_POLICY.md).
+
+## Character, creature, sprite, expression, animation and pixel art
+Before creating or reviewing any such design, MUST open:
+1. [Character design entrypoint](docs/design-system/CHARACTER_DESIGN_GUIDELINES.md), including research source status.
+2. [Character production flow](docs/design-system/CHARACTER_PRODUCTION_FLOW.md), [DS-05](docs/design-system/DS-05.md), [DS-07](docs/design-system/DS-07.md).
+3. For pixels: [Pixel-by-Code](docs/design-system/PIXEL_BY_CODE.md), [face and goggles readability](docs/design-system/PIXEL_FACE_READABILITY.md), [asset pipeline](docs/development/ART_ASSET_PIPELINE.md).
+4. [Visual archive index](docs/design-system/VISUAL_ARCHIVE_INDEX.md), exact approved source and target-specific latest feedback; starter captain: [CHAR-01](docs/design-system/starter/CHAR-01.md).
+
+Record revision, files actually read, applicable rules, approved identity, gate, evidence and unverified items in the design record. Missing sources must be disclosed; never invent research findings. Follow the research intake gate. Preserve rejected versions; do not expand visually rejected sprites into directions, parts or animation. Technical PASS is not visual acceptance. Code-native pixels must be reproducible, not AI raster or automatic downsampling. No fixed resolution, palette or universal SD proportions. Archive all shown assets and code subject to rights. Keep runtime and STEP authorization separate.
+
+If a client does not automatically load AGENTS.md, explicitly open it from README or the design entrypoint. An unrelated chat without repository access cannot be guaranteed to read it.
