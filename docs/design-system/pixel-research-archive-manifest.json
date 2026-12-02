@@ -1,0 +1,67 @@
+{
+  "status": "SOURCE_ARCHIVE_VERIFIED",
+  "verified_on": "2026-12-03",
+  "library_root": "/VOID CARAVAN/Design System/Research/CHAR-PIXEL-02/",
+  "pdf_pages": 15,
+  "verification": "uploaded, materialized, byte equality and SHA-256 checked; ZIP CRC and per-image hashes checked",
+  "files": [
+    {
+      "name": "CHAR-PIXEL-02-research-original.md",
+      "bytes": 43227,
+      "sha256": "cfb42895b71c1faa53bc4593c7d6831c615df8c1e19d5a83af672fa25abd3ec8",
+      "library_file_id": "libfile_4cf1476df51481919ef9743c36123fb8",
+      "file_id": "file_00000000eac882098b9a72e33eef8e50"
+    },
+    {
+      "name": "CHAR-PIXEL-02-research-original.pdf",
+      "bytes": 1888779,
+      "sha256": "3cbc35e507ffd6b664d75b59b5c2c5c5b44773e4ad157f3ef8bb21ac9bf9c3b7",
+      "library_file_id": "libfile_e6685ab99514819180f630e1d5da1fdb",
+      "file_id": "file_00000000d1148209a1fd3343728b54df"
+    },
+    {
+      "name": "CHAR-PIXEL-02-reference-images.zip",
+      "bytes": 1569170,
+      "sha256": "4a172c51a2796b7e8e58983d95cfd9360a64437ffd5d52d159ed2876fba6dc98",
+      "library_file_id": "libfile_0bc120929a5c819185feede005b5ba59",
+      "file_id": "file_0000000020c88209a0dee079213c0044"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 2787,
+      "sha256": "dfd38f8ae472258ed390f314a10f5c8c13aa0d9788078c272bbb6886d08b7016",
+      "library_file_id": "libfile_f85f699e9538819197f9c5cbff230135",
+      "file_id": "file_00000000b4988209aae3b37bef23e98c"
+    },
+    {
+      "name": "Examples/pdf-p01-image-01.png",
+      "bytes": 410588,
+      "sha256": "4c1dc27b9b35961838019f615f9b8f038f804cae071a1c5eb315a20e5ed85bf9",
+      "library_file_id": "libfile_78c5813a21b88191a5ef7464869bb270",
+      "file_id": "file_0000000052e88211bd338d296acc8597"
+    },
+    {
+      "name": "Examples/pdf-p01-image-02.png",
+      "bytes": 400487,
+      "sha256": "a49b9822ae6920fa19f0199e3929c4ad721882faec0b028946a19fff9cc800be",
+      "library_file_id": "libfile_dd544d1c316c8191813e57125843059b",
+      "file_id": "file_000000005e1c8209aaeb3c537a7a303e"
+    },
+    {
+      "name": "Examples/pdf-p01-image-03.png",
+      "bytes": 410964,
+      "sha256": "2a31b08aa035f0a3945ccabd305c41f47ed6327e55d50e9bcb308ca7e21bb3d5",
+      "library_file_id": "libfile_b1b4cd1e7e508191ad71de97454f08c2",
+      "file_id": "file_00000000d0088211bdd602b0feb49589"
+    },
+    {
+      "name": "Examples/pdf-p01-image-04.png",
+      "bytes": 345379,
+      "sha256": "1e8ce2d092f050e5b03760d519c49cf2b813bb412bc70ff171d14ce2efa35075",
+      "library_file_id": "libfile_5c807bb657408191b5e4af72924f02b9",
+      "file_id": "file_000000003d708209bdc04234dd7b022d"
+    }
+  ],
+  "pdf_images": 4,
+  "rights": "internal reference only; web-original bytes and external redistribution rights not verified; not runtime assets"
+}

@@ -1,7 +1,7 @@
 # VOID CARAVAN
 
 ## Native pixel character standard
-[CHAR-PIXEL-02](docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [source mapping](docs/design-system/PIXEL_RESEARCH_SOURCES.md) · [QA template](docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md). Read with AGENTS.md before character work. Pixel-map-first, code-reproduced; Gate A–J. RESEARCH_INTEGRATED, separate source archive pending.
+[CHAR-PIXEL-02](docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [source mapping](docs/design-system/PIXEL_RESEARCH_SOURCES.md) · [QA template](docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md). Read with AGENTS.md before character work. Pixel-map-first, code-reproduced; Gate A–J. RESEARCH_INTEGRATED, SOURCE_ARCHIVE_VERIFIED (original MD/PDF and 4 embedded examples in Library; [archive](docs/design-system/PIXEL_RESEARCH_ARCHIVE.md)).
 
 
 ## Design session entrypoint

@@ -3,8 +3,8 @@
 제목: VOID CARAVAN 네이티브 픽셀 캐릭터 제작 심층 리서치.
 - MD deep-research-report (5).md, 첨부 file_0000000019dc8209a4db202cc45e0a2b, 본문 열람. 내부 cite/image 토큰은 공개 URL 아님.
 - PDF VOID CARAVAN 네이티브 픽셀 캐릭터 제작 심층 리서치.pdf, 첨부 file_00000000eec48209a936b8d42cecb127, 15쪽 본문 및 제공된 1쪽 이미지 확인. pp.14–15 실제 출처 URL 확인. MD/PDF 핵심 결론·규범·Gate·QA·V06 가설 일치. 일부 MD 이미지 토큰은 PDF에서 생략/정적 표시.
-- [기존 Library 보고서 링크](https://chatgpt.com/library?file_id=libfile_edfbaa6aa38481918db758d17d705144&account_id=personal)는 이전 기록, 첨부와 바이트 동일성 미검증. 첨부 원문은 대화에서 열람했으나 원시 바이트/해시/별도 Library 업로드 도구 없음. SOURCE_ARCHIVE_PENDING. 규범 RESEARCH_INTEGRATED와 원본 보존 상태 구분. 이 문서는 원문 바이트 사본이 아닌 자체 요약/매핑.
-- PDF p.1 네 삽화: 클러스터/픽셀 조형, 걷기 프레임, subpixel 관련 튜토리얼 및 캐릭터 비교. 큰 형태/경계/움직임 교육 참조. 작은 글자 전부/직접 이미지 URL/권리 미확인. 외부 삽화 공개 재호스팅 금지. pp.2–3 cluster ASCII, pp.4–5 face topology, p.6 walk 도식은 설명용이지 절대 템플릿 아님.
+- 기존 Library 보고서 링크는 역사 기록. 이번 첨부 MD/PDF 원본 및 PDF 내장 이미지 4장, ZIP, 매니페스트를 별도 Library 보존하고 재다운로드/해시 검증 완료: SOURCE_ARCHIVE_VERIFIED. [실제 파일 및 해시](PIXEL_RESEARCH_ARCHIVE.md). 이 문서는 원문 사본이 아닌 자체 요약/매핑.
+- PDF p.1 네 삽화: 클러스터/픽셀 조형, 걷기 프레임, subpixel 관련 튜토리얼 및 캐릭터 비교. 큰 형태/경계/움직임 교육 참조. 작은 글자 전부/직접 이미지 URL/권리 미확인. 외부 삽화는 내부 Library에 추출 보존 완료, 공개 재호스팅 없음. pp.2–3 cluster ASCII, pp.4–5 face topology, p.6 walk 도식은 설명용이지 절대 템플릿 아님.
 - MOREUM Ptcq9IxqBUQ 및 @projectmoreum/shorts 실제 스트림/연속 프레임 미확인. PDF 인용 5 Internal Error. 이전 Work 스틸 관찰과 원본 격자/팔레트/시간 검증 구분.
 - 아래 URL은 PDF에서 추출(UTM 제거); 이번 작업에서 링크 응답/논문 전문/라이선스 재검증 안 함. Stanford/Animation Mentor는 보고서 언급 있으나 PDF 목록 정확한 별도 URL 없음.
 

@@ -68,7 +68,7 @@
 ## CHAR01-V04 (2026-12-02)
 | ID | 원본 | 출처 및 보존 | 상태 |
 |---|---|---|---|
-| CHAR01-V04 | CHAR-01-SD-captains-v1.png | 자체 생성 PNG 1536×1024 RGB, 2281995 bytes, SHA256 3f928558012da790beac1fd016ae605397a3c568d2112f737a6499d467788a93, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-SD-captains-v1.png, libfile_d9646ff030588191a13ab59e2e7e6305 | LIBRARY_PRESENT (업로드 성공, 생성 원본 해시 확인), SD 시안 검토 대기; 런타임 아님 |
+| CHAR01-V04 | CHAR-01-SD-captains-v1.png | 자체 생성 PNG 1536×1024 RGB, 2281995 bytes, SHA256 3f928558012da790beac1fd016ae605397a3c568d2112f737a6499d467788a93, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-SD-captains-v1.png, libfile_d9646ff030588191a13ab59e2e7e6305 | LIBRARY_PRESENT (업로드 성공, 생성 원본 해시 확인), SD_DIRECTION_APPROVED; 런타임 아님 |
 [상세 기록](starter/CHAR-01-SD-v1.md). 신규 외부 이미지 없음. 기존 CHAR01-V01/V02 재참조, 기존 v1 보존.
 
 
@@ -76,7 +76,9 @@
 CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코드 및 소스 ZIP](starter/char01-sd-native/README.md) GitHub 실제 파일 보존, 기술 PASS, 시각 승인 대기. 비교 PNG 1220×1110, SHA256 ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614, Library Starter Characters/CHAR-01-SD-native-comparison.png, libfile_41a6679424408191b9861eeccf201847. 비교 보드 포함 전체 ZIP libfile_f79852afc7ec8191b311f4274a13dda4. [manifest](starter/char01-sd-native/manifest.json). 승인 SD 원본 및 이전 연구 유지.
 
 ## CHAR01-V06 (2026-12-02)
-[코드/PNG/JSON ZIP 및 Work 근거](starter/char01-v06/README.md). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, 사용자 시각 검토 대기. 기존 SD/V05 유지.
+[코드/PNG/JSON ZIP 및 Work 근거](starter/char01-v06/README.md). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 기존 SD/V05 유지.
 
 ## CHAR-PIXEL-02 연구 자료 (2026-12-03)
-[출처/원문 식별자 및 페이지 매핑](PIXEL_RESEARCH_SOURCES.md). 사용자 첨부 MD 및 15쪽 PDF 본문 열람, 규범 편입. 원본 별도 아카이브/해시 미검증 SOURCE_ARCHIVE_PENDING. PDF p.1 외부 교육 삽화 및 MD 이미지 토큰은 공개 재배포 권리/직접 이미지 URL 미확인; 공개 GitHub 재호스팅 없음. 새 이미지 제작 없음.
+[출처 및 페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [원본·참고 이미지 보존 및 해시](PIXEL_RESEARCH_ARCHIVE.md). SOURCE_ARCHIVE_VERIFIED: MD/PDF 15쪽, PDF 내장 PNG 4장, ZIP/manifest 재다운로드 바이트 및 SHA-256 일치. MD의 기타 미확보 이미지/원 웹사이트 바이트 및 공개 재배포 권리는 미확인.
+
+현행 상태: CHAR01-V04 SD_DIRECTION_APPROVED. CHAR01-V06 HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 과거 artifact/manifest 상태는 당시 기록이며 변경하지 않음.

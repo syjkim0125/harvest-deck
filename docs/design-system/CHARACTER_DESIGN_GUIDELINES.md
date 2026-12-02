@@ -1,6 +1,6 @@
 # CHAR-DESIGN-GATE-01 — 캐릭터 디자인 필수 진입점
-2026-12-03 · RESEARCH_INTEGRATED · SOURCE_ARCHIVE_PENDING
-사용자 제공 MD 및 15쪽 PDF 본문 교차 확인, [CHAR-PIXEL-02 규범](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처/페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [작업별 QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 편입. 원본 바이트 별도 아카이브/해시 미검증, 외부 삽화 공개 재호스팅 금지. 외부 링크 전문 재검증 및 MOREUM 연속 프레임 미확인. GDD/CR01/DS/DEV 게이트 유지.
+2026-12-03 · RESEARCH_INTEGRATED · SOURCE_ARCHIVE_VERIFIED
+사용자 제공 MD 및 15쪽 PDF 본문 교차 확인, [CHAR-PIXEL-02 규범](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처/페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [작업별 QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 편입. [원본 및 참고 이미지 아카이브](PIXEL_RESEARCH_ARCHIVE.md) 재다운로드 바이트/SHA-256 일치; 외부 삽화는 내부 참고용 Library 보존, 공개 재호스팅 없음. 외부 링크 전문 재검증 및 MOREUM 연속 프레임 미확인. GDD/CR01/DS/DEV 게이트 유지.
 ## 새 세션 MUST
 1. [AGENTS.md](../../AGENTS.md), [개발 재개](../development/SESSION_RESUME.md), [디자인 시스템](DESIGN_SYSTEM.md), [통합 실행](DESIGN_SYSTEM_V1_EXECUTION.md).
 2. 이 문서, [CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md), [출처](PIXEL_RESEARCH_SOURCES.md), [QA](CHARACTER_PIXEL_QA_TEMPLATE.md).
