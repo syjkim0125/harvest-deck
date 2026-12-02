@@ -4,7 +4,7 @@
 ## 새 세션 MUST
 1. [AGENTS.md](../../AGENTS.md), [개발 재개](../development/SESSION_RESUME.md), [디자인 시스템](DESIGN_SYSTEM.md), [통합 실행](DESIGN_SYSTEM_V1_EXECUTION.md).
 2. 이 문서, [CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md), [출처](PIXEL_RESEARCH_SOURCES.md), [QA](CHARACTER_PIXEL_QA_TEMPLATE.md).
-3. [제작 Flow](CHARACTER_PRODUCTION_FLOW.md), [DS05](DS-05.md), [DS07](DS-07.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [얼굴·고글](PIXEL_FACE_READABILITY.md), [에셋 표준](../development/ART_ASSET_PIPELINE.md).
+3. [제작 Flow](CHARACTER_PRODUCTION_FLOW.md), [DS05](DS-05.md), [DS07](DS-07.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [얼굴과 착용 장비 사례](PIXEL_FACE_READABILITY.md) (눈 주위 장비가 있는 대상), [에셋 표준](../development/ART_ASSET_PIPELINE.md).
 4. [시각 보존](VISUAL_ARCHIVE_POLICY.md), [시각 인덱스](VISUAL_ARCHIVE_INDEX.md), 정확한 승인 원본 및 최신 피드백. 캡틴 [CHAR-01](starter/CHAR-01.md), [승인 SD](starter/CHAR-01-SD-v1.md), [V05](starter/char01-sd-native/README.md), [V06](starter/char01-v06/README.md).
 5. 실제 읽은 revision/파일/규범 ID/근거/미확인 항목/현재 Gate 기록. 미열람을 완료라고 표시 금지.
 ## 현행
