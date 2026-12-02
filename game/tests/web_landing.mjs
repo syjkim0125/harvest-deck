@@ -44,8 +44,10 @@ try{
   await tap(240,618);
   await state('flight:');
   if((await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
-  await touch('touchStart',205,420);await touch('touchMove',270,358);await page.waitForTimeout(800);await touch('touchEnd',270,358);
-  await page.waitForTimeout(1100);
+  // Stop steering as soon as the real landing affordance appears. A fixed wall-clock
+  // hold can overshoot on fast runners (and undershoot while HQ decoding).
+  await touch('touchStart',205,420);await touch('touchMove',270,358);
+  try { await state('flight:false:moon'); } finally { await touch('touchEnd',270,358); }
   await state('flight:false:moon');
   await tap(240,741);await state('moon:false:');
   await pixels('landing');
