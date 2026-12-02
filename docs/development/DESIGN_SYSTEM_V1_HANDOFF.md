@@ -29,3 +29,7 @@
 - [ ] 실제 파일 변경과 PR head·CI/배포 SHA, 사용자 평가 링크 및 검증할 행동. FUNCTIONAL_PASS/FEEL_CANDIDATE/HUMAN_ACCEPTED 구별. 공개/다음 단계 권한 재확인.
 ## 맥락 없는 새 세션에 전달할 프롬프트
 VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs/development/SESSION_RESUME.md, GDD_V1_HANDOFF.md, DESIGN_SYSTEM_V1_HANDOFF.md, docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md, 관련 DS/제작·보존 표준을 읽고 최신 승인과 PR/CI/배포를 확인해. GDD v1.0 및 DS v1.0 승인 방향을 유지하되 현재 승인 단계의 요청 범위만 진행해. 최종 아트/토큰/폰트/카드/수치/코드 미결은 시안과 근거로 승인 받고, VISUAL-ARCHIVE-01로 보여준 모든 시각 자료를 보존해. “픽셀로 디자인”은 PIXEL-ART-01 코드 기반. 기존 타이틀/로고/게임 상태 보존, CR01 턴제 유지, 실제 기능/감각/사용자 수용 검증을 구분하고 다음 단계 자동 진입 금지.
+
+
+## STEP03 사전 상세 디자인
+[CHAR-01](../design-system/starter/CHAR-01.md) 사용자 B 모듈형 외형 방향 승인, 남녀 원화 검토 대기. 원본 Library와 해시/생성 ID, 후속 모델시트 및 파츠 검증 경계 기록. STEP03 구현 착수/원화 채택/펫·함선 상세·배포 승인 아님.

@@ -45,3 +45,10 @@
 - [개발 시각 기록](../development/VISUAL_REFERENCES.md) · [이전 실제 회수 9개 매니페스트](visual-recovery-20261202.json) · [회수 감사](VISUAL_RECOVERY_AUDIT_20261202.md). D110 사용자 캡처 및 Pixel-by-Code 외부 캡처는 비공개 보존 기록, 공개 권리 미확인 재호스팅 금지.
 - [Pixel-by-Code 제작 지침](PIXEL_BY_CODE.md) · [재현 예제](pixel-by-code/) · [아트 파이프라인](../development/ART_ASSET_PIPELINE.md). DS02 기존 토큰 표/DS09 폴더 구조는 텍스트/JSON 및 상세 문서로 재현 가능; 별도 런타임 캡처라고 주장하지 않음.
 - [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) 및 [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md). 기존 외부/과거 인라인 미확보 항목은 미확보 유지; 이번 신규 외부 이미지·자체 시안 제시 없음. 기존 자료 위치를 통합 연결하는 작업이지 과거 전체 원본 복구 완료가 아님.
+
+
+## CHAR-01 시작 캐릭터 (2026-12-02)
+| ID | 원본 | 출처 및 보존 | 상태 |
+|---|---|---|---|
+| CHAR01-V01 | CHAR-01-captain-base-concept.png | 자체 생성 원본 1536×1024 RGB PNG, 2740840 bytes, SHA256 dc2e079a780d489857b5763027e3b6d521fbec0ca65df5ae2f70fec63b34aac2, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-captain-base-concept.png, libfile_6b8460fc166481919d47d6bbe3f6a04b | LIBRARY_PRESENT (업로드 성공; 원 생성 파일 디코딩/해시 확인), B 모듈형 방향 승인, 원화 시안 미결, 런타임 미검증 |
+[상세 기획 및 원본/생성 ID](starter/CHAR-01.md). B-3 기존 원본 재사용, 외부 이미지 없음, 대용량 원본 Library 보존. GitHub 바이너리 미커밋.
