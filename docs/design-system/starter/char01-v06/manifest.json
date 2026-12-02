@@ -1,0 +1,69 @@
+{
+  "study": "CHAR01-V06",
+  "reference_guide": "libfile_b31a451fd3f08191a657cb14639f0752",
+  "reference_guide_sha256": "727b5afefcf7c5075d0b01a25d1e9ddf8e05507e9989b32f50b42052885e1b7b",
+  "sd_sha256": "3f928558012da790beac1fd016ae605397a3c568d2112f737a6499d467788a93",
+  "status": "technical PASS; visual pending",
+  "files": [
+    {
+      "name": "draw.py",
+      "bytes": 10660,
+      "sha256": "ae481cf8869aa7dfff5065628ba80d097641724288473449d359dad94ec5fdc8"
+    },
+    {
+      "name": "verify.py",
+      "bytes": 654,
+      "sha256": "bb66623015e0e0d7e52039b245313683a88902fcdc60efd3916f7fbe708f1909"
+    },
+    {
+      "name": "compare.py",
+      "bytes": 1982,
+      "sha256": "b43d7a726d1a2bea0b6162ad9db000ddf53aa16383ddfccf24fe9d13ab2c579d"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 15,
+      "sha256": "41b54a6fb2918667ca47a61d73b522629d84490f3d78f0f20b21135faba10d35"
+    },
+    {
+      "name": "captain_female_64.png",
+      "bytes": 2324,
+      "sha256": "eb109c76fa64fb8105cadc9f8bf0ca5f82f817cb7472e6e92ba678ec8b7107ba"
+    },
+    {
+      "name": "captain_female_96.png",
+      "bytes": 3241,
+      "sha256": "3da276e552db07fd82eff12899c5a07010b9432629bb30a4a98057df660d16ae"
+    },
+    {
+      "name": "captain_male_64.png",
+      "bytes": 2237,
+      "sha256": "af9fe3f009262e1655a45298e2e9729e0e820d87900653ec310c185c3ad8a447"
+    },
+    {
+      "name": "captain_male_96.png",
+      "bytes": 3089,
+      "sha256": "9a24c94f62ed4fe6f559f8ad0ef1f4d2e8fef87f2d3c882ec78deeb0ded64c0d"
+    },
+    {
+      "name": "captain_female_64.json",
+      "bytes": 9621,
+      "sha256": "a56fb6dd8a65bdde1a6fa02e826a4672ece6a1c1c7b4679e47a76953ee5b699d"
+    },
+    {
+      "name": "captain_female_96.json",
+      "bytes": 21389,
+      "sha256": "36c4a6776a758abcc402ba35ac2ebbc35e43bdc02511b143ebcb9b49bc592b8d"
+    },
+    {
+      "name": "captain_male_64.json",
+      "bytes": 9619,
+      "sha256": "5eb2a3490ecc41907ddf849a5dabf3fc4eb53bdafd814be67b8a15b8b28a92ca"
+    },
+    {
+      "name": "captain_male_96.json",
+      "bytes": 21346,
+      "sha256": "79f9c639b0a5d5d747f535a0e2707dde2653023e2a00e8e28368f333e6ae2e36"
+    }
+  ]
+}

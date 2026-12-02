@@ -34,3 +34,6 @@
 
 ## CHAR-01 진행 갱신 (2026-12-02)
 CHAR01-V04 사용자 SD 승인 → [CHAR01-V05 남녀 64/96px 코드 기반 정지 포즈](starter/char01-sd-native/README.md) 제작·재생성/JSON 검증 및 원본 보존 완료. 외형/해상도 검토 대기. 다음 사용자 수용 후 필요한 방향/파츠/모션. 기존 단계 잠금 유지.
+
+## Work 참조 적용 기록 (2026-12-02)
+[CHAR01-V06](starter/char01-v06/README.md): Work의 VOID-CARAVAN-pixel-character-guide.html(원본 Library libfile_b31a451fd3f08191a657cb14639f0752) 참조. 작은 표시 크기에서 큰 실루엣/명암 클러스터, 색·선 과밀 제거, 고글·머리·스카프 유지. 64/96 동일 표시 높이 및 1× 비교, 96px 자동 채택 금지. 영상 원본 격자/시간 미확인, 시각 검토 대기. 모션/배경/피벗 검증은 승인 이후.

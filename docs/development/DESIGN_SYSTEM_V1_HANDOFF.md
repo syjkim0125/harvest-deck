@@ -46,3 +46,5 @@ VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs
 
 
 CHAR01-V04 SD 사용자 승인, [CHAR01-V05 64/96px 네이티브 남녀 정지 포즈](../design-system/starter/char01-sd-native/README.md) 원본/코드/검증 보존, 시각 및 해상도 검토 대기. 실제 STEP03/게임 적용 미승인.
+
+CHAR01-V06 [Work 지침 참조 재설계](../design-system/starter/char01-v06/README.md): 64/96 남녀 정지 포즈, 코드/검증/원본 보존. 시각 검토 대기, 실제 모션/피벗/게임 배경·기기 검증 미실행. 기존 DEV 게이트 유지.

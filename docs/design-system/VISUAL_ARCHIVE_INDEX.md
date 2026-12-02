@@ -74,3 +74,6 @@
 
 ## CHAR01-V05 (2026-12-02)
 CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코드 및 소스 ZIP](starter/char01-sd-native/README.md) GitHub 실제 파일 보존, 기술 PASS, 시각 승인 대기. 비교 PNG 1220×1110, SHA256 ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614, Library Starter Characters/CHAR-01-SD-native-comparison.png, libfile_41a6679424408191b9861eeccf201847. 비교 보드 포함 전체 ZIP libfile_f79852afc7ec8191b311f4274a13dda4. [manifest](starter/char01-sd-native/manifest.json). 승인 SD 원본 및 이전 연구 유지.
+
+## CHAR01-V06 (2026-12-02)
+[코드/PNG/JSON ZIP 및 Work 근거](starter/char01-v06/README.md). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, 사용자 시각 검토 대기. 기존 SD/V05 유지.
