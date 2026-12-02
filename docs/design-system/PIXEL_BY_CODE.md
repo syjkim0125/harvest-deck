@@ -30,3 +30,7 @@ python docs/design-system/pixel-by-code/draw_pet.py --out /tmp/void-pet
 작업마다 네이티브 크기·RGBA 투명도·팔레트·윤곽·원본 특징·해상도별 차이를 확인. 실제 표시 크기 및 배경에서 시인성, 프레임 일관성, 메모리/필터 검증. 승인 전 원본 교체/게임 적용 금지. 최종 아트·기능·배포는 기존 DEV 게이트.
 ## 5. 새 세션 체크리스트
 DESIGN_SYSTEM.md → 이 문서 → 해당 DS 및 ART_ASSET_PIPELINE.md → 예제 코드 확인 → 요청한 대상 제작 → 원본/미리보기/코드/검증 제공 → 별도 승인 후 실제 게임 적용. 이전 대화 접근 필요 없음.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

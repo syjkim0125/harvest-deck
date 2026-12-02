@@ -27,3 +27,7 @@
 
 ## STEP 02 구현 착수 승인 — DEV-010 (2026-12-01)
 사용자가 지금 구현을 명시 요청. 별도 feature 브랜치 [PR #42](https://github.com/syjkim0125/harvest-deck/pull/42)에서 구현 후보 커밋 3d616b115bef0e53fd974f769eb673cad144046e, Godot 테스트 및 브라우저 검증 시작. main 공개 배포 잠금 유지: TITLE-HQ-01 PR #41 통합/검증, 6개 무자막 무손실 WebP 바이너리 전송(브랜치 game/art/opening/README.md 해시), 실제 ko/en 글꼴/TTS/전체 재생/스킵/저장 보호 검증 필요. 실제 STEP 03은 잠금; 완료 및 스킵은 기존 flight 브리지. 중복 구현 금지.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

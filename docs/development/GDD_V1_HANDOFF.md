@@ -5,7 +5,8 @@
 1. [현재 개발 위치](SESSION_RESUME.md)와 [DEV 결정 이력](DECISION_HISTORY.md): 최신 사용자 승인, 잠금, 진행 PR, 검증 상태.
 2. [GDD v1.0](../LIVING_GALAXY_VISION.md), [통합 검토](../planning/INTEGRATION_REVIEW.md), [기획 재개 위치](../planning/SESSION_RESUME.md), [D 결정 이력](../planning/DECISION_HISTORY.md): 현행 요구사항과 미결 경계.
 3. [실행 계약](../DEV_EXECUTION_CONTRACT.md), [11단계 순서](PLAYABLE_JOURNEY.md), [재미 품질 게이트](../FUN_FIRST_QUALITY_GATE.md), [공통 아트 표준](ART_ASSET_PIPELINE.md).
-4. 실제 main/관련 PR/head CI/공개 SHA/사용자 수용을 재확인하여 이미 진행된 변경과 중복 금지. 관련 [시각 자료](../planning/DECISION_VISUAL_INDEX.md)·[갤러리](../planning/REFERENCE_GALLERY.md)는 원본 확보와 예시 여부를 구분.
+4. [Design System v1.0 개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) 및 [통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md), 해당 DS, 시각 보존 규칙.
+5. 실제 main/관련 PR/head CI/공개 SHA/사용자 수용을 재확인하여 이미 진행된 변경과 중복 금지. 관련 [시각 자료](../planning/DECISION_VISUAL_INDEX.md)·[갤러리](../planning/REFERENCE_GALLERY.md)는 원본 확보와 예시 여부를 구분.
 
 ## 2. 게임의 비가역적 기준이 아니라 승인된 변경 관리 기준선
 - 모바일 싱글플레이 SF 오픈월드 샌드박스 RPG + 턴제 덱빌딩. 작은 함선의 무소속 선장으로 시작; 발견→선택→실제 결과→성장→새 모험(IR-01). 특정 삶/전투/상점/고정 결말 강제 금지.
@@ -49,7 +50,7 @@ VOID CARAVAN 개발을 이어서 진행해. GitHub syjkim0125/harvest-deck main�
 
 
 ## 디자인 시스템 기획 (2026-12-01)
-[Design System v1.0 기획](../design-system/DESIGN_SYSTEM.md) 진행 중. DS-01 B-3/DEV-003 원본 기반 방향 및 DS-02 색·서체 역할·간격 보드 승인; DS-03 C 공통 컴포넌트/아이콘 승인; DS-04 C 원정 카드 승인; DS-05 C 캐릭터·생명체 승인; DS-06 C 함선·환경·아이템 승인; DS-07 C 모션·VFX·음향 승인; DS-08 C 반응형·접근성·다국어 승인; DS-09 Godot 테마·컴포넌트·검증 화면 제안 미결. 초기 일반 SF 비교안은 역사 기록. 승인 방향을 현재 DEV 범위에 적용하되 정확한 폰트·토큰 후보·최종 상태·코드·아트 및 새 단계는 별도 검증/승인. 승인된 기존 타이틀·GDD·아트 방향 및 DEV 게이트 유지. 디자인 시스템 미승인 시안은 구현 요구사항이 아니다. 다음 기획/승인 상태는 해당 인덱스 우선.
+[Design System v1.0](../design-system/DESIGN_SYSTEM.md) 방향 승인 완료. DS-01 B-3/DEV-003 원본 기반 방향 및 DS-02 색·서체 역할·간격 보드 승인; DS-03 C 공통 컴포넌트/아이콘 승인; DS-04 C 원정 카드 승인; DS-05 C 캐릭터·생명체 승인; DS-06 C 함선·환경·아이템 승인; DS-07 C 모션·VFX·음향 승인; DS-08 C 반응형·접근성·다국어 승인; DS-09 C Godot 테마·컴포넌트·검증 화면 승인. 초기 일반 SF 비교안은 역사 기록. 승인 방향을 현재 DEV 범위에 적용하되 정확한 폰트·토큰 후보·최종 상태·코드·아트 및 새 단계는 별도 검증/승인. 승인된 기존 타이틀·GDD·아트 방향 및 DEV 게이트 유지. 디자인 시스템 미승인 시안은 구현 요구사항이 아니다. 다음 기획/승인 상태는 해당 인덱스 우선.
 
 
 ## 추가 게임 개발 연구 (2026-12-01)
@@ -57,7 +58,7 @@ VOID CARAVAN 개발을 이어서 진행해. GitHub syjkim0125/harvest-deck main�
 
 
 ## 2026-12-01 정합성 재점검
-[감사 및 6개 연구 묶음](../planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md). BOB-01–24는 독립 기능/실행 백로그가 아니다. 현재 단계에 필요한 기존 시스템 검증만 선택; 예시 값 복사/새 엔진 강제 금지. DS01–08 승인, DS09 미결. GDD/DEV 승인 및 단계 게이트 변경 없음; 실제 최신 PR/CI/배포/사용자 수용은 개발 세션에서 재확인.
+[감사 및 6개 연구 묶음](../planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md). BOB-01–24는 독립 기능/실행 백로그가 아니다. 현재 단계에 필요한 기존 시스템 검증만 선택; 예시 값 복사/새 엔진 강제 금지. DS01–09 방향 승인. GDD/DEV 승인 및 단계 게이트 변경 없음; 실제 최신 PR/CI/배포/사용자 수용은 개발 세션에서 재확인.
 
 [DS-04 카드 디자인 C 승인 방향](../design-system/DS-04.md) 유지; 상세 카드/수치/아트/구현은 해당 단계 별도 승인. 기존 지상/함선 전투 및 운용의 카드 소유권/비용/조건 유지. STEP09 잠금 및 기존 DEV 게이트 유지.
 
@@ -67,7 +68,7 @@ VOID CARAVAN 개발을 이어서 진행해. GitHub syjkim0125/harvest-deck main�
 
 
 ## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
-[Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-08 C 승인, DS-09 선택 대기.
+[Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
 
 [DS-07 모션·VFX·음향](../design-system/DS-07.md) C 승인 방향, 구체 수치/음원/구현 미승인. 기존 화면별 최신 DEV 승인 우선, 연출은 실제 피해/비용/시간/저장 변경 금지. 신규 단계/배포 승인 없음.
 
@@ -81,4 +82,8 @@ VOID CARAVAN 개발을 이어서 진행해. GitHub syjkim0125/harvest-deck main�
 
 [DS-08](../design-system/DS-08.md) C 승인 방향. 세로 모바일 우선, 반응형/접근성/한영 현지화 비교 후보, 실제 엔진/기기 검증 전. 기존 DEV 잠금 유지.
 
-[DS-09](../design-system/DS-09.md) A/B/C 미결, 실제 Theme/컴포넌트/격리 테스트/구현 승인 아님. 최신 DEV 승인/PR 우선, 공통화는 해당 단계의 필요한 최소 범위만.
+[DS-09](../design-system/DS-09.md) C 승인 방향, 실제 Theme/컴포넌트/격리 테스트/구현 승인 아님. 최신 DEV 승인/PR 우선, 공통화는 해당 단계의 필요한 최소 범위만.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

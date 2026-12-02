@@ -4,7 +4,7 @@
 
 
 ## 디자인 시스템 기획 (2026-12-01)
-[Design System v1.0 기획](design-system/DESIGN_SYSTEM.md) 진행 중. DS-01 B-3/DEV-003 원본 기반 방향 및 DS-02 색·서체 역할·간격 보드 승인; DS-03 C 공통 컴포넌트/아이콘 승인; DS-04 C 원정 카드 승인; DS-05 C 캐릭터·생명체 승인; DS-06 C 함선·환경·아이템 승인; DS-07 C 모션·VFX·음향 승인; DS-08 C 반응형·접근성·다국어 승인; DS-09 Godot 테마·컴포넌트·검증 화면 제안 미결. 초기 일반 SF 비교안은 역사 기록. 승인 방향을 현재 DEV 범위에 적용하되 정확한 폰트·토큰 후보·최종 상태·코드·아트 및 새 단계는 별도 검증/승인. 승인된 기존 타이틀·GDD·아트 방향 및 DEV 게이트 유지. 디자인 시스템 미승인 시안은 구현 요구사항이 아니다. 다음 기획/승인 상태는 해당 인덱스 우선.
+[Design System v1.0](design-system/DESIGN_SYSTEM.md) 방향 승인 완료. DS-01 B-3/DEV-003 원본 기반 방향 및 DS-02 색·서체 역할·간격 보드 승인; DS-03 C 공통 컴포넌트/아이콘 승인; DS-04 C 원정 카드 승인; DS-05 C 캐릭터·생명체 승인; DS-06 C 함선·환경·아이템 승인; DS-07 C 모션·VFX·음향 승인; DS-08 C 반응형·접근성·다국어 승인; DS-09 C Godot 테마·컴포넌트·검증 화면 승인. 초기 일반 SF 비교안은 역사 기록. 승인 방향을 현재 DEV 범위에 적용하되 정확한 폰트·토큰 후보·최종 상태·코드·아트 및 새 단계는 별도 검증/승인. 승인된 기존 타이틀·GDD·아트 방향 및 DEV 게이트 유지. 디자인 시스템 미승인 시안은 구현 요구사항이 아니다. 다음 기획/승인 상태는 해당 인덱스 우선.
 
 
 ## 밥따뚜 실전 게임 디자인 참고 (2026-12-01)
@@ -18,7 +18,7 @@
 
 
 ## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
-[Pixel-by-Code 제작 지침](design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-08 C 승인, DS-09 선택 대기.
+[Pixel-by-Code 제작 지침](design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
 
 [DS-07 모션·VFX·음향](design-system/DS-07.md): 기존 D94/95/106/158 및 BOB-02/03/04/17/22, 자체 정적 타이밍 도식, C 승인. 실제 음원/모션/수치/구현 미승인.
 
@@ -32,4 +32,8 @@
 
 [DS-08](design-system/DS-08.md) C 승인 방향, [시각 자료](design-system/VISUAL_ARCHIVE_INDEX.md). D92–95/D118 및 BOB-21, WCAG/Godot 참고, 실제 구현 미승인.
 
-[DS-09](design-system/DS-09.md) 제안 미결. Godot 4.6 공통 기반 + 맥락 확장 후보, 격리 QA, 실제 코드/구현 미승인.
+[DS-09](design-system/DS-09.md) C 방향 승인. Godot 4.6 공통 기반 + 맥락 확장 후보, 격리 QA, 실제 코드/구현 미승인.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

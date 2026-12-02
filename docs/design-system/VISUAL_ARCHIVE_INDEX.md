@@ -35,6 +35,13 @@
 ## DS-09 신규 자료 (2026-12-02)
 | ID | 파일 | 종류 / 출처 | 상태 / 용도 |
 |---|---|---|---|
-| DS09-V01 | [A/B/C 구조 비교](visuals/ds09/DS-09-architecture-comparison.svg) | 자체 벡터 원본 1156×610, 직접 코드 작성 | 제안 미결; 설계 구조 비교, 실행 화면 아님 |
-| DS09-V02 | [Component Gallery](visuals/ds09/DS-09-component-gallery.svg) | 자체 벡터 원본 1108×720, 직접 코드 작성 | 제안 미결; 테스트 화면 구상, 실행 화면 아님 |
+| DS09-V01 | [A/B/C 구조 비교](visuals/ds09/DS-09-architecture-comparison.svg) | 자체 벡터 원본 1156×610, 직접 코드 작성 | C 방향 승인; A/B/C 설계 구조 비교(미선택 시안 보존), 실행 화면 아님 |
+| DS09-V02 | [Component Gallery](visuals/ds09/DS-09-component-gallery.svg) | 자체 벡터 원본 1108×720, 직접 코드 작성 | C 방향 승인; 테스트 화면 구상, 실행 화면 아님 |
 이번 시각 자료는 위 두 SVG 원본만. 외부 이미지 없음, 기술 문서 URL은 DS-09 기록. REPO_VERIFIED: 커밋 fd799a4748693973f433c5eb4d0cde657f2a7911의 main에서 두 원본 SVG 재조회 완료. DS09-V01 Git blob SHA 16d8ae3614710ba887ca1fde9dc429147450c66c, DS09-V02 Git blob SHA e00e2ed5fe01be137d314a004db21d862f0e4910. 자체 SVG 원본 소스 보존; 렌더 및 실제 기기 테스트 미실시.
+
+## v1.0 통합 원본·자료 탐색 경로
+- [DS-01 원본 기준](DS-01-source-extraction.md): B-3 및 DEV-003 원본의 Library 경로/ID/해시, 승인 원본과 비교 보드 구분. 나머지 타이틀 5개는 기존 Library STEP 01 - Title 보존 기록.
+- [GDD D01–158 시각 인덱스](../planning/DECISION_VISUAL_INDEX.md) · [예시 아카이브](../planning/EXAMPLE_ARCHIVE.md) · [갤러리](../planning/REFERENCE_GALLERY.md) · [전체 이미지 매니페스트](../planning/reference-images/manifest.json) · [복구 후보](../planning/RECOVERY_CANDIDATE_GALLERY.md).
+- [개발 시각 기록](../development/VISUAL_REFERENCES.md) · [이전 실제 회수 9개 매니페스트](visual-recovery-20261202.json) · [회수 감사](VISUAL_RECOVERY_AUDIT_20261202.md). D110 사용자 캡처 및 Pixel-by-Code 외부 캡처는 비공개 보존 기록, 공개 권리 미확인 재호스팅 금지.
+- [Pixel-by-Code 제작 지침](PIXEL_BY_CODE.md) · [재현 예제](pixel-by-code/) · [아트 파이프라인](../development/ART_ASSET_PIPELINE.md). DS02 기존 토큰 표/DS09 폴더 구조는 텍스트/JSON 및 상세 문서로 재현 가능; 별도 런타임 캡처라고 주장하지 않음.
+- [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) 및 [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md). 기존 외부/과거 인라인 미확보 항목은 미확보 유지; 이번 신규 외부 이미지·자체 시안 제시 없음. 기존 자료 위치를 통합 연결하는 작업이지 과거 전체 원본 복구 완료가 아님.
