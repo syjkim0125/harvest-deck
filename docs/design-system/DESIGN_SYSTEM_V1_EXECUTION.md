@@ -1,4 +1,12 @@
 # VOID CARAVAN — Design System v1.0 통합 실행 지침
+
+## 2026-12-03 현행 캐릭터 픽셀 기준
+[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
+
+
+## 캐릭터 작업 필수 확인 (2026-12-03)
+[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 DS/DEV 게이트 유지.
+
 2026-12-02 · DESIGN_BASELINE_APPROVED · DS-01~09 승인 완료 (DS01/02 방향, DS03~09 C). 사용자 DS09 C 승인. 이 문서는 새 세션용 실행 기준선이며 [상세 승인 인덱스](DESIGN_SYSTEM.md), [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md), [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md)를 함께 사용한다. 게임 구현/최종 에셋/수치/다음 단계/배포 승인과 다르다. 
 
 ## 0. 먼저 읽을 것 / 우선순위

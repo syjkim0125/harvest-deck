@@ -77,3 +77,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 
 ## CHAR01-V06 (2026-12-02)
 [코드/PNG/JSON ZIP 및 Work 근거](starter/char01-v06/README.md). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, 사용자 시각 검토 대기. 기존 SD/V05 유지.
+
+## CHAR-PIXEL-02 연구 자료 (2026-12-03)
+[출처/원문 식별자 및 페이지 매핑](PIXEL_RESEARCH_SOURCES.md). 사용자 첨부 MD 및 15쪽 PDF 본문 열람, 규범 편입. 원본 별도 아카이브/해시 미검증 SOURCE_ARCHIVE_PENDING. PDF p.1 외부 교육 삽화 및 MD 이미지 토큰은 공개 재배포 권리/직접 이미지 URL 미확인; 공개 GitHub 재호스팅 없음. 새 이미지 제작 없음.
