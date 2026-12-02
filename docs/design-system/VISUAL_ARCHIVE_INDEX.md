@@ -10,7 +10,7 @@
 | DS-04 | 카드 비교 보드 | Library DS-04-card-comparison.png, libfile_d72b42ff29208191b3a11166a86ea703 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-04.md) |
 | DS-05 | 캐릭터/생명체 보드 | Library DS-05-source-study.png, libfile_7f7743dcc94c8191a6b3dcf0ccfad965 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-05.md) |
 | DS-06 | 함선/환경/아이템 보드 | Library DS-06-world-study.png, libfile_d7889fd5e7a4819198ba84703e4912aa | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-06.md) |
-| DS-07 | [타이밍 비교 SVG](ds07-motion-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | A/B/C 미결 |
+| DS-07 | [타이밍 비교 SVG](ds07-motion-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | C 방향 승인 |
 | PIXEL-ART-01 | [펫 PNG 3개, 비교 PNG, 코드·JSON](pixel-by-code/) | GitHub | REPO_VERIFIED (438b948f7e6bd26680e79b06f3882729ffd92fca) | 연구, 실제 채택 미승인 |
 | PIXEL-ART-01 | 사용자 16×16 외부 캡처 | Library pixel-by-code-portable-archive.txt, libfile_32e8cbf8a3fc8191bd7c59e8333e5037 (이전 보존 아카이브) | LIBRARY_PRESENT / RIGHTS_RESTRICTED | 공개 재호스팅 제외; 아카이브 전체 재해시 미실시 |
 
@@ -24,3 +24,10 @@
 
 ## 2026-12-02 시각 자료 추가 회수 감사
 [회수·전수 목록 감사](VISUAL_RECOVERY_AUDIT_20261202.md): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
+
+## DS-08 신규 자료 (2026-12-02)
+| ID | 파일 | 종류 / 출처 | 상태 / 용도 |
+|---|---|---|---|
+| DS08-V01 | [A/B/C 반응형 비교](visuals/ds08/DS-08-responsive-comparison.svg) | 자체 벡터 원본 1176×810, 코드 직접 작성 | 제안 미결; 동일 가상 행동의 화면 배치 비교, 런타임 미검증 |
+| DS08-V02 | [접근성·한영 비교](visuals/ds08/DS-08-accessibility-localization.svg) | 자체 벡터 원본 1032×580, 코드 직접 작성 | 제안 미결; 설정/번역 예시, 런타임 미검증 |
+이번 제시 시각 자료는 위 두 SVG 파일만. 외부 이미지 제시 없음, WCAG/Godot 텍스트 출처는 DS-08에 기록. Git tree/커밋 및 재조회 확인 후 REPO_VERIFIED.
