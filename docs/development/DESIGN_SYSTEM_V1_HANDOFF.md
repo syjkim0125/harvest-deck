@@ -40,3 +40,6 @@ VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
 [필수 캐릭터 제작 Flow](../design-system/CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.
+
+
+[CHAR01-V04 SD 시안](../design-system/starter/CHAR-01-SD-v1.md) 제작·원본 보존 완료, 외형 검토 대기. 64/96px 및 실제 STEP03 구현 미승인.
