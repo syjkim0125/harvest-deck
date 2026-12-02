@@ -121,6 +121,28 @@ jobs:
           node tests/web_opening.mjs || opening_status=$?
           echo "title=$title_status opening=$opening_status"
           test "$title_status" -eq 0 && test "$opening_status" -eq 0
+      - name: Restore last green performance baseline
+        uses: actions/cache/restore@v4
+        with:
+          path: game/build/perf-baseline.json
+          key: vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-
+      - name: Check performance budgets and compare metrics
+        run: python3 tools/report_performance.py
+      - name: Save green performance baseline
+        uses: actions/cache/save@v4
+        with:
+          path: game/build/perf-baseline.json
+          key: vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Publish performance report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: focused-performance-report
+          path: game/build/performance/
+          if-no-files-found: warn
+          retention-days: 30
       - name: Publish verified preview artifact
         uses: actions/upload-artifact@v4
         with:

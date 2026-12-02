@@ -1,11 +1,13 @@
 import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {sampleCadence,resourceSnapshot} from './perf_sample.mjs';
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const out='build/opening-qa'; await fs.mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
 const context=await browser.newContext({viewport:{width:480,height:854},hasTouch:true,isMobile:true});
 const page=await context.newPage();const errors=[],logs=[],responses=[],metrics=[];
+let resources=[];
 page.on('pageerror',e=>errors.push(String(e)));
 page.on('console',m=>{logs.push({type:m.type(),text:m.text()});if(m.type()==='error'&&!/favicon/.test(m.text()))errors.push(m.text())});
 page.on('response',r=>{if(r.url().includes('/opening/'))responses.push({url:r.url(),status:r.status()});if(r.status()>=400&&!/favicon/.test(r.url()))errors.push(r.url()+': '+r.status())});
@@ -24,13 +26,14 @@ try{
     const sample=await page.evaluate(()=>({at_ms:performance.now(),textures:Number(document.documentElement.dataset.openingTextures),jobs:Number(document.documentElement.dataset.openingJobs),state:document.documentElement.dataset.gameState}));
     assert(sample.textures>=1&&sample.textures<=2,'opening texture window exceeded: '+JSON.stringify(sample));
     assert(sample.jobs<=2,'opening request window exceeded');
-    metrics.push({scene:i,...sample});
-    await page.waitForTimeout(750);
+    const cadence=await sampleCadence(page,750);
+    metrics.push({scene:i,...sample,cadence});
     await page.locator('canvas').screenshot({path:out+'/op-'+i+'.png'});
   }
   await state('flight:');
+  resources=await resourceSnapshot(page);
   for(let i=1;i<=6;i++)assert(responses.some(r=>r.url.endsWith('/op-0'+i+'.webp')&&r.status===200),'missing successful plate '+i);
   assert.equal(errors.length,0,errors.join('\n'));
   console.log('WEB OPENING PASS: six real plates, natural completion, flight entry');
 }catch(e){await page.screenshot({path:out+'/failure.png'}).catch(()=>{});console.error(JSON.stringify({state:await page.locator('html').getAttribute('data-game-state'),art:await page.locator('html').getAttribute('data-opening-art'),errors,logs,responses}));throw e;}
-finally{await fs.writeFile(out+'/diagnostics.json',JSON.stringify({errors,logs,responses,metrics},null,2));await browser.close();}
+finally{await fs.writeFile(out+'/diagnostics.json',JSON.stringify({errors,logs,responses,metrics,resources},null,2));await browser.close();}

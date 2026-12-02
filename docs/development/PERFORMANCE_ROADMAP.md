@@ -31,3 +31,10 @@ Current work: OPT-01 in progress, OPT-03 compressed WebP transport and cancellat
 - OPT-05: cap mobile presentation to 60 FPS (preserve any existing lower cap and all desktop preferences). Detect native mobile or browser mobile/touch hint. Preserve delta-based simulation and approved animation timings; no forced low-quality image replacements. Existing save-data tier selection remains unchanged.
 - Add deterministic mobile policy tests and browser profile/cap assertions. This is a configured frame cap, not a measured FPS, power, or temperature improvement. Physical iOS/Android profiling and sustained play checks remain open.
 - Integrate latest main with a merge commit without overwriting other sessions; after focused verification, mark ready for full regression. Do not merge or deploy a failing release.
+
+## OPT-06 performance regression implementation
+- Mobile candidate a2e1d0d passed focused CI 46895329567, including mobile profile/cap assertions. Physical-device measurements remain unverified.
+- Collect first-title and settled-title timestamps, per-origin ResourceTiming bytes, browser requestAnimationFrame p50/p95/max, scene-ready timestamps, and bounded texture/job counts. Browser cadence is explicitly not engine FPS.
+- Report stored core/PCK/WASM and opening sizes separately from HTTP bytes and estimated gzip. Initial budgets: existing PCK <16 MB, opening lossless plates <=15 MB, five title profiles and six opening scenes, <=2 live opening textures/requests. Source hashes remain gated in CI.
+- Persist JSON and Markdown artifacts per commit; compare the last compatible green focused run using scoped Actions cache. Warn at >25% plus 300ms timing increase, >30% plus 5ms p95 cadence increase, >15% plus 250KB file growth. These are conservative initial alert thresholds, not production SLAs. Deterministic budget breaches fail CI, noisy timing alerts do not. Cache miss records first reference. Release CI also checks absolute budgets.
+- No real battery/thermal or GPU memory measurement. Review first actual report before declaring OPT-06 verified; expand to flight/combat and physical-device profiling later.

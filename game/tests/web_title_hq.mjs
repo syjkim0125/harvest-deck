@@ -1,6 +1,7 @@
 import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {sampleCadence,resourceSnapshot} from './perf_sample.mjs';
 const base=process.env.GAME_URL||'http://127.0.0.1:8765/';
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
 const out='build/title-hq-qa';await fs.mkdir(out,{recursive:true});
@@ -21,6 +22,7 @@ try{
   await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>document.documentElement.dataset.gameState?.startsWith('title:'),null,{timeout:60000});
   const first=Date.now()-start;
+  const firstResources=await resourceSnapshot(page);
   // ResourceTiming can omit requests; assert the actual Playwright request/response instead.
   // All waits are covered by the failure snapshot below.
   try { await page.waitForFunction(()=>['ready','fallback'].includes(document.documentElement.dataset.titleHq)&&!['initial','manifest-request'].includes(document.documentElement.dataset.titleHqDetail),null,{timeout:45000}); } catch(e){const diag={requests,responses,errors,logs,state:await page.locator('html').getAttribute('data-title-hq'),detail:await page.locator('html').getAttribute('data-title-hq-detail'),jobs:await page.evaluate(()=>Object.entries(window.__vcAssets||{}).map(([id,j])=>({id,status:j.status,error:j.error,bytes:j.data?.byteLength||0})))};console.error(JSON.stringify(diag));await fs.writeFile(out+'/'+name+'-failure.json',JSON.stringify(diag,null,2));await page.screenshot({path:out+'/'+name+'-failure.png'}).catch(()=>{});throw e;}
@@ -38,8 +40,11 @@ try{
   assert(!requests.some(x=>x.includes('title03-'+(orientation==='portrait'?'landscape':'portrait')+'-')));
   if(!fail)assert(asset.includes('title03-'+orientation+'-'));
   assert.equal(errors.length,0);
+  const settled=Date.now()-start;
+  const settledResources=await resourceSnapshot(page);
+  const cadence=await sampleCadence(page);
   await page.screenshot({path:out+'/'+name+'.png'});
-  records.push({name,first_ms:first,settled_ms:Date.now()-start,asset,requests,profile,fpsCap,...info});
+  records.push({name,first_ms:first,settled_ms:settled,asset,requests,profile,fpsCap,...info,firstResources,settledResources,cadence});
   if(name==='mobile'){
     await page.setViewportSize({width:844,height:390});
     await page.waitForFunction(()=>document.documentElement.dataset.titleAsset?.includes('landscape'),null,{timeout:60000});
