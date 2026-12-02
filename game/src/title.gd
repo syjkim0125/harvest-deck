@@ -20,6 +20,8 @@ var elapsed: float = 0.0
 var music: AudioStreamPlayer
 var unlocked: bool = false
 var launching: bool = false
+var launch_opening: bool = false
+const OPENING_LOCALE = preload("res://src/opening_locale.gd")
 var test_mode: bool = false
 var report_qa: bool = false
 var message: String = ""
@@ -88,7 +90,7 @@ func _ready() -> void:
 		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
 		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
-				call_deferred("_launch", probe())
+				call_deferred("_launch", probe(), true)
 				return
 	var cfg := ConfigFile.new()
 	if not test_mode and FileAccess.file_exists(SETTINGS) and cfg.load(SETTINGS) == OK:
@@ -111,6 +113,7 @@ func save_settings() -> void:
 	if test_mode:
 		return
 	var cfg := ConfigFile.new()
+	cfg.load(SETTINGS)
 	cfg.set_value("audio","muted",muted)
 	cfg.set_value("accessibility","reduced_motion",reduced)
 	if cfg.save(SETTINGS) != OK:
@@ -118,7 +121,7 @@ func save_settings() -> void:
 
 func rows() -> Array[String]:
 	if panel_name == "settings":
-		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Back"]
+		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Language: " + ("한국어" if OPENING_LOCALE.saved_locale()=="ko" else "English"), "Back"]
 	if panel_name == "confirm":
 		return ["Back"]
 	if panel_name == "recovery":
@@ -185,6 +188,8 @@ func activate(index: int) -> void:
 		elif index == 1:
 			reduced = not reduced
 			save_settings()
+		elif index == 2:
+			OPENING_LOCALE.select_locale("en" if OPENING_LOCALE.saved_locale()=="ko" else "ko",not test_mode)
 		else:
 			switch_panel("main")
 	elif panel_name == "confirm":
@@ -215,7 +220,7 @@ func activate(index: int) -> void:
 					_launch("empty")
 	queue_redraw()
 
-func _launch(expected: String) -> void:
+func _launch(expected: String, legacy_qa: bool = false) -> void:
 	if launching:
 		return
 	var actual := probe()
@@ -225,6 +230,7 @@ func _launch(expected: String) -> void:
 		message = "Save status changed. Please choose again."
 		return
 	launching = true
+	launch_opening = actual == "empty" and not legacy_qa
 	if is_instance_valid(music):
 		music.stop()
 	# Finish the input dispatch while this scene is still attached to the tree.
@@ -233,8 +239,8 @@ func _launch(expected: String) -> void:
 func _finish_launch() -> void:
 	if not is_inside_tree():
 		return
-	# STEP 02 is locked. Bridge only to the existing flight baseline; no opening or world changes.
-	var error := get_tree().change_scene_to_file("res://flight.tscn")
+	# New Journey opens STEP 02; Continue and explicit legacy QA retain flight.
+	var error := get_tree().change_scene_to_file("res://opening.tscn" if launch_opening else "res://flight.tscn")
 	if error != OK:
 		launching = false
 		message = "Journey could not be opened. Your save is untouched."
