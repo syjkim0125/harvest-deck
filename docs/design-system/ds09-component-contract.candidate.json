@@ -1,8 +1,8 @@
 {
-  "status": "proposal__not_runtime_approved",
+  "status": "design_direction_approved__runtime_contract_provisional",
   "engineProjectTarget": "4.6 GL Compatibility",
   "tokenSource": "ds02-tokens.candidate.json",
-  "approvalGate": "DS-09 choice + current DEV gate + actual implementation acceptance",
+  "approvalGate": "DS-09 C approved 2026-12-02; current DEV gate + implementation acceptance still required",
   "layout": {
     "baseViewport": [
       480,
