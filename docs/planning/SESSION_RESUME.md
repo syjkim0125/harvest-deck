@@ -157,3 +157,7 @@ IR-03 C 승인(2026-12-01): 승인 비전과 기능 방향 유지 + 공통 규�
 IR-04 C 승인(2026-12-01): 기존 STEP 01–11 순차 개발을 유지하고 각 단계에서 의도한 감정·선택·실제 결과·기술 품질·사용자 수용을 검증한다. 첫 플레이는 발견과 자율 선택 중심이며 첫 10분에 전투·동료 영입·착륙·귀환·모든 기능을 강제하지 않는다. FUNCTIONAL_PASS/FEEL_CANDIDATE/HUMAN_ACCEPTED를 구분하고 사용자 수용 불합격 시 해당 승인 단계 개선, 다음 단계 자동 진입 금지. 첫 10분 타이밍 및 구체 콘텐츠·수치·UI는 가설. D01–D158/CR-01/IR-01–03/DEV-POLICY-01 유지, DEV-010의 제한적 feature 구현 예외 및 공개 게이트 유지; 새로운 구현/배포 승인 아님.
 IR-05 C 승인(2026-12-01): D01–D158 및 IR-01–05를 VOID CARAVAN GDD v1.0 핵심 기획 기준선으로 확정한다. CR-01이 과거 실시간 전투 등 상충 규칙을 대체하며 비상충 승인·세계 상태·비전투 경로는 유지한다. 폐기된 기획과 역사/예시/연구 자료를 현재 구현 요구사항에서 분리한다. 상세 콘텐츠·수치·UI·아트·기술·출시 범위는 해당 순차 개발 단계에서 근거·시안·실제 플레이를 통해 별도 승인하고, 변경은 결정 이력에 명시한다. DEV-POLICY-01 및 최신 명시적 DEV 승인/잠금 유지. 전체 구현·배포·최종 사용자 수용 승인 아님.
 다음: [개발 인계](../development/GDD_V1_HANDOFF.md)와 최신 DEV 게이트에 따라 진행. 새 D번호/IR 자동 생성 없음. [통합 검토 상세](INTEGRATION_REVIEW.md). DEV-POLICY-01 유지.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

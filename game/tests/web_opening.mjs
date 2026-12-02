@@ -1,0 +1,32 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
+const out='build/opening-qa'; await fs.mkdir(out,{recursive:true});
+const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
+const context=await browser.newContext({viewport:{width:480,height:854},hasTouch:true,isMobile:true});
+const page=await context.newPage();const errors=[],logs=[],responses=[];
+page.on('pageerror',e=>errors.push(String(e)));
+page.on('console',m=>{logs.push({type:m.type(),text:m.text()});if(m.type()==='error'&&!/favicon/.test(m.text()))errors.push(m.text())});
+page.on('response',r=>{if(r.url().includes('/opening/'))responses.push({url:r.url(),status:r.status()});if(r.status()>=400&&!/favicon/.test(r.url()))errors.push(r.url()+': '+r.status())});
+const state=prefix=>page.waitForFunction(p=>document.documentElement.dataset.gameState?.startsWith(p),prefix,{timeout:20000});
+async function tap(x,y){const r=await page.locator('canvas').boundingBox();await page.touchscreen.tap(r.x+x*r.width/480,r.y+y*r.height/854);}
+try{
+  await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
+  await state('title:empty:main');
+  // Disable narration using the real settings menu, so the six-scene timing is deterministic.
+  await tap(240,685);await state('title:empty:settings');
+  await tap(240,480);
+  await page.keyboard.press('Escape');await state('title:empty:main');
+  await tap(240,618);
+  for(let i=1;i<=6;i++){
+    await page.waitForFunction(n=>{const d=document.documentElement.dataset;return d.gameState?.startsWith('opening:'+n+':')&&d.gameState.endsWith(':playing')&&d.openingArt==='ready';},i,{timeout:20000});
+    await page.waitForTimeout(750);
+    await page.locator('canvas').screenshot({path:out+'/op-'+i+'.png'});
+  }
+  await state('flight:');
+  for(let i=1;i<=6;i++)assert(responses.some(r=>r.url.endsWith('/op-0'+i+'.webp')&&r.status===200),'missing successful plate '+i);
+  assert.equal(errors.length,0,errors.join('\n'));
+  console.log('WEB OPENING PASS: six real plates, natural completion, flight entry');
+}catch(e){await page.screenshot({path:out+'/failure.png'}).catch(()=>{});console.error(JSON.stringify({state:await page.locator('html').getAttribute('data-game-state'),art:await page.locator('html').getAttribute('data-opening-art'),errors,logs,responses}));throw e;}
+finally{await fs.writeFile(out+'/diagnostics.json',JSON.stringify({errors,logs,responses},null,2));await browser.close();}

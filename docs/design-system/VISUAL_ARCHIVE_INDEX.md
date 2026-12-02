@@ -1,0 +1,65 @@
+# 디자인 시스템 시각 자료 인덱스
+2026-12-02 초기 목록. [보존 규칙](VISUAL_ARCHIVE_POLICY.md). 아래 자체 자료는 기존 DS 문서 및 현재 프로젝트 Library 목록, 이전 GitHub 저장 검증에 근거한 시작점이며 전체 과거 대화 이미지 전수 복구는 아니다. Library 기본 경로: /VOID CARAVAN/Design System. 해시/원본 세부 정보는 연결된 DS 문서. 파일 목록의 존재 확인은 재해시 검사와 다르다.
+
+| 결정 | 자료 | 저장 위치 | 상태 | 의미 |
+|---|---|---|---|---|
+| DS-01 초기 | [A/B/C SVG](ds01-comparison.svg) | GitHub | REPO_VERIFIED (이전 기록) | 역사/재검토 |
+| DS-01 | 원본 기반 비교 보드 | Library DS-01-source-study.png, libfile_5575de2f06208191ba4fc0415a8ccad7 | LIBRARY_PRESENT | 승인 방향, [출처/해시](DS-01-source-extraction.md) |
+| DS-02 | 디자인 시스템 보드 | Library DS-02-approved-direction.png, libfile_dbe6185f7da48191b3ac4303083015c2 | LIBRARY_PRESENT | 방향 승인, [출처/해시](DS-02.md) |
+| DS-03 | [컴포넌트 비교 SVG](ds03-component-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | C 방향 승인, 나머지 비교 |
+| DS-04 | 카드 비교 보드 | Library DS-04-card-comparison.png, libfile_d72b42ff29208191b3a11166a86ea703 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-04.md) |
+| DS-05 | 캐릭터/생명체 보드 | Library DS-05-source-study.png, libfile_7f7743dcc94c8191a6b3dcf0ccfad965 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-05.md) |
+| DS-06 | 함선/환경/아이템 보드 | Library DS-06-world-study.png, libfile_d7889fd5e7a4819198ba84703e4912aa | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-06.md) |
+| DS-07 | [타이밍 비교 SVG](ds07-motion-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | C 방향 승인 |
+| PIXEL-ART-01 | [펫 PNG 3개, 비교 PNG, 코드·JSON](pixel-by-code/) | GitHub | REPO_VERIFIED (438b948f7e6bd26680e79b06f3882729ffd92fca) | 연구, 실제 채택 미승인 |
+| PIXEL-ART-01 | 사용자 16×16 외부 캡처 | Library pixel-by-code-portable-archive.txt, libfile_32e8cbf8a3fc8191bd7c59e8333e5037 (이전 보존 아카이브) | LIBRARY_PRESENT / RIGHTS_RESTRICTED | 공개 재호스팅 제외; 아카이브 전체 재해시 미실시 |
+
+## 기존 누락 점검
+- [DS-01 초기 참고 자료](DS-01.md)의 3개 외부 이미지: 직접 URL 기록, 원본 바이트 미확보(SOURCE_ONLY). 
+- DS-03 길 안내, DS-05 캐릭터/스프라이트, DS-06 함선/환경, DS-07 애니메이션 등 과거 대화에서 검색으로 표시한 외부 예시: 정확한 원본별 재확인·다운로드 필요(UNRESOLVED); 이 목록은 이미지 수/정확한 URL을 추정하지 않음.
+- 과거 대화에 직접 표시한 추가 인라인 도식, UI 상태/실루엣 등 일부는 위 보드/SVG와 별개이며 모든 화면이 동일하게 보존되었는지 미확인(UNRESOLVED). 원본과 동일한 코드/이미지를 확보할 때 연결. 대체 그림을 원본이라고 기록하지 않음.
+- B-3 및 DEV-003 승인 원본은 [DS-01 원본 기록](DS-01-source-extraction.md)에 Library 식별자와 해시 보존; 이번 목록 확인은 Design System 폴더만 해당.
+향후 각 디자인 기획별 실제 제시 이미지 단위로 행을 추가하고 해당 문서와 상호 링크한다.
+
+
+## 2026-12-02 시각 자료 추가 회수 감사
+[회수·전수 목록 감사](VISUAL_RECOVERY_AUDIT_20261202.md): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
+
+## DS-08 신규 자료 (2026-12-02)
+| ID | 파일 | 종류 / 출처 | 상태 / 용도 |
+|---|---|---|---|
+| DS08-V01 | [A/B/C 반응형 비교](visuals/ds08/DS-08-responsive-comparison.svg) | 자체 벡터 원본 1176×810, 코드 직접 작성 | C 방향 승인; 동일 가상 행동의 화면 배치 비교, 런타임 미검증 |
+| DS08-V02 | [접근성·한영 비교](visuals/ds08/DS-08-accessibility-localization.svg) | 자체 벡터 원본 1032×580, 코드 직접 작성 | C 방향 승인; 설정/번역 예시, 런타임 미검증 |
+이번 제시 시각 자료는 위 두 SVG 파일만. 외부 이미지 제시 없음, WCAG/Godot 텍스트 출처는 DS-08에 기록. REPO_VERIFIED: main 커밋 d8ee5d1a657d56ee742fbfef6e5d8ed565b88afa에서 두 원본 SVG 재조회 완료. DS08-V01 Git blob SHA 4bb0eb6ccdbadc34f2aa9d1339ace6488c3fe8eb, DS08-V02 Git blob SHA d3a8ba0a69f7013a29a410889bc7e9757ce23c98. SVG 자체가 원본 소스이며 렌더/실기기 테스트 미실시.
+
+## DS-09 신규 자료 (2026-12-02)
+| ID | 파일 | 종류 / 출처 | 상태 / 용도 |
+|---|---|---|---|
+| DS09-V01 | [A/B/C 구조 비교](visuals/ds09/DS-09-architecture-comparison.svg) | 자체 벡터 원본 1156×610, 직접 코드 작성 | C 방향 승인; A/B/C 설계 구조 비교(미선택 시안 보존), 실행 화면 아님 |
+| DS09-V02 | [Component Gallery](visuals/ds09/DS-09-component-gallery.svg) | 자체 벡터 원본 1108×720, 직접 코드 작성 | C 방향 승인; 테스트 화면 구상, 실행 화면 아님 |
+이번 시각 자료는 위 두 SVG 원본만. 외부 이미지 없음, 기술 문서 URL은 DS-09 기록. REPO_VERIFIED: 커밋 fd799a4748693973f433c5eb4d0cde657f2a7911의 main에서 두 원본 SVG 재조회 완료. DS09-V01 Git blob SHA 16d8ae3614710ba887ca1fde9dc429147450c66c, DS09-V02 Git blob SHA e00e2ed5fe01be137d314a004db21d862f0e4910. 자체 SVG 원본 소스 보존; 렌더 및 실제 기기 테스트 미실시.
+
+## v1.0 통합 원본·자료 탐색 경로
+- [DS-01 원본 기준](DS-01-source-extraction.md): B-3 및 DEV-003 원본의 Library 경로/ID/해시, 승인 원본과 비교 보드 구분. 나머지 타이틀 5개는 기존 Library STEP 01 - Title 보존 기록.
+- [GDD D01–158 시각 인덱스](../planning/DECISION_VISUAL_INDEX.md) · [예시 아카이브](../planning/EXAMPLE_ARCHIVE.md) · [갤러리](../planning/REFERENCE_GALLERY.md) · [전체 이미지 매니페스트](../planning/reference-images/manifest.json) · [복구 후보](../planning/RECOVERY_CANDIDATE_GALLERY.md).
+- [개발 시각 기록](../development/VISUAL_REFERENCES.md) · [이전 실제 회수 9개 매니페스트](visual-recovery-20261202.json) · [회수 감사](VISUAL_RECOVERY_AUDIT_20261202.md). D110 사용자 캡처 및 Pixel-by-Code 외부 캡처는 비공개 보존 기록, 공개 권리 미확인 재호스팅 금지.
+- [Pixel-by-Code 제작 지침](PIXEL_BY_CODE.md) · [재현 예제](pixel-by-code/) · [아트 파이프라인](../development/ART_ASSET_PIPELINE.md). DS02 기존 토큰 표/DS09 폴더 구조는 텍스트/JSON 및 상세 문서로 재현 가능; 별도 런타임 캡처라고 주장하지 않음.
+- [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) 및 [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md). 기존 외부/과거 인라인 미확보 항목은 미확보 유지; 이번 신규 외부 이미지·자체 시안 제시 없음. 기존 자료 위치를 통합 연결하는 작업이지 과거 전체 원본 복구 완료가 아님.
+
+
+## CHAR-01 시작 캐릭터 (2026-12-02)
+| ID | 원본 | 출처 및 보존 | 상태 |
+|---|---|---|---|
+| CHAR01-V01 | CHAR-01-captain-base-concept.png | 자체 생성 원본 1536×1024 RGB PNG, 2740840 bytes, SHA256 dc2e079a780d489857b5763027e3b6d521fbec0ca65df5ae2f70fec63b34aac2, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-captain-base-concept.png, libfile_6b8460fc166481919d47d6bbe3f6a04b | LIBRARY_PRESENT (업로드 성공; 원 생성 파일 디코딩/해시 확인), B 모듈형 방향 승인, 원화 시안 미결, 런타임 미검증 |
+[상세 기획 및 원본/생성 ID](starter/CHAR-01.md). B-3 기존 원본 재사용, 외부 이미지 없음, 대용량 원본 Library 보존. GitHub 바이너리 미커밋.
+
+
+## CHAR01-V02/V03 (2026-12-02)
+| ID | 자료 | 보존 및 상태 |
+|---|---|---|
+| CHAR01-V02 | 픽셀풍 남녀 스타일 참고 생성 PNG 1448×1086 | Library Starter Characters/CHAR-01-pixel-style-reference.png, libfile_7d8c11d7f878819190f1fc2104c0a9ee; 1991109 bytes, SHA256 32e60f80aaa43d22d254f6b8c43b882bc589edeea23746e27b9a2760a771c597; 사용자 스타일 긍정, 런타임 아트 아님 |
+| CHAR01-V03 | 코드 기반 남주 [비교 PNG](starter/char01-native-male/captain_male_comparison.png), [걷기 GIF](starter/char01-native-male/captain_male_walk_preview.gif), [전체 ZIP/제작 코드/manifest](starter/char01-native-male/README.md) | 실제 repo 파일 및 Library Starter Characters/CHAR-01-male-native-pixel.zip (libfile_86406f67eb988191ae460ef60656b33c), 비교 PNG/GIF 각각 Library 보존; 32/48px 연구 시안, 렌더·레이어·JSON 검증 PASS, 실제 게임 NOT_RUN |
+
+
+## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
+[필수 캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

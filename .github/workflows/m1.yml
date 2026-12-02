@@ -2,7 +2,8 @@ name: Void Caravan M1
 on:
   pull_request:
     branches: [main]
-    paths: ["game/**", ".github/workflows/m1.yml"]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+    paths: ["game/**", ".github/workflows/**"]
   push:
     branches: [main]
     paths: ["game/**", ".github/workflows/m1.yml"]
@@ -14,7 +15,10 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
+    # Draft development uses focused CI; release candidates and main retain full regressions.
+    if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
     runs-on: ubuntu-24.04
+    timeout-minutes: 25
     defaults:
       run:
         working-directory: game
@@ -35,28 +39,68 @@ jobs:
           sudo apt-get install -y python3-fonttools
           python3 tools/prepare_opening_font.py
       - name: Import, test, run
+        timeout-minutes: 6
         run: |
-          godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
+          set -euo pipefail
+          timeout 150s godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
           if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/godot-import.log; then exit 1; fi
-          godot --headless --script tests/test_title.gd
-          godot --headless --script tests/test_opening.gd
-          godot --headless --script tests/test_world.gd
-          godot --headless --script tests/test_surface.gd
-          godot --headless --script tests/test_landing_input.gd
-          godot --headless --script tests/test_combat.gd
-          godot --headless --script tests/test_feel.gd
-          godot --headless --script tests/test_tactics.gd
-          godot --headless --script tests/test_rhythm.gd
-          godot --headless --script tests/test_tactical_rhythm.gd
-          godot --headless --script tests/test_earned_evasion.gd
-          godot --headless --script tests/test_pattern_variation.gd
-          godot --headless --script tests/test_deck_edit.gd
-          godot --headless --script tests/test_tactical_link.gd
-          godot --headless --script tests/test_combat_journey.gd
-          godot --headless --script tests/test_practice.gd
-          godot --headless --script tests/test_regions.gd
-          godot --headless --script tests/test_cabin.gd
-          godot --headless --script tests/test_crew.gd
+          echo "::group::tests/test_title.gd"
+          timeout 60s godot --headless --script tests/test_title.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_opening.gd"
+          timeout 60s godot --headless --script tests/test_opening.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_world.gd"
+          timeout 60s godot --headless --script tests/test_world.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_surface.gd"
+          timeout 60s godot --headless --script tests/test_surface.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_landing_input.gd"
+          timeout 60s godot --headless --script tests/test_landing_input.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_combat.gd"
+          timeout 60s godot --headless --script tests/test_combat.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_feel.gd"
+          timeout 60s godot --headless --script tests/test_feel.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_tactics.gd"
+          timeout 60s godot --headless --script tests/test_tactics.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_rhythm.gd"
+          timeout 60s godot --headless --script tests/test_rhythm.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_tactical_rhythm.gd"
+          timeout 60s godot --headless --script tests/test_tactical_rhythm.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_earned_evasion.gd"
+          timeout 60s godot --headless --script tests/test_earned_evasion.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_pattern_variation.gd"
+          timeout 60s godot --headless --script tests/test_pattern_variation.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_deck_edit.gd"
+          timeout 60s godot --headless --script tests/test_deck_edit.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_tactical_link.gd"
+          timeout 60s godot --headless --script tests/test_tactical_link.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_combat_journey.gd"
+          timeout 60s godot --headless --script tests/test_combat_journey.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_practice.gd"
+          timeout 60s godot --headless --script tests/test_practice.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_regions.gd"
+          timeout 60s godot --headless --script tests/test_regions.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_cabin.gd"
+          timeout 60s godot --headless --script tests/test_cabin.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_crew.gd"
+          timeout 60s godot --headless --script tests/test_crew.gd
+          echo "::endgroup::"
           godot --headless --quit-after 90
       - name: Render title portrait and landscape
         env:
@@ -262,12 +306,13 @@ jobs:
           python3 -m pip install --break-system-packages Pillow==11.3.0
           python3 tools/build_title_hq.py
       - name: Verify exported game landing in Chromium WebGL
-        timeout-minutes: 6
+        timeout-minutes: 10
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
           npx playwright install --with-deps chromium
           python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &
           node tests/web_title_hq.mjs
+          node tests/web_opening.mjs
           node tests/web_landing.mjs
           for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done
       - uses: actions/upload-artifact@v4

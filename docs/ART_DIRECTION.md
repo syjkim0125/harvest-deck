@@ -148,4 +148,22 @@ CR-01 함선 턴제 전투 화면은 회화적 2D 우주 전장과 명확한 함
 
 
 ## 2026-12-01 승인 시각 기준
-[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03 미결, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. [정합성 감사](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md).
+[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03–09 C 승인, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. [정합성 감사](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md).
+
+
+## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
+[Pixel-by-Code 제작 지침](design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
+
+[DS-07 모션·VFX·음향](design-system/DS-07.md): D94/95/106/158와 BOB-02/03/04/17/22의 연출 참고. 실제 결과/세계 시간과 표현 분리. C 승인 및 타이밍 후보, 게임 적용 승인 아님.
+
+
+## VISUAL-ARCHIVE-01 — 모든 제시 시각 자료 보존 (2026-12-02)
+[의무 보존 지침](design-system/VISUAL_ARCHIVE_POLICY.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). 자체 그림·코드/SVG·비교 시안(미선택 포함)·인라인 도식·외부 레퍼런스를 실제 파일/출처와 연결하고 미확보를 명시. 공개 권리 미확인 자료는 공개 GitHub 재호스팅 금지. 매 기획에서 커밋 및 저장 위치 검증. 기존 승인/DEV 게이트 유지.
+
+[DS-08](design-system/DS-08.md) 반응형·접근성·다국어 C 승인. D92–95/D118 유지.
+
+[DS-09](design-system/DS-09.md) Godot 공통 Theme/맥락별 부품/QA C 방향 승인; 실제 구현 후보. 기존 원본 타이틀 및 승인 범위 유지.
+
+
+## Design System v1.0 — 승인 방향 확정 (2026-12-02)
+[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

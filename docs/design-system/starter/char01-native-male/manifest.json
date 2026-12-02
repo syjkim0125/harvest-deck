@@ -1,0 +1,226 @@
+{
+  "status": "RESEARCH_PROTOTYPE",
+  "method": "PIXEL-ART-01 native coordinate rasterization",
+  "reference": {
+    "name": "보이드_카라반_주인공_스프라이트_시트.png",
+    "bytes": 1991109,
+    "sha256": "32e60f80aaa43d22d254f6b8c43b882bc589edeea23746e27b9a2760a771c597",
+    "width": 1448,
+    "height": 1086,
+    "generation_id": "98ef3c32-0950-4d59-be42-b73d0c489c1c",
+    "library_file_id": "libfile_7d8c11d7f878819190f1fc2104c0a9ee"
+  },
+  "files": [
+    {
+      "name": "captain_male_32_front.png",
+      "bytes": 724,
+      "sha256": "40aa6f5404a419364f2c443b591d91c24b215a3f915d8c648cb728b6b3b0db3b",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_body.png",
+      "bytes": 1982,
+      "sha256": "996b48ab6264811a9141d82d9d5a854116dce5bd6d13762dc39ed9cbbd86fe60",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_gear.png",
+      "bytes": 1217,
+      "sha256": "901c8e8f541c0ccee29baa8f10b6fce593bd7e8f22447b3f750eafe002ee0451",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_hair.png",
+      "bytes": 1497,
+      "sha256": "cf44950b56fd8ce69ea251ff5dc804f2175c3d798b37456d26cf27eed5e5c118",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_head.png",
+      "bytes": 1354,
+      "sha256": "120669aeb07f2fb38942741b634f43b41a88a120d4aeb4dd960c9d3da78bc2e7",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_legs.png",
+      "bytes": 1651,
+      "sha256": "c924eec890ee0dfd56f6949a1cb5d2476aa259ad1624b642f15962a1f0bd2896",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_layer_scarf.png",
+      "bytes": 948,
+      "sha256": "4f07a71abad5f3112dfbf58451b2a9b4ee8e7b3f970328fe32cca723b88792b3",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_32_sheet.json",
+      "bytes": 51896,
+      "sha256": "ca279e196faa9938114e845016b9579ace40da696e6acc56d9250a3a78c455d1"
+    },
+    {
+      "name": "captain_male_32_sheet.png",
+      "bytes": 5374,
+      "sha256": "0fe91d12e626cd27b757cc11a2ce6f83f0fa76cd6ef30f6a9d930d78e70494b1",
+      "width": 192,
+      "height": 128,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_front.png",
+      "bytes": 1122,
+      "sha256": "80e3e7888bdd59e99e3aac5028be3038616274ffb795951a99e8438be0ace5c3",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_body.png",
+      "bytes": 2866,
+      "sha256": "a52cafb9ba5fc2a9e40166b673d90d840c44585ae14b19b7e36cb9e396d8ddca",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_gear.png",
+      "bytes": 1945,
+      "sha256": "9f8bca7d71c98c828791f0c95491703447c9e451e911520d6e2ef6c15bc42331",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_hair.png",
+      "bytes": 2342,
+      "sha256": "d0a7567ce80c75c69b6aa853d08b4bc96d622d5889ef71639f2c00f2fe78a276",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_head.png",
+      "bytes": 1987,
+      "sha256": "6aeab77bcd8433d22cfba68b1de2b54b18c4b81b12df369de27b2455ab55c5f1",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_legs.png",
+      "bytes": 3098,
+      "sha256": "ab884b2462c031988717f3cea576b063a09aa96d4cebe3e389eeff7714eff404",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_layer_scarf.png",
+      "bytes": 1391,
+      "sha256": "f3842e09a088b3383a6b494e007231fd989eac5c99695678ea827c7865da37b4",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_48_sheet.json",
+      "bytes": 116535,
+      "sha256": "14acb381dcb2f38852e78eb99602d93ad1745928260fef5bf80d2cedac00c93b"
+    },
+    {
+      "name": "captain_male_48_sheet.png",
+      "bytes": 8611,
+      "sha256": "2d9f8cf60d440f637c9bea387d0586da0a9f1ffbb495a222479665dc31eadfd8",
+      "width": 288,
+      "height": 192,
+      "mode": "RGBA",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_comparison.png",
+      "bytes": 34024,
+      "sha256": "d187c53db2e9b41e0d41b1cc7302ead5f1f23aebb85d85943166c28d3edb4421",
+      "width": 1040,
+      "height": 700,
+      "mode": "RGB",
+      "frames": 1
+    },
+    {
+      "name": "captain_male_walk_preview.gif",
+      "bytes": 27313,
+      "sha256": "7b2a64c83e0d1ffcdf29e55bd06446d0dac7b979f1c53202bf0e585fc401b62f",
+      "width": 720,
+      "height": 240,
+      "mode": "P",
+      "frames": 4
+    },
+    {
+      "name": "draw_captain.py",
+      "bytes": 14844,
+      "sha256": "1adad692825e8e531234180251d90383e6bd226c512c11d3e830fb98544afa4f"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 15,
+      "sha256": "41b54a6fb2918667ca47a61d73b522629d84490f3d78f0f20b21135faba10d35"
+    },
+    {
+      "name": "verify_captain.py",
+      "bytes": 1619,
+      "sha256": "da1bfc6e8c4c7163ca9b9466a36494b4484336e73f0898c27f4edcebf6f3afe4"
+    }
+  ],
+  "verification": "local PASS: decoded RGBA, layer composition, all 24 cells, 4 distinct walk poses per direction; Godot NOT_RUN",
+  "layer_order": [
+    "legs",
+    "body",
+    "head",
+    "hair",
+    "gear",
+    "scarf"
+  ],
+  "directions": [
+    "front",
+    "right",
+    "back",
+    "left"
+  ],
+  "frames": [
+    "idle0",
+    "idle1",
+    "walk0",
+    "walk1",
+    "walk2",
+    "walk3"
+  ],
+  "pillow": "12.3.0"
+}
