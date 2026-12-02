@@ -1,12 +1,16 @@
-# CHAR-PIPELINE-01 — 캐릭터 기본 제작 Flow v1.0 (승인)
+# CHAR-PIPELINE-01 — 캐릭터 기본 제작 Flow v1.1 (연구 규범 편입)
+
+## 2026-12-03 현행 우선 기준
+[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md). RESEARCH_INTEGRATED. pixel-map-first, code-reproduced: 승인 native pixel map이 진실원본, 코드/JSON 정확 재현. Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 순서는 역사이며 현행 규범 우선. V04 SD 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. DEV 게이트 유지.
+
 
 ## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 원문 편입 대기. 기존 승인 및 DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 승인 및 DEV 게이트 유지.
 
 2026-12-02. 사용자 지시: “너무 생김새가 좀 다르잖아…? 차라리 sd화 시킨 시안을 뽑고 거기에 맞춰서 픽셀을 찍는게 더 나아?” → “이 제작 flow를 내 레포에 업데이트해서 캐릭터 디자인할 때 기본으로 설정해”.
 목표: 원화와 실제 게임용 스프라이트가 같은 인물/생명체로 읽히게 한다. 기존 [DS-05](DS-05.md), [DS v1.0](DESIGN_SYSTEM_V1_EXECUTION.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [ART-POLICY-01](../development/ART_ASSET_PIPELINE.md), [VISUAL-ARCHIVE-01](VISUAL_ARCHIVE_POLICY.md) 유지. 이 지침은 기본 제작 절차 승인이지 게임 전체 픽셀화·종족/해상도/외형·새 DEV 단계·실제 구현 승인 아님.
 
-## 기본 순서 (순서 생략 금지, 기존 승인 자료 재사용 가능)
+## v1.0 역사적 순서 (현행 CHAR-PIXEL-02 우선)
 | 단계 | 산출물 | 확인/진입 조건 |
 |---|---|---|
 | 01 원화 / 정체성 | 승인된 원화, 기존 B-3 등 정확한 원본, 역할/성격, 핵심 특징 목록 | 이미 승인된 원화 재사용; 새 외형은 비교/사용자 승인 |

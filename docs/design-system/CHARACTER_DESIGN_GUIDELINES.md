@@ -1,47 +1,14 @@
 # CHAR-DESIGN-GATE-01 — 캐릭터 디자인 필수 진입점
-2026-12-03 · 세션 확인 절차 등록 · RESEARCH_SOURCE_PENDING (심층 리서치 원문 편입 대기)
-
-사용자: “지금 너무 모든게 뭉개저서 기괴해. 안되겠다. 웹검색을 통해서 도트나 픽셀 표현 시에 자연스러우려면 어떻게 해야 하는지 이론이나 리서치나 꿀팁같은게 있는지 정리해. 그렇게 해서 우리 디자인의 지침으로 삼을거야. 표정, 동작, 이런거까지” → “이 내용을 우리 레포의 캐릭터 디자인의 지침으로 등록해줄래? 그리고 다른 세션에서 디자인해도 이 지침들을 놓치지 말고 확인해서 할 수 있도록 구조도 마련해줘.”
-
-## 0. 현행 상태 및 근거 범위
-- [얼굴·고글 가독성 지침](PIXEL_FACE_READABILITY.md)은 기존 별도 커밋에서 실제 등록된 문서이며 필수 읽기 대상이다. 이 문서에 연결된 [네이티브 픽셀 제작 심층 리서치 Library 원문 링크](https://chatgpt.com/library?file_id=libfile_edfbaa6aa38481918db758d17d705144&account_id=personal)는 확인했으나 이번 세션에서 원문 내용 자체는 직접 열람할 수 없었다. 전체 심층 리서치가 편입되었다고 표시하지 않는다.
-- 아래 기존 지침은 저장소에서 읽은 문서의 요약, 연구 범위 목록은 요청 사항이지 연구 결과가 아니다. 원문 파일/본문 확보 후 §4에 따라 실제 연구 규범을 편입하고 상태를 갱신한다. 원문 미편입 상태에서 기존 실패 방식으로 새 네이티브 픽셀 시안을 반복하거나 연구 적용 완료를 주장하지 않는다. 원문 편입 후 재개; 사용자 명시적 별도 실험은 미편입/미승인 상태를 밝히고 진행 가능. 비픽셀 디자인은 기존 승인 범위 유지.
-- GDD/CR01, DS05/07, CHAR-PIPELINE-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 및 DEV 게이트 유지. 연구 결과가 기존 정책과 충돌하면 사용자 선택 없이 폐기/변경하지 않는다.
-
-## 1. 새 세션 필수 열람 (MUST)
-1. [루트 AGENTS.md](../../AGENTS.md), [개발 재개](../development/SESSION_RESUME.md), [디자인 시스템](DESIGN_SYSTEM.md), [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md).
-2. [캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md), [DS-05 캐릭터/생명체](DS-05.md), [DS-07 모션](DS-07.md).
-3. 픽셀 작업은 [PIXEL-ART-01](PIXEL_BY_CODE.md), [얼굴·고글 가독성](PIXEL_FACE_READABILITY.md), [에셋 표준](../development/ART_ASSET_PIPELINE.md).
-4. [시각 보존](VISUAL_ARCHIVE_POLICY.md), [시각 인덱스](VISUAL_ARCHIVE_INDEX.md), 대상별 최신 피드백 및 정확한 승인 원본. 시작 주인공: [CHAR-01](starter/CHAR-01.md), [승인 SD](starter/CHAR-01-SD-v1.md), [V05](starter/char01-sd-native/README.md), [V06](starter/char01-v06/README.md).
-5. 연구 편입 후 원문/규범 매핑 실제 열람. 미열람을 완료로 표시하지 않는다.
-
-## 2. 기존 적용 기준과 실패 기록
-| 영역 | 기존 문서에서 확인한 기준 (새 연구 결과 아님) |
-|---|---|
-| 정체성 | 승인 원화/SD의 얼굴·헤어·비례·색·장비·역할 유지. 역할/생태별 단순화, 일괄 유아화 금지. |
-| 픽셀 | 정수 격자 직접 설계, 수작업 수정은 코드/데이터에 역반영. 생성 AI는 원화/SD 참고만. 자동 다운샘플/추적 금지. 해상도별 조형 및 1×/동일 표시 높이 비교. |
-| 얼굴/표정 | 얼굴·고글 가독성 문서의 머리→눈→고글→빛 순서, 시선·표정·장비 분리, 고글 숨김 비교, 피부 면 확보, 밝고 어두운 배경 확인. |
-| 포즈/동작 | DS05/07의 역할·기관·재질에 따른 호흡/시선/귀/꼬리/무게 이동, 필요한 idle/move/interact, 피벗/셀/프레임 순서·길이/접촉 이벤트. 턴제 준비·접촉·회복과 실제 결과 동기화. |
-| 품질 | 기술 PASS와 시각 수용 분리, 실제 표시 크기/배경/기기 검증, 미실행 NOT_RUN. 모든 시안·원본·코드·출처·권리 보존. |
-
-CHAR-01 현행: V04 SD 사용자 승인 유지. V03 32/48px 정체성 불일치, V05 64/96px 외형 불만족, V06 큰 클러스터·색 축소 후에도 “모든게 뭉개저서 기괴해”. **V06 HUMAN_REJECTED (시각), V03/V05도 최종 시각 승인 없음.** 기술 재현 PASS 별도. 해상도/팔레트/프레임 수 미확정. 기존 시안과 승인 SD 보존. V06을 방향/파츠/모션으로 확장하지 않음. STEP03 잠금 유지.
-
-## 3. 작업별 확인표 (MUST)
-작업 시작과 제출 때 대상 문서/작업 기록에 남긴다.
-- [ ] 실제 읽은 파일 및 Git revision, 연구 편입 상태, 승인 범위.
-- [ ] 대상·용도·역할·정확한 승인 원본/SD·최신 사용자 피드백, 유지/단순화/생략할 특징.
-- [ ] 적용 지침 및 연구 규범 ID, 충돌/가설/미확인 항목.
-- [ ] 정지 포즈·실루엣·얼굴·헤어·장비·표정, 1× 및 동일 표시 높이, 밝고 어두운 배경 비교. 외형 수용 후 방향/파츠/필요 동작 확장.
-- [ ] 해당 동작의 키포즈·피벗·발 기준·프레임 순서/길이·접촉 이벤트·장비 가림 및 실제 게임 검증 범위.
-- [ ] 모든 시안·원본·PNG·코드·픽셀 데이터·프리뷰·출처/권리·해시·재현성. 기술 PASS와 시각 승인 분리.
-- [ ] 실제 게임/기기/CI/배포 미실행은 NOT_RUN. 다음 세션 재개 위치와 실패 원인 기록.
-
-## 4. 심층 리서치 편입 절차
-MUST 실제 보고서 원문을 열람한 후 제목/날짜/파일 또는 검증된 링크/권리/가능한 경우 해시를 기록. 원문 또는 허용 사본과 자체 도식은 VISUAL-ARCHIVE-01에 따라 보존. 외부 저작물 공개 재호스팅 금지.
-- 보고서 항목별 규범 ID, 원문 섹션/출처 URL, 근거 종류(연구/전문가 경험칙/프로젝트 가설), 적용 대상, MUST/SHOULD/MAY, 검증 방법, 예외를 기록.
-- 연구 요청 범위(결론 아님): 클러스터·실루엣·계단·밴딩·고립 픽셀·선택적 외곽선·AA·디더링; 명도/색상/채도; 눈·눈썹·코·입·표정·시선·깜빡임; 헤어/고글/의상; SD 비례·3/4뷰·포즈·무게; 키포즈/idle/걷기/달리기/상호작용/펫/턴제 동작·타이밍·발 미끄러짐·피벗; 해상도·카메라·배경·정수 스케일/nearest/Godot; 코드 제작과 수작업 보정; 실패 진단/QA/승인 게이트.
-- 실제 원문이 뒷받침하는 항목만 편입. 없는 항목은 미결. 수치/해상도/색 수/프레임 수는 보편 법칙 입증 없으면 후보. MOREUM 등 실제 공개 스틸 관찰과 연속 프레임 검증 구분.
-- 기존 지침 충돌은 명시하고 사용자 선택. 원문/규범 매핑 완료 후 RESEARCH_INTEGRATED로 갱신, 관련 Flow/PIXEL/DS05/07/재개 문서에 연결. 원문 미확보 상태에서 편입 완료로 변경 금지.
-
-## 5. 새 채팅 재개 문구
-VOID CARAVAN 캐릭터 디자인을 이어서 진행해. syjkim0125/harvest-deck main의 AGENTS.md와 docs/design-system/CHARACTER_DESIGN_GUIDELINES.md를 실제로 읽고 연결된 필수 문서, 연구 편입 상태, 승인 원본, 최신 피드백 및 DEV 게이트를 확인한 후 작업해. 읽은 revision과 적용 규칙을 기록하고 기술 PASS와 외형 승인을 구분해. 모든 시안/코드/원본을 보존해.
+2026-12-03 · RESEARCH_INTEGRATED · SOURCE_ARCHIVE_PENDING
+사용자 제공 MD 및 15쪽 PDF 본문 교차 확인, [CHAR-PIXEL-02 규범](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처/페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [작업별 QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 편입. 원본 바이트 별도 아카이브/해시 미검증, 외부 삽화 공개 재호스팅 금지. 외부 링크 전문 재검증 및 MOREUM 연속 프레임 미확인. GDD/CR01/DS/DEV 게이트 유지.
+## 새 세션 MUST
+1. [AGENTS.md](../../AGENTS.md), [개발 재개](../development/SESSION_RESUME.md), [디자인 시스템](DESIGN_SYSTEM.md), [통합 실행](DESIGN_SYSTEM_V1_EXECUTION.md).
+2. 이 문서, [CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md), [출처](PIXEL_RESEARCH_SOURCES.md), [QA](CHARACTER_PIXEL_QA_TEMPLATE.md).
+3. [제작 Flow](CHARACTER_PRODUCTION_FLOW.md), [DS05](DS-05.md), [DS07](DS-07.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [얼굴·고글](PIXEL_FACE_READABILITY.md), [에셋 표준](../development/ART_ASSET_PIPELINE.md).
+4. [시각 보존](VISUAL_ARCHIVE_POLICY.md), [시각 인덱스](VISUAL_ARCHIVE_INDEX.md), 정확한 승인 원본 및 최신 피드백. 캡틴 [CHAR-01](starter/CHAR-01.md), [승인 SD](starter/CHAR-01-SD-v1.md), [V05](starter/char01-sd-native/README.md), [V06](starter/char01-v06/README.md).
+5. 실제 읽은 revision/파일/규범 ID/근거/미확인 항목/현재 Gate 기록. 미열람을 완료라고 표시 금지.
+## 현행
+pixel-map-first, code-reproduced. 승인 native pixel map 진실원본, 코드/JSON 결정론적 재현. Gate A–E 정지 승인 후 F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 실패 중단. 15 MUST/10 SHOULD/5 MAY, 21문항 QA. A/B/C 구분, 해상도/색 수/등신/프레임 수 미확정. 비픽셀 원화/역할별 SD/DS05/07 기존 승인 유지.
+V04 SD 승인 유지, V03/V05 최종 시각 승인 없음, V06 HUMAN_REJECTED (시각), 기술 PASS 별도. V06 덮어쓰기 금지, 진단 가설. 다음 남주 한 명/한 방향/한 포즈 Gate A부터. STEP03 잠금 유지. 실제 게임/기기/CI/배포 NOT_RUN.
+## 재개 문구
+VOID CARAVAN 캐릭터 디자인을 이어서 진행해. syjkim0125/harvest-deck main의 AGENTS.md와 docs/design-system/CHARACTER_DESIGN_GUIDELINES.md 및 연결된 CHAR-PIXEL-02/출처/QA를 실제 읽고 승인 원본·최신 피드백·DEV 게이트 확인. pixel-map-first, code-reproduced 및 Gate A–J 적용, revision/규범 ID/검증 결과 기록. 모든 시안/원본/코드 보존.
