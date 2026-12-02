@@ -1,0 +1,87 @@
+{
+  "id": "CHAR01-V05",
+  "status": "technical_pass_visual_review_pending",
+  "reference": {
+    "name": "CHAR-01-SD-captains-v1.png",
+    "sha256": "3f928558012da790beac1fd016ae605397a3c568d2112f737a6499d467788a93",
+    "library_id": "libfile_d9646ff030588191a13ab59e2e7e6305"
+  },
+  "method": "authored 96-unit coordinates, rasterized directly at each native resolution; no raster input to renderer",
+  "pose": "static 3/4",
+  "sizes": [
+    64,
+    96
+  ],
+  "characters": [
+    "male",
+    "female"
+  ],
+  "runtime_validation": "NOT_RUN",
+  "files": [
+    {
+      "name": "CHAR-01-SD-native-comparison.png",
+      "bytes": 326109,
+      "sha256": "ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614"
+    },
+    {
+      "name": "build_comparison.py",
+      "bytes": 2679,
+      "sha256": "678db2896748076bcb1cc46de9826901fe87846ff49d8156de9af3b11693cc20"
+    },
+    {
+      "name": "captain_female_64.json",
+      "bytes": 9915,
+      "sha256": "c6b8e9781c0c5287f98d982b956fdf0ee00233a72ffdbb8b4fd5853d10fec832"
+    },
+    {
+      "name": "captain_female_64.png",
+      "bytes": 2808,
+      "sha256": "0806aa6c20effb250eb2c43b10e3e2ba91e83bce6e9e5eff0c5ea309a97fda4d"
+    },
+    {
+      "name": "captain_female_96.json",
+      "bytes": 21589,
+      "sha256": "1596ff00276238744ccecedd66e724d766c71a75cbd71ac8a37d8621a45375ae"
+    },
+    {
+      "name": "captain_female_96.png",
+      "bytes": 4336,
+      "sha256": "30e776a3d8d431baa8d036ed7024a4bde9d15cdc7f57199452524df8d3e055d0"
+    },
+    {
+      "name": "captain_male_64.json",
+      "bytes": 9929,
+      "sha256": "444713758b0c22a22e0a7770d1b0473b2340d65541fc51e30adc6d3e440ba313"
+    },
+    {
+      "name": "captain_male_64.png",
+      "bytes": 2758,
+      "sha256": "4939157a6f592287dd698b5701f78af2d2abe3a8d05f4d638b2457dcb257e958"
+    },
+    {
+      "name": "captain_male_96.json",
+      "bytes": 21589,
+      "sha256": "bb82fb5e56fb1da509d47812fe1fe7976af6e1b216cec9b7673fa180cee6916a"
+    },
+    {
+      "name": "captain_male_96.png",
+      "bytes": 4246,
+      "sha256": "3f4fb9f38d1d8f2c5422e97cc5659c5d126ec2562074f874ec5bd59185e8d3e9"
+    },
+    {
+      "name": "draw_sd_captains.py",
+      "bytes": 17536,
+      "sha256": "56bb0d4f9a2dabe561a7e5ffdabebe17f73d2ac3810e69035de80e9aed0fb7ad"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 15,
+      "sha256": "41b54a6fb2918667ca47a61d73b522629d84490f3d78f0f20b21135faba10d35"
+    },
+    {
+      "name": "verify_sd_captains.py",
+      "bytes": 993,
+      "sha256": "e705eaf81e14cf59c1dc422ba92d44c9bf7a992c2c899ec92e20487fa9904d84"
+    }
+  ]
+}

@@ -70,3 +70,7 @@
 |---|---|---|---|
 | CHAR01-V04 | CHAR-01-SD-captains-v1.png | 자체 생성 PNG 1536×1024 RGB, 2281995 bytes, SHA256 3f928558012da790beac1fd016ae605397a3c568d2112f737a6499d467788a93, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-SD-captains-v1.png, libfile_d9646ff030588191a13ab59e2e7e6305 | LIBRARY_PRESENT (업로드 성공, 생성 원본 해시 확인), SD 시안 검토 대기; 런타임 아님 |
 [상세 기록](starter/CHAR-01-SD-v1.md). 신규 외부 이미지 없음. 기존 CHAR01-V01/V02 재참조, 기존 v1 보존.
+
+
+## CHAR01-V05 (2026-12-02)
+CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코드 및 소스 ZIP](starter/char01-sd-native/README.md) GitHub 실제 파일 보존, 기술 PASS, 시각 승인 대기. 비교 PNG 1220×1110, SHA256 ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614, Library Starter Characters/CHAR-01-SD-native-comparison.png, libfile_41a6679424408191b9861eeccf201847. 비교 보드 포함 전체 ZIP libfile_f79852afc7ec8191b311f4274a13dda4. [manifest](starter/char01-sd-native/manifest.json). 승인 SD 원본 및 이전 연구 유지.
