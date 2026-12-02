@@ -1,7 +1,11 @@
 # CHAR01-V06 — Work 지침 기반 픽셀 클러스터 재설계 (시각 불합격 — 연구 보존)
 
+## 2026-12-03 현행 캐릭터 픽셀 기준
+[CHAR-PIXEL-02](../../NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../../PIXEL_RESEARCH_SOURCES.md) · [QA](../../CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
+
+
 ## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](../../CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 원문 편입 대기. 기존 승인 및 DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](../../CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 승인 및 DEV 게이트 유지.
 
 2026-12-02. 사용자: “워크에서 지침 확인해서 업로드했거든? 확인하고 다시 작업해바”. CHAR01-V04 승인 SD 유지. V05 외형 불만족으로 정지 포즈 재제작. [CHAR-01](../CHAR-01.md), [캐릭터 제작 Flow](../../CHARACTER_PRODUCTION_FLOW.md), [이전 V05](../char01-sd-native/README.md).
 ## Work 원본 및 근거 범위

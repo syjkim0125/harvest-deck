@@ -1,7 +1,11 @@
 # ART-POLICY-01 — 아트 에셋 제작·최적화 실행 표준 v1.0
 
+## 2026-12-03 현행 캐릭터 픽셀 기준
+[CHAR-PIXEL-02](../design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../design-system/PIXEL_RESEARCH_SOURCES.md) · [QA](../design-system/CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
+
+
 ## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 원문 편입 대기. 기존 DS/DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 DS/DEV 게이트 유지.
 
 승인: 2026-12-01 사용자 요청. 신규/변경 에셋과 해당 화면의 QA에 의무 적용. 기존 승인 아트의 스타일·구도·게임 기획을 변경할 권한이 아님. 승인 당시 STEP 01 범위였으며 현재 실행 범위는 최신 SESSION_RESUME.md/DEV 결정 이력 우선(DEV-010 STEP 02 제한 feature 예외 포함). 기존 공개 및 다음 단계 잠금 유지.
 
