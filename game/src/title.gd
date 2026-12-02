@@ -5,8 +5,8 @@ const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
 var background: Texture2D
 var background_wide: bool = false
 const WEB_ASSET = preload("res://src/web_asset.gd")
-var asset_job: JavaScriptObject
-var manifest_job: JavaScriptObject
+var asset_job: WEB_ASSET.Job
+var manifest_job: WEB_ASSET.Job
 var expected_width := 0
 var expected_height := 0
 var hq_elapsed := 0.0
@@ -161,6 +161,7 @@ func _poll_hq(dt: float) -> void:
 			return
 		if state == "ready":
 			var parsed: Variant = JSON.parse_string(str(manifest_job.data))
+			manifest_job.cancel()
 			manifest_job = null
 			if parsed is Dictionary and parsed.get("assets") is Array and not parsed["assets"].is_empty():
 				hq_manifest = parsed["assets"]
@@ -480,6 +481,12 @@ func pointer(id: int, down: bool, p: Vector2) -> void:
 		if target >= 0 and target == was:
 			activate(target)
 	get_viewport().set_input_as_handled()
+
+func _exit_tree() -> void:
+	if manifest_job != null:
+		manifest_job.cancel()
+	if asset_job != null:
+		asset_job.cancel()
 
 func _process(dt: float) -> void:
 	_poll_hq(dt)

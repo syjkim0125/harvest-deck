@@ -193,7 +193,7 @@ func _request_art(n: int) -> void:
 func _poll_web_art() -> void:
 	for key in web_jobs.keys():
 		var n := int(key)
-		var job: JavaScriptObject = web_jobs[key]
+		var job: WEB_ASSET.Job = web_jobs[key]
 		if n < index or finished:
 			job.cancel()
 			web_jobs.erase(key)
@@ -209,6 +209,7 @@ func _poll_web_art() -> void:
 				continue
 		failed[n] = true
 		print("Opening asset failed: ",n+1," ",job.error)
+		job.cancel()
 
 func _show_scene(n: int) -> void:
 	if finished:
@@ -291,6 +292,11 @@ func _switch_language() -> void:
 		status.text = tr("OPENING_LOADING")
 	_refresh_controls()
 	_report()
+
+func _exit_tree() -> void:
+	for job in web_jobs.values():
+		job.cancel()
+	web_jobs.clear()
 
 func _process(dt: float) -> void:
 	if finished:
