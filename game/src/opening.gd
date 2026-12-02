@@ -293,11 +293,6 @@ func _switch_language() -> void:
 	_refresh_controls()
 	_report()
 
-func _exit_tree() -> void:
-	for job in web_jobs.values():
-		job.cancel()
-	web_jobs.clear()
-
 func _process(dt: float) -> void:
 	if finished:
 		return
@@ -437,6 +432,9 @@ func _notification(what: int) -> void:
 			_stop_voice()
 
 func _exit_tree() -> void:
+	for job in web_jobs.values():
+		job.cancel()
+	web_jobs.clear()
 	_stop_voice()
 	if tts_available:
 		DisplayServer.tts_set_utterance_callback(DisplayServer.TTS_UTTERANCE_STARTED,Callable())

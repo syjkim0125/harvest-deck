@@ -38,6 +38,8 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y python3-fonttools
           python3 tools/prepare_opening_font.py
+      - name: Detect duplicate top-level GDScript methods
+        run: python3 tools/check_gdscript_methods.py
       - name: Import, test, run
         timeout-minutes: 6
         run: |

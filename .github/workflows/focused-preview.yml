@@ -48,6 +48,8 @@ jobs:
           sha256sum -c art/opening/SHA256SUMS
           python3 -m pip install --break-system-packages Pillow==11.3.0 fonttools
           python3 tools/prepare_opening_font.py
+      - name: Detect duplicate top-level GDScript methods
+        run: python3 tools/check_gdscript_methods.py
       - name: Import (bounded)
         timeout-minutes: 3
         run: |
