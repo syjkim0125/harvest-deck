@@ -60,3 +60,7 @@ DPR 에뮬레이션은 실제 Retina 기기 검증과 구분; 실기기 미검�
 
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
 [통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
+
+
+## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
+[필수 캐릭터 제작 Flow](../design-system/CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

@@ -17,4 +17,8 @@ python verify_captain.py
 python draw_captain.py --out ./reproduced
 ```
 미리보기 보드 재생성에는 DejaVuSans 및 DejaVuSans-Bold 시스템 폰트 필요(폰트 파일 미포함, 실제 게임 폰트 승인 아님). 로컬 검증 PASS: 두 크기/24셀, renderer RGBA=시트/정면, 레이어 합성=시트, JSON 복원=시트, 0/255 alpha, 방향별 4개 걷기 포즈 구분. 실제 모션 평가·Godot·모바일·프레임 타이밍 및 사용자 최종 수용 NOT_RUN. [32px 시트](captain_male_32_sheet.png), [48px 시트](captain_male_48_sheet.png).
-후속: 사용자 시안 검토 후 여주 동일 격자/레이어, 파츠 교체 및 추가 방향/idle/walk의 실제 품질을 검증. 시작 펫/함선 상세 시안은 별도. 기존 STEP03 잠금과 DEV 게이트 유지.
+후속: 사용자 생김새 차이 지적에 따라 시각 승인 보류. 승인 SD를 먼저 제작한 후 남주 64/96px 정지 포즈 비교·정체성 수정부터 진행. 이후 여주 동일 격자/레이어, 파츠 교체 및 추가 방향/idle/walk 검증. 시작 펫/함선 상세 시안은 별도. 기존 STEP03 잠금과 DEV 게이트 유지.
+
+
+## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
+[필수 캐릭터 제작 Flow](../../CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

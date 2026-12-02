@@ -59,3 +59,7 @@
 |---|---|---|
 | CHAR01-V02 | 픽셀풍 남녀 스타일 참고 생성 PNG 1448×1086 | Library Starter Characters/CHAR-01-pixel-style-reference.png, libfile_7d8c11d7f878819190f1fc2104c0a9ee; 1991109 bytes, SHA256 32e60f80aaa43d22d254f6b8c43b882bc589edeea23746e27b9a2760a771c597; 사용자 스타일 긍정, 런타임 아트 아님 |
 | CHAR01-V03 | 코드 기반 남주 [비교 PNG](starter/char01-native-male/captain_male_comparison.png), [걷기 GIF](starter/char01-native-male/captain_male_walk_preview.gif), [전체 ZIP/제작 코드/manifest](starter/char01-native-male/README.md) | 실제 repo 파일 및 Library Starter Characters/CHAR-01-male-native-pixel.zip (libfile_86406f67eb988191ae460ef60656b33c), 비교 PNG/GIF 각각 Library 보존; 32/48px 연구 시안, 렌더·레이어·JSON 검증 PASS, 실제 게임 NOT_RUN |
+
+
+## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
+[필수 캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.
