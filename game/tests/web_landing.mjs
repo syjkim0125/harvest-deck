@@ -43,6 +43,8 @@ try{
   await page.keyboard.press('Escape'); await state('title:empty:main');
   await tap(240,618);
   await state('opening:1:');
+  await page.waitForFunction(()=>document.documentElement.dataset.gameState?.endsWith(':playing')&&document.documentElement.dataset.openingArt==='ready',null,{timeout:15000});
+  await pixels('opening-01');
   await tap(240,400); // reveal controls
   await touch('touchStart',360,35);await page.waitForTimeout(1300);await touch('touchEnd',360,35);
   await state('flight:');

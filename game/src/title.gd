@@ -4,8 +4,12 @@ const LANDSCAPE_PATH = "res://art/title/variant3-landscape.webp"
 const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
 var background: Texture2D
 var background_wide: bool = false
-var asset_request: HTTPRequest
-var manifest_request: HTTPRequest
+const WEB_ASSET = preload("res://src/web_asset.gd")
+var asset_job: JavaScriptObject
+var manifest_job: JavaScriptObject
+var expected_width := 0
+var expected_height := 0
+var hq_elapsed := 0.0
 var hq_manifest: Array = []
 var hq_url: String = ""
 var desired_url: String = ""
@@ -32,7 +36,6 @@ var launching: bool = false
 var launch_opening: bool = false
 const OPENING_LOCALE = preload("res://src/opening_locale.gd")
 var hq_detail := "initial"
-var hq_decode_callback: JavaScriptObject
 var test_mode: bool = false
 var report_qa: bool = false
 var message: String = ""
@@ -126,8 +129,9 @@ func select_fallback() -> void:
 		hq_url = ""
 		desired_url = ""
 		hq_state = "fallback"
-		if is_instance_valid(asset_request):
-			asset_request.cancel_request()
+		if asset_job != null:
+			asset_job.cancel()
+			asset_job = null
 		queue_redraw()
 
 func on_title_resize() -> void:
@@ -135,32 +139,60 @@ func on_title_resize() -> void:
 	resize_delay = 0.25
 	queue_redraw()
 
-func absolute_url(relative: String) -> String:
-	return str(JavaScriptBridge.eval("new URL("+JSON.stringify(relative)+",window.location.href).href",true))
-
 func request_manifest() -> void:
 	if launching or not is_inside_tree():
 		return
-	manifest_request = HTTPRequest.new()
-	manifest_request.timeout = 12.0
-	add_child(manifest_request)
-	manifest_request.request_completed.connect(on_manifest)
-	if manifest_request.request(absolute_url("title-hq/manifest.json")) != OK:
+	hq_detail = "manifest-request"
+	hq_state = "loading"
+	manifest_job = WEB_ASSET.request("title-hq/manifest.json","text",12.0)
+	hq_elapsed = 0.0
+	if manifest_job == null:
+		hq_state = "fallback"
+		hq_detail = "manifest-init-failed"
+	report()
+
+func _poll_hq(dt: float) -> void:
+	if launching or not OS.has_feature("web"):
+		return
+	hq_elapsed += dt
+	if manifest_job != null:
+		var state := str(manifest_job.status)
+		if state == "pending" and hq_elapsed < 13.0:
+			return
+		if state == "ready":
+			var parsed: Variant = JSON.parse_string(str(manifest_job.data))
+			manifest_job = null
+			if parsed is Dictionary and parsed.get("assets") is Array and not parsed["assets"].is_empty():
+				hq_manifest = parsed["assets"]
+				hq_detail = "manifest-ready:%d" % hq_manifest.size()
+				resize_delay = 0.25
+				report()
+				return
+			hq_detail = "manifest-invalid"
+		else:
+			hq_detail = "manifest-error:" + str(manifest_job.error)
+			manifest_job.cancel()
+			manifest_job = null
 		hq_state = "fallback"
 		report()
-
-func on_manifest(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
-	if launching:
-		return
-	if result != HTTPRequest.RESULT_SUCCESS or code != 200:
-		hq_detail = "manifest:%d:%d" % [result,code]
+	if asset_job != null:
+		var state := str(asset_job.status)
+		if state == "pending" and hq_elapsed < 31.0:
+			return
+		if state == "ready":
+			var image := WEB_ASSET.take_image(asset_job)
+			asset_job = null
+			if image != null and image.get_width() == expected_width and image.get_height() == expected_height:
+				_apply_hq_image(image,desired_url)
+				return
+			hq_detail = "image-dimension-or-buffer-error"
+		else:
+			hq_detail = "image-error:" + str(asset_job.error)
+			asset_job.cancel()
+			asset_job = null
+		hq_state = "fallback"
 		report()
-		return
-	var parsed: Variant = JSON.parse_string(body.get_string_from_utf8())
-	if parsed is Dictionary and parsed.get("assets") is Array:
-		hq_manifest = parsed["assets"]
-		select_hq()
-
+	
 static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, save_data: bool) -> Dictionary:
 	var orientation := "landscape" if wide else "portrait"
 	var chosen: Dictionary = {}
@@ -182,71 +214,39 @@ func select_hq() -> void:
 	var physical := Vector2(
 		float(JavaScriptBridge.eval("document.querySelector('canvas').width",true)),
 		float(JavaScriptBridge.eval("document.querySelector('canvas').height",true)))
-	var limit := int(JavaScriptBridge.eval("(function(){var c=document.querySelector('canvas');var g=c.getContext('webgl2');return g?g.getParameter(g.MAX_TEXTURE_SIZE):2048})()",true))
+	var limit := int(JavaScriptBridge.eval("(function(){var c=document.querySelector('canvas');var g=c.getContext('webgl2');return g?g.getParameter(g.MAX_TEXTURE_SIZE):4096})()",true))
 	var save_data: bool = JavaScriptBridge.eval("!!(navigator.connection && navigator.connection.saveData)",true) == true
 	var selected := pick_tier(hq_manifest,background_wide,physical,maxi(1,limit),save_data)
 	if selected.is_empty():
+		hq_state = "fallback"
 		hq_detail = "no-tier:%s:%d" % [str(physical),limit]
 		report()
 		return
 	var url := str(selected.get("url",""))
 	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
+		hq_state = "fallback"
+		hq_detail = "invalid-asset-url"
+		report()
 		return
 	if url == desired_url:
 		return
-	if is_instance_valid(asset_request):
-		asset_request.cancel_request()
-		asset_request.queue_free()
+	if asset_job != null:
+		asset_job.cancel()
+		asset_job = null
 	desired_url = url
 	if url == hq_url:
 		hq_state = "ready"
+		report()
 		return
-	asset_request = HTTPRequest.new()
-	asset_request.timeout = 30.0
-	asset_request.body_size_limit = 24*1024*1024
-	add_child(asset_request)
-	asset_request.request_completed.connect(on_hq.bind(url,selected))
+	expected_width = int(selected["width"])
+	expected_height = int(selected["height"])
 	hq_state = "loading"
 	hq_detail = "request:" + url
-	report()
-	if asset_request.request(absolute_url(url)) != OK:
+	asset_job = WEB_ASSET.request(url,"image",30.0)
+	hq_elapsed = 0.0
+	if asset_job == null:
 		hq_state = "fallback"
-		report()
-
-func on_hq(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray, url: String, selected: Dictionary) -> void:
-	if launching or url != desired_url:
-		return
-	hq_state = "fallback"
-	hq_detail = "http:%d:%d:%d" % [result,code,body.size()]
-	if result == HTTPRequest.RESULT_SUCCESS and code == 200:
-		var image := Image.new()
-		var decoded := image.load_webp_from_buffer(body)
-		if decoded == OK and image.get_width() == int(selected["width"]) and image.get_height() == int(selected["height"]):
-			_apply_hq_image(image,url)
-			return
-		hq_detail = "webp-decode:%d" % decoded
-		# Independent browser decoder fallback for the same verified derivative.
-		hq_decode_callback = JavaScriptBridge.create_callback(_on_browser_hq)
-		JavaScriptBridge.eval("window.__vcDecodeTitle = function(url,w,h,done){fetch(url).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.blob()}).then(b=>createImageBitmap(b)).then(im=>{if(im.width!==w||im.height!==h){im.close();throw Error('dimensions')}const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(im,0,0);im.close();return ctx.getImageData(0,0,w,h).data}).then(data=>done(url,w,h,new Uint8Array(data.buffer))).catch(e=>done(url,0,0,String(e)));}",true)
-		hq_state = "loading"
-		JavaScriptBridge.get_interface("window").__vcDecodeTitle(absolute_url(url),int(selected["width"]),int(selected["height"]),hq_decode_callback)
-	queue_redraw()
-	report()
-
-func _on_browser_hq(args: Array) -> void:
-	if launching or args.size()!=4 or str(args[0]) != absolute_url(desired_url):
-		return
-	var w := int(args[1])
-	var h := int(args[2])
-	hq_state = "fallback"
-	if w>0 and h>0:
-		var rgba := JavaScriptBridge.js_buffer_to_packed_byte_array(args[3])
-		if rgba.size()==w*h*4:
-			var image := Image.create_from_data(w,h,false,Image.FORMAT_RGBA8,rgba)
-			if image != null:
-				_apply_hq_image(image,desired_url)
-				return
-	hq_detail = "browser-decode-failed"
+		hq_detail = "image-init-failed"
 	report()
 
 func _apply_hq_image(image: Image, url: String) -> void:
@@ -482,6 +482,7 @@ func pointer(id: int, down: bool, p: Vector2) -> void:
 	get_viewport().set_input_as_handled()
 
 func _process(dt: float) -> void:
+	_poll_hq(dt)
 	if resize_delay >= 0.0:
 		resize_delay -= dt
 		if resize_delay < 0.0:

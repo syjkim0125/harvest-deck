@@ -1,6 +1,8 @@
 extends Control
 ## STEP 02 only: six art plates, independent translated labels, optional OS TTS.
 const L = preload("res://src/opening_locale.gd")
+const WEB_ASSET = preload("res://src/web_asset.gd")
+var web_jobs: Dictionary = {}
 const UI = preload("res://src/ui/opening_style.gd")
 const SKIP_CUE = preload("res://src/ui/cinematic_skip.gd")
 const COUNT := 6
@@ -174,15 +176,11 @@ func _request_art(n: int) -> void:
 		return
 	var name := "op-%02d.webp" % (n+1)
 	if OS.has_feature("web"):
-		var req := HTTPRequest.new()
-		req.timeout = LOAD_TIMEOUT
-		req.body_size_limit = 10*1024*1024
-		add_child(req)
-		req.request_completed.connect(_art_received.bind(n,req))
-		var base := str(JavaScriptBridge.eval("new URL('opening/',window.location.href).href",true))
-		if req.request(base+name) != OK:
-			req.queue_free()
+		var job := WEB_ASSET.request("opening/"+name,"image",LOAD_TIMEOUT)
+		if job == null:
 			failed[n] = true
+		else:
+			web_jobs[n] = job
 	else:
 		var path := "res://art/opening/"+name
 		if ResourceLoader.exists(path):
@@ -192,17 +190,25 @@ func _request_art(n: int) -> void:
 				return
 		failed[n] = true
 
-func _art_received(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray, n: int, req: HTTPRequest) -> void:
-	req.queue_free()
-	if finished or n < index:
-		return
-	if result == HTTPRequest.RESULT_SUCCESS and code == 200:
-		var img := Image.new()
-		if img.load_webp_from_buffer(body) == OK:
-			textures[n] = ImageTexture.create_from_image(img)
-			# Never hard-cut late artwork into a playing fallback scene.
-			return
-	failed[n] = true
+func _poll_web_art() -> void:
+	for key in web_jobs.keys():
+		var n := int(key)
+		var job: JavaScriptObject = web_jobs[key]
+		if n < index or finished:
+			job.cancel()
+			web_jobs.erase(key)
+			continue
+		var state := str(job.status)
+		if state == "pending":
+			continue
+		web_jobs.erase(key)
+		if state == "ready":
+			var img := WEB_ASSET.take_image(job)
+			if img != null:
+				textures[n] = ImageTexture.create_from_image(img)
+				continue
+		failed[n] = true
+		print("Opening asset failed: ",n+1," ",job.error)
 
 func _show_scene(n: int) -> void:
 	if finished:
@@ -289,6 +295,7 @@ func _switch_language() -> void:
 func _process(dt: float) -> void:
 	if finished:
 		return
+	_poll_web_art()
 	controls_left = maxf(0,controls_left-dt)
 	if pointer_id != -999 or keyboard_hold:
 		hold += dt
@@ -375,7 +382,7 @@ func _exit_opening() -> void:
 func _report() -> void:
 	if qa:
 		var state := "opening:%d:%s:%s" % [index+1,locale,"finished" if finished else ("playing" if playing else "loading")]
-		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")",true)
+		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");document.documentElement.setAttribute('data-opening-art',"+JSON.stringify("ready" if plate != null and plate.texture != null else "missing")+")",true)
 
 func _pointer(id: int, down: bool, pos: Vector2) -> void:
 	if down:

@@ -250,8 +250,8 @@ jobs:
           printf '{"commit":"%s","run":"%s","version":"p0b-web-landing-v0.17.2"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           mkdir -p build/web/opening
           for f in art/opening/op-*.webp; do if [ -f "$f" ]; then cp "$f" build/web/opening/; fi; done
-          # A draft can run code CI without assets; public main must have all six.
-          if [ "$GITHUB_REF" = refs/heads/main ]; then for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done; fi
+          sha256sum -c art/opening/SHA256SUMS
+          for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done
           touch build/web/.nojekyll
           test -s "build/web/game-$GITHUB_SHA.wasm"
           test -s "build/web/game-$GITHUB_SHA.pck"
