@@ -148,4 +148,8 @@ CR-01 함선 턴제 전투 화면은 회화적 2D 우주 전장과 명확한 함
 
 
 ## 2026-12-01 승인 시각 기준
-[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03 미결, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. [정합성 감사](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md).
+[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03–05 C 승인, DS-06 미결, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. [정합성 감사](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md).
+
+
+## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
+[Pixel-by-Code 제작 지침](design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-06은 여전히 선택 대기.

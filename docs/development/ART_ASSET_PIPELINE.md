@@ -48,3 +48,7 @@ DPR 에뮬레이션은 실제 Retina 기기 검증과 구분; 실기기 미검�
 - web.dev image performance / responsive delivery: https://web.dev/learn/performance/image-performance
 - Google WebP lossless study: https://developers.google.com/speed/webp/docs/webp_lossless_alpha_study
 위 근거는 엔진·웹 성능 일반 지침. 특정 상용 게임이 동일 내부 구조를 사용한다고 검증한 것은 아님.
+
+
+## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
+[Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-06은 여전히 선택 대기.
