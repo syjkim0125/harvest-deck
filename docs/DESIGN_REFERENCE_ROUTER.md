@@ -21,3 +21,7 @@
 [Pixel-by-Code 제작 지침](design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-06 C 승인, DS-07 선택 대기.
 
 [DS-07 모션·VFX·음향](design-system/DS-07.md): 기존 D94/95/106/158 및 BOB-02/03/04/17/22, 자체 정적 타이밍 도식. 실제 음원/모션/수치/구현 미승인.
+
+
+## VISUAL-ARCHIVE-01 — 모든 제시 시각 자료 보존 (2026-12-02)
+[의무 보존 지침](design-system/VISUAL_ARCHIVE_POLICY.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). 자체 그림·코드/SVG·비교 시안(미선택 포함)·인라인 도식·외부 레퍼런스를 실제 파일/출처와 연결하고 미확보를 명시. 공개 권리 미확인 자료는 공개 GitHub 재호스팅 금지. 매 기획에서 커밋 및 저장 위치 검증. 기존 승인/DEV 게이트 유지.

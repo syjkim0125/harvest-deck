@@ -1,0 +1,22 @@
+# 디자인 시스템 시각 자료 인덱스
+2026-12-02 초기 목록. [보존 규칙](VISUAL_ARCHIVE_POLICY.md). 아래 자체 자료는 기존 DS 문서 및 현재 프로젝트 Library 목록, 이전 GitHub 저장 검증에 근거한 시작점이며 전체 과거 대화 이미지 전수 복구는 아니다. Library 기본 경로: /VOID CARAVAN/Design System. 해시/원본 세부 정보는 연결된 DS 문서. 파일 목록의 존재 확인은 재해시 검사와 다르다.
+
+| 결정 | 자료 | 저장 위치 | 상태 | 의미 |
+|---|---|---|---|---|
+| DS-01 초기 | [A/B/C SVG](ds01-comparison.svg) | GitHub | REPO_VERIFIED (이전 기록) | 역사/재검토 |
+| DS-01 | 원본 기반 비교 보드 | Library DS-01-source-study.png, libfile_5575de2f06208191ba4fc0415a8ccad7 | LIBRARY_PRESENT | 승인 방향, [출처/해시](DS-01-source-extraction.md) |
+| DS-02 | 디자인 시스템 보드 | Library DS-02-approved-direction.png, libfile_dbe6185f7da48191b3ac4303083015c2 | LIBRARY_PRESENT | 방향 승인, [출처/해시](DS-02.md) |
+| DS-03 | [컴포넌트 비교 SVG](ds03-component-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | C 방향 승인, 나머지 비교 |
+| DS-04 | 카드 비교 보드 | Library DS-04-card-comparison.png, libfile_d72b42ff29208191b3a11166a86ea703 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-04.md) |
+| DS-05 | 캐릭터/생명체 보드 | Library DS-05-source-study.png, libfile_7f7743dcc94c8191a6b3dcf0ccfad965 | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-05.md) |
+| DS-06 | 함선/환경/아이템 보드 | Library DS-06-world-study.png, libfile_d7889fd5e7a4819198ba84703e4912aa | LIBRARY_PRESENT | C 방향 승인, [출처/해시](DS-06.md) |
+| DS-07 | [타이밍 비교 SVG](ds07-motion-study.svg) | GitHub | REPO_VERIFIED (이전 기록) | A/B/C 미결 |
+| PIXEL-ART-01 | [펫 PNG 3개, 비교 PNG, 코드·JSON](pixel-by-code/) | GitHub | REPO_VERIFIED (438b948f7e6bd26680e79b06f3882729ffd92fca) | 연구, 실제 채택 미승인 |
+| PIXEL-ART-01 | 사용자 16×16 외부 캡처 | Library pixel-by-code-portable-archive.txt, libfile_32e8cbf8a3fc8191bd7c59e8333e5037 (이전 보존 아카이브) | LIBRARY_PRESENT / RIGHTS_RESTRICTED | 공개 재호스팅 제외; 아카이브 전체 재해시 미실시 |
+
+## 기존 누락 점검
+- [DS-01 초기 참고 자료](DS-01.md)의 3개 외부 이미지: 직접 URL 기록, 원본 바이트 미확보(SOURCE_ONLY). 
+- DS-03 길 안내, DS-05 캐릭터/스프라이트, DS-06 함선/환경, DS-07 애니메이션 등 과거 대화에서 검색으로 표시한 외부 예시: 정확한 원본별 재확인·다운로드 필요(UNRESOLVED); 이 목록은 이미지 수/정확한 URL을 추정하지 않음.
+- 과거 대화에 직접 표시한 추가 인라인 도식, UI 상태/실루엣 등 일부는 위 보드/SVG와 별개이며 모든 화면이 동일하게 보존되었는지 미확인(UNRESOLVED). 원본과 동일한 코드/이미지를 확보할 때 연결. 대체 그림을 원본이라고 기록하지 않음.
+- B-3 및 DEV-003 승인 원본은 [DS-01 원본 기록](DS-01-source-extraction.md)에 Library 식별자와 해시 보존; 이번 목록 확인은 Design System 폴더만 해당.
+향후 각 디자인 기획별 실제 제시 이미지 단위로 행을 추가하고 해당 문서와 상호 링크한다.
