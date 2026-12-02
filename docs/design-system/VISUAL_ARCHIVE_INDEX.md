@@ -52,3 +52,10 @@
 |---|---|---|---|
 | CHAR01-V01 | CHAR-01-captain-base-concept.png | 자체 생성 원본 1536×1024 RGB PNG, 2740840 bytes, SHA256 dc2e079a780d489857b5763027e3b6d521fbec0ca65df5ae2f70fec63b34aac2, Library /VOID CARAVAN/Design System/Starter Characters/CHAR-01-captain-base-concept.png, libfile_6b8460fc166481919d47d6bbe3f6a04b | LIBRARY_PRESENT (업로드 성공; 원 생성 파일 디코딩/해시 확인), B 모듈형 방향 승인, 원화 시안 미결, 런타임 미검증 |
 [상세 기획 및 원본/생성 ID](starter/CHAR-01.md). B-3 기존 원본 재사용, 외부 이미지 없음, 대용량 원본 Library 보존. GitHub 바이너리 미커밋.
+
+
+## CHAR01-V02/V03 (2026-12-02)
+| ID | 자료 | 보존 및 상태 |
+|---|---|---|
+| CHAR01-V02 | 픽셀풍 남녀 스타일 참고 생성 PNG 1448×1086 | Library Starter Characters/CHAR-01-pixel-style-reference.png, libfile_7d8c11d7f878819190f1fc2104c0a9ee; 1991109 bytes, SHA256 32e60f80aaa43d22d254f6b8c43b882bc589edeea23746e27b9a2760a771c597; 사용자 스타일 긍정, 런타임 아트 아님 |
+| CHAR01-V03 | 코드 기반 남주 [비교 PNG](starter/char01-native-male/captain_male_comparison.png), [걷기 GIF](starter/char01-native-male/captain_male_walk_preview.gif), [전체 ZIP/제작 코드/manifest](starter/char01-native-male/README.md) | 실제 repo 파일 및 Library Starter Characters/CHAR-01-male-native-pixel.zip (libfile_86406f67eb988191ae460ef60656b33c), 비교 PNG/GIF 각각 Library 보존; 32/48px 연구 시안, 렌더·레이어·JSON 검증 PASS, 실제 게임 NOT_RUN |

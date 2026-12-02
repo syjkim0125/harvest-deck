@@ -33,3 +33,6 @@ VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs
 
 ## STEP03 사전 상세 디자인
 [CHAR-01](../design-system/starter/CHAR-01.md) 사용자 B 모듈형 외형 방향 승인, 남녀 원화 검토 대기. 원본 Library와 해시/생성 ID, 후속 모델시트 및 파츠 검증 경계 기록. STEP03 구현 착수/원화 채택/펫·함선 상세·배포 승인 아님.
+
+
+[CHAR-01 네이티브 남주 픽셀 연구](../design-system/starter/char01-native-male/README.md): 승인 원화/픽셀풍 참고 보드 Library 보존; 코드 기반 32/48px 비교, 4방향/6포즈/6레이어, PNG/JSON/소스/검증 전체 ZIP GitHub 보존. 실제 런타임·여주·교체 파츠·해상도 미승인; STEP03 잠금 유지.
