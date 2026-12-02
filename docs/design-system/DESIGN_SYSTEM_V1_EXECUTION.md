@@ -5,7 +5,7 @@
 
 
 ## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 DS/DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
 
 2026-12-02 · DESIGN_BASELINE_APPROVED · DS-01~09 승인 완료 (DS01/02 방향, DS03~09 C). 사용자 DS09 C 승인. 이 문서는 새 세션용 실행 기준선이며 [상세 승인 인덱스](DESIGN_SYSTEM.md), [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md), [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md)를 함께 사용한다. 게임 구현/최종 에셋/수치/다음 단계/배포 승인과 다르다. 
 

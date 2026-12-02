@@ -5,7 +5,7 @@
 
 
 ## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 DS/DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
 
 
 [ART_DIRECTION](ART_DIRECTION.md) · [REFERENCE_ROUTER](REFERENCE_ROUTER.md) · [VISUAL_REFERENCE_BOARD](VISUAL_REFERENCE_BOARD.md). 통합 개발 실행 내 디자인 병행([실행 계약](DEV_EXECUTION_CONTRACT.md)). 우주 항해: 탑다운 회화적 2D, 함선 방향/동작/거리와 발견 단서. 행성 탐험은 쿼터뷰 직접 이동(D18), 지상 교전은 별도 파티 턴제 덱빌딩(CR-01, D20 변경); 적 의도·카드·대상·파티 진형·턴 정보와 명중 연출 우선; 함선 교전은 D141–158 별도 턴제 카드 전술 방향 승인(D156 함대 지휘/D157 시간/D158 화면·조작·연출 포함), 정확한 수치·UI·함대 편성·시간 비용 상세는 미결; 함내 쿼터뷰+가림 해제/전체 배치도 D47 승인; 정확한 카메라·화면·조작 규격은 미확정. [통합 이미지 갤러리](planning/REFERENCE_GALLERY.md). 원본 게임 화면을 복제하지 말고 장면별 원리를 비교. 승인된 방향의 가역적 인게임 시안·스토리보드·구현 병행, 최종 디자인은 별도 승인.
