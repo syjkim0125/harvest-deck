@@ -12,3 +12,9 @@ Status: proposed budgets and staged implementation; measurements must be attache
 | OPT-07 | galaxy | bound active-region work; coarse offscreen simulation only after deterministic equivalence tests |
 
 Current work: OPT-01 in progress, OPT-03 compressed WebP transport and cancellation candidate. Original six lossless plates remain unchanged (14.144 MB decimal total). For RGBA8, one 1672x941 decoded image occupies about 6.29 MB before overhead; 3840x2160 occupies 33.18 MB. Avoid the former browser-side RGBA canvas staging copy. Native decoder support and actual WebGL playback must pass CI. No claim of measured memory/FPS improvement yet. Initial total network transfer includes WASM and JS, not only PCK; record each separately before choosing a hard download budget.
+
+## Next measured checkpoint
+- Added headless checks for manifest-parsed landscape, Retina, 4K, portrait, save-data and max texture tier selection.
+- Browser QA collects both title and opening failures independently instead of stopping after title failure.
+- Opening QA records scene-ready timestamps and verifies a maximum of two retained textures and two pending jobs at each scene start. These are count assertions, not a measurement of process RSS or GPU memory.
+- No source art or timing changes. OPT-01 remains blocked on browser validation; OPT-02/03 candidates are unverified until CI passes.

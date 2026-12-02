@@ -9,6 +9,13 @@ func check(ok:bool,label:String)->void:
 	print(("PASS " if ok else "FAIL ")+label)
 	if not ok: failures+=1
 func run()->void:
+	var tiers: Array = JSON.parse_string('[{"orientation":"landscape","width":1920,"height":1080,"url":"a"},{"orientation":"landscape","width":2560,"height":1440,"url":"b"},{"orientation":"landscape","width":3840,"height":2160,"url":"c"},{"orientation":"portrait","width":1080,"height":1920,"url":"d"},{"orientation":"portrait","width":1440,"height":2560,"url":"e"}]')
+	check(TITLE.pick_tier(tiers,true,Vector2(1920,1080),4096,false).get("url")=="a","JSON landscape tier")
+	check(TITLE.pick_tier(tiers,true,Vector2(2560,1440),4096,false).get("url")=="b","retina tier")
+	check(TITLE.pick_tier(tiers,true,Vector2(3840,2160),4096,false).get("url")=="c","4K tier")
+	check(TITLE.pick_tier(tiers,false,Vector2(1170,2532),4096,false).get("url")=="e","portrait tier")
+	check(TITLE.pick_tier(tiers,true,Vector2(3840,2160),4096,true).get("url")=="a","save data tier")
+	check(TITLE.pick_tier(tiers,true,Vector2(3840,2160),2048,false).get("url")=="a","device size limit")
 	var model=WORLD.new()
 	check(TITLE.classify(JSON.stringify(model.snapshot()))=="valid","existing v1 world recognized")
 	check(TITLE.classify("invalid")=="damaged","bad JSON blocked")

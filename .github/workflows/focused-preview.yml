@@ -95,13 +95,18 @@ jobs:
           npm install --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
           npx playwright install --with-deps chromium
       - name: Title and all six opening scenes
-        timeout-minutes: 6
+        timeout-minutes: 8
         run: |
           set -euo pipefail
           python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &
           trap 'kill $! 2>/dev/null || true' EXIT
-          node tests/web_title_hq.mjs
-          node tests/web_opening.mjs
+          # Keep both independent diagnostics even when one suite fails.
+          title_status=0
+          opening_status=0
+          node tests/web_title_hq.mjs || title_status=$?
+          node tests/web_opening.mjs || opening_status=$?
+          echo "title=$title_status opening=$opening_status"
+          test "$title_status" -eq 0 && test "$opening_status" -eq 0
       - name: Publish verified preview artifact
         uses: actions/upload-artifact@v4
         with:

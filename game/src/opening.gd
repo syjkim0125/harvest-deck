@@ -387,7 +387,7 @@ func _exit_opening() -> void:
 func _report() -> void:
 	if qa:
 		var state := "opening:%d:%s:%s" % [index+1,locale,"finished" if finished else ("playing" if playing else "loading")]
-		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");document.documentElement.setAttribute('data-opening-art',"+JSON.stringify("ready" if plate != null and plate.texture != null else "missing")+")",true)
+		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");document.documentElement.setAttribute('data-opening-art',"+JSON.stringify("ready" if plate != null and plate.texture != null else "missing")+");document.documentElement.setAttribute('data-opening-textures',"+JSON.stringify(str(textures.size()))+");document.documentElement.setAttribute('data-opening-jobs',"+JSON.stringify(str(web_jobs.size()))+")",true)
 
 func _pointer(id: int, down: bool, pos: Vector2) -> void:
 	if down:

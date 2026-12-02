@@ -200,8 +200,10 @@ static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, 
 	for entry in assets:
 		if not entry is Dictionary or entry.get("orientation") != orientation:
 			continue
-		var w := int(entry.get("width",0))
-		var h := int(entry.get("height",0))
+		if not numeric(entry.get("width")) or not numeric(entry.get("height")):
+			continue
+		var w := int(entry["width"])
+		var h := int(entry["height"])
 		if w <= 0 or h <= 0 or maxi(w,h) > limit:
 			continue
 		chosen = entry
@@ -212,18 +214,30 @@ static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, 
 func select_hq() -> void:
 	if launching or hq_manifest.is_empty() or not OS.has_feature("web"):
 		return
-	var physical := Vector2(
-		float(JavaScriptBridge.eval("document.querySelector('canvas').width",true)),
-		float(JavaScriptBridge.eval("document.querySelector('canvas').height",true)))
-	# Do not re-acquire the engine-owned canvas WebGL context. All published tiers fit 4096.
-	var limit := 4096
-	var save_data: bool = JavaScriptBridge.eval("!!(navigator.connection && navigator.connection.saveData)",true) == true
-	var selected := pick_tier(hq_manifest,background_wide,physical,maxi(1,limit),save_data)
+	hq_detail = "selecting-tier"
+	report()
+	# Only a JSON string crosses the bridge. Fall back to the engine viewport,
+	# never cast an unvalidated JavaScript value directly into a GDScript float.
+	var physical := get_viewport_rect().size
+	var save_data := false
+	var metrics_json: Variant = JavaScriptBridge.eval("(function(){const c=document.querySelector('canvas');return JSON.stringify({width:c?c.width:0,height:c?c.height:0,saveData:!!(navigator.connection&&navigator.connection.saveData)});})()",true)
+	if metrics_json is String:
+		var metrics: Variant = JSON.parse_string(metrics_json)
+		if metrics is Dictionary:
+			if numeric(metrics.get("width")) and numeric(metrics.get("height")):
+				if metrics["width"] > 0 and metrics["height"] > 0:
+					physical = Vector2(float(metrics["width"]),float(metrics["height"]))
+			save_data = metrics.get("saveData",false) == true
+	hq_detail = "tier-metrics:" + str(physical)
+	report()
+	var selected: Dictionary = pick_tier(hq_manifest,background_wide,physical,4096,save_data)
 	if selected.is_empty():
 		hq_state = "fallback"
-		hq_detail = "no-tier:%s:%d" % [str(physical),limit]
+		hq_detail = "no-tier:" + str(physical)
 		report()
 		return
+	hq_detail = "tier-selected"
+	report()
 	var url := str(selected.get("url",""))
 	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
 		hq_state = "fallback"
@@ -231,6 +245,8 @@ func select_hq() -> void:
 		report()
 		return
 	if url == desired_url and (asset_job != null or hq_url == url):
+		hq_detail = "already-requested:" + url
+		report()
 		return
 	if asset_job != null:
 		asset_job.cancel()
