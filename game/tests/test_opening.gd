@@ -23,6 +23,10 @@ func run() -> void:
 	check(s.skip_panel.visible,"tap reveals skip")
 	check(s.skip_panel.size.y>=48,"cinematic cue has usable touch target")
 	check(s.skip_panel.cue==s.tr("OPENING_SKIP"),"cue localized")
+	var updates: int = s.skip_panel.geometry_updates
+	s.skip_panel.update_cue(s.skip_panel.cue,s.skip_panel.fraction,0.5)
+	check(s.skip_panel.geometry_updates==updates and is_equal_approx(s.skip_panel.modulate.a,0.5),"opacity-only update reuses geometry")
+	s._refresh_controls()
 	s._switch_language()
 	check(s.locale=="ko" and s.caption.text.begins_with("별들은"),"Korean translated caption")
 	s._switch_language()

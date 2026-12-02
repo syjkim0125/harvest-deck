@@ -5,17 +5,24 @@ var caption_font: Font = ThemeDB.fallback_font
 var cue := ""
 var fraction := 0.0
 var reveal_alpha := 0.0
+var geometry_updates := 0
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	resized.connect(queue_redraw)
 
 func update_cue(message: String, amount: float, opacity: float) -> void:
-	cue = message
-	fraction = clampf(amount,0.0,1.0)
-	reveal_alpha = clampf(opacity,0.0,1.0)
-	modulate.a = reveal_alpha
-	queue_redraw()
+	var next_fraction := clampf(amount,0.0,1.0)
+	var next_alpha := clampf(opacity,0.0,1.0)
+	# Opacity is a CanvasItem property; the dial geometry need not be rebuilt.
+	if not is_equal_approx(reveal_alpha,next_alpha):
+		reveal_alpha = next_alpha
+		modulate.a = reveal_alpha
+	if cue != message or not is_equal_approx(fraction,next_fraction):
+		cue = message
+		fraction = next_fraction
+		geometry_updates += 1
+		queue_redraw()
 
 func _draw() -> void:
 	var w := size.x

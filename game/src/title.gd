@@ -21,6 +21,8 @@ const GOLD = Color("#ffe0a6")
 const IVORY = Color("#fff3d9")
 const INK = Color("#172039")
 var font: Font = ThemeDB.fallback_font
+const STYLE_CACHE = preload("res://src/ui/style_cache.gd")
+var panel_styles := STYLE_CACHE.new()
 var save_state: String = "empty"
 var panel_name: String = "main"
 var reduced: bool = false
@@ -307,13 +309,13 @@ func rows() -> Array[String]:
 func is_wide(sz: Vector2) -> bool:
 	return sz.x / maxf(1.0,sz.y) >= 1.12
 
-func menu_rect(index: int, sz: Vector2) -> Rect2:
+func menu_rect(index: int, sz: Vector2, known_count: int = -1) -> Rect2:
 	var wide := is_wide(sz)
 	var center := sz.x * 0.755 if wide else sz.x * 0.5
 	var w := minf(390.0,sz.x * (0.38 if wide else 0.78))
 	var h := clampf(sz.y*0.065,46.0,62.0)
 	var gap := h * 0.19
-	var count := rows().size()
+	var count := rows().size() if known_count < 0 else known_count
 	var y := sz.y*0.58 if wide else sz.y*0.69
 	if panel_name != "main":
 		center = sz.x*0.5
@@ -566,19 +568,17 @@ func _draw() -> void:
 		elif panel_name == "recovery":
 			centered("Save cannot be loaded safely.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
 			centered("Your original file has not been modified.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)
-	for i in range(rows().size()):
-		var r := menu_rect(i,sz)
+	var items := rows()
+	for i in range(items.size()):
+		var r := menu_rect(i,sz,items.size())
 		var primary := i==0 and panel_name=="main"
 		var highlighted := i==focus_index or i==hover_index
-		var style := StyleBoxFlat.new()
-		style.bg_color = Color("#e6c18b") if primary else Color(0.06,0.085,0.15,0.76)
+		var fill := Color("#e6c18b") if primary else Color(0.06,0.085,0.15,0.76)
 		if primary and highlighted:
-			style.bg_color = Color("#f7d9a4")
-		style.border_color = GOLD if highlighted else Color("#bca27a")
-		style.set_border_width_all(2 if highlighted else 1)
-		style.set_corner_radius_all(8)
+			fill = Color("#f7d9a4")
+		var style := panel_styles.get_style(fill,GOLD if highlighted else Color("#bca27a"),2 if highlighted else 1,8)
 		draw_style_box(style,r)
-		centered(rows()[i],r,21 if primary else 18,INK if primary else IVORY)
+		centered(items[i],r,21 if primary else 18,INK if primary else IVORY)
 	if not message.is_empty():
 		centered(message,Rect2(4,sz.y-60,sz.x-8,25),14,IVORY)
 	centered("FIRST LIGHT  /  TITLE PREVIEW",Rect2(0,sz.y-28,sz.x,20),10,Color(1,0.92,0.78,0.82))

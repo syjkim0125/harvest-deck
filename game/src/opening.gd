@@ -164,7 +164,9 @@ func _refresh_controls(dt: float = 0.0) -> void:
 		cue_opacity = 1.0 if shown else 0.0
 	elif dt > 0.0:
 		cue_opacity = move_toward(cue_opacity,1.0 if shown else 0.0,dt/UI.REVEAL_SECONDS)
-	skip_panel.visible = shown or cue_opacity > 0.0
+	var next_visible := shown or cue_opacity > 0.0
+	if skip_panel.visible != next_visible:
+		skip_panel.visible = next_visible
 	skip_panel.update_cue(tr("OPENING_SKIP"),hold/HOLD_SECONDS,cue_opacity)
 
 func _request_art(n: int) -> void:
@@ -329,7 +331,7 @@ func _process(dt: float) -> void:
 			_begin_playback()
 		return
 	elapsed += dt
-	if not reduced:
+	if not reduced and transition.color.a > 0.0:
 		transition.color.a = 1.0-smoothstep(0.0,1.0,clampf(elapsed/FADE_IN_SECONDS,0.0,1.0))
 	if voice_pending and ((not voice_started and elapsed >= VOICE_START_TIMEOUT) or elapsed >= VOICE_MAX_SECONDS):
 		_stop_voice()

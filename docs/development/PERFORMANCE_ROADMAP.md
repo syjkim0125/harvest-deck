@@ -18,3 +18,10 @@ Current work: OPT-01 in progress, OPT-03 compressed WebP transport and cancellat
 - Browser QA collects both title and opening failures independently instead of stopping after title failure.
 - Opening QA records scene-ready timestamps and verifies a maximum of two retained textures and two pending jobs at each scene start. These are count assertions, not a measurement of process RSS or GPU memory.
 - No source art or timing changes. OPT-01 remains blocked on browser validation; OPT-02/03 candidates are unverified until CI passes.
+
+## OPT-04 first implementation
+- Reuse immutable, exact-color StyleBoxFlat resources in title and flight UI (scene-local, 64-entry bound). Test same-style identity, distinct border geometry, cache cap.
+- Build title menu row strings once per draw; retain button geometry and colors.
+- Do not submit entirely offscreen flight marker textures; keep navigation hints and model simulation.
+- Rebuild the cinematic skip dial only when text/progress changes; opacity-only changes use CanvasItem modulation. Stop repeating zero-alpha writes after fade-in. Keep existing timing, input, art and dial geometry.
+- Focused browser CI previously timed out during Chromium installation (not a game runtime verdict). Cache pinned headless Chromium separately and extend install deadline; skip downloading the unused full browser binary. OPT-04 remains candidate until regression tests and real performance profiling pass; no claimed FPS gain. Other scenes and combat drawing are unchanged.

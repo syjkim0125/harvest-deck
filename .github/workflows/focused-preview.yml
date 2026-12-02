@@ -13,7 +13,7 @@ concurrency:
 jobs:
   opening-web-preview:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 22
     defaults:
       run:
         working-directory: game
@@ -89,11 +89,25 @@ jobs:
           test "$(stat -c %s "build/web/game-$GITHUB_SHA.pck")" -lt 16000000
           printf '{"commit":"%s","run":"%s","type":"focused-preview"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
           touch build/web/.nojekyll
+      - name: Restore pinned browser cache
+        id: chromium-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: vc-playwright-1.56.1-${{ runner.os }}-${{ runner.arch }}-v1
       - name: Install pinned Chromium
-        timeout-minutes: 3
+        timeout-minutes: 6
         run: |
-          npm install --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
-          npx playwright install --with-deps chromium
+          set -euo pipefail
+          npm install --no-audit --no-fund --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
+          npx playwright install --only-shell chromium
+          npx playwright install-deps chromium
+      - name: Save verified browser cache
+        if: steps.chromium-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: vc-playwright-1.56.1-${{ runner.os }}-${{ runner.arch }}-v1
       - name: Title and all six opening scenes
         timeout-minutes: 8
         run: |
