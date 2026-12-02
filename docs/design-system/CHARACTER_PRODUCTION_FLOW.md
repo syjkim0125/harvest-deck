@@ -5,7 +5,7 @@
 
 
 ## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본 별도 아카이브 미검증. 기존 승인 및 DEV 게이트 유지.
+[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 승인 및 DEV 게이트 유지.
 
 2026-12-02. 사용자 지시: “너무 생김새가 좀 다르잖아…? 차라리 sd화 시킨 시안을 뽑고 거기에 맞춰서 픽셀을 찍는게 더 나아?” → “이 제작 flow를 내 레포에 업데이트해서 캐릭터 디자인할 때 기본으로 설정해”.
 목표: 원화와 실제 게임용 스프라이트가 같은 인물/생명체로 읽히게 한다. 기존 [DS-05](DS-05.md), [DS v1.0](DESIGN_SYSTEM_V1_EXECUTION.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [ART-POLICY-01](../development/ART_ASSET_PIPELINE.md), [VISUAL-ARCHIVE-01](VISUAL_ARCHIVE_POLICY.md) 유지. 이 지침은 기본 제작 절차 승인이지 게임 전체 픽셀화·종족/해상도/외형·새 DEV 단계·실제 구현 승인 아님.
