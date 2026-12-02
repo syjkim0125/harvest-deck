@@ -37,4 +37,4 @@
 |---|---|---|---|
 | DS09-V01 | [A/B/C 구조 비교](visuals/ds09/DS-09-architecture-comparison.svg) | 자체 벡터 원본 1156×610, 직접 코드 작성 | 제안 미결; 설계 구조 비교, 실행 화면 아님 |
 | DS09-V02 | [Component Gallery](visuals/ds09/DS-09-component-gallery.svg) | 자체 벡터 원본 1108×720, 직접 코드 작성 | 제안 미결; 테스트 화면 구상, 실행 화면 아님 |
-이번 시각 자료는 위 두 SVG 원본만. 외부 이미지 없음, 기술 문서 URL은 DS-09 기록. 실제 파일 재조회 후 Git blob SHA 기록.
+이번 시각 자료는 위 두 SVG 원본만. 외부 이미지 없음, 기술 문서 URL은 DS-09 기록. REPO_VERIFIED: 커밋 fd799a4748693973f433c5eb4d0cde657f2a7911의 main에서 두 원본 SVG 재조회 완료. DS09-V01 Git blob SHA 16d8ae3614710ba887ca1fde9dc429147450c66c, DS09-V02 Git blob SHA e00e2ed5fe01be137d314a004db21d862f0e4910. 자체 SVG 원본 소스 보존; 렌더 및 실제 기기 테스트 미실시.
