@@ -25,3 +25,9 @@ Current work: OPT-01 in progress, OPT-03 compressed WebP transport and cancellat
 - Do not submit entirely offscreen flight marker textures; keep navigation hints and model simulation.
 - Rebuild the cinematic skip dial only when text/progress changes; opacity-only changes use CanvasItem modulation. Stop repeating zero-alpha writes after fade-in. Keep existing timing, input, art and dial geometry.
 - Focused browser CI previously timed out during Chromium installation (not a game runtime verdict). Cache pinned headless Chromium separately and extend install deadline; skip downloading the unused full browser binary. OPT-04 remains candidate until regression tests and real performance profiling pass; no claimed FPS gain. Other scenes and combat drawing are unchanged.
+
+## Verified baseline and OPT-05 candidate (2026-12-02)
+- Focused preview run 46892815228 on aa79ff45 passed: all title tiers, real six-plate opening, natural flight entry, and bounded opening texture/job assertions. Verified web artifact 15610516804 (45,820,896 bytes compressed archive; not initial page download size). Full release regression and production deployment were not run for this draft.
+- OPT-05: cap mobile presentation to 60 FPS (preserve any existing lower cap and all desktop preferences). Detect native mobile or browser mobile/touch hint. Preserve delta-based simulation and approved animation timings; no forced low-quality image replacements. Existing save-data tier selection remains unchanged.
+- Add deterministic mobile policy tests and browser profile/cap assertions. This is a configured frame cap, not a measured FPS, power, or temperature improvement. Physical iOS/Android profiling and sustained play checks remain open.
+- Integrate latest main with a merge commit without overwriting other sessions; after focused verification, mark ready for full regression. Do not merge or deploy a failing release.

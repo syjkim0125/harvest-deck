@@ -24,6 +24,11 @@ func run()->void:
 	for i in range(100):
 		cache.get_style(Color(float(i)/100.0,0,0),Color.WHITE,1,8)
 	check(cache.entries.size()<=64,"style cache bounded")
+	var mobile_policy = preload("res://src/mobile_policy.gd")
+	check(mobile_policy.target_fps(true,0)==60,"mobile unlimited presentation capped at 60")
+	check(mobile_policy.target_fps(true,120)==60,"mobile high refresh cap")
+	check(mobile_policy.target_fps(true,30)==30,"lower explicit cap preserved")
+	check(mobile_policy.target_fps(false,0)==0 and mobile_policy.target_fps(false,144)==144,"desktop preference unchanged")
 	var model=WORLD.new()
 	check(TITLE.classify(JSON.stringify(model.snapshot()))=="valid","existing v1 world recognized")
 	check(TITLE.classify("invalid")=="damaged","bad JSON blocked")

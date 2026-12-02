@@ -5,6 +5,8 @@ const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
 var background: Texture2D
 var background_wide: bool = false
 const WEB_ASSET = preload("res://src/web_asset.gd")
+const MOBILE_POLICY = preload("res://src/mobile_policy.gd")
+var mobile_profile := false
 var asset_job: WEB_ASSET.Job
 var manifest_job: WEB_ASSET.Job
 var expected_width := 0
@@ -99,6 +101,8 @@ static func probe(path: String = SAVE) -> String:
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	if not test_mode:
+		mobile_profile = MOBILE_POLICY.apply()
 	if OS.has_feature("web") and not test_mode:
 		# Preserve explicit legacy landing regression harness. Normal launches never bypass the title.
 		var query := str(JavaScriptBridge.eval("window.location.search", true)).trim_prefix("?").split("&")
@@ -280,7 +284,7 @@ func _apply_hq_image(image: Image, url: String) -> void:
 func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
-		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");window.document.documentElement.setAttribute('data-mobile-profile',"+JSON.stringify("mobile" if mobile_profile else "desktop")+");window.document.documentElement.setAttribute('data-fps-cap',"+JSON.stringify(str(Engine.max_fps))+")", true)
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(hq_state)+");window.document.documentElement.setAttribute('data-title-asset',"+JSON.stringify(hq_url)+");window.document.documentElement.setAttribute('data-title-hq-detail',"+JSON.stringify(hq_detail)+")",true)
 
 func save_settings() -> void:
