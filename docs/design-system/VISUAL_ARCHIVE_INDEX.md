@@ -30,4 +30,4 @@
 |---|---|---|---|
 | DS08-V01 | [A/B/C 반응형 비교](visuals/ds08/DS-08-responsive-comparison.svg) | 자체 벡터 원본 1176×810, 코드 직접 작성 | 제안 미결; 동일 가상 행동의 화면 배치 비교, 런타임 미검증 |
 | DS08-V02 | [접근성·한영 비교](visuals/ds08/DS-08-accessibility-localization.svg) | 자체 벡터 원본 1032×580, 코드 직접 작성 | 제안 미결; 설정/번역 예시, 런타임 미검증 |
-이번 제시 시각 자료는 위 두 SVG 파일만. 외부 이미지 제시 없음, WCAG/Godot 텍스트 출처는 DS-08에 기록. Git tree/커밋 및 재조회 확인 후 REPO_VERIFIED.
+이번 제시 시각 자료는 위 두 SVG 파일만. 외부 이미지 제시 없음, WCAG/Godot 텍스트 출처는 DS-08에 기록. REPO_VERIFIED: main 커밋 d8ee5d1a657d56ee742fbfef6e5d8ed565b88afa에서 두 원본 SVG 재조회 완료. DS08-V01 Git blob SHA 4bb0eb6ccdbadc34f2aa9d1339ace6488c3fe8eb, DS08-V02 Git blob SHA d3a8ba0a69f7013a29a410889bc7e9757ce23c98. SVG 자체가 원본 소스이며 렌더/실기기 테스트 미실시.
