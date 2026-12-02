@@ -1,0 +1,166 @@
+{
+  "status": "proposal__not_runtime_approved",
+  "engineProjectTarget": "4.6 GL Compatibility",
+  "tokenSource": "ds02-tokens.candidate.json",
+  "approvalGate": "DS-09 choice + current DEV gate + actual implementation acceptance",
+  "layout": {
+    "baseViewport": [
+      480,
+      854
+    ],
+    "candidateSizes": [
+      [
+        360,
+        640
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        480,
+        854
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "textScaleCandidates": [
+      1,
+      1.25,
+      1.5,
+      2
+    ],
+    "locale": [
+      "ko",
+      "en"
+    ],
+    "touchTargetLogicalCandidate": [
+      44,
+      48
+    ]
+  },
+  "states": [
+    "idle",
+    "hover",
+    "focus",
+    "selected",
+    "pressed",
+    "disabled_with_reason",
+    "danger",
+    "hold_progress",
+    "hold_cancelled",
+    "hold_completed"
+  ],
+  "components": [
+    {
+      "id": "MenuChoice",
+      "source": "DS-03",
+      "variation": "NarrativeChoice"
+    },
+    {
+      "id": "ActionButton",
+      "source": "DS-03",
+      "variation": "FunctionalAction"
+    },
+    {
+      "id": "IconAction",
+      "source": "DS-03",
+      "variation": "IconAction"
+    },
+    {
+      "id": "HoldAction",
+      "source": "DS-03/07/08",
+      "variation": "HoldAction"
+    },
+    {
+      "id": "ContextPanel",
+      "source": "DS-03",
+      "variation": "ContextPanel"
+    },
+    {
+      "id": "ConfirmDialog",
+      "source": "DS-03",
+      "variation": "ConfirmDialog"
+    },
+    {
+      "id": "StateIndicator",
+      "source": "DS-03/08"
+    },
+    {
+      "id": "ResourceGauge",
+      "source": "DS-03/04"
+    },
+    {
+      "id": "ExpeditionCard",
+      "source": "DS-04"
+    },
+    {
+      "id": "CardHand",
+      "source": "DS-04"
+    },
+    {
+      "id": "IntentMarker",
+      "source": "DS-03/04"
+    },
+    {
+      "id": "TargetIndicator",
+      "source": "DS-03/04"
+    },
+    {
+      "id": "SettingsRow",
+      "source": "DS-08"
+    },
+    {
+      "id": "SubtitleView",
+      "source": "DS-07/08"
+    }
+  ],
+  "dataContract": {
+    "view": "read only presentation model",
+    "input": "intent signal",
+    "authority": "existing game logic validates and commits once",
+    "invariants": [
+      "selection does not consume",
+      "cancel before confirmation",
+      "locale/layout/motion do not change outcome",
+      "no undiscovered information",
+      "no fixture writes to live save"
+    ]
+  },
+  "qa": {
+    "status": "NOT_RUN",
+    "captureFields": [
+      "commit_sha",
+      "godot_version",
+      "renderer",
+      "viewport",
+      "canvas",
+      "dpr",
+      "locale",
+      "text_scale",
+      "input",
+      "settings",
+      "fixture_id",
+      "seed"
+    ],
+    "acceptance": [
+      "FUNCTIONAL_PASS",
+      "FEEL_CANDIDATE",
+      "HUMAN_ACCEPTED"
+    ],
+    "visualFiles": [
+      "visuals/ds09/DS-09-architecture-comparison.svg",
+      "visuals/ds09/DS-09-component-gallery.svg"
+    ]
+  }
+}
