@@ -1,5 +1,9 @@
 # VOID CARAVAN
 
+## Native pixel character standard
+[CHAR-PIXEL-02](docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [source mapping](docs/design-system/PIXEL_RESEARCH_SOURCES.md) · [QA template](docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md). Read with AGENTS.md before character work. Pixel-map-first, code-reproduced; Gate A–J. RESEARCH_INTEGRATED, separate source archive pending.
+
+
 ## Design session entrypoint
 Read [AGENTS.md](AGENTS.md) at the start of every new repository session. Character, creature, expression, animation and pixel-art work must follow the [character design entrypoint](docs/design-system/CHARACTER_DESIGN_GUIDELINES.md).
 
