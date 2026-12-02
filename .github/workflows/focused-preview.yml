@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cache pinned Godot and web export templates
         id: engine-cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             ~/.cache/void-caravan-engine
@@ -41,6 +41,14 @@ jobs:
             unzip -joq /tmp/templates.tpz 'templates/web*' -d "$HOME/.local/share/godot/export_templates/4.6.3.stable"
           fi
           echo "$HOME/.cache/void-caravan-engine" >> "$GITHUB_PATH"
+      - name: Save verified engine cache
+        if: steps.engine-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cache/void-caravan-engine
+            ~/.local/share/godot/export_templates/4.6.3.stable
+          key: vc-godot-4.6.3-stable-${{ runner.os }}-${{ runner.arch }}-v1
       - name: Prepare art and fonts
         timeout-minutes: 3
         run: |

@@ -200,6 +200,10 @@ func _poll_web_art() -> void:
 			continue
 		var state := str(job.status)
 		if state == "pending":
+			if n == index and load_elapsed >= LOAD_TIMEOUT:
+				job.cancel()
+				web_jobs.erase(key)
+				failed[n] = true
 			continue
 		web_jobs.erase(key)
 		if state == "ready":

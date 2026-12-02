@@ -1,0 +1,14 @@
+# VOID CARAVAN performance roadmap
+Status: proposed budgets and staged implementation; measurements must be attached before marking a stage complete.
+
+| ID | Scope | Acceptance / guardrail |
+| --- | --- | --- |
+| OPT-01 | CI and deploy | focused draft checks, bounded per-test time, full release regression, successful public Pages commit check |
+| OPT-02 | asset delivery | preserve source art SHA256; measure actual transfer bytes, first usable title, and scene readiness; generate quality-checked mobile/desktop derivatives only after baseline |
+| OPT-03 | memory | compressed transport until Godot decode, at most current/next opening textures, cancel stale requests, release native/JS buffers, measure peak/residual memory |
+| OPT-04 | render | profile frame time and draw calls before altering visuals; dirty-region or event-driven static UI; preserve timing and combat feel |
+| OPT-05 | mobile | representative physical devices, viewport/DPR and quality tiers, 30 FPS baseline target |
+| OPT-06 | regressions | store reproducible device/network/commit-specific metrics; PC 60 FPS and 3 s first usable title are targets, not measured facts |
+| OPT-07 | galaxy | bound active-region work; coarse offscreen simulation only after deterministic equivalence tests |
+
+Current work: OPT-01 in progress, OPT-03 compressed WebP transport and cancellation candidate. Original six lossless plates remain unchanged (14.144 MB decimal total). For RGBA8, one 1672x941 decoded image occupies about 6.29 MB before overhead; 3840x2160 occupies 33.18 MB. Avoid the former browser-side RGBA canvas staging copy. Native decoder support and actual WebGL playback must pass CI. No claim of measured memory/FPS improvement yet. Initial total network transfer includes WASM and JS, not only PCK; record each separately before choosing a hard download budget.

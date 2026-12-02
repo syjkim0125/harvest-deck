@@ -39,24 +39,14 @@ static func request(relative: String, kind: String, timeout: float) -> Job:
 			if(state.status==='pending'){state.error='timeout';state.status='error';controller.abort();}
 		},seconds*1000);
 		fetch(new URL(relative,window.location.href),{signal:controller.signal})
-		.then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return kind==='text'?r.text():r.blob();})
-		.then(async data=>{
+		.then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return kind==='text'?r.text():r.arrayBuffer();})
+		.then(data=>{
 			if(state.status!=='pending')return;
 			if(kind==='text'){state.data=data;state.status='ready';return;}
-			const bitmap=await createImageBitmap(data);
-			try {
-				if(state.status!=='pending')return;
-				if(bitmap.width<=0||bitmap.height<=0||bitmap.width*bitmap.height>16777216)throw Error('image dimensions');
-				const canvas=document.createElement('canvas');
-				canvas.width=bitmap.width;canvas.height=bitmap.height;
-				const ctx=canvas.getContext('2d',{willReadFrequently:true});
-				if(!ctx)throw Error('no 2D context');
-				ctx.drawImage(bitmap,0,0);
-				state.width=bitmap.width;state.height=bitmap.height;
-				state.data=new Uint8Array(ctx.getImageData(0,0,canvas.width,canvas.height).data.buffer);
-				state.status='ready';
-				canvas.width=0;canvas.height=0;
-			} finally {bitmap.close();}
+			const bytes=new Uint8Array(data);
+			if(!bytes.length||bytes.length>25165824)throw Error('compressed asset size');
+			// Keep only compressed bytes. Primitive base64 is the cross-engine fallback.
+			state.data=bytes;state.status='ready';
 		}).catch(e=>{if(state.status==='pending'){state.error=String(e);state.status='error';}})
 		.finally(()=>clearTimeout(timer));
 		return id;
@@ -69,14 +59,14 @@ static func request(relative: String, kind: String, timeout: float) -> Job:
 static func take_image(job: Job) -> Image:
 	if job == null or job.status != "ready":
 		return null
-	var w := int(job.read_field("width",0))
-	var h := int(job.read_field("height",0))
-	if w<=0 or h<=0 or w*h>16777216:
-		job.cancel()
-		return null
-	# GodotEval converts the actual Uint8Array directly, not a JavaScriptObject proxy.
 	var bytes: Variant = job.data
+	if not bytes is PackedByteArray:
+		var encoded: Variant = JavaScriptBridge.eval("(function(id){const data=window.__vcAssets?.[id]?.data;if(!(data instanceof Uint8Array))return '';let s='';for(let i=0;i<data.length;i+=8192)s+=String.fromCharCode.apply(null,data.subarray(i,i+8192));return btoa(s);})("+JSON.stringify(job.id)+")",true)
+		bytes = Marshalls.base64_to_raw(str(encoded))
 	job.cancel()
-	if not bytes is PackedByteArray or bytes.size() != w*h*4:
+	if not bytes is PackedByteArray or bytes.size() == 0:
 		return null
-	return Image.create_from_data(w,h,false,Image.FORMAT_RGBA8,bytes)
+	var image := Image.new()
+	if image.load_webp_from_buffer(bytes) != OK:
+		return null
+	return image

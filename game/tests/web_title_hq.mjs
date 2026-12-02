@@ -20,12 +20,15 @@ try{
   await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>document.documentElement.dataset.gameState?.startsWith('title:'),null,{timeout:60000});
   const first=Date.now()-start;
-  await page.waitForFunction(()=>['ready','fallback'].includes(document.documentElement.dataset.titleHq)&&performance.getEntriesByType('resource').some(r=>r.name.includes('/title-hq/manifest.json')),null,{timeout:60000});
+  // ResourceTiming can omit requests; assert the actual Playwright request/response instead.
+  // All waits are covered by the failure snapshot below.
+  try { await page.waitForFunction(()=>['ready','fallback'].includes(document.documentElement.dataset.titleHq)&&!['initial','manifest-request'].includes(document.documentElement.dataset.titleHqDetail),null,{timeout:45000}); } catch(e){const diag={requests,responses,errors,logs,state:await page.locator('html').getAttribute('data-title-hq'),detail:await page.locator('html').getAttribute('data-title-hq-detail'),jobs:await page.evaluate(()=>Object.entries(window.__vcAssets||{}).map(([id,j])=>({id,status:j.status,error:j.error,bytes:j.data?.byteLength||0})))};console.error(JSON.stringify(diag));await fs.writeFile(out+'/'+name+'-failure.json',JSON.stringify(diag,null,2));await page.screenshot({path:out+'/'+name+'-failure.png'}).catch(()=>{});throw e;}
   // Wait for an actual image request, not the initial fallback status.
   if(!fail){try{await page.waitForFunction(()=>document.documentElement.dataset.titleHq==='ready',null,{timeout:60000});}catch(e){const diag={requests,responses,errors,logs,state:await page.locator('html').getAttribute('data-title-hq'),detail:await page.locator('html').getAttribute('data-title-hq-detail')};console.error(JSON.stringify(diag));await fs.writeFile(out+'/'+name+'-failure.json',JSON.stringify(diag,null,2));await page.screenshot({path:out+'/'+name+'-failure.png'}).catch(()=>{});throw e;}}
   else {await page.waitForFunction(()=>document.documentElement.dataset.titleHq==='fallback'&&document.documentElement.dataset.titleHqDetail?.startsWith('image-error:'),null,{timeout:35000});}
   const asset=await page.locator('html').getAttribute('data-title-asset');
   const info=await page.evaluate(()=>{const c=document.querySelector('canvas');return {width:c.width,height:c.height,dpr:devicePixelRatio,resources:performance.getEntriesByType('resource').filter(r=>r.name.includes('/title-hq/')||r.name.endsWith('.pck')).map(r=>({url:r.name,transfer:r.transferSize,encoded:r.encodedBodySize,duration:r.duration}))}});
+  assert(responses.some(x=>x.url.endsWith('/title-hq/manifest.json')&&x.status===200),'manifest HTTP 200 required');
   assert(requests.some(x=>x.includes('title03-'+orientation+'-')));
   assert(!requests.some(x=>x.includes('title03-'+(orientation==='portrait'?'landscape':'portrait')+'-')));
   if(!fail)assert(asset.includes('title03-'+orientation+'-'));

@@ -166,7 +166,7 @@ func _poll_hq(dt: float) -> void:
 			if parsed is Dictionary and parsed.get("assets") is Array and not parsed["assets"].is_empty():
 				hq_manifest = parsed["assets"]
 				hq_detail = "manifest-ready:%d" % hq_manifest.size()
-				resize_delay = 0.25
+				select_hq()
 				report()
 				return
 			hq_detail = "manifest-invalid"
@@ -186,7 +186,7 @@ func _poll_hq(dt: float) -> void:
 			if image != null and image.get_width() == expected_width and image.get_height() == expected_height:
 				_apply_hq_image(image,desired_url)
 				return
-			hq_detail = "image-dimension-or-buffer-error"
+			hq_detail = "image-decode-or-dimension-error"
 		else:
 			hq_detail = "image-error:" + str(asset_job.error)
 			asset_job.cancel()
@@ -215,7 +215,8 @@ func select_hq() -> void:
 	var physical := Vector2(
 		float(JavaScriptBridge.eval("document.querySelector('canvas').width",true)),
 		float(JavaScriptBridge.eval("document.querySelector('canvas').height",true)))
-	var limit := int(JavaScriptBridge.eval("(function(){var c=document.querySelector('canvas');var g=c.getContext('webgl2');return g?g.getParameter(g.MAX_TEXTURE_SIZE):4096})()",true))
+	# Do not re-acquire the engine-owned canvas WebGL context. All published tiers fit 4096.
+	var limit := 4096
 	var save_data: bool = JavaScriptBridge.eval("!!(navigator.connection && navigator.connection.saveData)",true) == true
 	var selected := pick_tier(hq_manifest,background_wide,physical,maxi(1,limit),save_data)
 	if selected.is_empty():
@@ -229,7 +230,7 @@ func select_hq() -> void:
 		hq_detail = "invalid-asset-url"
 		report()
 		return
-	if url == desired_url:
+	if url == desired_url and (asset_job != null or hq_url == url):
 		return
 	if asset_job != null:
 		asset_job.cancel()
@@ -525,8 +526,6 @@ func shade(sz: Vector2,wide: bool) -> void:
 		gradient_quad(Rect2(0,0,sz.x,sz.y*0.32),top,top,clear,clear)
 
 func _draw() -> void:
-	if report_qa:
-		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
 	if background != null:
