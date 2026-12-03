@@ -1,5 +1,8 @@
 # VOID CARAVAN — Design System v1.0 통합 실행 지침
 
+색·선·생활감은 [우주 배달원 전신 및 얼굴 원화](../ART_DIRECTION.md#courier-style)와 대조한다. 타이틀·로고의 구도와 인터랙션은 해당 화면의 승인 시안을 따른다.
+
+
 ## 2026-12-03 현행 캐릭터 픽셀 기준
 [CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
 

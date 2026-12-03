@@ -1,5 +1,10 @@
 # 디자인 시스템 시각 자료 인덱스
 
+## 우주 배달원 원화 · 2026-12-03
+
+자체 생성 일러스트. 전신과 얼굴을 담은 **원본 전체 승인**, 게임 전체의 스타일·분위기 레퍼런스 및 향후 게임 사용용. [원본 PNG](visuals/courier/courier-concept.png) · [보존 원본](https://chatgpt.com/library?file_id=libfile_1f8ea8cae9e0819190469a70dd9f3bfc&account_id=personal) · [활용 기준](../ART_DIRECTION.md#courier-style). 1536×1024, 1,705,990 bytes, SHA-256 `0d7e45e8db05b6fbbcad45eb8b83b72b9cac82246ffced9132be9b6859b1c26c`. [80×128 파생 도트](https://chatgpt.com/library?file_id=libfile_f45e4bb39b4081918f58f91bcfa64c78&account_id=personal)는 얼굴 표현 미수용.
+
+
 ## 최신 CHAR01-V07 상태 (2026-12-03)
 [V07](starter/char01-v07/README.md) HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE; 기존 PENDING은 당시 기록. 원본 그대로 보존. [실행 검증 규칙](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 추가. 신규 시각 자료 없음.
 

@@ -1,5 +1,8 @@
 # 디자인 참고 인덱스
 
+전체 분위기·색·재질·생활 연기를 검토할 때 [배달원 원화와 매체별 적용 예](ART_DIRECTION.md#courier-style)를 먼저 본다.
+
+
 ## 2026-12-03 현행 캐릭터 픽셀 기준
 [CHAR-PIXEL-02](design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](design-system/PIXEL_RESEARCH_SOURCES.md) · [QA](design-system/CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
 
