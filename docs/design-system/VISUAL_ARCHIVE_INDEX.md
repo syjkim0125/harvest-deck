@@ -82,3 +82,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 [출처 및 페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [원본·참고 이미지 보존 및 해시](PIXEL_RESEARCH_ARCHIVE.md). SOURCE_ARCHIVE_VERIFIED: MD/PDF 15쪽, PDF 내장 PNG 4장, ZIP/manifest 재다운로드 바이트 및 SHA-256 일치. MD의 기타 미확보 이미지/원 웹사이트 바이트 및 공개 재배포 권리는 미확인.
 
 현행 상태: CHAR01-V04 SD_DIRECTION_APPROVED. CHAR01-V06 HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 과거 artifact/manifest 상태는 당시 기록이며 변경하지 않음.
+
+## CHAR01-V07 (2026-12-03)
+[Gate A 제작 기록 및 원본](starter/char01-v07/README.md), [native PNG](starter/char01-v07/silhouette.png). Library 비교 보드 libfile_fb0a933b90e48191aa0d489759c509cc, 소스 ZIP libfile_c96e74965a848191b8ffc50da26b4f0d, native PNG libfile_b82f92bb61b8819180f8e2482ee6cfec. 로컬 해시·RGBA 재현 검증 완료, Library 재다운로드 미실시. GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING. B–J NOT_RUN.
