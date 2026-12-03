@@ -38,6 +38,7 @@ var music: AudioStreamPlayer
 var unlocked: bool = false
 var launching: bool = false
 var launch_opening: bool = false
+var confirmed_save_hash := ""
 const OPENING_LOCALE = preload("res://src/opening_locale.gd")
 var hq_detail := "initial"
 var test_mode: bool = false
@@ -301,7 +302,7 @@ func rows() -> Array[String]:
 	if panel_name == "settings":
 		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Language: " + ("한국어" if OPENING_LOCALE.saved_locale()=="ko" else "English"), "Back"]
 	if panel_name == "confirm":
-		return ["Back"]
+		return ["Start New Journey","Back"]
 	if panel_name == "recovery":
 		return ["Check again","Back"]
 	if save_state == "valid":
@@ -371,7 +372,12 @@ func activate(index: int) -> void:
 		else:
 			switch_panel("main")
 	elif panel_name == "confirm":
-		switch_panel("main")
+		if index == 0:
+			if not test_mode:
+				_launch("valid",false,true)
+		else:
+			confirmed_save_hash = ""
+			switch_panel("main")
 	elif panel_name == "recovery":
 		if index == 0:
 			refresh()
@@ -392,13 +398,13 @@ func activate(index: int) -> void:
 					_launch("valid")
 			"New Journey":
 				if save_state == "valid":
-					# Independent save slots not yet approved or implemented: preserve original.
+					confirmed_save_hash = FileAccess.get_sha256(SAVE) if not test_mode else "test"
 					switch_panel("confirm")
 				elif not test_mode:
 					_launch("empty")
 	queue_redraw()
 
-func _launch(expected: String, legacy_qa: bool = false) -> void:
+func _launch(expected: String, legacy_qa: bool = false, confirmed_new: bool = false) -> void:
 	if launching:
 		return
 	var actual := probe()
@@ -407,8 +413,12 @@ func _launch(expected: String, legacy_qa: bool = false) -> void:
 		switch_panel("recovery" if actual not in ["empty","valid"] else "main")
 		message = "Save status changed. Please choose again."
 		return
+	if confirmed_new and (confirmed_save_hash.is_empty() or FileAccess.get_sha256(SAVE) != confirmed_save_hash):
+		switch_panel("main")
+		message = "Save changed. Please confirm again."
+		return
 	launching = true
-	launch_opening = actual == "empty" and not legacy_qa
+	launch_opening = (actual == "empty" or confirmed_new) and not legacy_qa
 	if is_instance_valid(music):
 		music.stop()
 	# Finish the input dispatch while this scene is still attached to the tree.
@@ -417,8 +427,19 @@ func _launch(expected: String, legacy_qa: bool = false) -> void:
 func _finish_launch() -> void:
 	if not is_inside_tree():
 		return
-	# New journeys show the opening; Continue and legacy QA retain flight.
-	var error := get_tree().change_scene_to_file("res://opening.tscn" if launch_opening else "res://flight.tscn")
+	# Pass confirmation only to the newly instantiated opening; do not touch the save yet.
+	var error: Error = ERR_CANT_CREATE
+	if launch_opening:
+		var packed := load("res://opening.tscn") as PackedScene
+		if packed != null:
+			var next = packed.instantiate()
+			if next != null:
+				next.approved_save_hash = confirmed_save_hash if save_state == "valid" else ""
+				error = get_tree().change_scene_to_node(next)
+				if error != OK:
+					next.free()
+	else:
+		error = get_tree().change_scene_to_file("res://flight.tscn")
 	if error != OK:
 		launching = false
 		message = "Journey could not be opened. Your save is untouched."
@@ -566,9 +587,9 @@ func _draw() -> void:
 		var heading := "Settings" if panel_name == "settings" else ("Start another journey" if panel_name == "confirm" else "Journey recovery")
 		centered(heading,Rect2(0,sz.y*0.28,sz.x,50),30,GOLD)
 		if panel_name == "confirm":
-			centered("Your existing journey is protected.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
-			centered("Separate save slots are not available yet.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)
-			centered("Continue it from the title menu.",Rect2(0,sz.y*0.49,sz.x,30),15,IVORY)
+			centered("Begin again from the opening.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
+			centered("Your current journey will be archived.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)
+			centered("The new journey becomes your active save.",Rect2(0,sz.y*0.49,sz.x,30),15,IVORY)
 		elif panel_name == "recovery":
 			centered("Save cannot be loaded safely.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
 			centered("Your original file has not been modified.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)

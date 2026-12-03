@@ -53,6 +53,7 @@ var ambient: AudioStreamPlayer
 var muted := false
 var paused := false
 var test_mode := false
+var fresh_journey := false
 
 func _ready() -> void:
 	# Preserve the baseline gameplay viewport; title alone expands to landscape.
@@ -81,11 +82,14 @@ func _ready() -> void:
 	add_child(ambient)
 	ambient.stream = make_sound(true)
 	ambient.volume_db = -24.0
-	if not test_mode and FileAccess.file_exists(SAVE):
+	if not test_mode and not fresh_journey and FileAccess.file_exists(SAVE):
 		var data = JSON.parse_string(FileAccess.get_file_as_string(SAVE))
 		if data is Dictionary:
 			world.restore(data)
 	cam = world.position
+	# Persist the fresh voyage immediately (including the archived file on Web).
+	if fresh_journey and not test_mode and not FileAccess.file_exists(SAVE):
+		store()
 	if OS.has_feature("web"):
 		var query=JavaScriptBridge.eval("window.location.search",true)
 		web_qa=str(query).contains("qa=1")

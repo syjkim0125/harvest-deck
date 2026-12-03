@@ -16,6 +16,8 @@ const FADE_IN_SECONDS := UI.FADE_IN_SECONDS
 const SKIP_FADE_SECONDS := UI.SKIP_EXIT_SECONDS
 const LOAD_TIMEOUT := 8.0
 const SAVE := "user://first_light_v1.json"
+const ARCHIVE = preload("res://src/journey_archive.gd")
+var approved_save_hash := ""
 var test_mode := false
 var index := 0
 var elapsed := 0.0
@@ -379,10 +381,29 @@ func _finish() -> void:
 func _exit_opening() -> void:
 	if not is_inside_tree():
 		return
-	# STEP 03 is not implemented yet; both completion paths use the current flight bridge.
-	# If a save appeared during the opening, return to title instead of touching it.
-	var path := "res://title.tscn" if FileAccess.file_exists(SAVE) else "res://flight.tscn"
-	if get_tree().change_scene_to_file(path) != OK:
+	# STEP 03 is not implemented yet; completion/skip enter the existing flight bridge.
+	var packed := load("res://flight.tscn") as PackedScene
+	var next = packed.instantiate() if packed != null else null
+	if next == null:
+		status.text = tr("OPENING_ERROR")
+		status.show()
+		return
+	var backup := ""
+	if not approved_save_hash.is_empty():
+		backup = ARCHIVE.archive_if_unchanged(SAVE,approved_save_hash)
+		if backup.is_empty():
+			next.free()
+			get_tree().change_scene_to_file("res://title.tscn")
+			return
+	elif FileAccess.file_exists(SAVE):
+		next.free()
+		get_tree().change_scene_to_file("res://title.tscn")
+		return
+	next.fresh_journey = true
+	if get_tree().change_scene_to_node(next) != OK:
+		next.free()
+		if not backup.is_empty():
+			ARCHIVE.rollback(SAVE,backup)
 		status.text = tr("OPENING_ERROR")
 		status.show()
 
