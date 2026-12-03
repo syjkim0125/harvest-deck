@@ -42,6 +42,16 @@ func run()->void:
 	check(TITLE.probe(path)=="damaged" and FileAccess.get_file_as_string(path)=="broken","probe is non destructive")
 	DirAccess.remove_absolute(path)
 	check(TITLE.probe(path)=="empty","missing file")
+	var archive = preload("res://src/journey_archive.gd")
+	var fixture := FileAccess.open(path,FileAccess.WRITE)
+	fixture.store_string(JSON.stringify(model.snapshot()))
+	fixture.close()
+	var hash := FileAccess.get_sha256(path)
+	check(archive.archive_if_unchanged(path,"wrong").is_empty() and FileAccess.get_sha256(path)==hash,"changed save cannot be archived")
+	var backup: String = archive.archive_if_unchanged(path,hash)
+	check(not backup.is_empty() and not FileAccess.file_exists(path) and FileAccess.get_sha256(backup)==hash,"confirmed save archived byte-identically")
+	check(archive.rollback(path,backup) and FileAccess.get_sha256(path)==hash,"archive rollback preserves original")
+	DirAccess.remove_absolute(path)
 	var scene=SCENE.instantiate()
 	scene.test_mode=true
 	root.add_child(scene)
@@ -50,8 +60,9 @@ func run()->void:
 	scene.save_state="valid"
 	check(scene.rows()==["Continue","New Journey","Settings"],"returning menu")
 	scene.activate(1)
-	check(scene.panel_name=="confirm" and scene.rows()==["Back"],"existing save prevents new overwrite")
-	scene.activate(0)
+	check(scene.panel_name=="confirm" and scene.rows()==["Start New Journey","Back"],"existing save offers explicit new journey confirmation")
+	scene.activate(1)
+	check(scene.panel_name=="main","cancel preserves current journey")
 	scene.save_state="damaged"
 	check(scene.rows()==["Recover Journey","Settings"],"recovery menu")
 	scene.activate(1)

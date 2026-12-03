@@ -66,6 +66,19 @@ try{
   await tap(240,525);await state('practice:false:');await pixels('practice');
   await tap(440,40);await state('practice:true:');
   await tap(240,576);await state('moon:false:');await pixels('return');
+  // Existing save: explicit confirmation restarts opening, then enters a fresh flight.
+  await page.waitForTimeout(10000);
+  await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
+  await tap(240,662); await state('title:valid:confirm');
+  await tap(240,583); await state('opening:1:');
+  await page.waitForFunction(()=>document.documentElement.dataset.gameState?.endsWith(':playing')&&document.documentElement.dataset.openingArt==='ready',null,{timeout:15000});
+  await pixels('new-journey-opening');
+  await tap(240,400);
+  await touch('touchStart',360,35);await page.waitForTimeout(1300);await touch('touchEnd',360,35);
+  await state('flight:');
+  await page.waitForTimeout(10000);
+  await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
+  await tap(240,596); await state('flight:');
   if(errors.length)throw Error(errors.join('\n'));
   console.log('WEB LANDING SMOKE PASS: landing, reload, practice, original voyage restored');
 }catch(e){
