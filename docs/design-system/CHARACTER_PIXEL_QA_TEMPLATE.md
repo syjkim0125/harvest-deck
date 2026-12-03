@@ -55,7 +55,7 @@
 - [ ] 지지발 미끄럼 없음
 - [ ] 팔/손/도구 arc · [동료가 있는 작업 장면 예시](PIXEL_RESEARCH_SOURCES.md#moreum-companion)
 - [ ] anticipation/impact 행동 설명
-- [ ] secondary motion 시간차
+- [ ] secondary motion 시간차 · [소리를 듣고 돌아보는 필드 연기 예시](PIXEL_RESEARCH_SOURCES.md#artis-impact)
 - [ ] 방향 바뀌어도 동일 캐릭터
 - [ ] 파츠 교체 후 silhouette/topology 유지 · [코스튬 비교 예시](PIXEL_RESEARCH_SOURCES.md#moreum-costume)
 - [ ] 밝은/어두운/일몰/복잡한 배경 판독 · [군중 속 행동 예시](PIXEL_RESEARCH_SOURCES.md#moreum-camp)

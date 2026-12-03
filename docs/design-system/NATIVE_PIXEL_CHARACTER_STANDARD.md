@@ -61,6 +61,8 @@ SHOULD 생략 이유/대안 기록. MAY 선택 검증. M10/11 런타임 검증�
 - 같은 머리/포즈의 neutral, warm smile, concerned, determined, surprised, hurt 6 정지 표정(캡틴 기준). 눈/눈썹/입 최소 변경으로 무자막 판독. blink open→compressed/closed→open. 종/역할별 예외, 고정 frame count 금지.
 
 ## 모션 (pp.6–7)
+
+반응 키포즈(M07) 또는 필드·초상 표현(O04)을 설계할 때 [《아르티스 임팩트》 사례와 장면별 검토 질문](PIXEL_RESEARCH_SOURCES.md#artis-impact)을 참고한다.
 12 principles: staging, anticipation, timing/spacing, arcs 우선; squash/stretch, follow-through, ease, secondary action, exaggeration, solid drawing, appeal, pose-to-pose 목적별 적용. 고정 fps/프레임 수 금지.
 - Walk: contact 착지→down 체중 수용→passing 자유발 통과→up 밀어 올림. 한 방향 4 key states 승인 후 in-between; 양발 접촉/월드 지지발, root/pivot, 셀/프레임 길이, 카메라/이동 속도 검증.
 - Idle: 호흡 가슴/스카프 cluster→blink→머리/스카프 overlap→필요시 몸 중심. 실루엣 유지/내부 경계·색으로 subpixel illusion. 전신 1px bounce 기본값 금지.
