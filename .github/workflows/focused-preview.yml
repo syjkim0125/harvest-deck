@@ -1,0 +1,165 @@
+name: Void Caravan Focused Preview
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+    paths: ["game/**", ".github/workflows/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: focused-preview-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  opening-web-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    defaults:
+      run:
+        working-directory: game
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache pinned Godot and web export templates
+        id: engine-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.cache/void-caravan-engine
+            ~/.local/share/godot/export_templates/4.6.3.stable
+          key: vc-godot-4.6.3-stable-${{ runner.os }}-${{ runner.arch }}-v1
+      - name: Install pinned engine
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.cache/void-caravan-engine" "$HOME/.local/share/godot/export_templates/4.6.3.stable"
+          if [ ! -x "$HOME/.cache/void-caravan-engine/godot" ]; then
+            curl -fL --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot-builds/releases/download/4.6.3-stable/Godot_v4.6.3-stable_linux.x86_64.zip
+            unzip -q /tmp/godot.zip -d /tmp/godot
+            install /tmp/godot/Godot_v4.6.3-stable_linux.x86_64 "$HOME/.cache/void-caravan-engine/godot"
+          fi
+          if [ ! -s "$HOME/.local/share/godot/export_templates/4.6.3.stable/web_release.zip" ]; then
+            curl -fL --retry 3 -o /tmp/templates.tpz https://github.com/godotengine/godot-builds/releases/download/4.6.3-stable/Godot_v4.6.3-stable_export_templates.tpz
+            unzip -joq /tmp/templates.tpz 'templates/web*' -d "$HOME/.local/share/godot/export_templates/4.6.3.stable"
+          fi
+          echo "$HOME/.cache/void-caravan-engine" >> "$GITHUB_PATH"
+      - name: Save verified engine cache
+        if: steps.engine-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cache/void-caravan-engine
+            ~/.local/share/godot/export_templates/4.6.3.stable
+          key: vc-godot-4.6.3-stable-${{ runner.os }}-${{ runner.arch }}-v1
+      - name: Prepare art and fonts
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          sha256sum -c art/opening/SHA256SUMS
+          python3 -m pip install --break-system-packages Pillow==11.3.0 fonttools
+          python3 tools/prepare_opening_font.py
+      - name: Detect duplicate top-level GDScript methods
+        run: python3 tools/check_gdscript_methods.py
+      - name: Import (bounded)
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          timeout 150s godot --headless --editor --import --quit 2>&1 | tee /tmp/godot-import.log
+          if grep -E 'SCRIPT ERROR|Parse Error|ERROR:' /tmp/godot-import.log; then exit 1; fi
+      - name: Focused headless tests
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          for t in test_title test_opening test_world test_landing_input; do
+            echo "::group::$t"
+            timeout 35s godot --headless --script "tests/$t.gd"
+            echo "::endgroup::"
+          done
+      - name: Export playable web preview
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          mkdir -p build/web/opening
+          touch build/.gdignore
+          godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
+          mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
+          cp art/opening/op-*.webp build/web/opening/
+          for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done
+          python3 tools/build_title_hq.py
+          test -s "build/web/game-$GITHUB_SHA.wasm"
+          test -s "build/web/game-$GITHUB_SHA.pck"
+          test "$(stat -c %s "build/web/game-$GITHUB_SHA.pck")" -lt 16000000
+          printf '{"commit":"%s","run":"%s","type":"focused-preview"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > build/web/build-info.json
+          touch build/web/.nojekyll
+      - name: Restore pinned browser cache
+        id: chromium-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: vc-playwright-1.56.1-${{ runner.os }}-${{ runner.arch }}-v1
+      - name: Install pinned Chromium
+        timeout-minutes: 6
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund --no-save --package-lock=false playwright@1.56.1 pngjs@7.0.0
+          npx playwright install --only-shell chromium
+          npx playwright install-deps chromium
+      - name: Save verified browser cache
+        if: steps.chromium-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: vc-playwright-1.56.1-${{ runner.os }}-${{ runner.arch }}-v1
+      - name: Title and all six opening scenes
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          # Keep both independent diagnostics even when one suite fails.
+          title_status=0
+          opening_status=0
+          node tests/web_title_hq.mjs || title_status=$?
+          node tests/web_opening.mjs || opening_status=$?
+          echo "title=$title_status opening=$opening_status"
+          test "$title_status" -eq 0 && test "$opening_status" -eq 0
+      - name: Restore last green performance baseline
+        uses: actions/cache/restore@v4
+        with:
+          path: game/build/perf-baseline.json
+          key: vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-
+      - name: Check performance budgets and compare metrics
+        run: python3 tools/report_performance.py
+      - name: Save green performance baseline
+        uses: actions/cache/save@v4
+        with:
+          path: game/build/perf-baseline.json
+          key: vc-perf-v1-${{ runner.os }}-${{ runner.arch }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Publish performance report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: focused-performance-report
+          path: game/build/performance/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish verified preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: playable-web-preview
+          path: game/build/web/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload diagnostics even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: focused-preview-diagnostics
+          path: |
+            /tmp/godot-import.log
+            /tmp/void-web.log
+            game/build/title-hq-qa/
+            game/build/opening-qa/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,13 +1,30 @@
 extends Control
 ## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
-const LANDSCAPE = preload("res://art/title/variant3-landscape.webp")
-const PORTRAIT = preload("res://art/title/variant3-portrait.webp")
+const LANDSCAPE_PATH = "res://art/title/variant3-landscape.webp"
+const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
+var background: Texture2D
+var background_wide: bool = false
+const WEB_ASSET = preload("res://src/web_asset.gd")
+const MOBILE_POLICY = preload("res://src/mobile_policy.gd")
+var mobile_profile := false
+var asset_job: WEB_ASSET.Job
+var manifest_job: WEB_ASSET.Job
+var expected_width := 0
+var expected_height := 0
+var hq_elapsed := 0.0
+var hq_manifest: Array = []
+var hq_url: String = ""
+var desired_url: String = ""
+var hq_state: String = "fallback"
+var resize_delay: float = -1.0
 const SAVE = "user://first_light_v1.json"
 const SETTINGS = "user://title_settings.cfg"
 const GOLD = Color("#ffe0a6")
 const IVORY = Color("#fff3d9")
 const INK = Color("#172039")
 var font: Font = ThemeDB.fallback_font
+const STYLE_CACHE = preload("res://src/ui/style_cache.gd")
+var panel_styles := STYLE_CACHE.new()
 var save_state: String = "empty"
 var panel_name: String = "main"
 var reduced: bool = false
@@ -20,6 +37,9 @@ var elapsed: float = 0.0
 var music: AudioStreamPlayer
 var unlocked: bool = false
 var launching: bool = false
+var launch_opening: bool = false
+const OPENING_LOCALE = preload("res://src/opening_locale.gd")
+var hq_detail := "initial"
 var test_mode: bool = false
 var report_qa: bool = false
 var message: String = ""
@@ -81,6 +101,8 @@ static func probe(path: String = SAVE) -> String:
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	if not test_mode:
+		mobile_profile = MOBILE_POLICY.apply()
 	if OS.has_feature("web") and not test_mode:
 		# Preserve explicit legacy landing regression harness. Normal launches never bypass the title.
 		var query := str(JavaScriptBridge.eval("window.location.search", true)).trim_prefix("?").split("&")
@@ -88,7 +110,7 @@ func _ready() -> void:
 		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
 		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
-				call_deferred("_launch", probe())
+				call_deferred("_launch", probe(), true)
 				return
 	var cfg := ConfigFile.new()
 	if not test_mode and FileAccess.file_exists(SETTINGS) and cfg.load(SETTINGS) == OK:
@@ -98,19 +120,178 @@ func _ready() -> void:
 	music = AudioStreamPlayer.new()
 	music.volume_db = -14.0
 	add_child(music)
-	get_viewport().size_changed.connect(queue_redraw)
+	get_viewport().size_changed.connect(on_title_resize)
+	select_fallback()
+	if OS.has_feature("web") and not test_mode:
+		call_deferred("request_manifest")
 	report()
 	queue_redraw()
+
+func select_fallback() -> void:
+	var wide := is_wide(get_viewport_rect().size)
+	if background == null or wide != background_wide:
+		background_wide = wide
+		background = load(LANDSCAPE_PATH if wide else PORTRAIT_PATH) as Texture2D
+		hq_url = ""
+		desired_url = ""
+		hq_state = "fallback"
+		if asset_job != null:
+			asset_job.cancel()
+			asset_job = null
+		queue_redraw()
+
+func on_title_resize() -> void:
+	select_fallback()
+	resize_delay = 0.25
+	queue_redraw()
+
+func request_manifest() -> void:
+	if launching or not is_inside_tree():
+		return
+	hq_detail = "manifest-request"
+	hq_state = "loading"
+	manifest_job = WEB_ASSET.request("title-hq/manifest.json","text",12.0)
+	hq_elapsed = 0.0
+	if manifest_job == null:
+		hq_state = "fallback"
+		hq_detail = "manifest-init-failed"
+	report()
+
+func _poll_hq(dt: float) -> void:
+	if launching or not OS.has_feature("web"):
+		return
+	hq_elapsed += dt
+	if manifest_job != null:
+		var state := str(manifest_job.status)
+		if state == "pending" and hq_elapsed < 13.0:
+			return
+		if state == "ready":
+			var parsed: Variant = JSON.parse_string(str(manifest_job.data))
+			manifest_job.cancel()
+			manifest_job = null
+			if parsed is Dictionary and parsed.get("assets") is Array and not parsed["assets"].is_empty():
+				hq_manifest = parsed["assets"]
+				hq_detail = "manifest-ready:%d" % hq_manifest.size()
+				select_hq()
+				report()
+				return
+			hq_detail = "manifest-invalid"
+		else:
+			hq_detail = "manifest-error:" + str(manifest_job.error)
+			manifest_job.cancel()
+			manifest_job = null
+		hq_state = "fallback"
+		report()
+	if asset_job != null:
+		var state := str(asset_job.status)
+		if state == "pending" and hq_elapsed < 31.0:
+			return
+		if state == "ready":
+			var image := WEB_ASSET.take_image(asset_job)
+			asset_job = null
+			if image != null and image.get_width() == expected_width and image.get_height() == expected_height:
+				_apply_hq_image(image,desired_url)
+				return
+			hq_detail = "image-decode-or-dimension-error"
+		else:
+			hq_detail = "image-error:" + str(asset_job.error)
+			asset_job.cancel()
+			asset_job = null
+		hq_state = "fallback"
+		report()
+	
+static func pick_tier(assets: Array, wide: bool, physical: Vector2, limit: int, save_data: bool) -> Dictionary:
+	var orientation := "landscape" if wide else "portrait"
+	var chosen: Dictionary = {}
+	for entry in assets:
+		if not entry is Dictionary or entry.get("orientation") != orientation:
+			continue
+		if not numeric(entry.get("width")) or not numeric(entry.get("height")):
+			continue
+		var w := int(entry["width"])
+		var h := int(entry["height"])
+		if w <= 0 or h <= 0 or maxi(w,h) > limit:
+			continue
+		chosen = entry
+		if save_data or (w >= physical.x and h >= physical.y):
+			break
+	return chosen
+
+func select_hq() -> void:
+	if launching or hq_manifest.is_empty() or not OS.has_feature("web"):
+		return
+	hq_detail = "selecting-tier"
+	report()
+	# Only a JSON string crosses the bridge. Fall back to the engine viewport,
+	# never cast an unvalidated JavaScript value directly into a GDScript float.
+	var physical := get_viewport_rect().size
+	var save_data := false
+	var metrics_json: Variant = JavaScriptBridge.eval("(function(){const c=document.querySelector('canvas');return JSON.stringify({width:c?c.width:0,height:c?c.height:0,saveData:!!(navigator.connection&&navigator.connection.saveData)});})()",true)
+	if metrics_json is String:
+		var metrics: Variant = JSON.parse_string(metrics_json)
+		if metrics is Dictionary:
+			if numeric(metrics.get("width")) and numeric(metrics.get("height")):
+				if metrics["width"] > 0 and metrics["height"] > 0:
+					physical = Vector2(float(metrics["width"]),float(metrics["height"]))
+			save_data = metrics.get("saveData",false) == true
+	hq_detail = "tier-metrics:" + str(physical)
+	report()
+	var selected: Dictionary = pick_tier(hq_manifest,background_wide,physical,4096,save_data)
+	if selected.is_empty():
+		hq_state = "fallback"
+		hq_detail = "no-tier:" + str(physical)
+		report()
+		return
+	hq_detail = "tier-selected"
+	report()
+	var url := str(selected.get("url",""))
+	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
+		hq_state = "fallback"
+		hq_detail = "invalid-asset-url"
+		report()
+		return
+	if url == desired_url and (asset_job != null or hq_url == url):
+		hq_detail = "already-requested:" + url
+		report()
+		return
+	if asset_job != null:
+		asset_job.cancel()
+		asset_job = null
+	desired_url = url
+	if url == hq_url:
+		hq_state = "ready"
+		report()
+		return
+	expected_width = int(selected["width"])
+	expected_height = int(selected["height"])
+	hq_state = "loading"
+	hq_detail = "request:" + url
+	asset_job = WEB_ASSET.request(url,"image",30.0)
+	hq_elapsed = 0.0
+	if asset_job == null:
+		hq_state = "fallback"
+		hq_detail = "image-init-failed"
+	report()
+
+func _apply_hq_image(image: Image, url: String) -> void:
+	background = ImageTexture.create_from_image(image)
+	hq_url = url
+	hq_state = "ready"
+	hq_detail = "ready:%dx%d" % [image.get_width(),image.get_height()]
+	queue_redraw()
+	report()
 
 func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
-		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");window.document.documentElement.setAttribute('data-mobile-profile',"+JSON.stringify("mobile" if mobile_profile else "desktop")+");window.document.documentElement.setAttribute('data-fps-cap',"+JSON.stringify(str(Engine.max_fps))+")", true)
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(hq_state)+");window.document.documentElement.setAttribute('data-title-asset',"+JSON.stringify(hq_url)+");window.document.documentElement.setAttribute('data-title-hq-detail',"+JSON.stringify(hq_detail)+")",true)
 
 func save_settings() -> void:
 	if test_mode:
 		return
 	var cfg := ConfigFile.new()
+	cfg.load(SETTINGS)
 	cfg.set_value("audio","muted",muted)
 	cfg.set_value("accessibility","reduced_motion",reduced)
 	if cfg.save(SETTINGS) != OK:
@@ -118,7 +299,7 @@ func save_settings() -> void:
 
 func rows() -> Array[String]:
 	if panel_name == "settings":
-		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Back"]
+		return ["Music: " + ("Off" if muted else "On"), "Motion: " + ("Reduced" if reduced else "Full"), "Language: " + ("한국어" if OPENING_LOCALE.saved_locale()=="ko" else "English"), "Back"]
 	if panel_name == "confirm":
 		return ["Back"]
 	if panel_name == "recovery":
@@ -132,13 +313,13 @@ func rows() -> Array[String]:
 func is_wide(sz: Vector2) -> bool:
 	return sz.x / maxf(1.0,sz.y) >= 1.12
 
-func menu_rect(index: int, sz: Vector2) -> Rect2:
+func menu_rect(index: int, sz: Vector2, known_count: int = -1) -> Rect2:
 	var wide := is_wide(sz)
 	var center := sz.x * 0.755 if wide else sz.x * 0.5
 	var w := minf(390.0,sz.x * (0.38 if wide else 0.78))
 	var h := clampf(sz.y*0.065,46.0,62.0)
 	var gap := h * 0.19
-	var count := rows().size()
+	var count := rows().size() if known_count < 0 else known_count
 	var y := sz.y*0.58 if wide else sz.y*0.69
 	if panel_name != "main":
 		center = sz.x*0.5
@@ -185,6 +366,8 @@ func activate(index: int) -> void:
 		elif index == 1:
 			reduced = not reduced
 			save_settings()
+		elif index == 2:
+			OPENING_LOCALE.select_locale("en" if OPENING_LOCALE.saved_locale()=="ko" else "ko",not test_mode)
 		else:
 			switch_panel("main")
 	elif panel_name == "confirm":
@@ -215,7 +398,7 @@ func activate(index: int) -> void:
 					_launch("empty")
 	queue_redraw()
 
-func _launch(expected: String) -> void:
+func _launch(expected: String, legacy_qa: bool = false) -> void:
 	if launching:
 		return
 	var actual := probe()
@@ -225,6 +408,7 @@ func _launch(expected: String) -> void:
 		message = "Save status changed. Please choose again."
 		return
 	launching = true
+	launch_opening = actual == "empty" and not legacy_qa
 	if is_instance_valid(music):
 		music.stop()
 	# Finish the input dispatch while this scene is still attached to the tree.
@@ -233,8 +417,8 @@ func _launch(expected: String) -> void:
 func _finish_launch() -> void:
 	if not is_inside_tree():
 		return
-	# STEP 02 is locked. Bridge only to the existing flight baseline; no opening or world changes.
-	var error := get_tree().change_scene_to_file("res://flight.tscn")
+	# New journeys show the opening; Continue and legacy QA retain flight.
+	var error := get_tree().change_scene_to_file("res://opening.tscn" if launch_opening else "res://flight.tscn")
 	if error != OK:
 		launching = false
 		message = "Journey could not be opened. Your save is untouched."
@@ -321,7 +505,18 @@ func pointer(id: int, down: bool, p: Vector2) -> void:
 			activate(target)
 	get_viewport().set_input_as_handled()
 
+func _exit_tree() -> void:
+	if manifest_job != null:
+		manifest_job.cancel()
+	if asset_job != null:
+		asset_job.cancel()
+
 func _process(dt: float) -> void:
+	_poll_hq(dt)
+	if resize_delay >= 0.0:
+		resize_delay -= dt
+		if resize_delay < 0.0:
+			select_hq()
 	if not reduced:
 		elapsed = fmod(elapsed+dt,120.0)
 		queue_redraw()
@@ -353,11 +548,10 @@ func shade(sz: Vector2,wide: bool) -> void:
 		gradient_quad(Rect2(0,0,sz.x,sz.y*0.32),top,top,clear,clear)
 
 func _draw() -> void:
-	if report_qa:
-		report()
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
-	cover(LANDSCAPE if wide else PORTRAIT,sz)
+	if background != null:
+		cover(background,sz)
 	shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.
@@ -378,19 +572,17 @@ func _draw() -> void:
 		elif panel_name == "recovery":
 			centered("Save cannot be loaded safely.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
 			centered("Your original file has not been modified.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)
-	for i in range(rows().size()):
-		var r := menu_rect(i,sz)
+	var items := rows()
+	for i in range(items.size()):
+		var r := menu_rect(i,sz,items.size())
 		var primary := i==0 and panel_name=="main"
 		var highlighted := i==focus_index or i==hover_index
-		var style := StyleBoxFlat.new()
-		style.bg_color = Color("#e6c18b") if primary else Color(0.06,0.085,0.15,0.76)
+		var fill := Color("#e6c18b") if primary else Color(0.06,0.085,0.15,0.76)
 		if primary and highlighted:
-			style.bg_color = Color("#f7d9a4")
-		style.border_color = GOLD if highlighted else Color("#bca27a")
-		style.set_border_width_all(2 if highlighted else 1)
-		style.set_corner_radius_all(8)
+			fill = Color("#f7d9a4")
+		var style := panel_styles.get_style(fill,GOLD if highlighted else Color("#bca27a"),2 if highlighted else 1,8)
 		draw_style_box(style,r)
-		centered(rows()[i],r,21 if primary else 18,INK if primary else IVORY)
+		centered(items[i],r,21 if primary else 18,INK if primary else IVORY)
 	if not message.is_empty():
 		centered(message,Rect2(4,sz.y-60,sz.x-8,25),14,IVORY)
 	centered("FIRST LIGHT  /  TITLE PREVIEW",Rect2(0,sz.y-28,sz.x,20),10,Color(1,0.92,0.78,0.82))

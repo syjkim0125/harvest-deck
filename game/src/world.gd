@@ -11,6 +11,10 @@ const LAND_RADIUS := 150.0
 const MOON := Vector2(153, -145)
 const BEACON := Vector2(193, 267)
 const RUIN := Vector2(-680, -830)
+const STATIC_POINTS = preload("res://src/static_points.gd")
+var discovery_points := STATIC_POINTS.new(256.0)
+var _npc_sample_time := -1.0
+var _npc_positions: Dictionary = {}
 var position := Vector2.ZERO
 var velocity := Vector2.ZERO
 var heading := -PI / 2.0
@@ -21,6 +25,10 @@ var credits := 18
 var landed := ""
 var collected := false
 var contacted := false
+
+func _init() -> void:
+	discovery_points.add_point("echo",BEACON)
+	discovery_points.add_point("ruin",RUIN)
 
 func step(delta: float, steer: Vector2) -> void:
 	var dt := clampf(delta, 0.0, 0.1)
@@ -37,8 +45,8 @@ func step(delta: float, steer: Vector2) -> void:
 		position = position.clamp(LIMIT.position, LIMIT.end)
 		if velocity.length() > 9.0:
 			heading = lerp_angle(heading, velocity.angle(), 1.0 - exp(-dt * 8.0))
-		for id in ["echo", "ruin"]:
-			if position.distance_to(site(id)) < 180.0 and not discovered.has(id):
+		for id in discovery_points.within(position,180.0):
+			if not discovered.has(id):
 				discovered.append(id)
 
 func site(id: String) -> Vector2:
@@ -47,16 +55,30 @@ func site(id: String) -> Vector2:
 		"moon": return MOON
 		"echo": return BEACON
 		"ruin": return RUIN
-		"trader": return Vector2(105 + cos(time * 0.12 + 1.5) * 190, 5 + sin(time * 0.12 + 1.5) * 130)
-		"courier": return Vector2(-540 + sin(time * 0.17) * 230, 290 + cos(time * 0.17) * 140)
+		"trader", "courier": return moving_site(id)
 	return Vector2.ZERO
 
-func can_interact(id: String) -> bool:
+func moving_site(id: String) -> Vector2:
+	# Time-keyed memoization also remains correct when a save restores an earlier time.
+	if _npc_sample_time != time:
+		_npc_sample_time = time
+		_npc_positions.clear()
+	if not _npc_positions.has(id):
+		if id == "trader":
+			_npc_positions[id] = Vector2(105 + cos(time * 0.12 + 1.5) * 190, 5 + sin(time * 0.12 + 1.5) * 130)
+		else:
+			_npc_positions[id] = Vector2(-540 + sin(time * 0.17) * 230, 290 + cos(time * 0.17) * 140)
+	return _npc_positions[id]
+
+func interaction_eligible(id: String) -> bool:
 	if not landed.is_empty(): return false
 	if id not in ["port","moon","echo","trader","courier"]: return false
 	if id=="echo" and (collected or not discovered.has("echo")): return false
 	if id=="trader" and contacted: return false
-	return position.distance_to(site(id)) <= (LAND_RADIUS if id=="moon" else 100.0)
+	return true
+
+func can_interact(id: String) -> bool:
+	return interaction_eligible(id) and position.distance_to(site(id)) <= (LAND_RADIUS if id=="moon" else 100.0)
 
 func nearby() -> String:
 	# A moving NPC cannot steal the visible landing action.
@@ -64,9 +86,9 @@ func nearby() -> String:
 	var best := 101.0
 	var result := ""
 	for id in ["port","echo","trader","courier"]:
-		if not can_interact(id): continue
+		if not interaction_eligible(id): continue
 		var d := position.distance_to(site(id))
-		if d < best:
+		if d <= 100.0 and d < best:
 			best=d
 			result=id
 	return result

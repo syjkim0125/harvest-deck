@@ -22,6 +22,8 @@ var practice_active:=false
 var web_qa:=false
 var web_last_state:=""
 var font := ThemeDB.fallback_font
+const STYLE_CACHE = preload("res://src/ui/style_cache.gd")
+var panel_styles := STYLE_CACHE.new()
 var finger := -1
 var pending_action := ""
 var crew_panel := false
@@ -521,12 +523,7 @@ func center_txt(s: String,r: Rect2,sz: int=16,color: Color=WHITE) -> void:
 	txt(s,Vector2(r.get_center().x-width/2,r.get_center().y+sz*0.34),sz,color)
 
 func panel(r: Rect2, color: Color=Color("#17273b"), radius: int=12) -> void:
-	var style := StyleBoxFlat.new()
-	style.bg_color = color
-	style.set_corner_radius_all(radius)
-	style.border_color = Color("#5a7880")
-	style.set_border_width_all(1)
-	draw_style_box(style,r)
+	draw_style_box(panel_styles.get_style(color,Color("#5a7880"),1,radius),r)
 
 func ship(texture: Texture2D,p: Vector2,angle: float,size: Vector2,thrust: float=0.0) -> void:
 	draw_set_transform(p,angle,Vector2.ONE)
@@ -547,8 +544,10 @@ func ring(p: Vector2,r: float,c: Color) -> void:
 func marker(id: String,label: String,sub: String,texture: Texture2D,diameter: float,color: Color) -> void:
 	var p := wp(world.site(id))
 	var d := diameter*zoom
-	draw_texture_rect(texture,Rect2(p-Vector2.ONE*d/2,Vector2.ONE*d),false)
 	var size := get_viewport_rect().size
+	var body_rect := Rect2(p-Vector2.ONE*d/2,Vector2.ONE*d)
+	if Rect2(Vector2.ZERO,size).intersects(body_rect):
+		draw_texture_rect(texture,body_rect,false)
 	if (world.position.distance_to(world.site(id)) < 260.0 or id in ["port","moon"]) and Rect2(78,125,size.x-156,size.y-285).has_point(p):
 		var r := Rect2(p+Vector2(-74,d*0.38+5),Vector2(148,38))
 		panel(r,Color("#102034",0.92),8)
