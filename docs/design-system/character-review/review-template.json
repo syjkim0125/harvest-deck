@@ -1,0 +1,63 @@
+{
+  "task_id": "",
+  "target": "",
+  "gate": "A",
+  "revision": "",
+  "read_files": [],
+  "approved_reference": {
+    "locator": "",
+    "sha256": ""
+  },
+  "target_record": "",
+  "intent": "",
+  "latest_feedback": "",
+  "method": "",
+  "change_hypothesis": "",
+  "rules": [],
+  "prior_approvals": {},
+  "dev_authorization": "",
+  "artifact_sha256": "",
+  "evidence": {},
+  "checks": {
+    "landmarks": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    },
+    "proportion": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    },
+    "direction_weight": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    },
+    "contour_rhythm": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    },
+    "identity_silhouette": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    },
+    "native_comparison": {
+      "status": "NOT_RUN",
+      "observation": "",
+      "evidence": []
+    }
+  },
+  "reviewer": "",
+  "review_mode": "SELF",
+  "review_summary": "",
+  "technical_status": "NOT_RUN",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}

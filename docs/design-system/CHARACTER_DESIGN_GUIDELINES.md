@@ -1,4 +1,8 @@
 # CHAR-DESIGN-GATE-01 — 캐릭터 디자인 필수 진입점
+
+## 현행 필수 실행 검증 — CHAR-VISUAL-QA-01
+[실제 조형 검증 규칙](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 및 [증거 기록 JSON](character-review/review-template.json) 필수 확인. 기준점/비례/외곽선/실제 크기 비교와 수정 전후 증거, 시각 실패 차단, 명시적 승인 전 다음 Gate 금지. V07도 시각 불합격(HUMAN_REJECTED), V04 승인 유지. 다음 새 Gate A는 [CHAR-01](starter/CHAR-01.md)에서 최신 상태 확인. 기존 연구 및 DEV 게이트 유지.
+
 2026-12-03 · RESEARCH_INTEGRATED · SOURCE_ARCHIVE_VERIFIED
 사용자 제공 MD 및 15쪽 PDF 본문 교차 확인, [CHAR-PIXEL-02 규범](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처/페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [작업별 QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 편입. [원본 및 참고 이미지 아카이브](PIXEL_RESEARCH_ARCHIVE.md) 재다운로드 바이트/SHA-256 일치; 외부 삽화는 내부 참고용 Library 보존, 공개 재호스팅 없음. 외부 링크 전문 재검증 및 MOREUM 연속 프레임 미확인. GDD/CR01/DS/DEV 게이트 유지.
 ## 새 세션 MUST

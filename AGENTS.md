@@ -1,5 +1,9 @@
 # VOID CARAVAN — repository instructions
 
+## Mandatory evidence before character design progression
+Read [CHAR-VISUAL-QA-01](docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md) and apply it before pixel-character design. Use the per-task evidence record and structural validator; record actual reference inspection, landmark/proportion comparisons, visual critique and before/after evidence. A technical PASS or guideline read is not aesthetic PASS. Failed/rejected work stays at its Gate; never advance without the explicit user approval of that exact artifact. If repeated visual failures persist, change the production method or report the limitation rather than repeating the same approach. This is a repository workflow, not automated CI or proof of artistic quality.
+
+
 Read this file at the start of every repository session, including design-only work. Do not rely on previous chats. Latest explicit user authorization, GDD and DEV gates govern scope; this file does not authorize implementation, merge, deployment or STEP progression.
 
 ## Startup

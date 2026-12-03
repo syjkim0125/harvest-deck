@@ -1,5 +1,9 @@
 # CHAR-PIPELINE-01 — 캐릭터 기본 제작 Flow v1.1 (연구 규범 편입)
 
+## 2026-12-03 최신 제작 검토
+[CHAR-VISUAL-QA-01](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 적용. 원화 기준점/비례·포즈 분석→픽셀 직접 조형→시각 비교·수정→승인→코드 재현. V07도 Gate A 시각 불합격, 다음 새 Gate A. 반복 실패 시 방법을 바꾸고 검증 증거를 남긴다. 다음 Gate 자동 진입 금지.
+
+
 ## 2026-12-03 현행 우선 기준
 [CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md). RESEARCH_INTEGRATED. pixel-map-first, code-reproduced: 승인 native pixel map이 진실원본, 코드/JSON 정확 재현. Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 순서는 역사이며 현행 규범 우선. V04 SD 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. DEV 게이트 유지.
 

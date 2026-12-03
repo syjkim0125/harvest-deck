@@ -1,4 +1,8 @@
 # CHAR-PIXEL-02 — 작업별 QA 기록 양식
+
+## 증거 기반 실행 검토 필수
+[CHAR-VISUAL-QA-01](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 및 [JSON 기록](character-review/review-template.json)과 함께 사용. 각 Gate의 실제 관찰·증거 경로/해시·자체/독립 검토·수정 전후·명시적 사용자 승인 기록. 형식 검사 PASS와 시각 승인 별도.
+
 [규범](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md). 대상 문서에 복사, 실제 값만 기입. 미실행 NOT_RUN/해당 없음 이유, 사용자 승인과 기술 검증 별도.
 ## Preflight
 - 작업 ID / Git revision / 실제 읽은 파일:

@@ -1,4 +1,8 @@
 # 디자인 시스템 시각 자료 인덱스
+
+## 최신 CHAR01-V07 상태 (2026-12-03)
+[V07](starter/char01-v07/README.md) HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE; 기존 PENDING은 당시 기록. 원본 그대로 보존. [실행 검증 규칙](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 추가. 신규 시각 자료 없음.
+
 2026-12-02 초기 목록. [보존 규칙](VISUAL_ARCHIVE_POLICY.md). 아래 자체 자료는 기존 DS 문서 및 현재 프로젝트 Library 목록, 이전 GitHub 저장 검증에 근거한 시작점이며 전체 과거 대화 이미지 전수 복구는 아니다. Library 기본 경로: /VOID CARAVAN/Design System. 해시/원본 세부 정보는 연결된 DS 문서. 파일 목록의 존재 확인은 재해시 검사와 다르다.
 
 | 결정 | 자료 | 저장 위치 | 상태 | 의미 |

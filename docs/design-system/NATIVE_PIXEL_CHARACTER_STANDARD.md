@@ -1,4 +1,8 @@
 # CHAR-PIXEL-02 — 네이티브 픽셀 캐릭터 제작 규범 v1.0
+
+## 실행 검증 추가
+[CHAR-VISUAL-QA-01](CHARACTER_VISUAL_REVIEW_PROTOCOL.md): 이론을 실제 조형 증거와 연결하는 필수 절차. 기존 30개 연구 규범과 Gate A–J 변경 없음. V07 실패 이후에도 기술 PASS를 시각 승인으로 간주하지 않음.
+
 2026-12-03 · RESEARCH_INTEGRATED · 사용자 제공 MD/PDF 15쪽 교차 열람 기반.
 [출처/페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [작업별 QA](CHARACTER_PIXEL_QA_TEMPLATE.md) · [필수 진입점](CHARACTER_DESIGN_GUIDELINES.md).
 기존 GDD/CR01/DS05/07/DEV 및 VISUAL-ARCHIVE-01 유지. 실제 에셋/해상도/게임 구현 승인 아님. 이전 code-first/파츠 우선 순서는 이 규범으로 대체한다.

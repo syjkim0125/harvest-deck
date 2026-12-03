@@ -1,5 +1,9 @@
 # CHAR-01 — 시작 주인공 기본 캐릭터 및 모듈형 외형 (B 방향 승인 / 원화 분위기 수용 / 네이티브 정체성 개선 대기)
 
+## 최신 상태 — V07 시각 불합격 (2026-12-03)
+사용자 “여전히 좀 많이 찌그러진 것 같은데 지침 잘 확인했어? 심층리서치한거”. [V07](char01-v07/README.md) HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 기존 PENDING은 당시 기록. [CHAR-VISUAL-QA-01](../CHARACTER_VISUAL_REVIEW_PROTOCOL.md)에 따라 V08 새 Gate A에서 원화 기준점/비례/방향·무게중심/외곽선 비교부터 다시 설계. V04 승인 유지, V07 색칠/파츠/모션 확장 금지. STEP03 잠금.
+
+
 ## 2026-12-03 현행 캐릭터 픽셀 기준
 [CHAR-PIXEL-02](../NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../PIXEL_RESEARCH_SOURCES.md) · [QA](../CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
 
