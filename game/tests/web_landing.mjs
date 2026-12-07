@@ -1,16 +1,31 @@
 import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
 async function passProfile(page,state,shot){
-  // STEP 03/04: answer five questions, accept the profile, pick a module, launch.
+  // STEP 03/04: answer five questions, accept the profile, pick a module, launch — all by touch taps.
+  const tapTarget=async i=>{
+    const hits=JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
+    const n=i<0?hits.length+i:i; assert(hits[n],'missing profile tap target '+i+' in '+JSON.stringify(hits));
+    const r=await page.locator('canvas').boundingBox();
+    await page.touchscreen.tap(r.x+hits[n][0]*r.width/480,r.y+hits[n][1]*r.height/854);
+  };
   await state('profile:question:1');
-  for(const k of ['4','2','1','3','1'])await page.keyboard.press(k);
+  const picks=[3,1,0,2,0];
+  for(let i=0;i<picks.length;i++){
+    await page.waitForFunction(n=>document.documentElement.dataset.gameState==='profile:question:'+n,i+1);
+    await page.waitForTimeout(150);
+    await tapTarget(picks[i]);
+  }
   await state('profile:summary:envoy');
+  await page.waitForTimeout(150);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
-  await page.keyboard.press('Enter');await state('profile:ship:');
-  await page.keyboard.press('4');
+  await tapTarget(-1);await state('profile:ship:');
+  await page.waitForTimeout(150);
+  await tapTarget(3);
+  await page.waitForTimeout(150);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-ship.png'});
-  await page.keyboard.press('Enter');
+  await tapTarget(-1);
 }
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
@@ -46,13 +61,18 @@ async function touch(type,x,y){
   await cdp.send('Input.dispatchTouchEvent',{type,touchPoints:points});
 }
 async function tap(x,y){await touch('touchStart',x,y);await touch('touchEnd',x,y);}
+async function titleTap(label){
+  const taps=JSON.parse(await page.locator('html').getAttribute('data-title-taps')||'[]');
+  const t=taps.find(x=>x[0]===label); assert(t,'missing title row '+label+' in '+JSON.stringify(taps));
+  await tap(t[1],t[2]);
+}
 try{
   await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await state('title:empty:main');
   await pixels('title-portrait');
-  await tap(240,685); await state('title:empty:settings');
+  await titleTap('Settings'); await state('title:empty:settings');
   await page.keyboard.press('Escape'); await state('title:empty:main');
-  await tap(240,618);
+  await titleTap('New Journey');
   await state('opening:1:');
   await page.waitForFunction(()=>document.documentElement.dataset.gameState?.endsWith(':playing')&&document.documentElement.dataset.openingArt==='ready',null,{timeout:15000});
   await pixels('opening-01');
@@ -69,9 +89,9 @@ try{
   // Persist landed state and test reload rather than just headless model state.
   await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
-  await tap(240,662); await state('title:valid:confirm');
+  await titleTap('New Journey'); await state('title:valid:confirm');
   await page.keyboard.press('Escape'); await state('title:valid:main');
-  await tap(240,596); await state('moon:');
+  await titleTap('Continue'); await state('moon:');
   await pixels('saved-landing');
   if(!(await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await state('moon:true:');
@@ -81,7 +101,7 @@ try{
   // Existing save: explicit confirmation restarts opening, then enters a fresh flight.
   await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
-  await tap(240,662); await state('title:valid:confirm');
+  await titleTap('New Journey'); await state('title:valid:confirm');
   await tap(240,583); await state('opening:1:');
   await page.waitForFunction(()=>document.documentElement.dataset.gameState?.endsWith(':playing')&&document.documentElement.dataset.openingArt==='ready',null,{timeout:15000});
   await pixels('new-journey-opening');
@@ -91,7 +111,7 @@ try{
   await state('flight:');
   await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');
-  await tap(240,596); await state('flight:');
+  await titleTap('Continue'); await state('flight:');
   if(errors.length)throw Error(errors.join('\n'));
   console.log('WEB LANDING SMOKE PASS: landing, reload, practice, original voyage restored');
 }catch(e){

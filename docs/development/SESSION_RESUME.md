@@ -32,6 +32,11 @@
 - 단계 완료는 실제 플레이 링크·검증 근거와 사용자 수용 기록 필수. 다음 단계 자동 진입 금지.
 - GDD/기획 승인 위치는 매번 ../planning/SESSION_RESUME.md와 DECISION_HISTORY.md 확인. DEV 번호는 GDD D번호를 대체하지 않는다.
 
+## 2026-12-07 후속 수정 (STEP 01·02·03 화면)
+- 모바일 터치: `project.godot`가 터치→마우스 변환을 꺼 두어 프로필 화면 버튼이 폰에서 눌리지 않던 문제 수정(`start_profile_view.gd`가 탭·끌기 직접 처리). 웹 테스트도 키보드 대신 실제 탭으로 통과.
+- 오프닝: 그림 전체 화면 + 줄마다 부드러운 반투명 자막 배경([02 기록](steps/02-opening-implementation.md)).
+- 타이틀 04: 사용자 시안대로 새 세로·가로 그림과 글자 메뉴([01-title-04](steps/01-title-04.md)). 보이는 Gemini 표시는 사용자 요청으로 제거, 출처 기록.
+
 ## STEP 03·04 구현 후보 — DEV-016 (2026-12-07)
 사용자 "Step 03,04 구현 시작해". 작업 브랜치 `claude/void-caravan-char-ship-docs-62dh8q`에 오프닝 → 질문 5개 → 선장 프로필 → 함선·장비 → 첫 비행 구현 후보. 로컬 Godot 4.6.3 테스트 21/21 스크립트, 웹 3/3. main 병합·공개 배포·사용자 플레이 수용 전. 명세 [STEP 03](steps/03-character-creation.md) · [STEP 04](steps/04-ship-selection.md), 결정 DEV-012~016. 최종 아트는 Gemini 그림 칸 방식(STEP 03 §6). 남은 정리: 원격 브랜치 31개 삭제는 사용자 보류(이 클라우드 세션은 삭제 권한 없음), 열린 PR 0개.
 

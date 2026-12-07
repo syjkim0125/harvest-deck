@@ -36,9 +36,9 @@ try{
   else assert.equal(profile,'desktop');
   const info=await page.evaluate(()=>{const c=document.querySelector('canvas');return {width:c.width,height:c.height,dpr:devicePixelRatio,resources:performance.getEntriesByType('resource').filter(r=>r.name.includes('/title-hq/')||r.name.endsWith('.pck')).map(r=>({url:r.name,transfer:r.transferSize,encoded:r.encodedBodySize,duration:r.duration}))}});
   assert(responses.some(x=>x.url.endsWith('/title-hq/manifest.json')&&x.status===200),'manifest HTTP 200 required');
-  assert(requests.some(x=>x.includes('title03-'+orientation+'-')));
-  assert(!requests.some(x=>x.includes('title03-'+(orientation==='portrait'?'landscape':'portrait')+'-')));
-  if(!fail)assert(asset.includes('title03-'+orientation+'-'));
+  assert(requests.some(x=>x.includes('title04-'+orientation+'-')));
+  assert(!requests.some(x=>x.includes('title04-'+(orientation==='portrait'?'landscape':'portrait')+'-')));
+  if(!fail)assert(asset.includes('title04-'+orientation+'-'));
   assert.equal(errors.length,0);
   const settled=Date.now()-start;
   const settledResources=await resourceSnapshot(page);

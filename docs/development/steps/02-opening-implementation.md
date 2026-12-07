@@ -7,3 +7,6 @@ User requests settings-only language/music controls, no upper-left opening contr
 
 ## Approved cinematic skip (DEV-011)
 User approved the existing localized ivory text, local dark scrim and brass orbital progress dial with forward chevrons. Retain the current component and opening-specific constants. The separate global design system is owned by another design session; no candidate palette, typography or other screen redesign is defined here. Full-frame fades, narration, settings and save protection remain unchanged. Actual device/visual QA pending.
+
+## Full-bleed plates and soft subtitle backing (2026-12-07)
+User request: fill the screen with the artwork and put captions on a translucent backing like a game subtitle, then "less square, ends following the words, same on PC". Plates now cover the whole screen (cropped, never letterboxed; portrait shows the center of the 16:9 plates). Captions sit near the bottom on a per-line feathered backing (`game/src/ui/subtitle_glow.gdshader`): one soft band per wrapped line, width following that line, merged without double darkening; feather scales with font size so portrait and landscape match. A light floor shade remains. Captured for all six plates in Korean portrait and landscape. User play acceptance pending.

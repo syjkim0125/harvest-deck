@@ -16,6 +16,11 @@ func buttons(node: Node) -> Array:
 			out.append(c)
 		out.append_array(buttons(c))
 	return out
+func screen_touch(at: Vector2, down: bool) -> InputEventScreenTouch:
+	var e := InputEventScreenTouch.new()
+	e.position = at
+	e.pressed = down
+	return e
 func run() -> void:
 	for locale in ["ko","en"]:
 		var s = SCENE.instantiate()
@@ -72,6 +77,32 @@ func run() -> void:
 		plain._answer(a)
 	check(plain._hidden_offer()=="","no hidden offer without its answers")
 	plain.queue_free()
+	# Touch: emulate_mouse_from_touch is off, so a tap must reach the button through the scene itself.
+	var touch = SCENE.instantiate()
+	touch.test_mode = true
+	root.add_child(touch)
+	await process_frame
+	await process_frame
+	var first: Button = touch.tap_targets()[0]
+	var at: Vector2 = first.get_global_rect().get_center()
+	touch._input(screen_touch(at,true))
+	touch._input(screen_touch(at,false))
+	check(touch.q==1 and touch.answers==[0],"tap on an answer advances the question")
+	await process_frame
+	await process_frame
+	at = touch.tap_targets()[1].get_global_rect().get_center()
+	touch._input(screen_touch(at,true))
+	var drag := InputEventScreenDrag.new()
+	drag.position = at+Vector2(0,-40)
+	drag.relative = Vector2(0,-40)
+	touch._input(drag)
+	touch._input(screen_touch(at+Vector2(0,-40),false))
+	check(touch.q==1,"dragging does not count as a tap")
+	at = touch.top_left.get_global_rect().get_center()
+	touch._input(screen_touch(at,true))
+	touch._input(screen_touch(at,false))
+	check(touch.q==0,"tap on back returns to the previous question")
+	touch.queue_free()
 	# Saved voyage keeps the profile; agility changes top speed only with a profile.
 	var w := MODEL.new()
 	check(is_equal_approx(w.speed_factor(),1.0),"voyage without profile keeps original speed")
