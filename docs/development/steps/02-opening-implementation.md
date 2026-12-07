@@ -10,3 +10,6 @@ User approved the existing localized ivory text, local dark scrim and brass orbi
 
 ## Full-bleed plates and soft subtitle backing (2026-12-07)
 User request: fill the screen with the artwork and put captions on a translucent backing like a game subtitle, then "less square, ends following the words, same on PC". Plates now cover the whole screen (cropped, never letterboxed; portrait shows the center of the 16:9 plates). Captions sit near the bottom on a per-line feathered backing (`game/src/ui/subtitle_glow.gdshader`): one soft band per wrapped line, width following that line, merged without double darkening; feather scales with font size so portrait and landscape match. A light floor shade remains. Captured for all six plates in Korean portrait and landscape. User play acceptance pending.
+
+## Hold anywhere to skip (2026-12-07)
+User request: hold-to-skip should work when pressing anywhere on the screen. A press anywhere starts the hold and reveals the upper-right cue at once (no prior reveal tap, no need to hit the cue). Holding for 1.0s skips via the short exit fade; a short tap only reveals the cue. A finger drift up to 40px keeps the hold; a larger drag cancels it. Escape hold is unchanged. Tests: `test_opening.gd` adds hold-anywhere, drift and drag-cancel checks; `web_landing.mjs` second opening run holds mid-screen with no reveal tap.

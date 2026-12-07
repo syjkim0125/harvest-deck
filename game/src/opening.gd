@@ -41,6 +41,8 @@ var locale := "en"
 var controls_left := 0.0
 var hold := 0.0
 var pointer_id := -999
+var pointer_start := Vector2.ZERO
+const HOLD_SLOP := 40.0
 var keyboard_hold := false
 var textures: Dictionary = {}
 var requested: Dictionary = {}
@@ -461,10 +463,11 @@ func _report() -> void:
 
 func _pointer(id: int, down: bool, pos: Vector2) -> void:
 	if down:
-		var was_visible := controls_left > 0.0
+		# Hold anywhere on screen to skip; a short tap only reveals the cue.
 		controls_left = 5.0
-		if was_visible and pointer_id == -999 and skip_panel.get_rect().has_point(pos):
+		if pointer_id == -999:
 			pointer_id = id
+			pointer_start = pos
 			hold = 0.0
 	elif id == pointer_id:
 		pointer_id = -999
@@ -480,11 +483,11 @@ func _input(event: InputEvent) -> void:
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.device != InputEvent.DEVICE_ID_EMULATION:
 		_pointer(-2,event.pressed,event.position)
 	elif event is InputEventScreenDrag and event.index == pointer_id:
-		if not skip_panel.get_rect().has_point(event.position):
+		if event.position.distance_to(pointer_start) > HOLD_SLOP:
 			pointer_id = -999
 			hold = 0
 	elif event is InputEventMouseMotion and pointer_id == -2:
-		if not skip_panel.get_rect().has_point(event.position):
+		if event.position.distance_to(pointer_start) > HOLD_SLOP:
 			pointer_id = -999
 			hold = 0
 	elif event is InputEventKey and not event.echo:
