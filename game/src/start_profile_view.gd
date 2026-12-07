@@ -37,6 +37,13 @@ var top_right: Label
 var scroll: ScrollContainer
 var body: VBoxContainer
 var footer: VBoxContainer
+## Touch: project.godot turns off touch-to-mouse emulation, so Buttons never see a tap.
+## This scene turns a short tap into the button's pressed signal and a drag into scrolling.
+const TAP_SLOP := 14.0
+var touch_id := -1
+var touch_start := Vector2.ZERO
+var touch_moved := false
+var scroll_carry := 0.0
 
 func _ready() -> void:
 	L.install()
@@ -441,6 +448,49 @@ func _fail() -> void:
 	message = t("error")
 	_render()
 
+func _input(event: InputEvent) -> void:
+	if event is InputEventScreenTouch:
+		if event.pressed and touch_id == -1:
+			touch_id = event.index
+			touch_start = event.position
+			touch_moved = false
+			scroll_carry = 0.0
+		elif not event.pressed and event.index == touch_id:
+			touch_id = -1
+			if not touch_moved and not launching:
+				var target := _button_at(event.position)
+				if target != null:
+					target.pressed.emit()
+		get_viewport().set_input_as_handled()
+	elif event is InputEventScreenDrag:
+		if event.index == touch_id:
+			if event.position.distance_to(touch_start) > TAP_SLOP:
+				touch_moved = true
+			if touch_moved:
+				scroll_carry -= event.relative.y
+				var whole := int(scroll_carry)
+				scroll.scroll_vertical += whole
+				scroll_carry -= whole
+		get_viewport().set_input_as_handled()
+
+func _button_at(pos: Vector2) -> Button:
+	if top_left.is_visible_in_tree() and top_left.get_global_rect().has_point(pos):
+		return top_left
+	if scroll.get_global_rect().has_point(pos):
+		var hit := _find_button(body,pos)
+		if hit != null:
+			return hit
+	return _find_button(footer,pos)
+
+func _find_button(node: Node, pos: Vector2) -> Button:
+	for c in node.get_children():
+		if c is Button and c.is_visible_in_tree() and not c.disabled and c.get_global_rect().has_point(pos):
+			return c
+		var hit := _find_button(c,pos)
+		if hit != null:
+			return hit
+	return null
+
 ## Keyboard (desktop/QA): 1-4 answer; on the ship screen 1-3 ship and 4-7 module; Enter confirms; Esc goes back.
 func _unhandled_input(event: InputEvent) -> void:
 	if not (event is InputEventKey) or not event.pressed or event.echo or launching:
@@ -470,6 +520,28 @@ func qa_state() -> String:
 		"picker": return "profile:picker:" + picking
 	return "profile:" + screen + ":" + str(choice.main)
 
+func tap_targets() -> Array:
+	var out := []
+	for box in [body,footer]:
+		_collect_targets(box,out)
+	return out
+
+func _collect_targets(node: Node, out: Array) -> void:
+	for c in node.get_children():
+		if c is Button and not c.disabled:
+			out.append(c)
+		_collect_targets(c,out)
+
 func _report() -> void:
 	if qa:
-		JavaScriptBridge.eval("document.documentElement.setAttribute('data-game-state',"+JSON.stringify(qa_state())+")",true)
+		_report_after_layout()
+
+func _report_after_layout() -> void:
+	await get_tree().process_frame
+	if not is_inside_tree():
+		return
+	var hits := []
+	for b in tap_targets():
+		var r: Rect2 = b.get_global_rect()
+		hits.append([roundi(r.get_center().x),roundi(r.get_center().y)])
+	JavaScriptBridge.eval("document.documentElement.setAttribute('data-profile-taps',"+JSON.stringify(JSON.stringify(hits))+");document.documentElement.setAttribute('data-game-state',"+JSON.stringify(qa_state())+")",true)

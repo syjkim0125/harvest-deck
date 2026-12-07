@@ -1,7 +1,10 @@
 extends Control
-## Trial wallpaper 03 has a baked wordmark; B-3 artwork is retained in the repository.
-const LANDSCAPE_PATH = "res://art/title/variant3-landscape.webp"
-const PORTRAIT_PATH = "res://art/title/variant3-portrait.webp"
+## Title 04 (2026-12-07): separate portrait and landscape plates with a baked wordmark.
+## The menu is drawn by the engine as text rows with a star marker, matching the user's mockups.
+## Earlier wallpaper 03 and B-3 artwork stay in the repository.
+const LANDSCAPE_PATH = "res://art/title/title04-landscape.webp"
+const PORTRAIT_PATH = "res://art/title/title04-portrait.webp"
+const MENU_FONT_PATH = "res://art/opening/NotoSansKR-Medium.ttf"
 var background: Texture2D
 var background_wide: bool = false
 const WEB_ASSET = preload("res://src/web_asset.gd")
@@ -113,6 +116,8 @@ func _ready() -> void:
 			if probe() in ["empty","valid"]:
 				call_deferred("_launch", probe(), true)
 				return
+	if ResourceLoader.exists(MENU_FONT_PATH):
+		font = load(MENU_FONT_PATH)
 	var cfg := ConfigFile.new()
 	if not test_mode and FileAccess.file_exists(SETTINGS) and cfg.load(SETTINGS) == OK:
 		muted = bool(cfg.get_value("audio","muted",false))
@@ -246,7 +251,7 @@ func select_hq() -> void:
 	hq_detail = "tier-selected"
 	report()
 	var url := str(selected.get("url",""))
-	if not url.begins_with("title-hq/title03-") or url.contains("..") or not url.ends_with(".webp"):
+	if not url.begins_with("title-hq/title04-") or url.contains("..") or not url.ends_with(".webp"):
 		hq_state = "fallback"
 		hq_detail = "invalid-asset-url"
 		report()
@@ -286,6 +291,13 @@ func report() -> void:
 	if report_qa:
 		var state := "title:" + save_state + ":" + panel_name
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-game-state',"+JSON.stringify(state)+");window.document.documentElement.setAttribute('data-mobile-profile',"+JSON.stringify("mobile" if mobile_profile else "desktop")+");window.document.documentElement.setAttribute('data-fps-cap',"+JSON.stringify(str(Engine.max_fps))+")", true)
+		var taps := []
+		var sz := get_viewport_rect().size
+		var items := rows()
+		for i in range(items.size()):
+			var c := menu_rect(i,sz,items.size()).get_center()
+			taps.append([items[i],roundi(c.x),roundi(c.y)])
+		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-taps',"+JSON.stringify(JSON.stringify(taps))+")",true)
 		JavaScriptBridge.eval("window.document.documentElement.setAttribute('data-title-hq',"+JSON.stringify(hq_state)+");window.document.documentElement.setAttribute('data-title-asset',"+JSON.stringify(hq_url)+");window.document.documentElement.setAttribute('data-title-hq-detail',"+JSON.stringify(hq_detail)+")",true)
 
 func save_settings() -> void:
@@ -314,8 +326,20 @@ func rows() -> Array[String]:
 func is_wide(sz: Vector2) -> bool:
 	return sz.x / maxf(1.0,sz.y) >= 1.12
 
+## Main menu: centered text rows near the bottom (mockup: last row at 91%, row pitch 8-10% of height).
+func menu_px(sz: Vector2) -> int:
+	return int(clampf(sz.y*0.034 if is_wide(sz) else sz.x*0.056,18.0,40.0))
+
 func menu_rect(index: int, sz: Vector2, known_count: int = -1) -> Rect2:
 	var wide := is_wide(sz)
+	if panel_name == "main":
+		var rows_n := rows().size() if known_count < 0 else known_count
+		var pitch := sz.y*(0.10 if wide else 0.083)
+		var last := sz.y*(0.91 if wide else 0.913)
+		var cy := last - (rows_n-1-index)*pitch
+		var mh := maxf(48.0,pitch*0.86)
+		var mw := minf(sz.x*0.84,maxf(240.0,menu_px(sz)*9.0))
+		return Rect2(sz.x*0.5-mw/2.0,cy-mh/2.0,mw,mh)
 	var center := sz.x * 0.755 if wide else sz.x * 0.5
 	var w := minf(390.0,sz.x * (0.38 if wide else 0.78))
 	var h := clampf(sz.y*0.065,46.0,62.0)
@@ -542,11 +566,13 @@ func _process(dt: float) -> void:
 		elapsed = fmod(elapsed+dt,120.0)
 		queue_redraw()
 
-func cover(tex: Texture2D, sz: Vector2) -> void:
+func cover(tex: Texture2D, sz: Vector2, anchor_y: float = 0.5, anchor_x: float = 0.5) -> void:
 	var ts := tex.get_size()
 	var factor := maxf(sz.x/ts.x,sz.y/ts.y)
 	var d := ts*factor
-	draw_texture_rect(tex,Rect2((sz-d)/2.0,d),false)
+	# Wider screens crop more from the bottom to keep the wordmark; narrower phones keep
+	# more of the left side, where the traveler and ship stand.
+	draw_texture_rect(tex,Rect2(Vector2((sz.x-d.x)*anchor_x,(sz.y-d.y)*anchor_y),d),false)
 
 func centered(s: String,r: Rect2,px: int,color: Color) -> void:
 	var w := font.get_string_size(s,HORIZONTAL_ALIGNMENT_LEFT,-1,px).x
@@ -572,8 +598,11 @@ func _draw() -> void:
 	var sz := get_viewport_rect().size
 	var wide := is_wide(sz)
 	if background != null:
-		cover(background,sz)
-	shade(sz,wide)
+		cover(background,sz,0.3,0.5) if wide else cover(background,sz,0.15,0.2)
+	if panel_name == "main":
+		menu_shade(sz,wide)
+	else:
+		shade(sz,wide)
 	if not reduced:
 		# Discrete floating dust, without distorting the original characters or ship.
 		for i in range(24):
@@ -594,6 +623,12 @@ func _draw() -> void:
 			centered("Save cannot be loaded safely.",Rect2(0,sz.y*0.39,sz.x,30),17,IVORY)
 			centered("Your original file has not been modified.",Rect2(0,sz.y*0.44,sz.x,30),15,IVORY)
 	var items := rows()
+	if panel_name == "main":
+		for i in range(items.size()):
+			draw_menu_row(items[i],menu_rect(i,sz,items.size()),menu_px(sz),i==(hover_index if hover_index >= 0 else focus_index),i==press_index)
+		if not message.is_empty():
+			centered(message,Rect2(4,sz.y-30,sz.x-8,25),14,IVORY)
+		return
 	for i in range(items.size()):
 		var r := menu_rect(i,sz,items.size())
 		var primary := i==0 and panel_name=="main"
@@ -607,3 +642,37 @@ func _draw() -> void:
 	if not message.is_empty():
 		centered(message,Rect2(4,sz.y-60,sz.x-8,25),14,IVORY)
 	centered("FIRST LIGHT  /  TITLE PREVIEW",Rect2(0,sz.y-28,sz.x,20),10,Color(1,0.92,0.78,0.82))
+
+## A soft floor shade only; the plate stays as bright as the mockup.
+func menu_shade(sz: Vector2, wide: bool) -> void:
+	var a := Color(0.02,0.025,0.06,0.0)
+	var b := Color(0.02,0.025,0.06,0.30 if wide else 0.22)
+	gradient_quad(Rect2(0,sz.y*0.62,sz.x,sz.y*0.38),a,a,b,b)
+
+## Four-point star used as the selection marker.
+func star(c: Vector2, r: float, color: Color) -> void:
+	var pts := PackedVector2Array()
+	for k in range(8):
+		var ang := k*PI/4.0 - PI/2.0
+		var rr := r if k%2 == 0 else r*0.28
+		pts.append(c+Vector2(cos(ang),sin(ang))*rr)
+	draw_colored_polygon(pts,color)
+
+func draw_menu_row(label: String, r: Rect2, px: int, selected: bool, pressed: bool) -> void:
+	var size := px+2 if pressed else px
+	var w := font.get_string_size(label,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x
+	var base := Vector2(r.get_center().x-w/2.0,r.get_center().y+size*0.34)
+	var ink := Color("#ffe2b0") if selected else Color("#ddd2c4")
+	if not selected:
+		ink.a = 0.92
+	# Shadow and a faint warm glow so the text reads on bright clouds without a box.
+	draw_string(font,base+Vector2(0,2),label,HORIZONTAL_ALIGNMENT_LEFT,-1,size,Color(0.03,0.03,0.08,0.75))
+	if selected:
+		for o in [Vector2(-1,0),Vector2(1,0),Vector2(0,-1),Vector2(0,1)]:
+			draw_string(font,base+o*1.5,label,HORIZONTAL_ALIGNMENT_LEFT,-1,size,Color(1,0.78,0.45,0.18))
+	draw_string(font,base,label,HORIZONTAL_ALIGNMENT_LEFT,-1,size,ink)
+	if selected:
+		var twinkle := 1.0 if reduced else 0.85+0.15*sin(elapsed*2.4)
+		var c := Vector2(base.x-size*0.85,r.get_center().y)
+		star(c,size*0.62*twinkle,Color(1,0.82,0.52,0.30))
+		star(c,size*0.50*twinkle,Color("#ffe2a8"))

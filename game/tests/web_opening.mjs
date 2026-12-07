@@ -3,15 +3,29 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {sampleCadence,resourceSnapshot} from './perf_sample.mjs';
 async function passProfile(page,state,shot){
-  // STEP 03/04: answer five questions, accept the profile, pick a module, launch.
+  // STEP 03/04: answer five questions, accept the profile, pick a module, launch — all by touch taps.
+  const tapTarget=async i=>{
+    const hits=JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
+    const n=i<0?hits.length+i:i; assert(hits[n],'missing profile tap target '+i+' in '+JSON.stringify(hits));
+    const r=await page.locator('canvas').boundingBox();
+    await page.touchscreen.tap(r.x+hits[n][0]*r.width/480,r.y+hits[n][1]*r.height/854);
+  };
   await state('profile:question:1');
-  for(const k of ['4','2','1','3','1'])await page.keyboard.press(k);
+  const picks=[3,1,0,2,0];
+  for(let i=0;i<picks.length;i++){
+    await page.waitForFunction(n=>document.documentElement.dataset.gameState==='profile:question:'+n,i+1);
+    await page.waitForTimeout(150);
+    await tapTarget(picks[i]);
+  }
   await state('profile:summary:envoy');
+  await page.waitForTimeout(150);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
-  await page.keyboard.press('Enter');await state('profile:ship:');
-  await page.keyboard.press('4');
+  await tapTarget(-1);await state('profile:ship:');
+  await page.waitForTimeout(150);
+  await tapTarget(3);
+  await page.waitForTimeout(150);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-ship.png'});
-  await page.keyboard.press('Enter');
+  await tapTarget(-1);
 }
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const out='build/opening-qa'; await fs.mkdir(out,{recursive:true});
@@ -24,14 +38,19 @@ page.on('console',m=>{logs.push({type:m.type(),text:m.text()});if(m.type()==='er
 page.on('response',r=>{if(r.url().includes('/opening/'))responses.push({url:r.url(),status:r.status()});if(r.status()>=400&&!/favicon/.test(r.url()))errors.push(r.url()+': '+r.status())});
 const state=prefix=>page.waitForFunction(p=>document.documentElement.dataset.gameState?.startsWith(p),prefix,{timeout:20000});
 async function tap(x,y){const r=await page.locator('canvas').boundingBox();await page.touchscreen.tap(r.x+x*r.width/480,r.y+y*r.height/854);}
+async function titleTap(label){
+  const taps=JSON.parse(await page.locator('html').getAttribute('data-title-taps')||'[]');
+  const t=taps.find(x=>x[0]===label); assert(t,'missing title row '+label+' in '+JSON.stringify(taps));
+  await tap(t[1],t[2]);
+}
 try{
   await page.goto(base+'?titleqa=1',{waitUntil:'domcontentloaded',timeout:60000});
   await state('title:empty:main');
   // Disable narration using the real settings menu, so the six-scene timing is deterministic.
-  await tap(240,685);await state('title:empty:settings');
+  await titleTap('Settings');await state('title:empty:settings');
   await tap(240,480);
   await page.keyboard.press('Escape');await state('title:empty:main');
-  await tap(240,618);
+  await titleTap('New Journey');
   for(let i=1;i<=6;i++){
     await page.waitForFunction(n=>{const d=document.documentElement.dataset;return d.gameState?.startsWith('opening:'+n+':')&&d.gameState.endsWith(':playing')&&d.openingArt==='ready';},i,{timeout:20000});
     const sample=await page.evaluate(()=>({at_ms:performance.now(),textures:Number(document.documentElement.dataset.openingTextures),jobs:Number(document.documentElement.dataset.openingJobs),state:document.documentElement.dataset.gameState}));

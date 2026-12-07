@@ -49,6 +49,8 @@ var plate: TextureRect
 var caption: Label
 var status: Label
 var gradient: TextureRect
+var caption_box: ColorRect
+const SUBTITLE_GLOW = preload("res://src/ui/subtitle_glow.gdshader")
 var skip_panel: SKIP_CUE
 var cue_opacity := 0.0
 var ui_font: Font
@@ -113,7 +115,7 @@ func _build_ui() -> void:
 	plate = TextureRect.new()
 	plate.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	plate.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	plate.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	plate.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	plate.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	add_child(plate)
 	gradient = TextureRect.new()
@@ -129,6 +131,13 @@ func _build_ui() -> void:
 	tex.fill_to = Vector2(0,1)
 	gradient.texture = tex
 	add_child(gradient)
+	# Subtitle sits on a translucent box over full-bleed art (user request 2026-12-07).
+	caption_box = ColorRect.new()
+	caption_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var glow := ShaderMaterial.new()
+	glow.shader = SUBTITLE_GLOW
+	caption_box.material = glow
+	add_child(caption_box)
 	caption = _label()
 	# This single full-frame layer fades artwork, gradient and subtitle together.
 	transition = _panel()
@@ -143,21 +152,66 @@ func _build_ui() -> void:
 func _layout() -> void:
 	var sz := get_viewport_rect().size
 	var wide := sz.x / maxf(sz.y,1.0) >= 1.12
+	# Full-bleed art: the plate covers the whole screen and is cropped, never letterboxed.
 	plate.position = Vector2.ZERO
-	plate.size = sz if wide else Vector2(sz.x,sz.y*0.70)
-	gradient.position = Vector2(0,sz.y*0.62)
-	gradient.size = Vector2(sz.x,sz.y*0.38)
-	var px := int(clampf(sz.y*0.037,22,34)) if wide else 22
+	plate.size = sz
+	# A soft floor shade keeps the subtitle box readable on bright plates.
+	gradient.position = Vector2(0,sz.y*0.70)
+	gradient.size = Vector2(sz.x,sz.y*0.30)
+	gradient.modulate.a = 0.55
+	var px := int(clampf(sz.y*0.034,20,30)) if wide else 19
 	caption.add_theme_font_size_override("font_size",px)
-	caption.add_theme_constant_override("line_spacing",int(px*0.35))
-	caption.position = Vector2(sz.x*0.07,sz.y*0.72 if wide else sz.y*0.61)
-	caption.size = Vector2(sz.x*0.86,sz.y*0.22 if wide else sz.y*0.33)
+	caption.add_theme_constant_override("line_spacing",int(px*0.30))
+	var box_w := minf(sz.x-2.0*UI.EDGE_MARGIN,760.0)
+	var pad := Vector2(18,10)
+	caption.size = Vector2(box_w-2.0*pad.x,0)
+	caption.position = Vector2((sz.x-box_w)*0.5+pad.x,0)
+	var lines := _caption_lines(px,caption.size.x)
+	var text_h := 0.0
+	for line in lines:
+		text_h += line.y
+	var spacing := float(caption.get_theme_constant("line_spacing"))
+	text_h += spacing*maxf(lines.size()-1,0)
+	var bottom := sz.y - (sz.y*0.06 if wide else sz.y*0.08)
+	caption.size.y = text_h
+	caption.position.y = bottom - pad.y - text_h
+	# Backing hugs each line: width follows that line, ends feather out softly.
+	caption_box.position = Vector2.ZERO
+	caption_box.size = sz
+	var glow := caption_box.material as ShaderMaterial
+	glow.set_shader_parameter("area_size",sz)
+	glow.set_shader_parameter("feather",Vector2(px*1.7,px*0.8))
+	var y := caption.position.y
+	var center_x := caption.position.x + caption.size.x*0.5
+	for i in range(4):
+		var r := Vector4.ZERO
+		if i < lines.size():
+			var line: Vector2 = lines[i]
+			var half := line.x*0.5 + px*0.45
+			r = Vector4(center_x-half,y+px*0.12,center_x+half,y+line.y-px*0.12)
+			y += line.y + spacing
+		glow.set_shader_parameter("line%d" % i,r)
+	glow.set_shader_parameter("line_count",mini(lines.size(),4))
+	caption_box.visible = not caption.text.is_empty()
 	status.add_theme_font_size_override("font_size",18)
 	status.position = Vector2(0,sz.y*0.42)
 	status.size = Vector2(sz.x,50)
 	var button_width := minf(236.0,sz.x*0.70)
 	skip_panel.position = Vector2(sz.x-button_width-UI.EDGE_MARGIN,UI.EDGE_MARGIN)
 	skip_panel.size = Vector2(button_width,UI.MIN_TOUCH+4.0)
+
+## Width and height of each wrapped subtitle line, shaped like the Label shapes it.
+func _caption_lines(px: int, width: float) -> Array:
+	var out := []
+	if caption.text.is_empty():
+		return out
+	var para := TextParagraph.new()
+	para.width = width
+	para.break_flags = TextServer.BREAK_MANDATORY | TextServer.BREAK_WORD_BOUND | TextServer.BREAK_ADAPTIVE
+	para.add_string(caption.text,ui_font,px)
+	for i in range(para.get_line_count()):
+		out.append(para.get_line_size(i))
+	return out
 
 func _refresh_controls(dt: float = 0.0) -> void:
 	var shown := not finished and (controls_left > 0.0 or pointer_id != -999 or keyboard_hold)
@@ -232,6 +286,7 @@ func _show_scene(n: int) -> void:
 	playing = false
 	voice_done = false
 	caption.text = ""
+	_layout()
 	plate.texture = null
 	for key in textures.keys():
 		if int(key) < index:
@@ -253,6 +308,7 @@ func _begin_playback() -> void:
 		plate.texture = textures[index]
 	caption.text = tr(L.KEYS[index])
 	caption.modulate.a = 1.0
+	_layout()
 	transition.color.a = 0.0 if reduced else 1.0
 	_start_voice()
 	_report()
@@ -294,6 +350,7 @@ func _switch_language() -> void:
 	if playing:
 		_stop_voice()
 		caption.text = tr(L.KEYS[index])
+		_layout()
 		elapsed = 0
 		_start_voice()
 	else:
