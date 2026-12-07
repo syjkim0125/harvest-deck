@@ -1,0 +1,64 @@
+extends SceneTree
+const P = preload("res://src/start_profile.gd")
+var failures := 0
+func _initialize() -> void:
+	call_deferred("run")
+func check(ok: bool, label: String) -> void:
+	print(("PASS " if ok else "FAIL ")+label)
+	if not ok:
+		failures += 1
+func run() -> void:
+	# Worked example from STEP 03 §5.1: Q1D Q2B Q3A Q4C Q5A.
+	var ex := [3,1,0,2,0]
+	var t: Dictionary = P.tally(ex)
+	check(t.scores.envoy==7 and t.scores.scout==4 and t.scores.pilot==2 and t.scores.medic==2 and t.scores.engineer==0 and t.scores.vanguard==0,"documented example scores")
+	var rec: Dictionary = P.recommend(ex)
+	check(rec.main=="envoy" and rec.support=="scout","example main envoy, support scout")
+	var sums: Dictionary = P.origin_scores(ex)
+	check(sums.refugee==11 and sums.choir_orphan==9 and sums.dock_kid==7 and sums.frontier==6 and sums.pirate_hand==6 and sums.veteran==2,"documented origin sums")
+	check(rec.origin=="refugee","example origin refugee")
+	check(rec.ship=="mule","envoy recommends mule first")
+	check(rec.hidden.is_empty(),"example unlocks no hidden job")
+	# Documented maxima per job (STEP 03 §3 distribution table).
+	var best := {}
+	for job in P.JOBS:
+		best[job] = 0
+	for code in range(1024):
+		var a := []
+		for i in range(5):
+			a.append((code >> (i*2)) & 3)
+		var s: Dictionary = P.tally(a).scores
+		for job in P.JOBS:
+			best[job] = max(best[job],s[job])
+	check(best.pilot==7 and best.vanguard==7 and best.scout==8 and best.engineer==9 and best.medic==9 and best.envoy==9,"documented maximum scores")
+	# Hidden jobs.
+	check("smuggler" in P.hidden_unlocked([0,2,0,0,3]),"smuggler needs Q2C and Q5D")
+	check(not ("smuggler" in P.hidden_unlocked([0,2,0,0,0])),"one smuggler mark is not enough")
+	check("beastmaster" in P.hidden_unlocked([1,0,1,0,0]),"beastmaster needs Q1B and Q3B")
+	var pil := [2,3,1,2,2]
+	check(P.ranked_jobs(pil)[0]=="medic" and "pilgrim" in P.hidden_unlocked(pil),"pilgrim needs Q5C with medic first")
+	var not_pil := [3,1,3,0,2]
+	check(P.ranked_jobs(not_pil)[0]!="medic" and not ("pilgrim" in P.hidden_unlocked(not_pil)),"Q5C without medic first is not pilgrim")
+	# Every answer combination yields a complete, distinct recommendation.
+	var all_ok := true
+	for code in range(1024):
+		var a := []
+		for i in range(5):
+			a.append((code >> (i*2)) & 3)
+		var r: Dictionary = P.recommend(a)
+		if r.main==r.support or not (r.origin in P.ORIGINS) or not (r.ship in P.SHIPS):
+			all_ok = false
+		if P.make_profile(a,r.main,r.support,r.origin,r.ship,"scanner").is_empty():
+			all_ok = false
+	check(all_ok,"all 1024 answer sets produce a valid recommended profile")
+	# Profile validation.
+	check(P.make_profile(ex,"envoy","envoy","refugee","mule","scanner").is_empty(),"main and support must differ")
+	check(P.make_profile(ex,"smuggler","scout","refugee","mule","scanner").is_empty(),"locked hidden job rejected")
+	check(not P.make_profile([0,2,0,0,3],"smuggler","pilot","pirate_hand","sparrow","turret").is_empty(),"unlocked hidden job accepted")
+	var prof: Dictionary = P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster")
+	check(not prof.is_empty() and prof.stats==[6,2,2,3] and not prof.accepted_recommendation,"manual edits allowed; thruster adds agility")
+	check(P.valid_profile(JSON.parse_string(JSON.stringify(prof))),"profile survives JSON round trip")
+	check(not P.valid_profile({"version":1,"answers":[0,0],"main":"pilot"}),"incomplete profile rejected")
+	check(P.ship_stats("lantern","scanner")==[3,3,3,6] and P.ship_stats("mule","turret")==[2,5,5,2],"gear stat effects")
+	print("START PROFILE %d failures" % failures)
+	quit(1 if failures else 0)
