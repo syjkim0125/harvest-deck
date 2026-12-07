@@ -1,0 +1,177 @@
+extends RefCounted
+## STEP 03/04 start profile rules (DEV-012..015). Pure data + scoring, no UI.
+## All names, numbers and effects are hypotheses; see docs/development/steps/03-character-creation.md and 04-ship-selection.md.
+
+const JOBS := ["pilot","scout","vanguard","engineer","medic","envoy"]
+const HIDDEN := ["smuggler","pilgrim","beastmaster"]
+const ORIGINS := ["dock_kid","frontier","veteran","refugee","choir_orphan","pirate_hand"]
+const SHIPS := ["sparrow","lantern","mule"]
+const GEAR := ["scanner","cargo_pod","thruster","turret"]
+const STATS := ["agility","hull","cargo","sensor"]
+
+## QUESTIONS[q][option] = [main job (+2), support job (+1), hidden mark or ""]
+const QUESTIONS := [
+	[["pilot","vanguard",""],["scout","engineer","beastmaster"],["medic","envoy",""],["envoy","scout",""]],
+	[["vanguard","medic",""],["envoy","pilot",""],["scout","envoy","smuggler"],["engineer","medic",""]],
+	[["scout","pilot",""],["medic","scout","beastmaster"],["engineer","vanguard",""],["envoy","medic",""]],
+	[["pilot","scout",""],["engineer","pilot",""],["medic","envoy",""],["vanguard","engineer",""]],
+	[["envoy","scout",""],["engineer","scout",""],["medic","pilot","pilgrim"],["envoy","vanguard","smuggler"]],
+]
+
+const ROW := {"pilot":"back","scout":"back","vanguard":"front","engineer":"both","medic":"back","envoy":"back",
+	"smuggler":"back","pilgrim":"back","beastmaster":"back"}
+## Recommended ships per job; the first entry is shown as the recommendation.
+const JOB_SHIPS := {"pilot":["sparrow"],"scout":["lantern"],"vanguard":["mule"],"engineer":["mule"],"medic":["lantern"],"envoy":["mule","sparrow"],
+	"smuggler":["sparrow"],"pilgrim":["lantern"],"beastmaster":["lantern"]}
+
+## ORIGIN_DATA[id] = {jobs: two recommended jobs, standing: faction -> -2..+2}
+const ORIGIN_DATA := {
+	"dock_kid":{"jobs":["engineer","envoy"],"standing":{"vela":2}},
+	"frontier":{"jobs":["scout","medic"],"standing":{"outriders":2,"helion":-1}},
+	"veteran":{"jobs":["vanguard","pilot"],"standing":{"helion":1,"ashline":-1}},
+	"refugee":{"jobs":["envoy","scout"],"standing":{"ashline":2,"helion":-2}},
+	"choir_orphan":{"jobs":["medic","envoy"],"standing":{"choir":2}},
+	"pirate_hand":{"jobs":["pilot","scout"],"standing":{"corsairs":1,"vela":-1,"helion":-1}},
+}
+
+## SHIP_DATA[id] = {stats: agility/hull/cargo/sensor 1..5, crew, lab}
+const SHIP_DATA := {
+	"sparrow":{"stats":[5,2,2,3],"crew":3,"lab":"craft_small"},
+	"lantern":{"stats":[3,3,3,5],"crew":4,"lab":"research"},
+	"mule":{"stats":[2,5,5,2],"crew":5,"lab":"craft_living"},
+}
+## GEAR_DATA[id] = stat index raised by one, or -1 for the turret card.
+const GEAR_DATA := {"scanner":3,"cargo_pod":2,"thruster":0,"turret":-1}
+
+static func valid_answers(answers: Array) -> bool:
+	if answers.size() != QUESTIONS.size():
+		return false
+	for i in range(answers.size()):
+		var a = answers[i]
+		if typeof(a) != TYPE_INT or a < 0 or a >= QUESTIONS[i].size():
+			return false
+	return true
+
+## Returns {scores, plus2, last2} for the answered prefix (answers may be partial).
+static func tally(answers: Array) -> Dictionary:
+	var scores := {}
+	var plus2 := {}
+	var last2 := {}
+	for job in JOBS:
+		scores[job] = 0
+		plus2[job] = 0
+		last2[job] = -1
+	for i in range(min(answers.size(),QUESTIONS.size())):
+		var opt: Array = QUESTIONS[i][int(answers[i])]
+		scores[opt[0]] += 2
+		plus2[opt[0]] += 1
+		last2[opt[0]] = i
+		scores[opt[1]] += 1
+	return {"scores":scores,"plus2":plus2,"last2":last2}
+
+## Ranking. Tie-break (hypothesis, DEV-016): more +2 answers, then the more recent +2 answer.
+static func ranked_jobs(answers: Array) -> Array:
+	var t := tally(answers)
+	var order: Array = JOBS.duplicate()
+	order.sort_custom(func(a, b):
+		if t.scores[a] != t.scores[b]:
+			return t.scores[a] > t.scores[b]
+		if t.plus2[a] != t.plus2[b]:
+			return t.plus2[a] > t.plus2[b]
+		if t.last2[a] != t.last2[b]:
+			return t.last2[a] > t.last2[b]
+		return JOBS.find(a) < JOBS.find(b))
+	return order
+
+static func marks(answers: Array) -> Dictionary:
+	var m := {"smuggler":0,"pilgrim":0,"beastmaster":0}
+	for i in range(min(answers.size(),QUESTIONS.size())):
+		var mark: String = QUESTIONS[i][int(answers[i])][2]
+		if mark != "":
+			m[mark] += 1
+	return m
+
+## Hidden jobs available at creation. Origin never contributes (DEV-015).
+static func hidden_unlocked(answers: Array) -> Array:
+	var found := []
+	var m := marks(answers)
+	var main: String = ranked_jobs(answers)[0]
+	if m.smuggler >= 2:
+		found.append("smuggler")
+	if m.pilgrim >= 1 and main == "medic":
+		found.append("pilgrim")
+	if m.beastmaster >= 2:
+		found.append("beastmaster")
+	return found
+
+## Origin recommendation (DEV-015): highest sum of its two job scores.
+## Tie-break (hypothesis, DEV-016): origin that includes the main job, then fixed order.
+static func origin_scores(answers: Array) -> Dictionary:
+	var s: Dictionary = tally(answers).scores
+	var out := {}
+	for o in ORIGINS:
+		var jobs: Array = ORIGIN_DATA[o].jobs
+		out[o] = int(s[jobs[0]]) + int(s[jobs[1]])
+	return out
+
+static func recommended_origin(answers: Array) -> String:
+	var sums := origin_scores(answers)
+	var main: String = ranked_jobs(answers)[0]
+	var best := ""
+	for o in ORIGINS:
+		if best == "":
+			best = o
+			continue
+		if sums[o] > sums[best]:
+			best = o
+		elif sums[o] == sums[best] and main in ORIGIN_DATA[o].jobs and not (main in ORIGIN_DATA[best].jobs):
+			best = o
+	return best
+
+static func recommend(answers: Array) -> Dictionary:
+	var ranked := ranked_jobs(answers)
+	var main: String = ranked[0]
+	return {"main":main,"support":ranked[1],"origin":recommended_origin(answers),
+		"ship":JOB_SHIPS[main][0],"hidden":hidden_unlocked(answers)}
+
+static func recommended_ship(job: String) -> String:
+	return JOB_SHIPS.get(job,["sparrow"])[0]
+
+## Final ship stats with the chosen gear; values above 5 are kept (cap unresolved, STEP 04 §3).
+static func ship_stats(ship: String, gear: String) -> Array:
+	var stats: Array = SHIP_DATA[ship].stats.duplicate()
+	var idx: int = GEAR_DATA.get(gear,-1)
+	if idx >= 0:
+		stats[idx] += 1
+	return stats
+
+## A confirmed profile is what the voyage saves. Main and support must differ;
+## a hidden main job is only valid when unlocked by the answers.
+static func make_profile(answers: Array, main: String, support: String, origin: String, ship: String, gear: String) -> Dictionary:
+	if not valid_answers(answers):
+		return {}
+	var unlocked := hidden_unlocked(answers)
+	if not (main in JOBS or main in unlocked):
+		return {}
+	if not (support in JOBS) or support == main:
+		return {}
+	if not (origin in ORIGINS) or not (ship in SHIPS) or not (gear in GEAR):
+		return {}
+	var rec := recommend(answers)
+	return {"version":1,"answers":answers.duplicate(),"main":main,"support":support,"origin":origin,
+		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":ORIGIN_DATA[origin].standing.duplicate(),
+		"accepted_recommendation":main == rec.main}
+
+static func valid_profile(data: Variant) -> bool:
+	if typeof(data) != TYPE_DICTIONARY or int(data.get("version",0)) != 1:
+		return false
+	var answers = data.get("answers",[])
+	if typeof(answers) != TYPE_ARRAY:
+		return false
+	var ints := []
+	for a in answers:
+		if typeof(a) != TYPE_INT and typeof(a) != TYPE_FLOAT:
+			return false
+		ints.append(int(a))
+	return not make_profile(ints,str(data.get("main","")),str(data.get("support","")),str(data.get("origin","")),
+		str(data.get("ship","")),str(data.get("gear",""))).is_empty()

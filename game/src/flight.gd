@@ -15,6 +15,7 @@ const WHITE := Color("#e9ecdf")
 const MINT := Color("#a7ebd7")
 const GOLD := Color("#e6bc89")
 const SAVE := "user://first_light_v1.json"
+const SHIP_LABEL := {"sparrow":"SPARROW-CLASS COURIER","lantern":"LANTERN-CLASS SURVEYOR","mule":"MULE-CLASS WORKSHIP"}
 var world := MODEL.new()
 # QA-only practice is an isolated, disposable world. Never save it as a voyage.
 var voyage_world:MODEL = null
@@ -54,6 +55,8 @@ var muted := false
 var paused := false
 var test_mode := false
 var fresh_journey := false
+# DEV-016: confirmed STEP 03/04 profile for a fresh voyage.
+var start_profile := {}
 
 func _ready() -> void:
 	# Preserve the baseline gameplay viewport; title alone expands to landscape.
@@ -88,6 +91,8 @@ func _ready() -> void:
 			world.restore(data)
 	cam = world.position
 	# Persist the fresh voyage immediately (including the archived file on Web).
+	if fresh_journey and not start_profile.is_empty():
+		world.profile = start_profile.duplicate(true)
 	if fresh_journey and not test_mode and not FileAccess.file_exists(SAVE):
 		store()
 	if OS.has_feature("web"):
@@ -536,8 +541,28 @@ func ship(texture: Texture2D,p: Vector2,angle: float,size: Vector2,thrust: float
 		for y in [-13.0,13.0]:
 			draw_colored_polygon(PackedVector2Array([Vector2(-26,y-4),Vector2(-26-length,y),Vector2(-26,y+4)]),Color("#65e6d2",0.65))
 			draw_line(Vector2(-26,y),Vector2(-36-thrust*8,y),Color("#edffdd"),2,true)
-	draw_texture_rect(texture,Rect2(-size/2,size),false)
+	if texture == SHIP and world.ship_class() != "sparrow":
+		hull(world.ship_class(),size.x/108.0)
+	else:
+		draw_texture_rect(texture,Rect2(-size/2,size),false)
 	draw_set_transform(Vector2.ZERO)
+
+## Temporary Lantern/Mule silhouettes until approved ship art exists (STEP 04 §2). Nose points to +x.
+func hull(kind: String, k: float) -> void:
+	var edge := Color("#0e1322")
+	if kind == "lantern":
+		draw_circle(Vector2.ZERO,31*k,edge)
+		draw_circle(Vector2.ZERO,28*k,Color("#c9b994"))
+		for y in [-1.0,1.0]:
+			draw_rect(Rect2(Vector2(-20,y*30-6)*k,Vector2(26,12)*k),Color("#8fa0b8"))
+		draw_circle(Vector2(10,0)*k,11*k,Color("#f6e7c1"))
+		draw_circle(Vector2(10,0)*k,6*k,Color("#5fb3a9"))
+	else:
+		draw_rect(Rect2(Vector2(-36,-26)*k,Vector2(70,52)*k),edge)
+		draw_rect(Rect2(Vector2(-33,-23)*k,Vector2(64,46)*k),Color("#b8a684"))
+		for y in [-1.0,1.0]:
+			draw_rect(Rect2(Vector2(-28,y*31-8)*k,Vector2(46,16)*k),Color("#8fa0b8"))
+		draw_rect(Rect2(Vector2(14,-10)*k,Vector2(16,20)*k),Color("#5fb3a9"))
 
 func wp(p: Vector2) -> Vector2:
 	return get_viewport_rect().size/2+(p-cam)*zoom
@@ -693,7 +718,7 @@ func paint_pause(sz: Vector2) -> void:
 
 func paint_hud(sz: Vector2) -> void:
 	panel(Rect2(16,18,sz.x-140,66),Color("#0c1b2b",0.94))
-	txt("V O I D   C A R A V A N",Vector2(29,40),12,MINT)
+	txt(SHIP_LABEL.get(world.ship_class(),"V O I D   C A R A V A N") if not world.profile.is_empty() else "V O I D   C A R A V A N",Vector2(29,40),12,MINT)
 	txt("KESTREL REACH",Vector2(29,66),22,WHITE)
 	panel(sound_rect())
 	center_txt("×" if muted else "♫",sound_rect(),19,WHITE)

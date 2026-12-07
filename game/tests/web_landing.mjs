@@ -1,6 +1,17 @@
 import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import fs from 'node:fs/promises';
+async function passProfile(page,state,shot){
+  // STEP 03/04: answer five questions, accept the profile, pick a module, launch.
+  await state('profile:question:1');
+  for(const k of ['4','2','1','3','1'])await page.keyboard.press(k);
+  await state('profile:summary:envoy');
+  if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
+  await page.keyboard.press('Enter');await state('profile:ship:');
+  await page.keyboard.press('4');
+  if(shot)await page.locator('canvas').screenshot({path:shot+'-ship.png'});
+  await page.keyboard.press('Enter');
+}
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
 const errors=[];
@@ -47,6 +58,7 @@ try{
   await pixels('opening-01');
   await tap(240,400); // reveal controls
   await touch('touchStart',360,35);await page.waitForTimeout(1300);await touch('touchEnd',360,35);
+  await passProfile(page,state,'build/web-smoke/profile');
   await state('flight:');
   if((await page.locator('html').getAttribute('data-game-state')).includes(':true:'))await tap(440,40);
   await touch('touchStart',205,420);await touch('touchMove',270,358);await page.waitForTimeout(800);await touch('touchEnd',270,358);
@@ -75,6 +87,7 @@ try{
   await pixels('new-journey-opening');
   await tap(240,400);
   await touch('touchStart',360,35);await page.waitForTimeout(1300);await touch('touchEnd',360,35);
+  await passProfile(page,state,'');
   await state('flight:');
   await page.waitForTimeout(10000);
   await page.reload({waitUntil:'domcontentloaded'}); await state('title:valid:main');

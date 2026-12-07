@@ -3,6 +3,7 @@ extends RefCounted
 const SURFACE = preload("res://src/surface.gd")
 var surface := SURFACE.new()
 const CABIN = preload("res://src/cabin.gd")
+const START_PROFILE = preload("res://src/start_profile.gd")
 var cabin := CABIN.new()
 var ship_docked := false
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
@@ -25,6 +26,8 @@ var credits := 18
 var landed := ""
 var collected := false
 var contacted := false
+# STEP 03/04 start profile; empty for voyages saved before DEV-016.
+var profile := {}
 
 func _init() -> void:
 	discovery_points.add_point("echo",BEACON)
@@ -39,8 +42,9 @@ func step(delta: float, steer: Vector2) -> void:
 	elif landed=="ship":
 		cabin.step(dt,steer)
 	if landed.is_empty():
-		var desired := steer.limit_length() * 235.0
-		velocity = velocity.move_toward(desired, (470.0 if steer.length() > 0.02 else 240.0) * dt)
+		var f := speed_factor()
+		var desired := steer.limit_length() * 235.0 * f
+		velocity = velocity.move_toward(desired, (470.0 if steer.length() > 0.02 else 240.0) * f * dt)
 		position += velocity * dt
 		position = position.clamp(LIMIT.position, LIMIT.end)
 		if velocity.length() > 9.0:
@@ -48,6 +52,16 @@ func step(delta: float, steer: Vector2) -> void:
 		for id in discovery_points.within(position,180.0):
 			if not discovered.has(id):
 				discovered.append(id)
+
+## Agility 5 (Sparrow, also voyages without a profile) keeps the original 235 top speed.
+## Each agility point is 4% (hypothesis): Lantern 3 = 92%, Mule 2 = 88%, Sparrow + thruster 6 = 104%.
+func speed_factor() -> float:
+	if profile.is_empty():
+		return 1.0
+	return 0.8 + 0.04 * float(profile.stats[0])
+
+func ship_class() -> String:
+	return str(profile.get("ship","sparrow"))
 
 func site(id: String) -> Vector2:
 	match id:
@@ -143,13 +157,13 @@ func launch() -> bool:
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked}
+	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked,"profile":profile}
 
 func restore(data: Dictionary) -> bool:
 	if int(data.get("version", 0)) != 1:
 		return false
 	position = Vector2(float(data.get("x",0)),float(data.get("y",0))).clamp(LIMIT.position,LIMIT.end)
-	velocity = Vector2(float(data.get("vx",0)),float(data.get("vy",0))).limit_length(235)
+	velocity = Vector2(float(data.get("vx",0)),float(data.get("vy",0))).limit_length(235*1.04)
 	heading = float(data.get("heading", -PI/2.0))
 	time = maxf(0.0,float(data.get("time",0)))
 	discovered.clear()
@@ -169,4 +183,10 @@ func restore(data: Dictionary) -> bool:
 	if saved_cabin is Dictionary: cabin.restore(saved_cabin)
 	cabin.sorted_cargo=clampi(cabin.sorted_cargo,0,cargo)
 	ship_docked=landed=="ship" and bool(data.get("ship_docked",false))
+	profile = {}
+	var saved_profile = data.get("profile",{})
+	if START_PROFILE.valid_profile(saved_profile):
+		var answers: Array = []
+		for a in saved_profile.answers: answers.append(int(a))
+		profile = START_PROFILE.make_profile(answers,saved_profile.main,saved_profile.support,saved_profile.origin,saved_profile.ship,saved_profile.gear)
 	return true

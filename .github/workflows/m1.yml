@@ -52,6 +52,12 @@ jobs:
           echo "::group::tests/test_opening.gd"
           timeout 60s godot --headless --script tests/test_opening.gd
           echo "::endgroup::"
+          echo "::group::tests/test_start_profile.gd"
+          timeout 60s godot --headless --script tests/test_start_profile.gd
+          echo "::endgroup::"
+          echo "::group::tests/test_profile_scene.gd"
+          timeout 60s godot --headless --script tests/test_profile_scene.gd
+          echo "::endgroup::"
           echo "::group::tests/test_world.gd"
           timeout 60s godot --headless --script tests/test_world.gd
           echo "::endgroup::"
@@ -340,7 +346,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Package source
-        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn opening.tscn flight.tscn export_presets.cfg README.md art art-source src tests tools
+        run: zip -qr /tmp/void-caravan-godot.zip project.godot title.tscn opening.tscn profile.tscn flight.tscn export_presets.cfg README.md art art-source src tests tools
       - uses: actions/upload-artifact@v4
         with:
           name: void-caravan-godot
