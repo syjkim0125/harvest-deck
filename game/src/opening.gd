@@ -381,29 +381,19 @@ func _finish() -> void:
 func _exit_opening() -> void:
 	if not is_inside_tree():
 		return
-	# STEP 03 is not implemented yet; completion/skip enter the existing flight bridge.
-	var packed := load("res://flight.tscn") as PackedScene
+	# STEP 03/04 (DEV-016): the start profile scene confirms the voyage and owns the save hand-off.
+	if approved_save_hash.is_empty() and FileAccess.file_exists(SAVE):
+		get_tree().change_scene_to_file("res://title.tscn")
+		return
+	var packed := load("res://profile.tscn") as PackedScene
 	var next = packed.instantiate() if packed != null else null
 	if next == null:
 		status.text = tr("OPENING_ERROR")
 		status.show()
 		return
-	var backup := ""
-	if not approved_save_hash.is_empty():
-		backup = ARCHIVE.archive_if_unchanged(SAVE,approved_save_hash)
-		if backup.is_empty():
-			next.free()
-			get_tree().change_scene_to_file("res://title.tscn")
-			return
-	elif FileAccess.file_exists(SAVE):
-		next.free()
-		get_tree().change_scene_to_file("res://title.tscn")
-		return
-	next.fresh_journey = true
+	next.approved_save_hash = approved_save_hash
 	if get_tree().change_scene_to_node(next) != OK:
 		next.free()
-		if not backup.is_empty():
-			ARCHIVE.rollback(SAVE,backup)
 		status.text = tr("OPENING_ERROR")
 		status.show()
 

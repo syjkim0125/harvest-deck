@@ -1,0 +1,94 @@
+extends SceneTree
+const SCENE = preload("res://profile.tscn")
+const MODEL = preload("res://src/world.gd")
+const P = preload("res://src/start_profile.gd")
+var failures := 0
+func _initialize() -> void:
+	call_deferred("run")
+func check(ok: bool, label: String) -> void:
+	print(("PASS " if ok else "FAIL ")+label)
+	if not ok:
+		failures += 1
+func buttons(node: Node) -> Array:
+	var out := []
+	for c in node.get_children():
+		if c is Button:
+			out.append(c)
+		out.append_array(buttons(c))
+	return out
+func run() -> void:
+	for locale in ["ko","en"]:
+		var s = SCENE.instantiate()
+		s.test_mode = true
+		s.locale = locale
+		root.add_child(s)
+		check(s.qa_state()=="profile:question:1","%s starts at question 1" % locale)
+		check(buttons(s.body).size()==4,"%s four answers shown" % locale)
+		check(not s.top_left.visible,"%s no back on first question" % locale)
+		for a in [3,1,0,2]:
+			s._answer(a)
+		check(s.qa_state()=="profile:question:5" and s.top_left.visible,"%s reaches question 5 with back" % locale)
+		s._back()
+		check(s.q==3,"%s back returns to previous question" % locale)
+		s._answer(2)
+		s._answer(0)
+		check(s.answers==[3,1,0,2,0],"%s re-answer replaces later answer" % locale)
+		check(s.screen=="summary" and s.choice.main=="envoy" and s.choice.support=="scout" and s.choice.origin=="refugee","%s summary shows recommendation" % locale)
+		s._open_picker("main")
+		check(s.qa_state()=="profile:picker:main" and buttons(s.body).size()==6,"%s main picker lists six classes" % locale)
+		s._pick("scout")
+		check(s.choice.main=="scout" and s.choice.support=="envoy","%s picking support as main swaps them" % locale)
+		s._open_picker("support")
+		check(not ("scout" in s._picker_options()),"%s support excludes main" % locale)
+		s._pick("medic")
+		s._to_ship()
+		check(s.screen=="ship" and s.choice.ship=="lantern","%s ship preselects scout recommendation" % locale)
+		check(s.profile().is_empty(),"%s launch needs a module" % locale)
+		s._pick_ship("mule")
+		s._pick_gear("cargo_pod")
+		s._launch()
+		var prof: Dictionary = s.launched_profile
+		check(prof.get("ship")=="mule" and prof.get("stats")==[2,5,6,2] and prof.get("main")=="scout" and prof.get("support")=="medic","%s launch builds edited profile" % locale)
+		s.queue_free()
+	# Hidden offer appears only when unlocked and can be taken.
+	var h = SCENE.instantiate()
+	h.test_mode = true
+	root.add_child(h)
+	for a in [0,2,0,0,3]:
+		h._answer(a)
+	check(h._hidden_offer()=="smuggler","smuggler offered after Q2C and Q5D")
+	h._take_hidden("smuggler")
+	check(h.choice.main=="smuggler" and h._hidden_offer()=="","taking hidden path sets main")
+	h._to_ship()
+	check(h.choice.ship=="sparrow","smuggler suggests sparrow")
+	h._pick_gear("thruster")
+	h._launch()
+	check(h.launched_profile.get("main")=="smuggler","hidden profile launches")
+	h.queue_free()
+	var plain = SCENE.instantiate()
+	plain.test_mode = true
+	root.add_child(plain)
+	for a in [3,1,0,2,0]:
+		plain._answer(a)
+	check(plain._hidden_offer()=="","no hidden offer without its answers")
+	plain.queue_free()
+	# Saved voyage keeps the profile; agility changes top speed only with a profile.
+	var w := MODEL.new()
+	check(is_equal_approx(w.speed_factor(),1.0),"voyage without profile keeps original speed")
+	w.profile = P.make_profile([3,1,0,2,0],"envoy","scout","refugee","mule","scanner")
+	check(is_equal_approx(w.speed_factor(),0.88),"mule agility 2 is 88 percent")
+	var copy := MODEL.new()
+	check(copy.restore(JSON.parse_string(JSON.stringify(w.snapshot()))) and copy.profile.get("ship")=="mule" and copy.ship_class()=="mule","profile survives save round trip")
+	var old := w.snapshot()
+	old.erase("profile")
+	var legacy := MODEL.new()
+	check(legacy.restore(old) and legacy.profile.is_empty() and legacy.ship_class()=="sparrow","older saves restore without a profile")
+	var bad := w.snapshot()
+	bad.profile.main = "smuggler"
+	var rejected := MODEL.new()
+	check(rejected.restore(bad) and rejected.profile.is_empty(),"invalid saved profile is dropped")
+	for i in range(240):
+		w.step(1.0/60.0,Vector2.RIGHT)
+	check(w.velocity.length()<=235.0*0.88+0.5,"mule top speed respects agility")
+	print("PROFILE SCENE %d failures" % failures)
+	quit(1 if failures else 0)

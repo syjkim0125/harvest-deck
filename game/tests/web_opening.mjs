@@ -2,6 +2,17 @@ import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {sampleCadence,resourceSnapshot} from './perf_sample.mjs';
+async function passProfile(page,state,shot){
+  // STEP 03/04: answer five questions, accept the profile, pick a module, launch.
+  await state('profile:question:1');
+  for(const k of ['4','2','1','3','1'])await page.keyboard.press(k);
+  await state('profile:summary:envoy');
+  if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
+  await page.keyboard.press('Enter');await state('profile:ship:');
+  await page.keyboard.press('4');
+  if(shot)await page.locator('canvas').screenshot({path:shot+'-ship.png'});
+  await page.keyboard.press('Enter');
+}
 const base=process.env.GAME_URL || 'http://127.0.0.1:8765/';
 const out='build/opening-qa'; await fs.mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
@@ -30,6 +41,7 @@ try{
     metrics.push({scene:i,...sample,cadence});
     await page.locator('canvas').screenshot({path:out+'/op-'+i+'.png'});
   }
+  await passProfile(page,state,out+'/profile');
   await state('flight:');
   resources=await resourceSnapshot(page);
   for(let i=1;i<=6;i++)assert(responses.some(r=>r.url.endsWith('/op-0'+i+'.webp')&&r.status===200),'missing successful plate '+i);

@@ -32,6 +32,9 @@
 - 단계 완료는 실제 플레이 링크·검증 근거와 사용자 수용 기록 필수. 다음 단계 자동 진입 금지.
 - GDD/기획 승인 위치는 매번 ../planning/SESSION_RESUME.md와 DECISION_HISTORY.md 확인. DEV 번호는 GDD D번호를 대체하지 않는다.
 
+## STEP 03·04 구현 후보 — DEV-016 (2026-12-07)
+사용자 "Step 03,04 구현 시작해". 작업 브랜치 `claude/void-caravan-char-ship-docs-62dh8q`에 오프닝 → 질문 5개 → 선장 프로필 → 함선·장비 → 첫 비행 구현 후보. 로컬 Godot 4.6.3 테스트 21/21 스크립트, 웹 3/3. main 병합·공개 배포·사용자 플레이 수용 전. 명세 [STEP 03](steps/03-character-creation.md) · [STEP 04](steps/04-ship-selection.md), 결정 DEV-012~016. 최종 아트는 Gemini 그림 칸 방식(STEP 03 §6). 남은 정리: 원격 브랜치 31개 삭제는 사용자 보류(이 클라우드 세션은 삭제 권한 없음), 열린 PR 0개.
+
 ## STEP 02 사전 디자인 기록 (2026-12-01)
 - DEV-008 C: 시네마틱 일러스트 + 자연스러운 플레이 연결형 승인.
 - DEV-009 C: 아직 쓰이지 않은 항해록 (An Unwritten Voyage) 이야기 방향 승인. [6컷 대본/아트 계획/수용 기준](steps/02-opening-world-intro.md); 기존 생성 시안 1장과 신규 5장 제작 계획. 최종 대본·아트·오디오·모션·세부 UX 미결.
