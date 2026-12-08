@@ -115,3 +115,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 
 ## CHAR01-V07 (2026-12-03)
 [Gate A 제작 기록 및 원본](starter/char01-v07/README.md), [native PNG](starter/char01-v07/silhouette.png). Library 비교 보드 libfile_fb0a933b90e48191aa0d489759c509cc, 소스 ZIP libfile_c96e74965a848191b8ffc50da26b4f0d, native PNG libfile_b82f92bb61b8819180f8e2482ee6cfec. 로컬 해시·RGBA 재현 검증 완료, Library 재다운로드 미실시. GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING. B–J NOT_RUN.
+
+## D159 후보 세계 규칙 (2026-12-08)
+- `docs/planning/visuals/d159-world-rules/index.html` — 자체 제작 결정 페이지(코드 SVG 지도·표), SHA-256 204a73c6dd3e…, REPO_VERIFIED 대상. 공개 artifact 링크 https://claude.ai/artifact/CCAeKut6Kp3eym41cKnDGW (비공개). 외부 이미지 없음. 상태 APPROVED(C 선택, A·B 미선택 보존), [README](../planning/visuals/d159-world-rules/README.md). 게임 내 첫 구현 렌더는 CI 아티팩트 d159-world-rules-captures(`game/build/world-rules`, 저장소 미포함).

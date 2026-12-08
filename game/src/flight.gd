@@ -10,6 +10,15 @@ const SURFACE_VIEW = preload("res://src/surface_view.gd")
 var ground_view := SURFACE_VIEW.new()
 const CABIN_VIEW=preload("res://src/cabin_view.gd")
 var cabin_view:=CABIN_VIEW.new()
+## STEP 05 (DEV-024): first-voyage distress event view and help panel.
+const VOYAGE_VIEW=preload("res://src/voyage_view.gd")
+const OPENING_LOCALE=preload("res://src/opening_locale.gd")
+var voyage_view:=VOYAGE_VIEW.new()
+var distress_panel:=false
+## D159: shared world rules view (ice, nebula, lightning).
+const RULES_VIEW=preload("res://src/rules_view.gd")
+var rules_view:=RULES_VIEW.new()
+var warned_once:=false
 const INK := Color("#101a2a")
 const WHITE := Color("#e9ecdf")
 const MINT := Color("#a7ebd7")
@@ -67,6 +76,7 @@ func _ready() -> void:
 			muted = bool(title_cfg.get_value("audio","muted",false))
 			reduce_motion = bool(title_cfg.get_value("accessibility","reduced_motion",false))
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	voyage_view.setup("en" if test_mode else OPENING_LOCALE.saved_locale())
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 319
 	for i in range(190):
@@ -254,6 +264,22 @@ func context_target() -> String:
 	return world.nearby()
 
 func perform_action(target: String) -> void:
+	if target=="distress" and world.can_interact("distress"):
+		distress_panel=true
+		steer=Vector2.ZERO
+		store()
+		return
+	if target.begins_with("help:"):
+		var path:=target.trim_prefix("help:")
+		if path=="leave":
+			distress_panel=false
+			return
+		var result:String=world.voyage.choose(world,path)
+		if not result.is_empty():
+			say(voyage_view.t("m_"+result))
+			if path!="hear": distress_panel=false
+		store()
+		return
 	if target=="crew_menu" and world.landed=="ship":
 		crew_panel=not crew_panel
 	elif target.begins_with("order:") and world.landed=="ship":
@@ -412,6 +438,16 @@ func begin(id: int,p: Vector2) -> void:
 	if paused: return
 	resume_audio()
 	pending_action=""
+	if distress_panel:
+		var row:String=voyage_view.hit(world,get_viewport_rect().size,p)
+		if row=="outside": row="leave"
+		if row.is_empty(): return
+		pending_action="help:"+row
+		finger=id
+		start=p
+		pointer=p
+		steer=Vector2.ZERO
+		return
 	if world.landed=="ship" and crew_panel:
 		for i in range(3):
 			if order_rect(i).has_point(p): pending_action="order:"+["cargo","systems","rest"][i]
@@ -443,7 +479,7 @@ func drag(id: int,p: Vector2) -> void:
 	if not pending_action.is_empty():
 		if p.distance_to(start)<18: return
 		pending_action=""
-	if world.landed!="port" and not crew_panel:
+	if world.landed!="port" and not crew_panel and not distress_panel:
 		steer=((p-start)/78.0).limit_length()
 
 func end(id: int,p: Vector2=Vector2.INF) -> void:
@@ -501,7 +537,19 @@ func _process(dt: float) -> void:
 			axis = Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		var before: int = world.discovered.size()
 		var knew_hollow:bool=world.surface.hollow_seen
-		world.step(dt,Vector2.ZERO if crew_panel or deck_panel else axis)
+		world.step(dt,Vector2.ZERO if crew_panel or deck_panel or distress_panel else axis)
+		if distress_panel and not world.can_interact("distress"): distress_panel=false
+		if not world.rules_event.is_empty():
+			var rev:String=world.rules_event
+			world.rules_event=""
+			if rev!="warn" or not warned_once:
+				warned_once=warned_once or rev=="warn"
+				say(voyage_view.t("r_"+rev))
+				if rev in ["melted","crystal","charged_cell","scrap_struck","hit_hint"]: store()
+		if not world.voyage_event.is_empty():
+			say(voyage_view.t("sig" if world.voyage_event=="signal" else "m_"+world.voyage_event))
+			world.voyage_event=""
+			store()
 		if deck_panel and (world.landed!="moon" or not world.surface.deck_safe()):deck_panel=false
 		if world.landed=="moon" and not knew_hollow and world.surface.hollow_seen:
 			say("Discovered / Lantern Hollow")
@@ -659,14 +707,22 @@ func _draw() -> void:
 		var d := 155+float(i%7)*25
 		var p := wp(Vector2(-610,50)+Vector2(cos(a),sin(a)*0.65)*d)
 		draw_colored_polygon(PackedVector2Array([p+Vector2(-5,-2),p+Vector2(1,-6),p+Vector2(7,0),p+Vector2(0,5)]),Color("#607181",0.62))
+	rules_view.paint(self,self,world)
+	voyage_view.paint_world(self,self,world)
 	ship(SHIP,wp(world.position),world.heading,Vector2(108,108)*zoom,world.velocity.length()/235.0)
+	var fog:bool=world.rules.sensors_fogged(world)
+	# D159: inside the charged nebula weak sensors lose the off-screen pointers.
 	for id in ["port","moon"]:
-		edge_hint(id,"STATION" if id=="port" else "MOON",GOLD if id=="port" else MINT)
+		if not fog: edge_hint(id,"STATION" if id=="port" else "MOON",GOLD if id=="port" else MINT)
+	if world.voyage.active() and not fog: voyage_view.edge_hint(self,self,world,get_viewport_rect().size)
+	rules_view.edge_glow(self,self,get_viewport_rect().size,world.rules.NEBULA,Color("#6b6fe0"),1300.0,world)
+	rules_view.edge_glow(self,self,get_viewport_rect().size,world.rules.ICE_FIELD,Color("#d7f1f7"),900.0,world)
 	if finger != -1:
 		ring(start,38,Color("#8bbdbd",0.26))
 		draw_line(start,start+steer*36,Color("#9ed9ca",0.6),2,true)
 		draw_circle(start+steer*36,6,Color("#c0ede0",0.75))
 	paint_hud(sz)
+	if distress_panel: voyage_view.paint_panel(self,world,sz)
 	if not world.landed.is_empty(): paint_arrival(sz)
 	if paused: paint_pause(sz)
 	web_report_draw()
@@ -731,12 +787,18 @@ func paint_hud(sz: Vector2) -> void:
 	txt("%03d m/s"%int(speed),Vector2(sz.x-115,119),14,WHITE)
 	if message_time>0.0:
 		panel(Rect2(25,142,sz.x-50,37),Color("#193044",0.9))
-		center_txt(message,Rect2(25,142,sz.x-50,37),14,WHITE)
+		voyage_view.center(self,message,Rect2(25,142,sz.x-50,37),14,WHITE)
+	if world.landed.is_empty() and world.rules.sensors_fogged(world):
+		voyage_view.center(self,voyage_view.t("r_fog"),Rect2(25,184,sz.x-50,24),12,Color("#b9bdf5"))
+	var carry:String=voyage_view.status_line(world)
+	if not carry.is_empty() and world.landed.is_empty():
+		voyage_view.center(self,carry,Rect2(0,sz.y-112,sz.x,30),14,Color("#5fd3c0"))
 	var near: String = world.nearby()
 	if not near.is_empty() and world.landed.is_empty():
-		var label: String = {"port":"DOCK  /  HALCYON","moon":"LAND ON VEYRA","echo":"RECOVER RELAY","trader":"HAIL MERCHANT","courier":"HAIL COURIER"}[near]
-		panel(action_rect(),Color("#37796d") if near=="moon" else Color("#254f55"))
-		center_txt(label,action_rect(),18,WHITE)
+		var label: String = {"port":"DOCK  /  HALCYON","moon":"LAND ON VEYRA","echo":"RECOVER RELAY","trader":"HAIL MERCHANT","courier":"HAIL COURIER","distress":""}[near]
+		panel(action_rect(),Color("#37796d") if near=="moon" else (Color("#6b3a2c") if near=="distress" else Color("#254f55")))
+		if near=="distress": voyage_view.center(self,voyage_view.t("act"),action_rect(),18,WHITE)
+		else: center_txt(label,action_rect(),18,WHITE)
 		if near=="moon": center_txt("Tap LAND or the planet",Rect2(0,sz.y-177,sz.x,25),13,MINT)
 	elif world.landed.is_empty() and world.position.distance_to(world.site("moon"))<360.0:
 		center_txt("Approach Veyra to land",Rect2(0,sz.y-112,sz.x,36),16,WHITE)

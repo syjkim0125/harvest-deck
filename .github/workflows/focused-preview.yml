@@ -69,7 +69,7 @@ jobs:
         timeout-minutes: 3
         run: |
           set -euo pipefail
-          for t in test_title test_opening test_start_profile test_profile_scene test_world test_landing_input; do
+          for t in test_title test_opening test_start_profile test_profile_scene test_world test_first_voyage test_world_rules test_landing_input; do
             echo "::group::$t"
             timeout 35s godot --headless --script "tests/$t.gd"
             echo "::endgroup::"

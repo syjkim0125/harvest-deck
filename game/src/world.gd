@@ -4,6 +4,15 @@ const SURFACE = preload("res://src/surface.gd")
 var surface := SURFACE.new()
 const CABIN = preload("res://src/cabin.gd")
 const START_PROFILE = preload("res://src/start_profile.gd")
+const FIRST_VOYAGE = preload("res://src/first_voyage.gd")
+## STEP 05 (DEV-024): the first-voyage distress event.
+var voyage := FIRST_VOYAGE.new()
+## Last event the voyage raised this step, for the flight screen to announce.
+var voyage_event := ""
+## D159: shared world rules (heat on ice, lightning on metal) and their last event.
+const WORLD_RULES = preload("res://src/world_rules.gd")
+var rules := WORLD_RULES.new()
+var rules_event := ""
 var cabin := CABIN.new()
 var ship_docked := false
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
@@ -37,12 +46,13 @@ func step(delta: float, steer: Vector2) -> void:
 	var dt := clampf(delta, 0.0, 0.1)
 	time += dt
 	cabin.crew_step(dt,cargo)
+	if rules.controls_locked(): steer=Vector2.ZERO
 	if landed=="moon":
 		surface.step(dt,steer)
 	elif landed=="ship":
 		cabin.step(dt,steer)
 	if landed.is_empty():
-		var f := speed_factor()
+		var f := speed_factor() * voyage.speed_factor()
 		var desired := steer.limit_length() * 235.0 * f
 		velocity = velocity.move_toward(desired, (470.0 if steer.length() > 0.02 else 240.0) * f * dt)
 		position += velocity * dt
@@ -52,6 +62,12 @@ func step(delta: float, steer: Vector2) -> void:
 		for id in discovery_points.within(position,180.0):
 			if not discovered.has(id):
 				discovered.append(id)
+	var rev := rules.step(self, dt, landed.is_empty() and steer.length() > 0.2)
+	if not rev.is_empty():
+		rules_event = rev
+	var ev := voyage.step(self, dt)
+	if not ev.is_empty():
+		voyage_event = ev
 
 ## Agility 5 (Sparrow, also voyages without a profile) keeps the original 235 top speed.
 ## Each agility point is 4% (hypothesis): Lantern 3 = 92%, Mule 2 = 88%, Sparrow + thruster 6 = 104%.
@@ -70,6 +86,7 @@ func site(id: String) -> Vector2:
 		"echo": return BEACON
 		"ruin": return RUIN
 		"trader", "courier": return moving_site(id)
+		"distress": return voyage.hauler
 	return Vector2.ZERO
 
 func moving_site(id: String) -> Vector2:
@@ -86,12 +103,14 @@ func moving_site(id: String) -> Vector2:
 
 func interaction_eligible(id: String) -> bool:
 	if not landed.is_empty(): return false
+	if id=="distress": return voyage.active()
 	if id not in ["port","moon","echo","trader","courier"]: return false
 	if id=="echo" and (collected or not discovered.has("echo")): return false
 	if id=="trader" and contacted: return false
 	return true
 
 func can_interact(id: String) -> bool:
+	if id=="distress": return interaction_eligible(id) and voyage.can_open(position)
 	return interaction_eligible(id) and position.distance_to(site(id)) <= (LAND_RADIUS if id=="moon" else 100.0)
 
 func nearby() -> String:
@@ -99,7 +118,7 @@ func nearby() -> String:
 	if can_interact("moon"): return "moon"
 	var best := 101.0
 	var result := ""
-	for id in ["port","echo","trader","courier"]:
+	for id in ["port","echo","trader","courier","distress"]:
 		if not interaction_eligible(id): continue
 		var d := position.distance_to(site(id))
 		if d <= 100.0 and d < best:
@@ -157,7 +176,7 @@ func launch() -> bool:
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked,"profile":profile}
+	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked,"profile":profile,"voyage":voyage.snapshot(),"rules":rules.snapshot()}
 
 func restore(data: Dictionary) -> bool:
 	if int(data.get("version", 0)) != 1:
@@ -189,4 +208,12 @@ func restore(data: Dictionary) -> bool:
 		var answers: Array = []
 		for a in saved_profile.answers: answers.append(int(a))
 		profile = START_PROFILE.make_profile(answers,saved_profile.main,saved_profile.support,saved_profile.origin,saved_profile.ship,saved_profile.gear,str(saved_profile.get("companion","")))
+	voyage = FIRST_VOYAGE.new()
+	var saved_voyage = data.get("voyage",{})
+	if saved_voyage is Dictionary and not profile.is_empty(): voyage.restore(saved_voyage)
+	voyage_event = ""
+	rules = WORLD_RULES.new()
+	var saved_rules = data.get("rules",{})
+	if saved_rules is Dictionary and not profile.is_empty(): rules.restore(saved_rules)
+	rules_event = ""
 	return true

@@ -23,8 +23,8 @@ with tempfile.TemporaryDirectory() as d:
     opts.name_IDs = ["*"]
     opts.name_legacy = True
     sub = subset.Subsetter(options=opts)
-    text = (ROOT / "src/opening_locale.gd").read_text(encoding="utf-8") + (ROOT / "src/profile_locale.gd").read_text(encoding="utf-8")
-    sub.populate(text=text + "»" + "".join(chr(i) for i in range(32,127)))
+    text = (ROOT / "src/opening_locale.gd").read_text(encoding="utf-8") + (ROOT / "src/profile_locale.gd").read_text(encoding="utf-8") + (ROOT / "src/voyage_locale.gd").read_text(encoding="utf-8")
+    sub.populate(text=text + "»•▸" + "".join(chr(i) for i in range(32,127)))
     sub.subset(f)
     f.save(DEST / "NotoSansKR-Medium.ttf")
 (DEST / "OFL.txt").write_bytes(download("OFL.txt", "1c9f43281b8f216c5461fe9ac729afbade7724e4"))
