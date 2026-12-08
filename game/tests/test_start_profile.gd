@@ -39,6 +39,31 @@ func run() -> void:
 	check(P.ranked_jobs(pil)[0]=="medic" and "pilgrim" in P.hidden_unlocked(pil),"pilgrim needs Q5C with medic first")
 	var not_pil := [3,1,3,0,2]
 	check(P.ranked_jobs(not_pil)[0]!="medic" and not ("pilgrim" in P.hidden_unlocked(not_pil)),"Q5C without medic first is not pilgrim")
+	# Resonant (DEV-017): Q3B + Q4C.
+	check("resonant" in P.hidden_unlocked([0,0,1,2,0]),"resonant needs Q3B and Q4C")
+	check(not ("resonant" in P.hidden_unlocked([0,0,1,0,0])) and not ("resonant" in P.hidden_unlocked([0,0,0,2,0])),"one resonant answer is not enough")
+	var both := P.hidden_unlocked([1,0,1,2,0])
+	check("beastmaster" in both and "resonant" in both,"beastmaster and resonant can both unlock")
+	check(P.make_profile(ex,"resonant","scout","refugee","lantern","scanner").is_empty(),"locked resonant rejected")
+	var res: Dictionary = P.make_profile([0,0,1,2,0],"resonant","medic","frontier","lantern","scanner")
+	check(not res.is_empty() and res.skills.communion==40 and res.skills.medicine==30 and res.skills.survey==15,"resonant trains communion")
+	# Skills (DEV-017): base 10, main +30, support +15, origin jobs +5 each.
+	var sk: Dictionary = P.skills("envoy","scout","refugee")
+	check(sk.negotiation==45 and sk.survey==30 and sk.piloting==10 and sk.combat==10 and sk.engineering==10 and sk.medicine==10 and sk.communion==10,"example skills")
+	check(sk.keys().size()==P.SKILLS.size(),"seven skills")
+	var skills_ok := true
+	for main in P.JOBS + P.HIDDEN:
+		for support in P.JOBS:
+			for origin in P.ORIGINS:
+				var v: Dictionary = P.skills(main,support,origin)
+				var total := 0
+				for k in v:
+					total += v[k]
+					if v[k] < 10 or v[k] > 100:
+						skills_ok = false
+				if total != 125:
+					skills_ok = false
+	check(skills_ok,"every profile's skills stay in 10..100 and total 125")
 	# Every answer combination yields a complete, distinct recommendation.
 	var all_ok := true
 	for code in range(1024):
@@ -58,6 +83,7 @@ func run() -> void:
 	var prof: Dictionary = P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster")
 	check(not prof.is_empty() and prof.stats==[6,2,2,3] and not prof.accepted_recommendation,"manual edits allowed; thruster adds agility")
 	check(P.valid_profile(JSON.parse_string(JSON.stringify(prof))),"profile survives JSON round trip")
+	check(prof.skills.piloting==45 and prof.skills.engineering==25 and prof.skills.combat==15,"profile carries skills from its choices")
 	check(not P.valid_profile({"version":1,"answers":[0,0],"main":"pilot"}),"incomplete profile rejected")
 	check(P.ship_stats("lantern","scanner")==[3,3,3,6] and P.ship_stats("mule","turret")==[2,5,5,2],"gear stat effects")
 	print("START PROFILE %d failures" % failures)

@@ -76,7 +76,26 @@ func run() -> void:
 	for a in [3,1,0,2,0]:
 		plain._answer(a)
 	check(plain._hidden_offer()=="","no hidden offer without its answers")
+	var bars := plain.find_children("*","ProgressBar",true,false)
+	check(bars.size()==7 and int(bars[5].value)==45,"summary shows seven skill bars")
+	check(plain.bg.color==plain.SHEET and not plain.top_left.visible,"summary uses the profile sheet layout")
+	plain._open_picker("main")
+	plain._pick("pilot")
+	bars = plain.find_children("*","ProgressBar",true,false)
+	check(int(bars[0].value)==40 and int(bars[5].value)==15,"changing class updates the bars")
+	plain._back()
+	plain._back()
+	check(plain.screen=="question" and plain.q==0,"restart from the sheet returns to question 1")
 	plain.queue_free()
+	var two = SCENE.instantiate()
+	two.test_mode = true
+	root.add_child(two)
+	for a in [1,0,1,2,0]:
+		two._answer(a)
+	check(two._hidden_offers()==["beastmaster","resonant"],"two hidden paths offered together")
+	two._take_hidden("resonant")
+	check(two.choice.main=="resonant" and two._hidden_offers().is_empty(),"resonant can be taken")
+	two.queue_free()
 	# Touch: emulate_mouse_from_touch is off, so a tap must reach the button through the scene itself.
 	var touch = SCENE.instantiate()
 	touch.test_mode = true

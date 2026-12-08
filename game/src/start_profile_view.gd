@@ -15,6 +15,15 @@ const TEAL := Color("#5fb3a9")
 const BRICK := Color("#e0704f")
 const MUTE := Color("#a9b0c2")
 const ART_TINT := [Color("#2a3a5c"),Color("#5a3a2c"),Color("#2f5a4a"),Color("#4a4030"),Color("#3d2a5c")]
+## Captain profile palette (DEV-017), taken from the user's D110 reference layout.
+const SHEET := Color("#1c1c1e")
+const SHEET_LINE := Color("#38383a")
+const SHEET_INK := Color("#f2f2f2")
+const SHEET_MUTE := Color("#8e8e93")
+const SAGE := Color("#7e9d93")
+const TRACK := Color("#2c2c2e")
+const SLOT := Color("#2a2a2d")
+const ROLE_TINT := [Color("#3a2c34"),Color("#26363a"),Color("#2c3142")]
 
 var approved_save_hash := ""
 var test_mode := false
@@ -32,6 +41,9 @@ var launched_profile := {}
 var message := ""
 var ui_font: Font
 var styles := STYLE_CACHE.new()
+var bg: ColorRect
+var top_bar: HBoxContainer
+var last_wide := false
 var top_left: Button
 var top_right: Label
 var scroll: ScrollContainer
@@ -67,7 +79,7 @@ func t(key: String) -> String:
 
 # ---------- structure ----------
 func _build() -> void:
-	var bg := ColorRect.new()
+	bg = ColorRect.new()
 	bg.color = NIGHT
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
@@ -83,6 +95,7 @@ func _build() -> void:
 	column.add_theme_constant_override("separation",10)
 	margin.add_child(column)
 	var bar := HBoxContainer.new()
+	top_bar = bar
 	column.add_child(bar)
 	top_left = _flat_button("")
 	top_left.pressed.connect(_back)
@@ -96,6 +109,7 @@ func _build() -> void:
 	scroll = ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_NEVER
 	column.add_child(scroll)
 	body = VBoxContainer.new()
 	body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -195,6 +209,9 @@ func _clear() -> void:
 # ---------- screens ----------
 func _render() -> void:
 	_clear()
+	bg.color = SHEET if screen == "summary" else NIGHT
+	top_bar.visible = screen != "summary"
+	last_wide = _wide()
 	match screen:
 		"question": _render_question()
 		"summary": _render_summary()
@@ -220,43 +237,241 @@ func _render_question() -> void:
 func _job_lines(job: String) -> Array:
 	return [t("row_"+P.ROW[job]) + " · " + t("combat") + ": " + t(job+"_c"), t("field") + ": " + t(job+"_f")]
 
+func _wide() -> bool:
+	return size.x > 0.0 and size.x > size.y * 1.12
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_RESIZED and body != null and screen == "summary" and _wide() != last_wide:
+		_render()
+
+func _bold(node: Label) -> Label:
+	node.add_theme_constant_override("outline_size",1)
+	node.add_theme_color_override("font_outline_color",node.get_theme_color("font_color"))
+	return node
+
+func _divider() -> ColorRect:
+	var line := ColorRect.new()
+	line.color = SHEET_LINE
+	line.custom_minimum_size = Vector2(0,1)
+	line.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	return line
+
+func _rounded(color: Color, radius: int) -> StyleBoxFlat:
+	var s := StyleBoxFlat.new()
+	s.bg_color = color
+	s.set_corner_radius_all(radius)
+	return s
+
+## Artwork slot: shows res://art/profile/<name>.webp when present, otherwise a quiet tinted panel.
+## Images from the reference capture are third-party art and are never used here.
+func _slot(path: String, tint: Color, min_size: Vector2, glyph: String = "") -> Panel:
+	var panel := Panel.new()
+	panel.custom_minimum_size = min_size
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	panel.clip_children = CanvasItem.CLIP_CHILDREN_AND_DRAW
+	panel.add_theme_stylebox_override("panel",_rounded(tint,14))
+	if ResourceLoader.exists(path):
+		var tex := TextureRect.new()
+		tex.texture = load(path)
+		tex.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		tex.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		panel.add_child(tex)
+		tex.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	elif not glyph.is_empty():
+		var mark := _label(glyph,44,Color("#5a5a60"))
+		mark.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		mark.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		panel.add_child(mark)
+		mark.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	return panel
+
+## One tappable profile line (label, value, suggestion tag); a transparent button on top opens its picker.
+func _field_button(field: String, value: String, rec_value: String) -> MarginContainer:
+	var row := MarginContainer.new()
+	row.custom_minimum_size = Vector2(0,58)
+	row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var box := VBoxContainer.new()
+	box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	box.alignment = BoxContainer.ALIGNMENT_CENTER
+	box.add_theme_constant_override("separation",0)
+	row.add_child(box)
+	var top := HBoxContainer.new()
+	top.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	top.add_child(_label(t(field),14,SHEET_MUTE))
+	var change := _label(t("change"),13,SAGE)
+	change.autowrap_mode = TextServer.AUTOWRAP_OFF
+	change.size_flags_horizontal = Control.SIZE_SHRINK_END
+	top.add_child(change)
+	box.add_child(top)
+	var line := HBoxContainer.new()
+	line.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	line.add_theme_constant_override("separation",6)
+	var val := _bold(_label(t(value),21,SHEET_INK))
+	val.autowrap_mode = TextServer.AUTOWRAP_OFF
+	val.size_flags_horizontal = Control.SIZE_FILL
+	line.add_child(val)
+	var tag := _label(t("recommended") if value == rec_value else "",12,UI.GOLD)
+	tag.vertical_alignment = VERTICAL_ALIGNMENT_BOTTOM
+	line.add_child(tag)
+	box.add_child(line)
+	var b := Button.new()
+	b.flat = true
+	b.focus_mode = Control.FOCUS_NONE
+	b.add_theme_stylebox_override("normal",StyleBoxEmpty.new())
+	b.add_theme_stylebox_override("hover",_rounded(Color(1,1,1,0.04),8))
+	b.add_theme_stylebox_override("pressed",_rounded(Color(1,1,1,0.08),8))
+	b.pressed.connect(_open_picker.bind(field))
+	row.add_child(b)
+	return row
+
+func _sheet_button(text: String, strong: bool) -> Button:
+	var b := Button.new()
+	b.text = text
+	b.focus_mode = Control.FOCUS_NONE
+	b.custom_minimum_size = Vector2(0,UI.MIN_TOUCH)
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	b.add_theme_font_override("font",ui_font)
+	b.add_theme_font_size_override("font_size",15)
+	var fill := SAGE if strong else Color("#323236")
+	for state in ["normal","hover","pressed"]:
+		b.add_theme_stylebox_override(state,_rounded(fill.lightened(0.0 if state == "normal" else (0.08 if state == "hover" else 0.16)),10))
+	for state in ["font_color","font_hover_color","font_pressed_color","font_focus_color","font_hover_pressed_color"]:
+		b.add_theme_color_override(state,SHEET if strong else SHEET_INK)
+	return b
+
+func _skill_bars() -> VBoxContainer:
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation",12)
+	var values := P.skills(choice.main,choice.support,choice.origin)
+	var name_w := 0.0
+	for k in P.SKILLS:
+		name_w = maxf(name_w,ui_font.get_string_size(t(k),HORIZONTAL_ALIGNMENT_LEFT,-1,16).x)
+	for k in P.SKILLS:
+		var row := HBoxContainer.new()
+		row.add_theme_constant_override("separation",14)
+		var name_label := _label(t(k),16,SHEET_INK)
+		name_label.size_flags_horizontal = Control.SIZE_FILL
+		name_label.autowrap_mode = TextServer.AUTOWRAP_OFF
+		name_label.custom_minimum_size = Vector2(ceilf(name_w)+4,0)
+		row.add_child(name_label)
+		var bar := ProgressBar.new()
+		bar.max_value = 100
+		bar.value = values[k]
+		bar.show_percentage = false
+		bar.custom_minimum_size = Vector2(0,10)
+		bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		bar.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		bar.add_theme_stylebox_override("background",_rounded(TRACK,5))
+		bar.add_theme_stylebox_override("fill",_rounded(SAGE,5))
+		row.add_child(bar)
+		var num := _label(str(values[k]),17,SHEET_MUTE)
+		num.size_flags_horizontal = Control.SIZE_FILL
+		num.custom_minimum_size = Vector2(34,0)
+		num.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		row.add_child(num)
+		box.add_child(row)
+	return box
+
+func _role_cards(art_h: float) -> HBoxContainer:
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation",10)
+	var roles := [
+		[t("role_c"),t(choice.main+"_c"),"res://art/profile/role-%s-c.webp" % choice.main],
+		[t("role_f"),t(choice.main+"_f"),"res://art/profile/role-%s-f.webp" % choice.main],
+		[t("role_s") % t(choice.support),t(choice.support+"_c"),"res://art/profile/role-%s-c.webp" % choice.support],
+	]
+	for i in range(roles.size()):
+		var card := VBoxContainer.new()
+		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		card.add_theme_constant_override("separation",6)
+		card.add_child(_slot(roles[i][2],ROLE_TINT[i],Vector2(0,art_h)))
+		var title_label := _label(roles[i][0],15,SHEET_INK)
+		title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		card.add_child(title_label)
+		var desc := _label(roles[i][1],12,SHEET_MUTE)
+		desc.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		card.add_child(desc)
+		row.add_child(card)
+	return row
+
 func _render_summary() -> void:
 	var rec := P.recommend(answers)
-	top_left.text = t("restart")
-	top_left.visible = true
-	top_right.text = t("profile_title")
-	_summary_row("main",choice.main,rec.main,_job_lines(choice.main))
-	_summary_row("support",choice.support,rec.support,[t(choice.support+"_c")])
-	_summary_row("origin",choice.origin,rec.origin,[t(choice.origin+"_s"),t("contact")+": "+t(choice.origin+"_k")+" · "+t(choice.origin+"_b")])
-	var offer := _hidden_offer()
-	if not offer.is_empty():
-		var take := _button(t("hidden_take"),"selected")
-		take.pressed.connect(_take_hidden.bind(offer))
-		var keep := _button(t("hidden_keep"))
-		keep.pressed.connect(_keep_hidden)
-		var row := HBoxContainer.new()
-		row.add_theme_constant_override("separation",8)
-		row.add_child(take)
-		row.add_child(keep)
-		body.add_child(_card([_label(t("hidden_found") % t(offer),17,UI.GOLD),_label(_job_lines(offer)[0],14,MUTE),row],BRICK))
+	var wide := _wide()
+	top_left.visible = false
+	top_right.text = ""
+	var head := HBoxContainer.new()
+	head.add_child(_bold(_label(t("profile_title"),30 if wide else 26,SHEET_INK)))
+	var restart := _flat_button(t("restart"))
+	for state in ["font_color","font_hover_color","font_pressed_color","font_focus_color"]:
+		restart.add_theme_color_override(state,SHEET_MUTE)
+	restart.pressed.connect(_back)
+	head.add_child(restart)
+	body.add_child(head)
+	var left := body
+	var right := body
+	if wide:
+		var cols := HBoxContainer.new()
+		cols.add_theme_constant_override("separation",40)
+		left = VBoxContainer.new()
+		right = VBoxContainer.new()
+		for col in [left,right]:
+			col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			col.add_theme_constant_override("separation",12)
+			cols.add_child(col)
+		body.add_child(cols)
+	var top := HBoxContainer.new()
+	top.add_theme_constant_override("separation",16)
+	var portrait := _slot("res://art/profile/job-%s.webp" % choice.main,SLOT,Vector2(190,252) if wide else Vector2(140,188),t(choice.main).left(1))
+	portrait.size_flags_horizontal = Control.SIZE_FILL
+	top.add_child(portrait)
+	var fields := VBoxContainer.new()
+	fields.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	fields.alignment = BoxContainer.ALIGNMENT_CENTER
+	fields.add_theme_constant_override("separation",2)
+	for field in ["main","support","origin"]:
+		fields.add_child(_field_button(field,choice[field],rec[field]))
+	top.add_child(fields)
+	left.add_child(top)
+	left.add_child(_label(t(choice.origin+"_s") + " · " + t("contact") + " " + t(choice.origin+"_k") + " · " + t(choice.origin+"_b"),13,SHEET_MUTE))
 	if choice.main == rec.main and not t(choice.main+"_w").is_empty():
-		body.add_child(_label(t(choice.main+"_w"),14,TEAL))
-	body.add_child(_label(t("note"),13,MUTE))
+		left.add_child(_label(t(choice.main+"_w"),14,SAGE))
+	for offer in _hidden_offers():
+		var take := _sheet_button(t("hidden_take"),true)
+		take.pressed.connect(_take_hidden.bind(offer))
+		var keep := _sheet_button(t("hidden_keep"),false)
+		keep.pressed.connect(_keep_hidden)
+		var pair := HBoxContainer.new()
+		pair.add_theme_constant_override("separation",8)
+		pair.add_child(take)
+		pair.add_child(keep)
+		var card := _card([_label(t("hidden_found") % t(offer),17,UI.GOLD),_label(_job_lines(offer)[0],14,SHEET_MUTE),pair],UI.GOLD)
+		var panel := _rounded(Color("#26262a"),12)
+		panel.border_color = UI.GOLD.darkened(0.25)
+		panel.set_border_width_all(1)
+		panel.set_content_margin_all(12)
+		card.add_theme_stylebox_override("panel",panel)
+		left.add_child(card)
+	if not wide:
+		body.add_child(_divider())
+	right.add_child(_label(t("skills"),13,SHEET_MUTE))
+	right.add_child(_skill_bars())
+	right.add_child(_divider())
+	right.add_child(_label(t("roles"),13,SHEET_MUTE))
+	right.add_child(_role_cards(170.0 if wide else 150.0))
+	(left if wide else body).add_child(_label(t("note"),12,SHEET_MUTE))
 	var go := _button(t("confirm_profile"),"primary")
+	for state in ["normal","hover","pressed"]:
+		var st := _rounded(SAGE if state == "normal" else SAGE.lightened(0.08 if state == "hover" else 0.16),12)
+		st.content_margin_top = 10
+		st.content_margin_bottom = 10
+		go.add_theme_stylebox_override(state,st)
+	for state in ["font_color","font_hover_color","font_pressed_color","font_focus_color","font_hover_pressed_color"]:
+		go.add_theme_color_override(state,SHEET)
 	go.pressed.connect(_to_ship)
 	footer.add_child(go)
-
-func _summary_row(field: String, value: String, rec_value: String, lines: Array) -> void:
-	var head := HBoxContainer.new()
-	var title_label := _label(t(field) + " · " + t(value) + ("  (" + t("recommended") + ")" if value == rec_value else ""),17,UI.IVORY)
-	head.add_child(title_label)
-	var change := _flat_button(t("change"))
-	change.pressed.connect(_open_picker.bind(field))
-	head.add_child(change)
-	var parts: Array = [head]
-	for line in lines:
-		parts.append(_label(line,14,MUTE))
-	body.add_child(_card(parts))
 
 func _picker_options() -> Array:
 	match picking:
@@ -332,10 +547,13 @@ func _answer(option: int) -> void:
 		screen = "summary"
 	_render()
 
-func _hidden_offer() -> String:
+func _hidden_offers() -> Array:
 	if hidden_dismissed or choice.main in P.HIDDEN:
-		return ""
-	var found := P.hidden_unlocked(answers)
+		return []
+	return P.hidden_unlocked(answers)
+
+func _hidden_offer() -> String:
+	var found := _hidden_offers()
 	return found[0] if not found.is_empty() else ""
 
 func _take_hidden(job: String) -> void:
