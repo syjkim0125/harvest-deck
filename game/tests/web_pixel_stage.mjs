@@ -64,11 +64,14 @@ for(const c of cases){
   await page.waitForTimeout(1400);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   await state('profile:companion:');
-  await page.waitForTimeout(700);
+  await page.waitForTimeout(2800);
   const cpReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
   const cp=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-companion.png`,scale:'device'})),cpReport);
   const card=cases.indexOf(c)%2===0?1:0;
-  await tap(card);await page.waitForTimeout(900);await tap(card);
+  await tap(card);await page.waitForTimeout(1000);
+  const holoReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
+  const holo=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-hologram.png`,scale:'device'})),holoReport);
+  await tap(-1);
   let meet={blocks:0,bad:0,skipped:0};
   if(card===0){
     await state('profile:meet:');
@@ -79,10 +82,10 @@ for(const c of cases){
   }
   await state('profile:ship:');
   const expectK=Math.max(1,Math.floor(Math.min(c.width*c.dpr/240,c.height*c.dpr/427)));
-  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&cp.bad===0&&meet.bad===0&&q.coverage>0.95&&report.k===expectK&&q.skipped>0&&q.skipped<(q.blocks+q.skipped)*0.35&&rec.skipped===0;
+  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&cp.bad===0&&holo.bad===0&&meet.bad===0&&q.coverage>0.95&&report.k===expectK&&q.skipped>0&&q.skipped<(q.blocks+q.skipped)*0.35&&rec.skipped===0;
   if(!ok)failed++;
-  results.push({...c,report,question:q,record:rec,companion:cp,meet,errors});
-  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} smooth=${q.skipped} record uneven=${rec.bad}/${rec.blocks} companion uneven=${cp.bad}/${cp.blocks}${card===0?` meet uneven=${meet.bad}/${meet.blocks}`:''} card${card}->ship`);
+  results.push({...c,report,question:q,record:rec,companion:cp,hologram:holo,meet,errors});
+  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} smooth=${q.skipped} record uneven=${rec.bad}/${rec.blocks} companion uneven=${cp.bad}/${cp.blocks} hologram uneven=${holo.bad}/${holo.blocks}${card===0?` meet uneven=${meet.bad}/${meet.blocks}`:''} card${card}->ship`);
   await ctx.close();
 }
 await browser.close();

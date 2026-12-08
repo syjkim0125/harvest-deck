@@ -35,11 +35,11 @@ async function passProfile(page,state,shot){
   await page.waitForTimeout(1000);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
   await holdTarget(-1,1400);
-  // DEV-023: the first companion. Card 1 is on screen at the start: tap to select, tap again to sign on.
+  // DEV-025: the view starts on the clerk and slides to the cards; a card slides to the hologram; "sign on" is last.
   await state('profile:companion:');
-  await page.waitForTimeout(700);
+  await page.waitForTimeout(2800);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-companion.png'});
-  await tapTarget(1);await page.waitForTimeout(900);await tapTarget(1);
+  await tapTarget(1);await page.waitForTimeout(1000);await tapTarget(-1);
   await state('profile:ship:');
   await page.waitForTimeout(150);
   await tapTarget(3);

@@ -116,7 +116,14 @@ func run() -> void:
 	var with_cp: Dictionary = P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp3")
 	check(with_cp.get("companion")=="cp3" and P.valid_profile(JSON.parse_string(JSON.stringify(with_cp))),"companion survives JSON round trip")
 	check(P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp9").is_empty(),"unknown companion rejected")
-	check(P.COMPANIONS.size()==5 and P.COMPANIONS.all(func(c): return P.COMPANION_ROLE.has(c) and P.JOBS.has(P.COMPANION_ROLE[c])),"five companions, each standing for a general class")
+	check(P.COMPANIONS.size()==5 and P.COMPANIONS.all(func(c): return P.COMPANION_JOBS[c].size()==2 and P.COMPANION_JOBS[c].all(func(j): return P.JOBS.has(j))),"five companions, each offering two general classes (DEV-025)")
+	var sets := {}
+	for c in P.COMPANIONS:
+		sets[str(P.COMPANION_JOBS[c])] = true
+	check(sets.size()==5,"no two companions offer the same classes")
+	var with_job := P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp3","envoy")
+	check(with_job.get("companion_job")=="envoy" and P.valid_profile(JSON.parse_string(JSON.stringify(with_job))),"companion class saved and survives JSON round trip")
+	check(P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp3","pilot").is_empty() and P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","","medic").is_empty(),"a class the companion does not offer, or a class without a companion, is rejected")
 	check(P.ship_stats("lantern","scanner")==[3,3,3,6] and P.ship_stats("mule","turret")==[2,5,5,2],"gear stat effects")
 	print("START PROFILE %d failures" % failures)
 	quit(1 if failures else 0)

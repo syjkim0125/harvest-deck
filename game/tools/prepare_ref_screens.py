@@ -205,6 +205,21 @@ def main():
     cards = [(325, 452, 464, 579), (460, 455, 574, 573), (585, 455, 700, 573), (710, 455, 821, 573), (831, 455, 945, 573)]
     c_extra = {"card%d" % i: c for i, c in enumerate(cards)}
     c_extra.update({"prev": (285, 500, 310, 540), "next": (960, 500, 990, 540)})
+    # DEV-025 hologram job picker: the panel covering the silhouette, the area where a swipe changes the class, and the
+    # ring's stations (icon + disc for taps, disc for the light) for the classes that have an icon in the picture:
+    # drone = scout, radio = pilot, wrench = engineer, medkit = medic, coins = envoy. The vanguard has no icon there,
+    # so the game draws a disc and shield in the ring's gap between the medkit and the coins (st_vanguard). The book
+    # and the crystal stay free for companion-only classes (later).
+    c_extra.update({"holo": (546, 90, 736, 294), "holozone": (380, 40, 905, 445),
+                    "st_scout": (442, 84, 522, 154), "d_scout": (447, 136, 520, 152),
+                    "st_pilot": (778, 84, 870, 172), "d_pilot": (780, 143, 862, 170),
+                    "st_engineer": (388, 168, 468, 226), "d_engineer": (390, 198, 465, 225),
+                    "st_medic": (450, 243, 539, 302), "d_medic": (452, 266, 537, 300),
+                    "st_envoy": (588, 295, 674, 344), "d_envoy": (590, 318, 672, 342),
+                    "st_vanguard": (534, 296, 588, 345), "d_vanguard": (536, 326, 586, 343)})
+    # The clerk at the desk (DEV-025 idle, stage 1): head and shoulders that breathe (above where her elbow meets the
+    # desk), the sleeping cat's back, and the top of her mug for steam.
+    c_extra.update({"breath": (55, 200, 250, 368), "cat": (8, 395, 128, 428), "steam": (268, 398, 284, 401)})
     im, spec = build("ref3.png", "c", {}, {}, c_extra)
     # the second card's own border colour: the lightest pixel across its left edge, right of the first card's frame
     yy = round(514 * MASTER_H / MEASURE_H)
