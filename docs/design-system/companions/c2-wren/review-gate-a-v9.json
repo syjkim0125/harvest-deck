@@ -1,0 +1,149 @@
+{
+  "task_id": "WREN-A-V9 (DEV-024 companion c2, Gate A silhouette, quarter-view direction)",
+  "target": "c2 Wren (provisional), one standing pose, quarter-view (top-down 3/4) facing down-right, black silhouette only, for planet exploration.",
+  "gate": "A",
+  "revision": "283d2cb23007aeda4641d8fed3fb382a14e90f22",
+  "read_files": [
+    "AGENTS.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/planning/SESSION_RESUME.md",
+    "docs/DEV_EXECUTION_CONTRACT.md",
+    "docs/design-system/DESIGN_SYSTEM.md",
+    "docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md",
+    "docs/ART_DIRECTION.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/PIXEL_RESEARCH_ARCHIVE.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/PIXEL_FACE_READABILITY.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/design-system/VISUAL_ARCHIVE_INDEX.md",
+    "docs/design-system/starter/CHAR-01.md",
+    "docs/design-system/starter/char01-v07/README.md",
+    "docs/design-system/character-review/review-template.json",
+    "docs/design-system/character-review/validate-review.mjs",
+    "docs/design-system/visuals/crew-pet-ship-concepts/README.md",
+    "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png",
+    "docs/design-system/visuals/bg-direction/refs/ref4.png",
+    "user upload IMG_6726.jpeg (sha256 0bff0ffd6e35a6849f681f3ae045ca7361d71f4a00a9ce6a21d58a4b28119d1e)",
+    "user upload IMG_6725.jpeg (sha256 db413d932d2cd59176319fb61ff6a141bc20cbac7deac30f6a49b8825c38a756)",
+    "user upload IMG_6684.gif (sha256 718e76f09ca3ac94a028c5be72f872f11186115cbfd1cd89ef7417df4733f04a)"
+  ],
+  "approved_reference": {
+    "locator": "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png (user-provided concept sheet, DEV-024; REFERENCE art, not an approved SD/identity sheet; the sheet's own SD chibi row, first standing chibi, sheet box x34-126 y1122-1263, is used as the SD stand-in)",
+    "sha256": "ced992d1e6a1415a9b3533fd6e8eb9559d5d07ed5e14cfe238764471b2ba581e"
+  },
+  "target_record": "docs/design-system/companions/c2-wren/README.md",
+  "intent": "Exploration-camera standing pose: big white mop of swept-back hair with a cowlick, goggle lens domes on top-front, backpack peeking over the far shoulder, puffy near sleeve, cargo pants, chunky boots, near boot one row lower than the far boot.",
+  "latest_feedback": "2026-12-08 user, on V5 delivery: '내가 레퍼런스로 줄 이미지들을 줄게. 앞의 2개 이미지같은 스타일이 좋고, 3번 째 gif인지 저게 행성탐사할 때의 내가 생각한 쿼터뷰(?)랑 원하는 픽셀 느낌이야'. Three user-provided images (sha256 0bff0ffd..., db413d93..., 718e76f0...), kept out of the public repo. Measured by eye: refs 1-2 side view, about 40 px tall and about 4 heads; ref 3 quarter view, about 50 px tall and about 2.8 heads. V5 (2.2 heads, side 3/4) does not match either. No explicit approve/reject quote on V5.",
+  "target_record_note": "see README for method change, critique log and open questions",
+  "method": "Editable ASCII pixel grid (each character = one pixel) edited by hand, rendered after every edit to an 8x grid board beside the reference at equal display height with manually-read landmark lines (reference ratios dashed over the candidate). No pixel editor (Aseprite/LibreSprite/Pixelorama) is installed in this container; the ASCII grid is the reviewable pixel-editing surface. render.py copies '#' cells only; no auto downsample, trace, threshold, outline extraction or AI raster. v1, v2 and v6 grids were first laid out from hand-chosen per-row spans, then all later changes were made as row edits on the grid.",
+  "change_hypothesis": "Keep the V5 method (hand-edited ASCII grid, landmark ratio lines at equal display height, one-sentence defect per iteration, preserved before/after) but take the proportion and camera from the user's exploration reference (about 2.8 heads, quarter view) instead of the concept-sheet chibi (2.2 heads). Identity (hair, goggles, pack, boots) still comes from the Wren concept sheet. 36x52 canvas, 48 px figure: hypothesis only.",
+  "rules": [
+    "M01",
+    "M02",
+    "M03",
+    "M05",
+    "M06",
+    "M12",
+    "M13",
+    "M15",
+    "S03",
+    "S04",
+    "S08",
+    "S10",
+    "O05"
+  ],
+  "prior_approvals": {},
+  "dev_authorization": "",
+  "artifact_sha256": "325f845fd32f154213314457e20967cbb6d0718dbf2d6375eaa386a0019d5e39",
+  "evidence": {
+    "native": {
+      "locator": "docs/design-system/companions/c2-wren/native/wren-a-v9.png",
+      "sha256": "325f845fd32f154213314457e20967cbb6d0718dbf2d6375eaa386a0019d5e39"
+    },
+    "board": {
+      "locator": "docs/design-system/companions/c2-wren/boards/board-v9.png",
+      "sha256": "6e6bae3047976c11b3fa8da7682b8569321766e492c50e0d6a2c8dced451d14f"
+    },
+    "history": {
+      "locator": "docs/design-system/companions/c2-wren/boards/history-v6-v9.png",
+      "sha256": "1fbeb4b9c6c1231bcfd803e56fafa3d6362d2321c3421e8bd26b674f0150d5b8"
+    },
+    "map": {
+      "locator": "docs/design-system/companions/c2-wren/wren-a-v9.txt",
+      "sha256": "c004af3004558543deb945ae55da0675057c3ed5c69a6b181cdcbc943e685ee3"
+    },
+    "style_ref": {
+      "locator": "user upload IMG_6684.gif (not in repo; ratios in style-ratios-ref3.json)",
+      "sha256": "718e76f09ca3ac94a028c5be72f872f11186115cbfd1cd89ef7417df4733f04a"
+    }
+  },
+  "checks": {
+    "landmarks": {
+      "status": "PASS",
+      "observation": "Board-v9 panel B: candidate rows top 2, chin 19, shoulder 21, hand 32, crotch 36, ground 49 fall within about 1 px of the ratio lines read from the user's exploration reference (chin 0.36, shoulder 0.40, hand 0.68, crotch 0.70).",
+      "evidence": [
+        "board",
+        "style_ref"
+      ]
+    },
+    "proportion": {
+      "status": "PASS",
+      "observation": "Head 18 of 48 rows (37.5%, about 2.7 heads) vs reference about 36%. Head 27 px wide incl. hair vs body 22 px incl. pack; Wren's hair is bigger than the reference character's, as on the concept sheet.",
+      "evidence": [
+        "board",
+        "style_ref"
+      ]
+    },
+    "direction_weight": {
+      "status": "PASS",
+      "observation": "Down-right facing is carried by the near (right) sleeve being puffier and in front, the pack peeking over the far (left) shoulder, goggle domes on the front-right of the head, and the near boot planted one row lower (49) than the far boot (48) for depth. Weak point: the torso still reads close to front-on; the turn is subtle.",
+      "evidence": [
+        "board",
+        "native"
+      ]
+    },
+    "contour_rhythm": {
+      "status": "PASS",
+      "observation": "One 4-connected shape, 834 px, alpha 0/255, no one-neighbour cells. The V7 knee pinch was removed in V8. Remaining straight runs: pack back edge x=7 rows 22-32 and the leg columns rows 36-41 (kept simple; flagged).",
+      "evidence": [
+        "board",
+        "map"
+      ]
+    },
+    "identity_silhouette": {
+      "status": "PASS",
+      "observation": "At 1x-4x on light, green and dark grounds: spiky white-mop head with cowlick, two round domes on top-front, backpack, arm slit, chunky boots. Same caveat as V5: goggles read only as round bumps and the scarf is not visible in pure silhouette, so both need Gate B colour.",
+      "evidence": [
+        "board",
+        "history"
+      ]
+    },
+    "native_comparison": {
+      "status": "PASS",
+      "observation": "Board-v9 panel D: native 1x/2x/3x/4x nearest on light (236,228,210), green (60,110,90) and dark (28,24,44) grounds. At 1x (48 px) hair mass, pack and boots separate. Not tested in an actual exploration scene or game camera (J NOT_RUN).",
+      "evidence": [
+        "board",
+        "native"
+      ]
+    }
+  },
+  "reviewer": "Claude (producing session) — SELF review; no independent review session was run",
+  "review_mode": "SELF",
+  "review_summary": "Quarter-view restart after user style refs. v6: proportion lines match but hair is a burst of thin spikes, flat T shoulders, stilt legs. v7: fewer, larger hair clusters and puffier pants, but a pinched-knee kink. v8: notch separating pack from shoulder, knee kink removed. v9: puffy near sleeve and slight jacket flare for the quarter turn. Self-judged Gate A PASS candidate with stated weaknesses (subtle turn, goggles/scarf need colour). Not visual acceptance.",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}
