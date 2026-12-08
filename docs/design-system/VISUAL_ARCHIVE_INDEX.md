@@ -8,6 +8,7 @@
 | DEV-019 | [정수/비정수 배율 비교](visuals/dev-019/pixel-mock/scale-compare.png) | GitHub | REPO_VERIFIED | 깨짐 원인 근거 |
 | DEV-019 | [pixelfx·sprite-stacking 시험 출력](visuals/dev-019/tool-trials/) | GitHub | REPO_VERIFIED, MIT 도구 출력 | 연구, 채택 미승인 |
 | DEV-019 | Probably Stolen Steam 스크린샷 6장 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 검토 페이지만, 저장소 미보관 |
+| DEV-019 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-019/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 시각 확인 전 |
 | DEV-020 | [설계 페이지 원문 + quizsim.py](visuals/dev-020/) | GitHub | REPO_VERIFIED | 규칙 방향 승인 근거 |
 
 ## 우주 배달원 원화 · 2026-12-03

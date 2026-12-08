@@ -3,6 +3,11 @@ extends RefCounted
 ## The opening font subset is built from this file too (tools/prepare_opening_font.py).
 
 const KO := {
+	"px_register":"선장 등록", "px_progress":"질문 %d / %d", "px_prev":"◀ 이전", "px_rx":"수신: %s",
+	"px_pick":"답을 하나 고르세요", "px_again":"한 번 더 누르면 확정", "px_registry":"선장 등록부", "px_portrait":"초상",
+	"px_name":"성명", "px_no_name":"이름 없음", "px_main":"주 직업", "px_support":"보조", "px_origin":"출신",
+	"px_reviewing":"심사 중…", "px_pending":"심사 대기", "px_sign_line":"서명:", "px_again_short":"다시 답하기",
+	"px_hold_sign":"길게 눌러 서명", "px_signed":"서명 완료",
 	"progress":"%d / %d", "back":"← 뒤로", "restart":"← 다시 답하기", "to_profile":"← 프로필",
 	"profile_title":"선장 프로필", "main":"주 직업", "support":"보조 전문화", "origin":"출신",
 	"change":"변경", "recommended":"추천", "confirm_profile":"이 프로필로 · 함선 고르기",
@@ -51,6 +56,11 @@ const KO := {
 }
 
 const EN := {
+	"px_register":"REGISTRY", "px_progress":"Q %d / %d", "px_prev":"◀ Back", "px_rx":"RX: %s",
+	"px_pick":"Choose one answer", "px_again":"Tap again to confirm", "px_registry":"Captain registry", "px_portrait":"Portrait",
+	"px_name":"Name", "px_no_name":"Unnamed", "px_main":"Class", "px_support":"Spec", "px_origin":"Origin",
+	"px_reviewing":"Reviewing…", "px_pending":"Pending", "px_sign_line":"Sign:", "px_again_short":"Redo",
+	"px_hold_sign":"Hold to sign", "px_signed":"Signed",
 	"progress":"%d / %d", "back":"← Back", "restart":"← Answer again", "to_profile":"← Profile",
 	"profile_title":"Captain profile", "main":"Main class", "support":"Specialization", "origin":"Origin",
 	"change":"Change", "recommended":"Suggested", "confirm_profile":"Use this profile · Choose a ship",

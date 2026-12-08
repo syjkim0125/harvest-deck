@@ -56,6 +56,7 @@ jobs:
           sha256sum -c art/opening/SHA256SUMS
           python3 -m pip install --break-system-packages Pillow==11.3.0 fonttools
           python3 tools/prepare_opening_font.py
+          python3 tools/prepare_pixel_font.py
       - name: Detect duplicate top-level GDScript methods
         run: python3 tools/check_gdscript_methods.py
       - name: Import (bounded)
@@ -117,10 +118,12 @@ jobs:
           # Keep both independent diagnostics even when one suite fails.
           title_status=0
           opening_status=0
+          pixel_status=0
           node tests/web_title_hq.mjs || title_status=$?
           node tests/web_opening.mjs || opening_status=$?
-          echo "title=$title_status opening=$opening_status"
-          test "$title_status" -eq 0 && test "$opening_status" -eq 0
+          node tests/web_pixel_stage.mjs || pixel_status=$?
+          echo "title=$title_status opening=$opening_status pixel=$pixel_status"
+          test "$title_status" -eq 0 && test "$opening_status" -eq 0 && test "$pixel_status" -eq 0
       - name: Restore last green performance baseline
         uses: actions/cache/restore@v4
         with:
@@ -161,5 +164,6 @@ jobs:
             /tmp/void-web.log
             game/build/title-hq-qa/
             game/build/opening-qa/
+            game/build/pixel-stage-qa/
           if-no-files-found: warn
           retention-days: 14

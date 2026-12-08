@@ -1,0 +1,150 @@
+[
+ {
+  "name": "phone-480x854-dpr1-en",
+  "width": 480,
+  "height": 854,
+  "dpr": 1,
+  "locale": "en-US",
+  "report": {
+   "k": 2,
+   "native": [
+    240,
+    427
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1
+   ]
+  },
+  "question": {
+   "blocks": 102480,
+   "bad": 0,
+   "coverage": 1
+  },
+  "record": {
+   "blocks": 102480,
+   "bad": 0,
+   "coverage": 1
+  },
+  "errors": []
+ },
+ {
+  "name": "phone-390x844-dpr3-ko",
+  "width": 390,
+  "height": 844,
+  "dpr": 3,
+  "locale": "ko-KR",
+  "report": {
+   "k": 4,
+   "native": [
+    292,
+    633
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    0
+   ],
+   "scale": [
+    2.4375,
+    2.43930625915527
+   ]
+  },
+  "question": {
+   "blocks": 184836,
+   "bad": 0,
+   "coverage": 1
+  },
+  "record": {
+   "blocks": 184836,
+   "bad": 0,
+   "coverage": 1
+  },
+  "errors": []
+ },
+ {
+  "name": "phone-360x780-dpr2-ko",
+  "width": 360,
+  "height": 780,
+  "dpr": 2,
+  "locale": "ko-KR",
+  "report": {
+   "k": 3,
+   "native": [
+    240,
+    520
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    0
+   ],
+   "scale": [
+    1.5,
+    1.5
+   ]
+  },
+  "question": {
+   "blocks": 124800,
+   "bad": 0,
+   "coverage": 1
+  },
+  "record": {
+   "blocks": 124800,
+   "bad": 0,
+   "coverage": 1
+  },
+  "errors": []
+ },
+ {
+  "name": "wide-1518x854-dpr1-ko",
+  "width": 1518,
+  "height": 854,
+  "dpr": 1,
+  "locale": "ko-KR",
+  "report": {
+   "k": 2,
+   "native": [
+    759,
+    427
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "origin": [
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1
+   ]
+  },
+  "question": {
+   "blocks": 324093,
+   "bad": 0,
+   "coverage": 1
+  },
+  "record": {
+   "blocks": 324093,
+   "bad": 0,
+   "coverage": 1
+  },
+  "errors": []
+ }
+]

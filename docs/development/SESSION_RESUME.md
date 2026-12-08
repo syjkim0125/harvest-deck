@@ -38,6 +38,7 @@
 - 타이틀 04: 사용자 시안대로 새 세로·가로 그림과 글자 메뉴([01-title-04](steps/01-title-04.md)). 보이는 Gemini 표시는 사용자 요청으로 제거, 출처 기록.
 
 ## 픽셀 UI · 숨은 능력치 문답 — DEV-019/020 (2026-12-08)
+2026-12-08 사용자 "시작해": 스킬 3개 설치(`.claude/skills/`), 정수 배율 무대 + Galmuri + 질문(X1)·등록부(X2) 픽셀 화면 구현 후보(브랜치, push·배포 전). 바꾸기 없음·길게 눌러 서명. 상세 [STEP 03 §10.3](steps/03-character-creation.md). 다음: 질문 재작성·균형 결정 페이지(§10.4).
 사용자 "모두 너 추천대로 가자": 픽셀 UI D2 따뜻한 사이버펑크, 질문 X1 정거장 모니터, 프로필 X2 종이 등록부, Galmuri, 정수 배율+nearest(DEV-019); 숨은 능력치 문답 K2·V1(DEV-020). 문서·시안 기록만 했고 구현 전. 다음 구현 순서 제안: ① Godot 정수 배율·nearest ② Galmuri 적용 ③ 픽셀 프레임 ④ X1·X2 화면 ⑤ 문답 규칙(질문 재작성·균형). 상세 [STEP 03 §10](steps/03-character-creation.md), 자료 [dev-019](../design-system/visuals/dev-019/README.md)·[dev-020](../design-system/visuals/dev-020/README.md). 외부 스킬(pixelfx·pixelcore·sprite-stacking)은 시험만, 프로젝트 설치는 별도 승인. YouTube L_prtCyl3rQ 분석은 사용자 자막 붙여넣기 대기.
 
 ## 선장 프로필 v2 — DEV-017 (2026-12-08)

@@ -10,17 +10,32 @@ async function passProfile(page,state,shot){
     const r=await page.locator('canvas').boundingBox();
     await page.touchscreen.tap(r.x+hits[n][0]*r.width/480,r.y+hits[n][1]*r.height/854);
   };
+  // DEV-019/020 pixel screens: the first tap selects, the second confirms; the record is signed by holding.
+  const holdTarget=async(i,ms)=>{
+    const hits=JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
+    const n=i<0?hits.length+i:i; assert(hits[n],'missing profile hold target '+i);
+    const r=await page.locator('canvas').boundingBox();
+    const cdp=await page.context().newCDPSession(page);
+    const point={x:r.x+hits[n][0]*r.width/480,y:r.y+hits[n][1]*r.height/854};
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point]});
+    await page.waitForTimeout(ms);
+    await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+    await cdp.detach();
+  };
   await state('profile:question:1');
   const picks=[3,1,0,2,0];
   for(let i=0;i<picks.length;i++){
     await page.waitForFunction(n=>document.documentElement.dataset.gameState==='profile:question:'+n,i+1);
     await page.waitForTimeout(150);
     await tapTarget(picks[i]);
+    await page.waitForTimeout(120);
+    if(shot&&i===0)await page.locator('canvas').screenshot({path:shot+'-question.png'});
+    await tapTarget(picks[i]);
   }
   await state('profile:summary:envoy');
-  await page.waitForTimeout(150);
+  await page.waitForTimeout(1000);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
-  await tapTarget(-1);await state('profile:ship:');
+  await holdTarget(-1,1400);await state('profile:ship:');
   await page.waitForTimeout(150);
   await tapTarget(3);
   await page.waitForTimeout(150);
