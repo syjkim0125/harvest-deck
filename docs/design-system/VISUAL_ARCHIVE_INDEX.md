@@ -118,3 +118,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 
 ## DEV-024 동료·펫·함선 콘셉트 (2026-12-08)
 [사용자 콘셉트 그림 18장, 원본 바이트·SHA-256](visuals/crew-pet-ship-concepts/README.md). 참고 원화, 승인 디자인/에셋 아님. REPO_VERIFIED.
+
+## DEV-024 동료 c2 렌 Gate A (2026-12-08)
+[WREN-A-V1–V5 실루엣 맵·native PNG·비교 보드·전후 보드·코드·검토 JSON](companions/c2-wren/README.md). 자체 제작(ASCII 픽셀 맵 손 편집, 코드 재현), 원화 자동 축소/트레이싱/AI 래스터 없음. V5 GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING, V1–V4 자체 불합격 보존. REPO_VERIFIED(이 커밋). B–J NOT_RUN.

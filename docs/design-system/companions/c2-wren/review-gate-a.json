@@ -1,0 +1,99 @@
+{
+  "task_id": "WREN-A-V5 (DEV-024 companion c2, Gate A silhouette)",
+  "target": "c2 Wren (provisional name), scout companion: white spiky hair, goggles on forehead, yellow scarf, backpack, chunky boots. One standing pose, 3/4 facing screen-right, black silhouette only.",
+  "gate": "A",
+  "revision": "283d2cb23007aeda4641d8fed3fb382a14e90f22",
+  "read_files": [
+    "AGENTS.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/planning/SESSION_RESUME.md",
+    "docs/DEV_EXECUTION_CONTRACT.md",
+    "docs/design-system/DESIGN_SYSTEM.md",
+    "docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md",
+    "docs/ART_DIRECTION.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/PIXEL_RESEARCH_ARCHIVE.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/PIXEL_FACE_READABILITY.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/design-system/VISUAL_ARCHIVE_INDEX.md",
+    "docs/design-system/starter/CHAR-01.md",
+    "docs/design-system/starter/char01-v07/README.md",
+    "docs/design-system/character-review/review-template.json",
+    "docs/design-system/character-review/validate-review.mjs",
+    "docs/design-system/visuals/crew-pet-ship-concepts/README.md",
+    "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png",
+    "docs/design-system/visuals/bg-direction/refs/ref4.png"
+  ],
+  "approved_reference": {
+    "locator": "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png (user-provided concept sheet, DEV-024; REFERENCE art, not an approved SD/identity sheet; the sheet's own SD chibi row, first standing chibi, sheet box x34-126 y1122-1263, is used as the SD stand-in)",
+    "sha256": "ced992d1e6a1415a9b3533fd6e8eb9559d5d07ed5e14cfe238764471b2ba581e"
+  },
+  "target_record": "docs/design-system/companions/c2-wren/README.md",
+  "intent": "Standing at rest, 3/4 facing right, as on the concept sheet's first SD chibi; first read should be: big spiky white hair swept back-left, round goggle lenses on the front of the head, backpack behind, chunky boots planted on the ground.",
+  "latest_feedback": "No feedback on Wren yet (first attempt). Inherited failure history: captain CHAR01-V05/V06/V07 visually rejected ('모든게 뭉개저서 기괴해', '여전히 좀 많이 찌그러진 것 같은데'). No approved Wren SD exists; DEV-024 user instruction was to start companion pixel design directly from the concept sheets.",
+  "target_record_note": "see README for method change, critique log and open questions",
+  "method": "Editable ASCII pixel grid (each character = one pixel) edited by hand, rendered after every edit to an 8x grid board beside the reference at equal display height with manually-read landmark lines (reference ratios dashed over the candidate). No pixel editor (Aseprite/LibreSprite/Pixelorama) is installed in this container; the ASCII grid is the reviewable pixel-editing surface. render.py copies '#' cells only; no auto downsample, trace, threshold, outline extraction or AI raster. v1 and v2 grids were first laid out from hand-chosen per-row spans, then all later changes were made as row edits on the grid.",
+  "change_hypothesis": "Captain V05-V07 failed as lumpy/squashed shapes drawn from shape functions or row spans without a landmark comparison. This time: (1) landmarks measured by eye on the enlarged reference and compared as ratio lines at equal display height on every iteration; (2) the reference's own SD chibi is used as the proportion source instead of inventing an SD; (3) one silhouette is fixed in 5 visible iterations with a one-sentence defect per iteration and a before/after board; (4) pointed hair locks versus round goggle domes are separated on purpose so the head is not one round lump; (5) negative space (arm slit, pack/leg gap, leg gap, notches between hair locks) is placed deliberately. Resolution (40x54 canvas, 50 px tall figure) is a comparison hypothesis only.",
+  "rules": ["M01", "M02", "M03", "M05", "M06", "M12", "M13", "M15", "S03", "S04", "S08", "S10", "O05"],
+  "prior_approvals": {},
+  "dev_authorization": "",
+  "artifact_sha256": "a280b01d3209a9bedb044e369c81c0ceb81a1f008e8b00fff5329f60dfc72632",
+  "evidence": {
+    "native": {"locator": "docs/design-system/companions/c2-wren/native/wren-a-v5.png", "sha256": "a280b01d3209a9bedb044e369c81c0ceb81a1f008e8b00fff5329f60dfc72632"},
+    "board": {"locator": "docs/design-system/companions/c2-wren/boards/board-v5.png", "sha256": "70de2cd7562395c3c16ffab94d77ef5248bb394a6e7e83b27d00f67d63d56f54"},
+    "history": {"locator": "docs/design-system/companions/c2-wren/boards/history-v1-v5.png", "sha256": "e03958b15143a012a908a6e1b968fc80c09954b6d595894061dc2e3bfe51fb0f"},
+    "map": {"locator": "docs/design-system/companions/c2-wren/wren-a-v5.txt", "sha256": "9e702facb4f644e09e42792363e4c72cccaa3b60b12b53be1b65d138a69edb06"},
+    "reference": {"locator": "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png", "sha256": "ced992d1e6a1415a9b3533fd6e8eb9559d5d07ed5e14cfe238764471b2ba581e"}
+  },
+  "checks": {
+    "landmarks": {
+      "status": "PASS",
+      "observation": "Board-v5 panel B: candidate landmark rows (top 2, goggle bottom 13, chin 24, shoulder 28, scarf bottom 31, belt/hand 37, crotch 42, boot top 44, ground 51) sit within about 1 px of the reference ratio lines (dashed). Eye line is not visible in a silhouette and was not judged.",
+      "evidence": ["board", "reference"]
+    },
+    "proportion": {
+      "status": "PASS",
+      "observation": "Head (hair top to chin) is 23 of 50 rows (46%); reference SD chibi 61/133 (46%). Head width 34 px vs body incl. pack 28 px, same order as the reference (head slightly wider than the body). Legs plus boots are short and chunky as in the reference.",
+      "evidence": ["board", "reference"]
+    },
+    "direction_weight": {
+      "status": "PASS",
+      "observation": "Facing right is carried by toes pointing right on both boots, chin point on the right of the jaw, goggle lens bulge on the front-right, and hair/backpack mass trailing left. Both boots share ground row 51; the centre of mass (torso ~x18-21) sits over the gap between the feet (x13-33). Upright, static stance; head is not tilted the way the reference's is (intentional simplification).",
+      "evidence": ["board", "native"]
+    },
+    "contour_rhythm": {
+      "status": "PASS",
+      "observation": "Board-v5 panel C (8x grid): one 4-connected shape, 1110 px, alpha only 0/255. The only one-neighbour cells are the four hair-lock tips (2,13) (6,5) (6,20) (11,2), all deliberate. The chin/cheek stair is 1-1-1-1-2 with no sudden dents. Remaining straight runs: the backpack back edge x=5 for rows 29-40 (kept straight because the pack is box-shaped) and the 1 px arm slit at x=28 rows 31-35.",
+      "evidence": ["board", "map"]
+    },
+    "identity_silhouette": {
+      "status": "PASS",
+      "observation": "Reads at 1x/2x/3x on light, mid and dark grounds as a big-headed kid with swept-back spiky hair, round headgear on the front of the head, a backpack and big boots, facing right. Known weakness: in pure black the goggles read only as two round domes plus a right-side bulge, and the scarf only as a slight collar flare. Both depend on colour/value (Gate B). Flagged to the user rather than hidden.",
+      "evidence": ["board", "history"]
+    },
+    "native_comparison": {
+      "status": "PASS",
+      "observation": "Board-v5 panel D shows native 1x/2x/3x nearest on light (236,228,210), mid (120,110,130) and dark (28,24,44) grounds; light ink on the dark ground. The reference is shrunk to the same height beside it for viewing only. Hair, pack and boots are distinguishable at 1x. The actual game camera/display size is not decided (J NOT_RUN).",
+      "evidence": ["board", "native"]
+    }
+  },
+  "reviewer": "Claude (producing session) — SELF review; no independent review session was run",
+  "review_mode": "SELF",
+  "review_summary": "v1: goggle domes read as mouse ears, horizontal stick hair, box body, pinhole arm gap. v2: three diagonal hair locks, rounded boots, pack/leg gap, but still a box torso and the goggles merged into one dome. v3: rounder pack outline, hand bump, waist notch, far-lens rim protruding right. v4: pointed cowlick, V-notch between lens domes, concave notch under the far lens. v5: cowlick tip attached, hand rounded. Self-judged as a Gate A PASS candidate with the goggle/scarf silhouette weakness stated. This is not visual acceptance; the user decides.",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}
