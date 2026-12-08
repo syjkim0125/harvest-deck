@@ -1,0 +1,821 @@
+{
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational).",
+ "companions": [
+  {
+   "id": "c1-riko",
+   "name": "리코 Riko",
+   "sheet": "c1-pilot.png",
+   "box": [
+    35,
+    1150,
+    150,
+    1290
+   ],
+   "h": 64,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  },
+  {
+   "id": "c2-wren",
+   "name": "렌 Wren",
+   "sheet": "c2-scout-wren.png",
+   "box": [
+    30,
+    1115,
+    130,
+    1268
+   ],
+   "h": 64,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  },
+  {
+   "id": "c3-dax",
+   "name": "닥스 Dax",
+   "sheet": "c3-assault-dax.png",
+   "box": [
+    30,
+    1105,
+    140,
+    1275
+   ],
+   "h": 66,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  },
+  {
+   "id": "c4-mio",
+   "name": "미오 Mio",
+   "sheet": "c4-engineer-mio.png",
+   "box": [
+    30,
+    1105,
+    140,
+    1275
+   ],
+   "h": 62,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  },
+  {
+   "id": "c5-haru",
+   "name": "하루 Haru",
+   "sheet": "c5-medic-haru.png",
+   "box": [
+    15,
+    1105,
+    135,
+    1275
+   ],
+   "h": 62,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  },
+  {
+   "id": "c6-sage",
+   "name": "세이지 Sage",
+   "sheet": "c6-negotiator-sage.png",
+   "box": [
+    15,
+    1100,
+    150,
+    1275
+   ],
+   "h": 64,
+   "palette": "warm",
+   "from": "sheet SD chibi #1"
+  }
+ ],
+ "pets": [
+  {
+   "id": "p01-momo",
+   "name": "모모 Momo (시작)",
+   "sheet": "set01-pets-momo-bram-luma.png",
+   "box": [
+    0,
+    130,
+    470,
+    640
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p01-bram",
+   "name": "브람 Bram",
+   "sheet": "set01-pets-momo-bram-luma.png",
+   "box": [
+    430,
+    200,
+    990,
+    620
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p01-luma",
+   "name": "루마 Luma",
+   "sheet": "set01-pets-momo-bram-luma.png",
+   "box": [
+    980,
+    150,
+    1440,
+    600
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p03-tiko",
+   "name": "티코 Tiko (시작)",
+   "sheet": "set03-pets-tiko-pipkin-nyx.png",
+   "box": [
+    0,
+    130,
+    480,
+    600
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p03-pipkin",
+   "name": "핍킨 Pipkin",
+   "sheet": "set03-pets-tiko-pipkin-nyx.png",
+   "box": [
+    480,
+    170,
+    980,
+    600
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p03-nyx",
+   "name": "닉스 Nyx",
+   "sheet": "set03-pets-tiko-pipkin-nyx.png",
+   "box": [
+    900,
+    170,
+    1448,
+    590
+   ],
+   "h": 45,
+   "palette": "void"
+  },
+  {
+   "id": "p05-lumiel",
+   "name": "루미엘 Lumiel",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    20,
+    150,
+    390,
+    480
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p05-moston",
+   "name": "모스톤 Moston",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    550,
+    180,
+    910,
+    460
+   ],
+   "h": 42,
+   "palette": "warm"
+  },
+  {
+   "id": "p05-kaen",
+   "name": "카엔 Kaen",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    1070,
+    170,
+    1430,
+    480
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p06-lumis",
+   "name": "루미스 Lumis",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    10,
+    160,
+    340,
+    430
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p06-niol",
+   "name": "니올 Niol",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    440,
+    170,
+    880,
+    440
+   ],
+   "h": 45,
+   "palette": "void"
+  },
+  {
+   "id": "p06-morpin",
+   "name": "모르핀 Morpin",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    860,
+    220,
+    1120,
+    450
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p07-frog",
+   "name": "이름 미정 개구리",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    150,
+    140,
+    530,
+    450
+   ],
+   "h": 42,
+   "palette": "warm"
+  },
+  {
+   "id": "p07-robodog",
+   "name": "이름 미정 짐 로봇",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    590,
+    100,
+    1020,
+    470
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p07-wingcat",
+   "name": "이름 미정 날개 고양이",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    1140,
+    70,
+    1610,
+    460
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p08-gogglebeast",
+   "name": "이름 미정 고글 짐승",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    260,
+    70,
+    670,
+    420
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p08-griffin",
+   "name": "이름 미정 그리핀",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    660,
+    20,
+    1070,
+    420
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p08-robocat",
+   "name": "이름 미정 등불 고양이",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    1050,
+    130,
+    1460,
+    410
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p09-beep3",
+   "name": "비프-3 BEEP-3",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    20,
+    120,
+    360,
+    420
+   ],
+   "h": 42,
+   "palette": "warm"
+  },
+  {
+   "id": "p09-lumip",
+   "name": "루미프 Lumip",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    550,
+    130,
+    870,
+    420
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p09-nexer",
+   "name": "넥서 Nexer",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    1050,
+    120,
+    1430,
+    430
+   ],
+   "h": 48,
+   "palette": "void"
+  },
+  {
+   "id": "p10-skip",
+   "name": "스키프 Skip",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    30,
+    150,
+    390,
+    430
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p10-glim",
+   "name": "글림 Glim (시작)",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    570,
+    160,
+    910,
+    430
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p10-teragon",
+   "name": "테라곤 Teragon",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    1080,
+    160,
+    1440,
+    430
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p11-moku",
+   "name": "모쿠 Moku",
+   "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
+   "box": [
+    20,
+    120,
+    350,
+    430
+   ],
+   "h": 45,
+   "palette": "warm"
+  },
+  {
+   "id": "p11-neo",
+   "name": "네오 Neo",
+   "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
+   "box": [
+    560,
+    120,
+    900,
+    430
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p11-kalen",
+   "name": "카렌 Kalen",
+   "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
+   "box": [
+    1100,
+    160,
+    1430,
+    420
+   ],
+   "h": 48,
+   "palette": "warm"
+  },
+  {
+   "id": "p12-hoa",
+   "name": "호아 Hoa",
+   "sheet": "set12-warm-hoa-tork-nebl-lighthouse-drifter.png",
+   "box": [
+    15,
+    180,
+    305,
+    550
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p12-tork",
+   "name": "토르크 Tork",
+   "sheet": "set12-warm-hoa-tork-nebl-lighthouse-drifter.png",
+   "box": [
+    295,
+    170,
+    565,
+    540
+   ],
+   "h": 50,
+   "palette": "warm"
+  },
+  {
+   "id": "p12-nebl",
+   "name": "네볼 Nebl",
+   "sheet": "set12-warm-hoa-tork-nebl-lighthouse-drifter.png",
+   "box": [
+    555,
+    170,
+    810,
+    560
+   ],
+   "h": 52,
+   "palette": "warm"
+  }
+ ],
+ "ships": [
+  {
+   "id": "s02-sparrow",
+   "name": "스패로우 Sparrow (스패로우급·시작)",
+   "sheet": "set02-ships-sparrow-mastodon-halo.png",
+   "box": [
+    0,
+    190,
+    440,
+    570
+   ],
+   "w": 72,
+   "palette": "warm"
+  },
+  {
+   "id": "s02-mastodon",
+   "name": "마스토돈 Mastodon (뮬급·시작)",
+   "sheet": "set02-ships-sparrow-mastodon-halo.png",
+   "box": [
+    410,
+    180,
+    1010,
+    570
+   ],
+   "w": 80,
+   "palette": "warm"
+  },
+  {
+   "id": "s02-halo",
+   "name": "헤일로 Halo (랜턴급)",
+   "sheet": "set02-ships-sparrow-mastodon-halo.png",
+   "box": [
+    910,
+    200,
+    1448,
+    580
+   ],
+   "w": 76,
+   "palette": "warm"
+  },
+  {
+   "id": "s04-needle",
+   "name": "니들 Needle (스패로우급)",
+   "sheet": "set04-ships-needle-hearth-crescent.png",
+   "box": [
+    0,
+    190,
+    500,
+    540
+   ],
+   "w": 74,
+   "palette": "warm"
+  },
+  {
+   "id": "s04-hearth",
+   "name": "하스 Hearth (뮬급)",
+   "sheet": "set04-ships-needle-hearth-crescent.png",
+   "box": [
+    420,
+    140,
+    970,
+    510
+   ],
+   "w": 78,
+   "palette": "warm"
+  },
+  {
+   "id": "s04-crescent",
+   "name": "크레센트 Crescent (랜턴급)",
+   "sheet": "set04-ships-needle-hearth-crescent.png",
+   "box": [
+    950,
+    170,
+    1448,
+    540
+   ],
+   "w": 76,
+   "palette": "void"
+  },
+  {
+   "id": "s05-aetherwhale",
+   "name": "에테르 웨일 (생체 고래형)",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    10,
+    470,
+    590,
+    800
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s05-voltcaravan",
+   "name": "볼트 캐러밴 (뮬급)",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    550,
+    510,
+    1120,
+    770
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s05-oraclering",
+   "name": "오라클 링 (랜턴급)",
+   "sheet": "set05-dark-lumiel-moston-kaen-aetherwhale-voltcaravan-oraclering.png",
+   "box": [
+    1060,
+    460,
+    1660,
+    810
+   ],
+   "w": 80,
+   "palette": "void"
+  },
+  {
+   "id": "s06-nomad",
+   "name": "노마드 (스패로우급)",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    40,
+    470,
+    520,
+    740
+   ],
+   "w": 76,
+   "palette": "warm"
+  },
+  {
+   "id": "s06-oseon",
+   "name": "오세온 (생체 고래형)",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    500,
+    490,
+    1030,
+    720
+   ],
+   "w": 84,
+   "palette": "void"
+  },
+  {
+   "id": "s06-arka",
+   "name": "아르카 (랜턴급)",
+   "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
+   "box": [
+    1030,
+    490,
+    1510,
+    710
+   ],
+   "w": 82,
+   "palette": "warm"
+  },
+  {
+   "id": "s07-gardenwhale",
+   "name": "이름 미정 정원 고래 (생체 고래형)",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    20,
+    510,
+    600,
+    850
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s07-cargo",
+   "name": "이름 미정 화물선 07 (뮬급)",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    540,
+    510,
+    1100,
+    830
+   ],
+   "w": 82,
+   "palette": "warm"
+  },
+  {
+   "id": "s07-ring",
+   "name": "이름 미정 고리선 (랜턴급)",
+   "sheet": "set07-dark-unlabeled-frog-robodog-wingcat-whale-cargo-ring.png",
+   "box": [
+    1120,
+    490,
+    1650,
+    840
+   ],
+   "w": 80,
+   "palette": "void"
+  },
+  {
+   "id": "s08-airship",
+   "name": "이름 미정 비행선 (스패로우급)",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    0,
+    430,
+    550,
+    870
+   ],
+   "w": 76,
+   "palette": "warm"
+  },
+  {
+   "id": "s08-cargo",
+   "name": "이름 미정 화물선 08 (뮬급)",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    480,
+    470,
+    1110,
+    840
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s08-moth",
+   "name": "이름 미정 나비 날개선 (랜턴급)",
+   "sheet": "set08-warm-unlabeled-goggle-beast-griffin-robocat-airship-cargo-moth.png",
+   "box": [
+    1090,
+    460,
+    1672,
+    840
+   ],
+   "w": 82,
+   "palette": "warm"
+  },
+  {
+   "id": "s09-soleia",
+   "name": "솔레이아 (랜턴급)",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    10,
+    460,
+    600,
+    740
+   ],
+   "w": 82,
+   "palette": "warm"
+  },
+  {
+   "id": "s09-gravrig",
+   "name": "그라브리거 (뮬급)",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    550,
+    460,
+    1140,
+    730
+   ],
+   "w": 86,
+   "palette": "warm"
+  },
+  {
+   "id": "s09-vaylis",
+   "name": "베일리스 (랜턴급)",
+   "sheet": "set09-dark-beep3-lumip-nexer-soleia-gravrig-vaylis.png",
+   "box": [
+    1110,
+    430,
+    1672,
+    740
+   ],
+   "w": 80,
+   "palette": "void"
+  },
+  {
+   "id": "s10-serenity",
+   "name": "세레니티 (랜턴급)",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    10,
+    440,
+    590,
+    750
+   ],
+   "w": 82,
+   "palette": "warm"
+  },
+  {
+   "id": "s10-dreadmine",
+   "name": "드레드마인 (뮬급)",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    570,
+    460,
+    1120,
+    750
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s10-biodome",
+   "name": "바이오돔 (생체 고래형)",
+   "sheet": "set10-dark-skip-glim-teragon-serenity-dreadmine-biodome.png",
+   "box": [
+    1090,
+    440,
+    1672,
+    740
+   ],
+   "w": 84,
+   "palette": "warm"
+  },
+  {
+   "id": "s11-caravan01",
+   "name": "카라반호 Caravan-01 (스패로우급)",
+   "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
+   "box": [
+    180,
+    430,
+    1200,
+    890
+   ],
+   "w": 96,
+   "palette": "warm"
+  },
+  {
+   "id": "s12-lighthouse",
+   "name": "바람의 등대 Lighthouse Drifter (랜턴급·시작)",
+   "sheet": "set12-warm-hoa-tork-nebl-lighthouse-drifter.png",
+   "box": [
+    780,
+    180,
+    1540,
+    600
+   ],
+   "w": 88,
+   "palette": "warm"
+  }
+ ]
+}
