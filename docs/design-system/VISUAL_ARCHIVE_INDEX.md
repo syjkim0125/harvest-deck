@@ -14,6 +14,8 @@
 | DEV-021 | [세력 시작 관계 페이지 원문](visuals/dev-021/faction-start-page.html) | GitHub | REPO_VERIFIED | 승인 근거 |
 | DEV-021 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-021/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 폰 확인 전 |
 | DEV-021 | Probably Stolen 대사창·표지판 확대 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 비교 페이지만, 저장소 미보관 |
+| 배경 방향 (미결) | [P·L 배경 시안 + mock.py + 움직임 webp + 페이지 원문](visuals/bg-direction/) | GitHub | REPO_VERIFIED, mock.py 재생성 동일 확인 | 비교 중, 사용자 선택 대기 |
+| 배경 방향 (미결) | 사용자 제공 생성 AI 참고 그림 4장 | 비공개 페이지 https://claude.ai/artifact/8Mg5EoQt1dri1ziWDq4jnz , 해시는 visuals/bg-direction/README.md | UNRESOLVED (공개 권리 미확인, 저장소 미보관) | 참고용만 |
 
 ## 우주 배달원 원화 · 2026-12-03
 

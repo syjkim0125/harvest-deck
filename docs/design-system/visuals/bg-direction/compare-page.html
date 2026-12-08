@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배경 아트 방향 비교</title>
+<meta name="claude:search" content="픽셀 게임 선장 등록 화면의 배경 시안 비교 페이지. 지금 화면, 세로 방 배경(P), 장면과 홀로그램(L), 참고 그림을 휴대폰 크기로 나란히 놓고 움직이는 버전도 보여 준다. 픽셀 격자 확대 비교와 고를 항목이 있다.">
+<style>
+/* VOICE: a studio art review, plain and direct, Korean.
+   IDEA: a contact sheet of phone screens pinned side by side, as on an art director's wall at night.
+   PICTURE: the four candidate screens at phone size, animated versions live.
+   COLOUR and TYPE: deep teal-black ground from the game wall, warm lamp amber as the one accent; Noto Sans KR.
+   LAYOUT: verdict first, then rows of phones that scroll sideways on narrow screens, then trade-offs, then choices. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ec,#141b1d);--card:light-dark(#fff,#1d2729);--ink:light-dark(#182022,#e3e7e6);--mute:light-dark(#5b6466,#97a1a2);--line:light-dark(#d9d6ce,#2f3c3f);--acc:light-dark(#a8661a,#f2b45a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:auto}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:0 0 12px;text-wrap:balance}
+p,li{max-width:72ch}.mute{color:var(--mute);font-size:14px}
+.verdict{border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:18px 0}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+figure{margin:0;flex:0 0 auto;width:clamp(210px,23vw,292px);scroll-snap-align:start}
+figure img{width:100%;display:block;border-radius:10px;border:1px solid var(--line);image-rendering:pixelated;background:#0b0f10}
+figure.ref img{image-rendering:auto}
+figcaption{font-size:14px;margin-top:6px}figcaption b{display:block;font-size:15px}
+.wide{width:min(100%,920px)}.wide img{image-rendering:pixelated}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.pick{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.pick div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.pick h3{margin:0 0 6px;font-size:17px}.rec{color:var(--acc);font-weight:600}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;white-space:pre-wrap;font-size:14px}
+button{font:inherit;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="band">
+<h1>가져온 그림은 그대로 쓰지 않고, 보고 다시 그렸습니다</h1>
+<p>참고 그림 네 장을 보고 코드로 픽셀을 찍어 다시 그렸습니다. 화면 크기는 390×844 아이폰(원본 격자 292×633, 4배)입니다. 가운데 선택지·등록부는 지금 게임 화면을 그대로 붙였고, 새로 그린 것은 배경·단계 표지판·홀로그램뿐입니다.</p>
+<p class="verdict"><b>추천: 지금은 P(세로 방).</b> L(장면 + 홀로그램)의 중심은 앉아 있는 사람인데, 그 캐릭터는 아직 캐릭터 게이트를 통과하지 않아 검은 자리표시로만 둘 수 있습니다. 선장 캐릭터가 정해진 뒤 L을 다시 비교하는 것을 권합니다. 움직임은 어느 쪽이든 넣을 수 있습니다.</p>
+</section>
+
+<section class="band">
+<h2>질문 화면</h2>
+<div class="row">
+<figure><img src="../dev-021/impl/phone-390x844-dpr3-ko-question.png" alt="지금 게임의 질문 화면"><figcaption><b>지금</b>빈 벽</figcaption></figure>
+<figure><img src="P-question-anim.webp" alt="P안 질문 화면, 움직임 포함"><figcaption><b>P · 세로 방</b>참고 1·2번. 맨 위 VOID CARAVAN 자리에 단계 표지판</figcaption></figure>
+<figure><img src="L-question-anim.webp" alt="L안 질문 화면, 움직임 포함"><figcaption><b>L · 장면 + 홀로그램</b>참고 3·4번을 세로로 재구성. 모니터 대신 홀로그램</figcaption></figure>
+<figure class="ref"><img src="ref2.jpg" alt="참고 그림 2번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 2</b>사용자 제공 AI 그림</figcaption></figure>
+</div>
+<p class="mute">P·L 그림은 움직이는 버전입니다(12장, 초당 8장). 등불 깜빡임, 머그 김, 창밖 불빛·지나가는 배, 벽 장치 불, 신호 파형, 홀로그램 주사선, 현재 단계 표시가 움직입니다.</p>
+</section>
+
+<section class="band">
+<h2>등록부 화면</h2>
+<div class="row">
+<figure><img src="../dev-021/impl/phone-390x844-dpr3-ko-record.png" alt="지금 게임의 등록부 화면"><figcaption><b>지금</b></figcaption></figure>
+<figure><img src="P-record-anim.webp" alt="P안 등록부"><figcaption><b>P · 세로 방</b>같은 방, 표지판이 2단계로</figcaption></figure>
+<figure><img src="L-record-anim.webp" alt="L안 등록부"><figcaption><b>L · 홀로그램 결과</b>직업 표시가 돌고 주 직업(교섭가)·보조(돌격대원)에 불. 등록부를 92칸 아래로 내림</figcaption></figure>
+<figure class="ref"><img src="ref1.jpg" alt="참고 그림 1번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 1</b></figcaption></figure>
+</div>
+</section>
+
+<section class="band">
+<h2>참고 3·4번 (가로 그림)</h2>
+<div class="row">
+<figure class="ref" style="width:min(100%,560px)"><img src="ref3.jpg" alt="참고 그림 3번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 3</b>홀로그램 + 초상 줄</figcaption></figure>
+<figure class="ref" style="width:min(100%,560px)"><img src="ref4.jpg" alt="참고 그림 4번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 4</b>앉은 인물 + 초상 고르기 + 능력치</figcaption></figure>
+</div>
+<p>두 장 모두 가로(16:9)라서 세로 휴대폰 화면에 넣으려면 위는 장면, 아래는 UI로 다시 짜야 합니다. L안이 그렇게 짠 것입니다. 아래쪽 초상 줄은 "외형 고르기"로 쓸 수 있습니다. 비어 있는 초상 칸을 채우는 단계입니다. 다만 초상 하나하나가 캐릭터 디자인이라 게이트를 거쳐야 합니다.</p>
+</section>
+
+<section class="band">
+<h2>왜 그대로 넣지 않는가: 픽셀 한 칸의 크기</h2>
+<figure class="wide"><img src="grid-compare.png" alt="같은 실제 크기에서 참고 그림 등불과 새로 그린 등불 확대 비교"><figcaption><b>왼쪽 참고 2번 등불 · 오른쪽 P안 등불.</b> 둘 다 휴대폰에서 같은 크기로 보이는 영역(약 150 기기 픽셀)을 3배 확대했습니다.</figcaption></figure>
+<ul>
+<li>참고 그림은 픽셀처럼 보이는 고해상도 그림입니다. 색이 바뀌는 지점의 71–73%가 1픽셀 간격이고, 한 장에 17만–50만 가지 색이 들어 있습니다. 같은 크기의 칸이 반복되는 격자가 없습니다.</li>
+<li>우리 화면은 원본 한 칸이 정확히 4×4 기기 픽셀입니다(DEV-019). 새 배경은 색이 바뀌는 지점이 100% 4의 배수 간격이고, 배경 윗부분은 47가지 색입니다.</li>
+<li>참고 그림을 배경으로 깔면 지난번처럼 "자글자글" 깨지거나, 픽셀 UI와 해상도가 달라 붙여 놓은 티가 납니다. 또 저장소 규칙(PIXEL-ART-01)이 AI 그림을 참고용으로만 허용합니다.</li>
+<li>대신 디테일은 줄어듭니다. 참고 그림의 등불은 우리 격자로 치면 4배 촘촘합니다. 프로바블리 스톨른도 한 칸이 화면 3–4픽셀이라(DEV-021 측정) 우리 쪽 밀도에 가깝습니다.</li>
+</ul>
+</section>
+
+<section class="band">
+<h2>두 방향 비교</h2>
+<table class="stack"><thead><tr><th>항목</th><th>P · 세로 방</th><th>L · 장면 + 홀로그램</th></tr></thead><tbody>
+<tr><td>지금 화면과의 관계</td><td>UI 그대로, 빈 벽만 채움</td><td>질문 모니터를 홀로그램으로 바꿈, 등록부 위치 이동</td></tr>
+<tr><td>필요한 캐릭터</td><td>없음</td><td>앉은 인물(지금은 검은 자리표시), 등록부 홀로그램의 상반신</td></tr>
+<tr><td>작은 화면(16:9 폰, 원본 240×427)</td><td>UI가 거의 다 덮어 가장자리 장식만 보임. 그래도 깨지지 않음</td><td>등록부만 400칸이라 장면 들어갈 자리가 없음. 질문 화면도 홀로그램이 작아짐</td></tr>
+<tr><td>2–5번 질문 그림</td><td>모니터 그림 4장(이미 계획)</td><td>홀로그램 그림 4장. 한 가지 색이라 그리기는 쉬움</td></tr>
+<tr><td>차별점</td><td>정겨운 사무실, 단계가 한눈에</td><td>인물이 있는 장면이라 분위기가 강함. 캐릭터가 좋아야 삶</td></tr>
+<tr><td>작업량</td><td>배경 1장 + 움직임</td><td>배경 2장 + 홀로그램 연출 + 캐릭터(게이트)</td></tr>
+</tbody></table>
+</section>
+
+<section class="band">
+<h2>움직임 (GIF처럼)</h2>
+<p>게임 안에서는 GIF 파일이 아니라 지금처럼 코드로 장면을 매 프레임 다시 그립니다. 그래서 정수 배율이 유지되고 파일도 늘지 않습니다. 위 시안의 움직임은 모두 초당 8장, 1.5초 반복이며 화면 터치와 무관합니다. 등불·김·창밖 불빛·장치 불·홀로그램 주사선처럼 작고 느린 것만 넣었습니다. 기기에서 "동작 줄이기"를 켜 두면 멈추게 할 수 있습니다.</p>
+</section>
+
+<section class="band">
+<h2>다른 AI에게 부탁할 프롬프트 (선택)</h2>
+<p>P안은 더 필요 없습니다. 가운데가 UI에 가려져도 벽 무늬만 이어 그리면 되기 때문입니다. L안을 고르시면 아래 프롬프트로 세로 참고 그림을 받아 오시면 좋습니다. 받아 온 그림도 같은 방식으로 다시 그립니다.</p>
+<pre id="pr">Vertical 9:16 pixel-art style background for a mobile game, 1080x1920. A cozy cyberpunk space-port intake office at night.
+Top half: on the left, a person sitting at a wooden desk seen from the side (simple shapes); in the centre of the desk, a holographic projector casting a cyan cone of light up into a floating hologram; on the right, a large window showing a neon city skyline and a purple planet; a brass hanging lamp with warm amber light; a maroon banner on the left wall.
+From 50% to 85% of the height: only the plain dark front of the desk. No UI, no panels, no text: this area stays empty for game UI.
+Bottom strip: desk drawers and a floor edge.
+Palette: teal-green metal wall, warm amber lamp light, maroon accents, purple night sky, cyan hologram. No text, letters, numbers or logos anywhere.</pre>
+<button id="cp" type="button">프롬프트 복사</button> <span id="cpm" class="mute"></span>
+</section>
+
+<section class="band">
+<h2>골라 주실 것</h2>
+<div class="pick">
+<div><h3>1. 방향</h3><p><span class="rec">추천: P 지금, L은 선장 캐릭터가 정해진 뒤 다시 비교.</span> 다른 선택지는 L 지금(인물은 자리표시로) 또는 P 방 + 모니터 대신 홀로그램 섞기.</p></div>
+<div><h3>2. 단계 표지판</h3><p>"1 문답 › 2 등록부 › 3 출항". 지금 단계는 노란 불, 지난 단계는 붉게 표시합니다. 문구를 바꿀지 알려 주세요.</p></div>
+<div><h3>3. 움직임</h3><p><span class="rec">추천: 넣기.</span> 시안에 있는 작은 움직임만 넣고, 동작 줄이기 설정이면 멈춥니다.</p></div>
+<div><h3>4. 참고 그림 보관</h3><p>저장소가 공개라서 AI 그림 네 장은 아직 올리지 않고 해시만 기록하려 합니다. 생성 서비스 약관상 공개해도 되면 그림도 함께 올리겠습니다.</p></div>
+</div>
+<p class="mute">질문 재작성·직업 균형 페이지의 네 가지 선택도 아직 기다리고 있습니다. 배경과는 따로 정하셔도 됩니다.</p>
+</section>
+<script>{const b=document.getElementById('cp'),m=document.getElementById('cpm');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('pr').textContent);m.textContent='복사했습니다'}catch(e){m.textContent='복사가 막혔습니다. 글을 직접 선택해 주세요'}})}</script>
+</body></html>
