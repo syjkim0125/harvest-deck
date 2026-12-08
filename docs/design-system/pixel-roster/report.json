@@ -25,8 +25,8 @@
    0,
    255
   ],
-  "lone_px_pct": 6.36,
-  "speck_fixes": 20,
+  "lone_px_pct": 7.71,
+  "speck_fixes": 27,
   "mask_touches_crop": []
  },
  "s02-sparrow": {
@@ -65,13 +65,13 @@
    61,
    99
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 13.58,
-  "speck_fixes": 46,
+  "lone_px_pct": 19.35,
+  "speck_fixes": 61,
   "mask_touches_crop": []
  },
  "c4-mio": {
@@ -190,16 +190,16 @@
  "p03-pipkin": {
   "id": "p03-pipkin",
   "size": [
-   62,
-   62
+   72,
+   71
   ],
-  "colours": 12,
+  "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 8.46,
-  "speck_fixes": 26,
+  "lone_px_pct": 15.45,
+  "speck_fixes": 34,
   "mask_touches_crop": []
  },
  "p03-nyx": {
@@ -282,16 +282,16 @@
  "p06-niol": {
   "id": "p06-niol",
   "size": [
-   84,
-   84
+   100,
+   100
   ],
-  "colours": 20,
+  "colours": 24,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 10.18,
-  "speck_fixes": 54,
+  "lone_px_pct": 10.45,
+  "speck_fixes": 75,
   "mask_touches_crop": []
  },
  "p06-morpin": {
@@ -335,8 +335,8 @@
    0,
    255
   ],
-  "lone_px_pct": 9.74,
-  "speck_fixes": 61,
+  "lone_px_pct": 16.65,
+  "speck_fixes": 39,
   "mask_touches_crop": []
  },
  "p08-gogglebeast": {
@@ -672,8 +672,8 @@
    0,
    255
   ],
-  "lone_px_pct": 4.91,
-  "speck_fixes": 50,
+  "lone_px_pct": 7.79,
+  "speck_fixes": 42,
   "mask_touches_crop": []
  },
  "s05-voltcaravan": {
@@ -717,8 +717,8 @@
    0,
    255
   ],
-  "lone_px_pct": 8.97,
-  "speck_fixes": 50,
+  "lone_px_pct": 11.77,
+  "speck_fixes": 47,
   "mask_touches_crop": [
    "left",
    "bottom"
@@ -816,8 +816,8 @@
    0,
    255
   ],
-  "lone_px_pct": 12.68,
-  "speck_fixes": 92,
+  "lone_px_pct": 14.27,
+  "speck_fixes": 120,
   "mask_touches_crop": [
    "top"
   ]
@@ -929,8 +929,8 @@
    0,
    255
   ],
-  "lone_px_pct": 6.58,
-  "speck_fixes": 57,
+  "lone_px_pct": 6.35,
+  "speck_fixes": 48,
   "mask_touches_crop": [
    "bottom"
   ]

@@ -68,7 +68,7 @@ def keep_main(mask):
     return keep
 
 
-def drop_bg_gaps(rgb, m, force=False):
+def drop_bg_gaps(rgb, m, force=False, tol=None):
     """Dark sheets only: px inside the mask that match the sheet background colour and either connect to the outside
     through such px or form a large blob (sky seen between sails, masts and inside rings) are removed."""
     from scipy import ndimage
@@ -78,7 +78,7 @@ def drop_bg_gaps(rgb, m, force=False):
     bg = np.median(rgb[out], 0)
     if not force and (0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2]) > BG_DARK:
         return m
-    near = np.abs(rgb - bg).sum(2) < BG_TOL
+    near = np.abs(rgb - bg).sum(2) < (tol or BG_TOL)
     cand = near & ~out
     lab, n = ndimage.label(cand)
     touch = np.unique(lab[ndimage.binary_dilation(out) & cand])
@@ -113,11 +113,11 @@ def build_one(s, kind, outdir, cache):
     rgbc = np.asarray(crop).astype(float)
     bgc = np.median(rgbc[m < 0.5], 0)
     gaps = s.get("gaps_any") or ((kind == "ships" or s.get("gaps")) and not s.get("keep_gaps") and (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK)
-    tol = BG_TOL if gaps else 0
+    tol = s.get("gap_tol", BG_TOL) if gaps else 0
     keep = k0 | (holes & (np.abs(rgbc - bgc).sum(2) >= tol))  # ... but sky seen between sails stays empty
     m = np.maximum(m, keep.astype(float) * 0.999) * keep
     if gaps:  # sky between sails/rings; on pets and dark hulls it ate real parts (Moston, Volt Caravan tests)
-        m = drop_bg_gaps(np.asarray(crop).astype(float), m, force=bool(s.get("gaps_any")))
+        m = drop_bg_gaps(np.asarray(crop).astype(float), m, force=bool(s.get("gaps_any")), tol=s.get("gap_tol"))
     ys, xs = np.where(m >= 0.5)
     touch = [n for n, t in (("left", xs.min() <= 1), ("top", ys.min() <= 1), ("right", xs.max() >= m.shape[1] - 2),
                             ("bottom", ys.max() >= m.shape[0] - 2)) if t]

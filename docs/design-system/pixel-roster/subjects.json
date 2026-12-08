@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet.",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60).",
  "companions": [
   {
    "id": "c1-riko",
@@ -55,10 +55,10 @@
    "palette": "warm",
    "from": "sheet SD chibi #1",
    "ms": [
-    4,
-    18
+    3,
+    12
    ],
-   "n": 16
+   "n": 20
   },
   {
    "id": "c4-mio",
@@ -187,8 +187,14 @@
     980,
     600
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 71,
+   "palette": "warm",
+   "feat_frac": 0.16,
+   "ms": [
+    3,
+    12
+   ],
+   "n": 16
   },
   {
    "id": "p03-nyx",
@@ -276,13 +282,13 @@
     880,
     440
    ],
-   "h": 84,
+   "h": 100,
    "palette": "void",
    "ms": [
-    3,
-    12
+    2,
+    8
    ],
-   "n": 20,
+   "n": 24,
    "no_fill": true,
    "model": "isnet-anime"
   },
@@ -315,7 +321,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "cut": 0.3,
+   "mask_cut": 0.3
   },
   {
    "id": "p07-robodog",
@@ -347,7 +355,10 @@
     12
    ],
    "n": 20,
-   "gaps_any": true
+   "gaps_any": true,
+   "cut": 0.35,
+   "mask_cut": 0.35,
+   "feat_frac": 0.16
   },
   {
    "id": "p08-gogglebeast",
@@ -694,7 +705,7 @@
    ],
    "w": 142,
    "palette": "warm",
-   "keep_gaps": true
+   "gap_tol": 28
   },
   {
    "id": "s05-voltcaravan",
@@ -752,7 +763,7 @@
    "cut": 0.3,
    "mask_cut": 0.3,
    "n": 20,
-   "keep_gaps": true
+   "gap_tol": 28
   },
   {
    "id": "s06-oseon",
@@ -850,7 +861,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "gaps_any": true,
+   "gap_tol": 22
   },
   {
    "id": "s08-cargo",
@@ -954,7 +967,7 @@
    ],
    "w": 118,
    "palette": "warm",
-   "keep_gaps": true
+   "gap_tol": 28
   },
   {
    "id": "s10-biodome",
