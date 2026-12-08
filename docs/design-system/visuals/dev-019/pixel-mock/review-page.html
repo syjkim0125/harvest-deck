@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>픽셀 사이버펑크 UI 검토</title>
+<meta name="claude:search" content="A review page for switching a space deckbuilding RPG's menus to pixel-art UI with a grimy cyberpunk mood. It studies Probably Stolen's store screenshots, then shows three code-drawn native pixel mockups of the question screen and the captain profile screen, and asks the reader to choose a mood direction and a profile layout.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE design review: plain, evidence first, the pixels carry the mood
+   IDEA a station notice board: source screenshots pinned on the left, our redrawn screens on the right
+   PICTURE three native pixel mockups at 2x, drawn by code with the Galmuri bitmap font
+   COLOUR station night #17151f, panel #23202e, teal #5fb8a8 for structure, amber #f2b45a for picks, rust #b5562f
+   TYPE Galmuri11 (OFL, shipped with the page) for headings, Noto Sans KR for reading
+   LAYOUT verdict + three mocks first; then what Probably Stolen does; then the decision */
+@font-face{font-family:Galmuri;src:url(Galmuri11.woff2) format("woff2")}
+@font-face{font-family:Galmuri;font-weight:700;src:url(Galmuri11-Bold.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#17151f;--panel:#23202e;--line:#3a3650;--ink:#e3e6ea;--mute:#9a97aa;--teal:#5fb8a8;--tealb:#8fe3cf;--amber:#f2b45a;--rust:#d9773d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--amber)}
+.band{padding:clamp(24px,4vw,52px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Galmuri,"Noto Sans KR",sans-serif;font-weight:700;letter-spacing:0}
+h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:0 0 10px;color:var(--tealb)}
+h3{font-size:18px;margin:12px 0 4px}
+.lede{max-width:66ch;margin:0;color:#c9ccd6}
+.mocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.mock{background:var(--panel);border:2px solid var(--line);padding:12px;display:flex;flex-direction:column}
+.mock img{width:100%;max-width:480px;margin:0 auto;display:block;image-rendering:pixelated;border:2px solid #0d0c12}
+.mock p{margin:6px 0 0;font-size:15px}
+.id{font-family:Galmuri,sans-serif;color:var(--amber);margin-right:6px}
+.tag{font-family:Galmuri,sans-serif;font-size:13px;background:var(--amber);color:#17151f;padding:0 6px;margin-left:6px}
+.note{font-size:14px;color:var(--mute)}
+.ps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ps figure{margin:0;background:var(--panel);border:2px solid var(--line);padding:8px}
+.ps img{width:100%;display:block}
+.ps figcaption{font-size:14px;margin-top:6px;color:#c9ccd6}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px;margin-top:18px}
+.facts div{border-left:3px solid var(--teal);padding-left:12px}
+.facts b{color:var(--tealb)}
+.dir{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.dir article{background:var(--panel);border:2px solid var(--line);padding:14px}
+.dir article.rec{border-color:var(--amber)}
+.sw{display:flex;height:22px;margin:8px 0}
+.sw span{flex:1}
+.ask{border:2px solid var(--amber);background:#211d16;padding:18px 20px;margin-top:20px}
+.ask b{color:var(--amber)}
+@media(max-width:900px){.mocks,.ps,.dir{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.mock img{max-width:360px}}
+</style>
+</head>
+<body>
+<section class="band">
+ <div class="wrap">
+  <h1>픽셀 게임이면 UI도 픽셀로: 우리 화면을 다시 그려 봤습니다</h1>
+  <p class="lede">아래 세 장은 CSS가 아니라 코드로 240×427 격자에 점을 찍고 2배로 키운 픽셀 화면입니다. 한글은 OFL 라이선스의 비트맵 글꼴 Galmuri를 썼습니다. 분위기는 Probably Stolen의 실제 스토어 스크린샷 17장을 보고 잡았습니다. 초상 자리는 캐릭터 제작 절차 전이라 비워 두었고, 선택지 태그는 예시입니다.</p>
+  <div class="mocks">
+   <div class="mock"><img src="px-question.png" alt="픽셀 질문 화면: 위쪽 LED 표지판과 모니터 속 조난선, 아래 대화창과 아이콘이 붙은 선택지 네 줄"><h3><span class="id">X1</span>질문: 정거장 모니터</h3><p>질문 그림이 벽에 달린 모니터 속 장면이 되고, 진행도는 앰버색 LED 표지판에 뜹니다. 선택지는 아이콘 칸과 숙련 태그가 붙은 줄입니다.</p><p class="note">Probably Stolen 상점 화면의 벽 표지판과 창 구조를 따랐습니다.</p></div>
+   <div class="mock"><img src="px-record.png" alt="픽셀 프로필 화면: 스프링 철 된 종이 등록부, 빨간 머리띠, 표 형식의 인적 사항과 숙련 막대, 세력 칸, 심사 도장"><h3><span class="id">X2</span>프로필: 종이 등록부<span class="tag">추천</span></h3><p>프로필이 세계 안의 서류입니다. 빨간 머리띠, 표 칸, 도장, 서명란을 둡니다. 숙련은 칸 막대, 세력은 5단 칸입니다(지금 사다리를 그대로 옮김).</p><p class="note">Probably Stolen의 보안국 신원 기록·감정 안내서 문법입니다.</p></div>
+   <div class="mock"><img src="px-panel.png" alt="픽셀 프로필 화면: 남색 바탕에 청록 꺾인 머리 탭, 초상 칸, 큰 숫자 두 개, 역할 칸 세 개, 숙련 막대, 세력 온도계 여섯 개"><h3><span class="id">X3</span>프로필: 단말 패널</h3><p>남색 패널에 청록 꺾인 탭을 단 메뉴형입니다. 핵심 숫자 둘을 크게 보이고, 세력은 위아래로 차는 온도계 여섯 개입니다.</p><p class="note">Probably Stolen의 시작 특성·결산 화면과 평판 게이지 문법입니다.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Probably Stolen이 실제로 하는 것</h2>
+  <p class="lede">사이버펑크라고 네온으로 번쩍이지 않습니다. 녹슨 청회색 벽, 탁한 보라, 녹 주황, 앰버 LED가 바탕이고 네온은 작은 표지판에만 있습니다. 그래서 지금 우리 승인 방향의 따뜻한 색과도 이어질 여지가 있습니다.</p>
+  <div class="ps">
+   <figure><img src="ps01.jpg" alt="상점 카운터 화면"><figcaption>상점 카운터. 날짜·월세는 벽 LED 표지판, 지명수배는 벽에 붙은 종이, 손님 대사는 작은 말풍선입니다.</figcaption></figure>
+   <figure><img src="ps03.jpg" alt="보안국 신원 식별 안내서"><figcaption>정보창이 서류입니다. 빨간 머리띠, 도장 모양 문장, 표 칸, 손글씨풍 주석이 있습니다.</figcaption></figure>
+   <figure><img src="ps12.jpg" alt="세력 평판 게이지"><figcaption>세력 평판은 종이 위 세로 게이지 다섯 개에 얼굴 아이콘 눈금입니다. 우리 세력 사다리의 다른 후보가 됩니다.</figcaption></figure>
+   <figure><img src="ps15.jpg" alt="시작 특성 선택 메뉴"><figcaption>시작 특성 고르기. 남색 패널에 청록 꺾인 머리 탭, 사각 아이콘 격자, 고른 것은 아래 줄에 모입니다.</figcaption></figure>
+   <figure><img src="ps16.jpg" alt="난이도 선택 메뉴"><figcaption>난이도는 세로 칸 세 개 중 하나를 고르고, 고른 칸에 앰버 테두리가 생깁니다.</figcaption></figure>
+   <figure><img src="ps17.jpg" alt="결산 화면"><figcaption>결산 화면. 아이콘+짧은 이름의 특성 줄, 큰 숫자 상자 네 개, 탭 버튼입니다.</figcaption></figure>
+  </div>
+  <p class="note">스크린샷 출처: <a href="https://store.steampowered.com/app/4348910/">Steam 스토어 페이지</a>(Questing Goose Studio / tinyBuild). 이 비공개 검토 페이지에서만 참고로 보이며, 공개 저장소나 게임에는 넣지 않습니다.</p>
+  <div class="facts">
+   <div><b>UI가 세계 속 물건이다.</b> 서류, 단말기, 돋보기, 벽 표지판이 곧 창입니다. 그래서 "설정 앱" 느낌이 없습니다.</div>
+   <div><b>메뉴는 한 가지 틀만 쓴다.</b> 남색 바탕, 청록 1픽셀 선, 꺾인 모서리, 앰버 선택. 화면마다 같은 틀이라 통일돼 보입니다.</div>
+   <div><b>글씨는 섞어 쓴다.</b> 제목과 버튼은 픽셀풍 글꼴, 긴 설명문은 작은 일반 글꼴, 서류는 세리프와 손글씨입니다. 모든 글자를 픽셀로 하지는 않습니다.</div>
+   <div><b>색은 탁하고 따뜻하다.</b> 채도를 낮춘 바탕에 앰버·녹 주황이 주인공이고, 초록·빨강 네온은 점처럼 씁니다.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>먼저 정할 것: 분위기 방향</h2>
+  <p class="lede">지금 승인된 디자인 방향 DS-01은 「The Warmth of a Distant Star」입니다. 석양, 황동 선, 세리프 제목, 가죽·지도 재질입니다. 사이버펑크로 가면 이 승인을 바꾸는 일이라 따로 확인받아야 합니다.</p>
+  <div class="dir">
+   <article><h3><span class="id">D1</span>정거장 사이버펑크로 교체</h3><div class="sw"><span style="background:#2c3438"></span><span style="background:#3d4a4c"></span><span style="background:#4a3a52"></span><span style="background:#5fb8a8"></span><span style="background:#6be36b"></span><span style="background:#e0524a"></span></div><p>Probably Stolen에 가깝게 갑니다. DS-01을 새 방향으로 대체하고 타이틀·오프닝 톤도 다시 맞춰야 합니다.</p></article>
+   <article class="rec"><h3><span class="id">D2</span>따뜻한 사이버펑크<span class="tag">추천</span></h3><div class="sw"><span style="background:#2c3438"></span><span style="background:#4a3a52"></span><span style="background:#b5562f"></span><span style="background:#f2b45a"></span><span style="background:#e6dfcf"></span><span style="background:#5fb8a8"></span></div><p>정거장·기계는 녹슨 사이버펑크, 색의 주인공은 앰버·녹 주황 같은 석양색입니다. 위 목업이 이 방향입니다. DS-01의 "온기"를 남기고 재질만 바꾸는 개정이라 기존 승인과 덜 부딪힙니다.</p></article>
+   <article><h3><span class="id">D3</span>DS-01 그대로, 픽셀로만</h3><div class="sw"><span style="background:#2a2350"></span><span style="background:#c9a35a"></span><span style="background:#e6dfcf"></span><span style="background:#7e9e93"></span><span style="background:#b07a7a"></span><span style="background:#1c1c1c"></span></div><p>분위기는 지금 승인대로 두고 표현만 픽셀로 바꿉니다. 사이버펑크 느낌은 거의 나지 않습니다.</p></article>
+  </div>
+  <div class="ask">
+   <h3 style="margin-top:0">골라 주실 것</h3>
+   <p style="margin:4px 0">1. 분위기 <b>D1 / D2 / D3</b>. 2. 프로필 <b>X2 종이 등록부 / X3 단말 패널</b>. 질문 화면은 X1 하나로 그렸는데, 다른 틀이 필요하면 말씀해 주세요.</p>
+   <p style="margin:4px 0">제 추천은 <b>D2 + X1 + X2</b>입니다. 서류형 프로필은 "선장 등록"이라는 지금 흐름에 맞고, 세력 관계도 도장·칸으로 자연스럽게 들어갑니다.</p>
+   <p class="note" style="margin:8px 0 0">고르신 뒤 할 일: DS-01 개정 기록 → 픽셀 UI 틀(테두리·버튼·아이콘) 규격 → Godot에 Galmuri 적용과 정수 배율 확인 → 화면 교체. 목업 그림 코드는 draw.py.txt에 있습니다. 글꼴 라이선스는 galmuri-ofl.txt입니다.</p>
+  </div>
+ </div>
+</section>
+</body>
+</html>

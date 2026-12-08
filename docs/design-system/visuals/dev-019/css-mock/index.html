@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>선택·프로필 화면 레퍼런스</title>
+<meta name="claude:search" content="A comparison page of game UI references for a space deckbuilding RPG's question-choice screen and captain profile screen. Each option redraws a known game's layout pattern (card swipe, dialogue log, event scene, terminal, ID card, character sheet, embark screen, trading card) as a small phone mock with links to the original games. The reader picks one option per screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work page for a game decision: calm, dense, the mocks do the talking
+   IDEA a designer's pin board of phone screens: same captain, nine ways to dress the screen
+   PICTURE the phone mocks themselves, redrawn with our own data
+   COLOUR night #10131c ground, pale ink, gold #e2b866 for picks, sage #7e9e93 from the game sheet
+   TYPE Noto Sans KR 900/700 + Noto Sans KR 400; mono only inside the terminal mock
+   LAYOUT title + current screens on top; A row of five mocks; B row of four; pick box at the end */
+:root{color-scheme:dark;--bg:#10131c;--panel:#171b27;--line:#2a3040;--ink:#e9ecf3;--mute:#9aa3b5;--gold:#e2b866;--sage:#7e9e93;--red:#c9776f}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;font-weight:900;text-wrap:balance}
+h2{font-size:28px;line-height:1.15;margin:0 0 8px;font-weight:900}
+h3{font-size:18px;margin:14px 0 4px;font-weight:700}
+.lede{max-width:62ch;color:var(--mute);margin:0}
+.now{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:22px}
+.shots{display:flex;gap:14px}
+.shots figure{margin:0;flex:1}
+.shots img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.why{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.why ul{margin:6px 0 0;padding-left:20px}
+.why li{margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:22px;margin-top:18px}
+.opt{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column}
+.opt.rec{border-color:var(--gold)}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#10131c;background:var(--gold);border-radius:6px;padding:0 7px;margin-left:6px;vertical-align:2px}
+.id{font-weight:900;color:var(--gold);margin-right:6px}
+.opt p{margin:4px 0;font-size:15px}
+.refs{font-size:14px;color:var(--mute);margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.pm{font-size:14px;margin:6px 0 0;padding-left:18px}
+.pm li{margin:2px 0}
+.pm .m{color:var(--red)}
+/* phone mock */
+.ph{width:100%;max-width:236px;aspect-ratio:9/16;margin:0 auto 6px;border-radius:22px;overflow:hidden;position:relative;background:#141826;border:3px solid #262c3b;font-size:10.5px;line-height:1.4;color:#e9ecf3}
+.ph *{line-height:1.35}
+.ph .art{position:absolute;inset:0 0 auto 0;height:52%}
+.ph svg{display:block;width:100%;height:100%}
+.ab{position:absolute;left:10px;right:10px}
+.btn{border:1px solid #6c5c3a;background:#1f2433;border-radius:6px;padding:5px 7px;margin-top:4px}
+.chip{display:inline-block;font-size:9px;border-radius:4px;padding:0 4px;margin-left:4px;background:#2c3a35;color:#a9cfc1}
+.q{font-weight:700;color:var(--gold);font-size:13px}
+.pick{background:linear-gradient(180deg,#1b2131,#141826);border:1px solid var(--gold);border-radius:16px;padding:20px 22px;margin-top:8px}
+.pick b{color:var(--gold)}
+@media(max-width:760px){.now{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1024"/><stop offset="1" stop-color="#2a2350"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ff6a5a" stop-opacity=".95"/><stop offset="1" stop-color="#ff6a5a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b93a8"/><stop offset="1" stop-color="#3b4152"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b49a"/><stop offset="1" stop-color="#a77d66"/></linearGradient>
+  <symbol id="scene" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">
+   <rect width="160" height="100" fill="url(#sky)"/>
+   <g fill="#fff" opacity=".8"><circle cx="12" cy="14" r=".7"/><circle cx="40" cy="30" r=".5"/><circle cx="70" cy="9" r=".8"/><circle cx="118" cy="20" r=".6"/><circle cx="146" cy="40" r=".7"/><circle cx="26" cy="62" r=".5"/><circle cx="98" cy="70" r=".5"/><circle cx="150" cy="80" r=".6"/></g>
+   <ellipse cx="140" cy="112" rx="70" ry="34" fill="#4a3a6e"/><ellipse cx="140" cy="112" rx="70" ry="34" fill="none" stroke="#9c86d9" stroke-width=".8" opacity=".6"/>
+   <g transform="translate(58 44) rotate(-14)"><path d="M0 8 L34 2 L48 8 L34 14 Z" fill="url(#hull)"/><path d="M8 7 L22 4 L22 12 L8 10 Z" fill="#262b38"/><path d="M34 2 L40 -6 L44 6 Z" fill="#5b6275"/><path d="M30 14 L38 22 L41 11 Z" fill="#4b5163"/><circle cx="46" cy="8" r="9" fill="url(#glow)"/><circle cx="46" cy="8" r="1.6" fill="#ffd7cf"/></g>
+  </symbol>
+  <symbol id="capt" viewBox="0 0 100 120" preserveAspectRatio="xMidYMax slice">
+   <rect width="100" height="120" fill="#232a3a"/>
+   <circle cx="78" cy="22" r="30" fill="#2f3850"/>
+   <path d="M14 120 C16 92 30 82 50 82 C70 82 84 92 86 120 Z" fill="#3e5a54"/>
+   <path d="M38 84 L50 100 L62 84 Z" fill="#c9a35a"/>
+   <rect x="42" y="66" width="16" height="18" fill="#a77d66"/>
+   <ellipse cx="50" cy="52" rx="17" ry="20" fill="url(#skin)"/>
+   <path d="M32 48 C32 28 68 28 68 48 C62 38 40 38 32 48 Z" fill="#2b2420"/>
+   <rect x="33" y="47" width="34" height="9" rx="4" fill="#1d2230"/><circle cx="42" cy="51.5" r="3.4" fill="#7fd1c3"/><circle cx="58" cy="51.5" r="3.4" fill="#7fd1c3"/>
+  </symbol>
+ </defs>
+</svg>
+
+<section class="band">
+ <div class="wrap">
+  <h1>선택 화면과 프로필 화면을 게임답게 만드는 아홉 가지 방법</h1>
+  <p class="lede">다른 게임이 같은 화면을 어떻게 구성하는지 우리 데이터로 다시 그렸습니다. 원본 스크린샷은 이미지 호스트 차단과 저작권 때문에 싣지 않았고, 각 칸 아래에 원본을 볼 수 있는 링크를 달았습니다. 질문 화면(A)에서 하나, 프로필 화면(B)에서 하나를 골라 주세요.</p>
+  <div class="now">
+   <div class="shots">
+    <figure><img src="now-q.png" alt="현재 질문 화면: 빈 그림 상자 아래 번호 버튼 네 개"><figcaption>지금 질문 화면</figcaption></figure>
+    <figure><img src="now-sum.png" alt="현재 프로필 화면: 회색 시트 위 막대 그래프와 세력 단계"><figcaption>지금 프로필 화면</figcaption></figure>
+   </div>
+   <div class="why">
+    <h3 style="margin-top:0">왜 게임 같지 않은가</h3>
+    <ul>
+     <li>질문 화면은 그림 자리가 비어 있고, 선택지가 테두리 버튼 목록이라 설문 앱처럼 보입니다.</li>
+     <li>선택지를 골라도 무엇이 바뀌는지 보이지 않습니다. 레퍼런스 게임들은 고르기 전에 영향받는 능력치를 미리 보여 줍니다.</li>
+     <li>프로필은 설정 화면 문법(라벨·값·변경)으로 짜여 있습니다. 캐릭터 그림, 이름, 소속 표시 같은 정체성 요소가 없습니다.</li>
+     <li>숫자가 모두 같은 무게로 나열됩니다. 게임들은 핵심 두세 개만 크게 보이고 나머지는 접습니다.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>A. 질문 화면</h2>
+  <p class="lede">지금 화면은 A4의 그림 없는 버전에 가깝습니다. A4가 가장 적은 변경이고, A1과 A5는 분위기를 가장 크게 바꿉니다.</p>
+  <div class="grid">
+
+   <article class="opt">
+    <div class="ph">
+     <div class="ab" style="top:10px;display:flex;justify-content:space-around;font-size:9px;color:#9aa3b5"><span>조종 ▲</span><span>탐색</span><span>의술</span><span>교섭</span></div>
+     <div class="ab" style="top:34px;text-align:center;font-size:11px">소행성대 깊은 곳에서 구조 신호가 깜빡인다.</div>
+     <div style="position:absolute;left:24px;right:24px;top:76px;height:52%;border-radius:12px;overflow:hidden;transform:rotate(-7deg) translateX(-10px);box-shadow:0 10px 24px #0008;border:2px solid #e9ecf3">
+      <svg><use href="#scene"/></svg>
+      <div style="position:absolute;left:8px;top:8px;background:#e9ecf3;color:#10131c;font-weight:700;border-radius:4px;padding:2px 6px;font-size:10px">바로 들어간다</div>
+     </div>
+     <div class="ab" style="bottom:12px;text-align:center;color:#9aa3b5;font-size:10px">← 끌어서 선택 →<br>위·아래로 나머지 두 개</div>
+    </div>
+    <h3><span class="id">A1</span>카드 넘기기</h3>
+    <p>질문이 그림 카드 한 장입니다. 카드를 끌면 선택지가 카드 위에 뜨고, 위쪽 능력치 중 영향받는 것만 표시됩니다.</p>
+    <ul class="pm"><li>모바일 손맛이 가장 좋고, 설명 없이도 조작을 알 수 있음</li><li class="m">선택지가 4개라 좌우 2방향으로는 부족: 상하까지 쓰거나 질문당 2개로 줄여야 함</li></ul>
+    <div class="refs">원본: Reigns. 끄는 도중 영향받는 수치를 보여 줌 (<a href="https://www.pcgamer.com/au/how-reigns-and-its-forthcoming-sequel-make-their-tinderocracy-work">PC Gamer</a>, <a href="https://www.macstories.net/reviews/game-day-reigns/">MacStories</a>)</div>
+   </article>
+
+   <article class="opt">
+    <div class="ph" style="background:#0d0f15">
+     <div style="position:absolute;left:0;top:0;bottom:0;width:30%"><svg><use href="#capt"/></svg></div>
+     <div style="position:absolute;left:34%;right:8px;top:12px;bottom:10px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px">
+      <div style="color:#5d6476">출발 전 — 정비창 소음이 멎었다. <span style="color:#7c6a4a">2. 정비사 출신이다</span></div>
+      <div><b style="color:#e2b866">조난 신호</b> — 소행성대 깊은 곳에서 구조 신호가 깜빡인다. 연료는 왕복 한 번 분량.</div>
+      <div style="color:#d98f5a">1. <span style="color:#7fd1c3">[조종]</span> 바로 들어간다. 길은 내가 낸다.</div>
+      <div style="color:#d98f5a">2. <span style="color:#7fd1c3">[탐색]</span> 드론을 먼저 띄운다.</div>
+      <div style="color:#d98f5a">3. <span style="color:#7fd1c3">[의술]</span> 의료 키트를 챙긴다.</div>
+      <div style="color:#d98f5a">4. <span style="color:#7fd1c3">[교섭]</span> 통신부터 건다.</div>
+     </div>
+    </div>
+    <h3><span class="id">A2</span>대화 기록</h3>
+    <p>질문과 답이 소설처럼 아래로 쌓이고, 앞서 고른 답은 흐리게 남습니다. 선택지는 버튼이 아닌 색 글씨 줄이고, 앞에 능력 태그가 붙습니다.</p>
+    <ul class="pm"><li>글 중심 게임에 가장 자연스럽고, 그림이 적어도 성립함</li><li class="m">모바일에서는 글씨가 작아지기 쉬움. 손맛은 약함</li></ul>
+    <div class="refs">원본: Disco Elysium(능력 태그 붙은 대사 줄), Sunless Sea(선장 배경을 문답으로 정함) (<a href="https://www.gamepressure.com/disco-elysium/character-creation/z1e3e4">공략 화면</a>, <a href="https://lparchive.org/Sunless-Sea/Update%2001/">플레이 기록</a>)</div>
+   </article>
+
+   <article class="opt">
+    <div class="ph">
+     <div class="ab" style="top:10px"><span class="q">조난 신호</span><div style="color:#9aa3b5">어떻게 할까?</div></div>
+     <div style="position:absolute;left:8px;right:8px;top:50px;display:grid;grid-template-columns:1fr 1fr;gap:6px">
+      <div style="border:2px solid #e2b866;border-radius:8px;overflow:hidden;background:#1f2433"><div style="height:62px"><svg><use href="#scene"/></svg></div><div style="padding:4px 5px"><b>돌입</b><br><span style="color:#9aa3b5">조종</span></div></div>
+      <div style="border:1px solid #39405a;border-radius:8px;overflow:hidden;background:#1a1e2b;opacity:.75"><div style="height:62px;background:linear-gradient(#1b2a3a,#2e4a5a)"></div><div style="padding:4px 5px"><b>정찰</b><br><span style="color:#9aa3b5">탐색</span></div></div>
+      <div style="border:1px solid #39405a;border-radius:8px;overflow:hidden;background:#1a1e2b;opacity:.75"><div style="height:62px;background:linear-gradient(#3a1b24,#5a2e3a)"></div><div style="padding:4px 5px"><b>구조</b><br><span style="color:#9aa3b5">의술</span></div></div>
+      <div style="border:1px solid #39405a;border-radius:8px;overflow:hidden;background:#1a1e2b;opacity:.75"><div style="height:62px;background:linear-gradient(#2a2a1b,#4a4a2e)"></div><div style="padding:4px 5px"><b>교신</b><br><span style="color:#9aa3b5">교섭</span></div></div>
+     </div>
+     <div class="ab" style="bottom:46px;color:#c9cfdb">바로 들어간다. 길은 내가 낸다.</div>
+     <div class="ab btn" style="bottom:12px;text-align:center;border-color:#e2b866">이걸로 정한다</div>
+    </div>
+    <h3><span class="id">A3</span>큰 카드 고르기</h3>
+    <p>네 선택지가 그림이 달린 큰 카드입니다. 누르면 아래에 설명이 뜨고, 확정 버튼으로 넘어갑니다.</p>
+    <ul class="pm"><li>선택지 4개가 그대로 맞고, 잘못 누르는 실수가 없음</li><li class="m">질문 5개 × 카드 4장 = 그림 20장이 필요함(아이콘으로 대체 가능)</li></ul>
+    <div class="refs">원본: Mass Effect의 출신·심리 프로필 선택, Cyberpunk 2077의 라이프패스 3장 (<a href="https://www.rpgsite.net/feature/11115-mass-effect-service-history--psych-profile-how-to-choose-the-best-background">RPG Site</a>, <a href="https://gamespot.com/articles/how-cyberpunk-2077s-life-paths-and-character-creat/1100-6469530/">GameSpot</a>)</div>
+   </article>
+
+   <article class="opt rec">
+    <div class="ph">
+     <div class="art" style="height:50%"><svg><use href="#scene"/></svg></div>
+     <div style="position:absolute;left:0;right:0;top:36%;height:18%;background:linear-gradient(#14182600,#141826)"></div>
+     <div class="ab" style="top:44%"><span class="q" style="font-size:15px">조난 신호</span><div style="margin-top:2px">소행성대 깊은 곳에서 구조 신호가 깜빡인다. 연료는 왕복 한 번 분량.</div></div>
+     <div class="ab" style="bottom:10px">
+      <div class="btn">바로 들어간다<span class="chip">조종 +</span></div>
+      <div class="btn">드론을 먼저 띄운다<span class="chip">탐색 +</span></div>
+      <div class="btn">의료 키트를 챙긴다<span class="chip">의술 +</span></div>
+      <div class="btn">통신부터 건다<span class="chip">교섭 +</span></div>
+     </div>
+    </div>
+    <h3><span class="id">A4</span>이벤트 장면<span class="tag">추천</span></h3>
+    <p>화면 위쪽 절반을 장면 그림이 채우고, 제목이 그림 위에 겹칩니다. 선택지는 지금처럼 버튼이지만, 무엇이 오르는지 태그가 붙습니다.</p>
+    <ul class="pm"><li>덱빌딩 게임 이벤트의 표준 문법이라, 나중에 항해 이벤트 화면과 같은 틀을 쓸 수 있음</li><li>지금 코드에서 바꿀 양이 가장 적음</li><li class="m">질문마다 장면 그림 5장이 필요함</li></ul>
+    <div class="refs">원본: Slay the Spire의 이벤트 화면, Citizen Sleeper의 행동 선택 (<a href="https://en.wikipedia.org/wiki/Slay_the_Spire">Slay the Spire</a>, <a href="https://store.steampowered.com/app/1578650">Citizen Sleeper</a>)</div>
+   </article>
+
+   <article class="opt">
+    <div class="ph" style="background:#06110c;font-family:'IBM Plex Mono',monospace;color:#8ff0b8">
+     <div style="position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 2px,#0003 2px 3px)"></div>
+     <div class="ab" style="top:12px;font-size:9.5px">
+      <div style="color:#4f9c72">VC-OS 선장 등록 절차 1/5</div>
+      <div style="margin-top:8px">&gt; 수신: 구조 신호<br>&gt; 위치: 소행성대 심층<br>&gt; 연료: 왕복 1회분</div>
+      <div style="margin-top:10px">어떻게 대응합니까?</div>
+      <div style="margin-top:8px;background:#8ff0b8;color:#06110c;padding:1px 3px">[1] 바로 진입</div>
+      <div style="margin-top:3px">[2] 드론 선행</div>
+      <div style="margin-top:3px">[3] 의료 키트 준비</div>
+      <div style="margin-top:3px">[4] 통신 시도</div>
+      <div style="margin-top:12px;color:#4f9c72">기록: 조종 적성 +</div>
+     </div>
+    </div>
+    <h3><span class="id">A5</span>함선 단말기</h3>
+    <p>질문 자체가 우주선 컴퓨터의 선장 등록 절차입니다. 글자가 타자 치듯 나오고, 고른 답이 기록 줄로 남습니다.</p>
+    <ul class="pm"><li>그림이 거의 필요 없고, SF 세계관 몰입이 강함</li><li class="m">오프닝 연출과 톤이 달라질 수 있고, 한글 고정폭 글꼴이 필요함</li></ul>
+    <div class="refs">원본: Duskers의 명령어 화면, FTL의 이벤트 창 (<a href="https://en.wikipedia.org/wiki/Duskers">Duskers</a>, <a href="https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light">FTL</a>)</div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>B. 선장 프로필 화면</h2>
+  <p class="lede">네 가지 모두 숙련 7개와 세력 6개를 그대로 담습니다. 차이는 무엇을 크게 보이고 무엇을 접느냐입니다.</p>
+  <div class="grid">
+
+   <article class="opt">
+    <div class="ph" style="background:#1b1f2a">
+     <div style="position:absolute;left:10px;right:10px;top:14px;border-radius:10px;background:linear-gradient(135deg,#dfe6ee,#b9c6d3);color:#1b2330;padding:8px;box-shadow:0 6px 14px #0007">
+      <div style="display:flex;justify-content:space-between;font-size:8.5px;font-weight:700;color:#4a5a72"><span>선장 면허</span><span>No. 0457</span></div>
+      <div style="display:flex;gap:7px;margin-top:5px">
+       <div style="width:58px;height:70px;border-radius:4px;overflow:hidden;flex:none"><svg><use href="#capt"/></svg></div>
+       <div style="font-size:9.5px"><div style="font-size:9px;color:#5b6a80">성명</div><b style="font-size:12px">이름 없음</b><div style="font-size:9px;color:#5b6a80;margin-top:3px">자격</div><b>교섭가</b> · 수색대원<div style="font-size:9px;color:#5b6a80;margin-top:3px">출신</div>전쟁 피난민</div>
+      </div>
+      <div style="margin-top:6px;height:10px;background:repeating-linear-gradient(90deg,#1b2330 0 1px,#0000 1px 3px,#1b2330 3px 5px,#0000 5px 6px)"></div>
+     </div>
+     <div class="ab" style="top:150px;color:#9aa3b5;font-size:9px">입출항 도장</div>
+     <div class="ab" style="top:164px;display:flex;flex-wrap:wrap;gap:5px">
+      <span style="border:2px solid #7e9e93;color:#a9cfc1;border-radius:50%;padding:6px 4px;transform:rotate(-8deg);font-weight:700">Ashline<br>우호</span>
+      <span style="border:2px solid #c9776f;color:#e09b93;border-radius:4px;padding:3px 4px;transform:rotate(6deg);font-weight:700">Helion<br>적대</span>
+      <span style="border:1px dashed #6b7387;color:#9aa3b5;border-radius:4px;padding:3px 4px;transform:rotate(-3deg)">Vela<br>중립</span>
+      <span style="border:1px dashed #6b7387;color:#9aa3b5;border-radius:50%;padding:6px 4px;transform:rotate(4deg)">Outriders<br>중립</span>
+     </div>
+     <div class="ab" style="bottom:46px;font-size:9.5px;color:#c9cfdb">숙련: 교섭 45 · 탐색 30 · 그 외 10</div>
+     <div class="ab btn" style="bottom:12px;text-align:center;border-color:#7e9e93">서명하고 함선 고르기</div>
+    </div>
+    <h3><span class="id">B1</span>선장 면허증</h3>
+    <p>프로필이 세계 안의 물건, 곧 발급된 선장 면허증입니다. 세력 관계는 여권의 입출항 도장처럼 찍힙니다.</p>
+    <ul class="pm"><li>"선장 등록" 흐름과 이어지고, 이름 입력도 서명처럼 자연스러움</li><li class="m">숙련 막대 7개를 다 보이려면 면허증 뒷면(뒤집기)이 필요함</li></ul>
+    <div class="refs">원본: Papers, Please의 서류 검사 화면 (<a href="https://en.wikipedia.org/wiki/Papers,_Please">Papers, Please</a>)</div>
+   </article>
+
+   <article class="opt">
+    <div class="ph" style="background:#16120f">
+     <div style="position:absolute;left:0;top:0;bottom:0;width:46%"><svg><use href="#capt"/></svg></div>
+     <div style="position:absolute;left:0;top:0;bottom:0;width:46%;background:linear-gradient(90deg,#16120f00 60%,#16120f)"></div>
+     <div style="position:absolute;left:44%;right:8px;top:12px">
+      <b style="font-size:15px;color:#e8d5b0">교섭가</b><div style="color:#a38c6a;font-size:9.5px">보조 수색대원 · 전쟁 피난민</div>
+      <div style="margin-top:8px;display:grid;grid-template-columns:auto 1fr;gap:2px 6px;font-size:9.5px">
+       <span>교섭</span><b style="color:#e2b866">45</b><span>탐색</span><b>30</b><span>조종</span><span>10</span><span>전투</span><span>10</span><span>공학</span><span>10</span><span>의술</span><span>10</span><span>교감</span><span>10</span>
+      </div>
+      <div style="margin-top:8px;color:#a38c6a;font-size:9px">세력</div>
+      <div style="display:flex;gap:4px;margin-top:3px;flex-wrap:wrap">
+       <span style="width:18px;height:24px;background:#7e9e93;clip-path:polygon(0 0,100% 0,100% 80%,50% 100%,0 80%)"></span>
+       <span style="width:18px;height:24px;background:#8a8a8a;clip-path:polygon(0 0,100% 0,100% 80%,50% 100%,0 80%)"></span>
+       <span style="width:18px;height:24px;background:#8a8a8a;clip-path:polygon(0 0,100% 0,100% 80%,50% 100%,0 80%)"></span>
+       <span style="width:18px;height:24px;background:#b07a7a;clip-path:polygon(0 0,100% 0,100% 80%,50% 100%,0 80%)"></span>
+      </div>
+     </div>
+     <div style="position:absolute;left:8px;right:8px;bottom:10px;border:1px solid #6b5636;background:#221b14;border-radius:4px;padding:5px;text-align:center;color:#e8d5b0">출항 준비</div>
+    </div>
+    <h3><span class="id">B2</span>캐릭터 시트</h3>
+    <p>화면 절반을 선장 초상이 차지하고, 오른쪽에 직업 이름과 숫자가 촘촘히 붙습니다. 세력은 깃발 아이콘 줄입니다.</p>
+    <ul class="pm"><li>지금 정보를 거의 그대로 옮길 수 있고, 초상 하나로 분위기가 크게 바뀜</li><li class="m">초상 그림의 품질에 전적으로 기댐(캐릭터 제작 절차 필요)</li></ul>
+    <div class="refs">원본: Darkest Dungeon의 영웅 정보 창, Arknights의 오퍼레이터 프로필 (<a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a>, <a href="https://arknights.wiki.gg/wiki/Category:Screenshots">Arknights 위키 스크린샷</a>)</div>
+   </article>
+
+   <article class="opt">
+    <div class="ph">
+     <div style="position:absolute;inset:0"><svg><use href="#capt"/></svg></div>
+     <div style="position:absolute;inset:0;background:linear-gradient(#14182600 35%,#141826ee 62%)"></div>
+     <div class="ab" style="bottom:58px"><b style="font-size:18px">교섭가</b><div style="color:#c9cfdb">보조 수색대원 · 전쟁 피난민</div>
+      <div style="display:flex;gap:10px;margin-top:6px;font-size:10px"><span>교섭 45</span><span>탐색 30</span><span>크레딧 18</span></div>
+      <div style="color:#9aa3b5;margin-top:4px;font-size:9.5px">숙련·세력 자세히 ▾</div></div>
+     <div class="ab" style="top:12px;display:flex;justify-content:space-between;color:#c9cfdb"><span>◀</span><span>직업 1 / 6</span><span>▶</span></div>
+     <div class="ab" style="bottom:12px;text-align:center;background:#e2b866;color:#10131c;font-weight:900;border-radius:8px;padding:6px">출항</div>
+    </div>
+    <h3><span class="id">B3</span>출정 화면</h3>
+    <p>선장 그림이 화면 전체를 채우고, 이름과 핵심 수치 세 개, 큰 출항 버튼만 남깁니다. 숙련과 세력은 접힌 칸에 넣습니다.</p>
+    <ul class="pm"><li>가장 "게임 시작" 느낌이 강함</li><li class="m">추천 결과와 세력 관계가 숨어서, 질문에 답한 보람이 덜 보임</li></ul>
+    <div class="refs">원본: Slay the Spire의 캐릭터 선택과 출정 버튼 (<a href="https://en.wikipedia.org/wiki/Slay_the_Spire">Slay the Spire</a>)</div>
+   </article>
+
+   <article class="opt rec">
+    <div class="ph" style="background:#10131c">
+     <div style="position:absolute;left:30px;right:30px;top:12px;height:63%;border-radius:10px;background:linear-gradient(#3a3020,#201a12);border:2px solid #c9a35a;padding:5px;box-shadow:0 8px 20px #000a">
+      <div style="display:flex;justify-content:space-between;align-items:center"><b style="color:#f1dfb6">이름 없는 선장</b><span style="width:18px;height:18px;border-radius:50%;background:#7e9e93;display:grid;place-items:center;font-size:9px;font-weight:900;color:#10131c">45</span></div>
+      <div style="height:48%;border-radius:4px;overflow:hidden;margin-top:3px;border:1px solid #6b5636"><svg><use href="#capt"/></svg></div>
+      <div style="background:#c9a35a;color:#201a12;font-size:9px;font-weight:700;border-radius:3px;padding:1px 4px;margin-top:3px">교섭가 · 수색대원</div>
+      <div style="font-size:9px;color:#e8d5b0;margin-top:3px">전쟁 피난민. Ashline 우호, Helion 적대.</div>
+      <div style="display:flex;justify-content:space-between;margin-top:3px;font-size:9px;color:#c9a35a"><span>교섭 45</span><span>탐색 30</span></div>
+     </div>
+     <div style="position:absolute;left:12px;right:12px;bottom:46px;display:flex;gap:6px;justify-content:center">
+      <div style="width:58px;height:52px;border-radius:6px;border:1px solid #7e9e93;background:#1f2a28;font-size:9px;padding:3px;text-align:center">주 직업<br><b>전투 카드</b></div>
+      <div style="width:58px;height:52px;border-radius:6px;border:1px solid #7e9e93;background:#1f2a28;font-size:9px;padding:3px;text-align:center">주 직업<br><b>현장 카드</b></div>
+      <div style="width:58px;height:52px;border-radius:6px;border:1px solid #6b7387;background:#1a1e2b;font-size:9px;padding:3px;text-align:center">보조<br><b>수색 카드</b></div>
+     </div>
+     <div class="ab btn" style="bottom:12px;text-align:center;border-color:#e2b866">이 선장으로 출항</div>
+    </div>
+    <h3><span class="id">B4</span>선장 카드<span class="tag">추천</span></h3>
+    <p>선장 자체가 한 장의 카드입니다. 직업이 카드의 종류 줄, 출신과 세력이 카드 설명문, 직업 역할이 아래 작은 카드 세 장이 됩니다.</p>
+    <ul class="pm"><li>덱빌딩 게임이라 "내 선장 = 내 첫 카드"가 바로 이해됨</li><li>지금의 직업 역할 카드 3장이 그대로 들어감</li><li class="m">숙련 7개 전체와 세력 6단계는 카드를 누르면 펼치는 뒷면으로 가야 함</li></ul>
+    <div class="refs">원본: Hearthstone의 영웅 카드, Inscryption의 카드 프레임 (<a href="https://en.wikipedia.org/wiki/Hearthstone">Hearthstone</a>, <a href="https://en.wikipedia.org/wiki/Inscryption">Inscryption</a>)</div>
+   </article>
+  </div>
+
+  <div class="pick">
+   <h3 style="margin-top:0">고르는 법</h3>
+   <p style="margin:4px 0">A에서 하나, B에서 하나를 번호로 말씀해 주세요. 예: <b>"A4 + B4"</b>. 섞는 것도 됩니다. 예: "A4인데 태그 대신 A2처럼 글씨 줄로".</p>
+   <p style="margin:4px 0">제 추천은 <b>A4 + B4</b>입니다. 지금 코드에서 가장 적게 바뀌고, 둘 다 덱빌딩 게임의 문법이라 이후 항해 이벤트와 카드 화면에 그대로 이어집니다. 어느 쪽이든 장면 그림과 선장 초상이 들어가야 게임답게 보입니다. 그림은 캐릭터 제작 절차로 따로 진행하고, 그 전에는 지금처럼 빈 자리로 둡니다.</p>
+   <p style="margin:4px 0;color:#9aa3b5;font-size:14px">더 많은 원본 화면은 PC에서 <a href="https://www.gameuidatabase.com/">Game UI Database</a>의 "Character Creation" 분류에서 볼 수 있습니다. 게임 메뉴 스크린샷 5만 장 이상을 모은 곳입니다(<a href="https://80.lv/articles/game-ui-database-collecting-references-to-inspire-designers/">80 Level 소개</a>).</p>
+  </div>
+ </div>
+</section>
+</body>
+</html>
