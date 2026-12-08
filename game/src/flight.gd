@@ -15,6 +15,10 @@ const VOYAGE_VIEW=preload("res://src/voyage_view.gd")
 const OPENING_LOCALE=preload("res://src/opening_locale.gd")
 var voyage_view:=VOYAGE_VIEW.new()
 var distress_panel:=false
+## D159: shared world rules view (ice, nebula, lightning).
+const RULES_VIEW=preload("res://src/rules_view.gd")
+var rules_view:=RULES_VIEW.new()
+var warned_once:=false
 const INK := Color("#101a2a")
 const WHITE := Color("#e9ecdf")
 const MINT := Color("#a7ebd7")
@@ -535,6 +539,13 @@ func _process(dt: float) -> void:
 		var knew_hollow:bool=world.surface.hollow_seen
 		world.step(dt,Vector2.ZERO if crew_panel or deck_panel or distress_panel else axis)
 		if distress_panel and not world.can_interact("distress"): distress_panel=false
+		if not world.rules_event.is_empty():
+			var rev:String=world.rules_event
+			world.rules_event=""
+			if rev!="warn" or not warned_once:
+				warned_once=warned_once or rev=="warn"
+				say(voyage_view.t("r_"+rev))
+				if rev in ["melted","crystal","charged_cell","scrap_struck","hit_hint"]: store()
 		if not world.voyage_event.is_empty():
 			say(voyage_view.t("sig" if world.voyage_event=="signal" else "m_"+world.voyage_event))
 			world.voyage_event=""
@@ -696,11 +707,16 @@ func _draw() -> void:
 		var d := 155+float(i%7)*25
 		var p := wp(Vector2(-610,50)+Vector2(cos(a),sin(a)*0.65)*d)
 		draw_colored_polygon(PackedVector2Array([p+Vector2(-5,-2),p+Vector2(1,-6),p+Vector2(7,0),p+Vector2(0,5)]),Color("#607181",0.62))
+	rules_view.paint(self,self,world)
 	voyage_view.paint_world(self,self,world)
 	ship(SHIP,wp(world.position),world.heading,Vector2(108,108)*zoom,world.velocity.length()/235.0)
+	var fog:bool=world.rules.sensors_fogged(world)
+	# D159: inside the charged nebula weak sensors lose the off-screen pointers.
 	for id in ["port","moon"]:
-		edge_hint(id,"STATION" if id=="port" else "MOON",GOLD if id=="port" else MINT)
-	if world.voyage.active(): voyage_view.edge_hint(self,self,world,get_viewport_rect().size)
+		if not fog: edge_hint(id,"STATION" if id=="port" else "MOON",GOLD if id=="port" else MINT)
+	if world.voyage.active() and not fog: voyage_view.edge_hint(self,self,world,get_viewport_rect().size)
+	rules_view.edge_glow(self,self,get_viewport_rect().size,world.rules.NEBULA,Color("#6b6fe0"),1300.0,world)
+	rules_view.edge_glow(self,self,get_viewport_rect().size,world.rules.ICE_FIELD,Color("#d7f1f7"),900.0,world)
 	if finger != -1:
 		ring(start,38,Color("#8bbdbd",0.26))
 		draw_line(start,start+steer*36,Color("#9ed9ca",0.6),2,true)
@@ -772,6 +788,8 @@ func paint_hud(sz: Vector2) -> void:
 	if message_time>0.0:
 		panel(Rect2(25,142,sz.x-50,37),Color("#193044",0.9))
 		voyage_view.center(self,message,Rect2(25,142,sz.x-50,37),14,WHITE)
+	if world.landed.is_empty() and world.rules.sensors_fogged(world):
+		voyage_view.center(self,voyage_view.t("r_fog"),Rect2(25,184,sz.x-50,24),12,Color("#b9bdf5"))
 	var carry:String=voyage_view.status_line(world)
 	if not carry.is_empty() and world.landed.is_empty():
 		voyage_view.center(self,carry,Rect2(0,sz.y-112,sz.x,30),14,Color("#5fd3c0"))

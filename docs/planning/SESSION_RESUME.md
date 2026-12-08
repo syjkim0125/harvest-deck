@@ -1,7 +1,7 @@
 # VOID CARAVAN — 현재 기획 위치 및 자료 안내
 
-## D159 후보 — 세계 규칙·자연 적응 (2026-12-08, 승인 대기)
-사용자 요청: 젤다(야생의 숨결·왕국의 눈물)처럼 주변 물체에 반응하며 세계에 자연스럽게 적응하는 오픈월드 설계. 제안 C(공통 세계 속성 6개 + 환경 단서 + 시작 항성계 학습 공간)와 질문 3개를 [결정 페이지](https://claude.ai/artifact/CCAeKut6Kp3eym41cKnDGW)로 제시. 기록 [visuals/d159-world-rules](visuals/d159-world-rules/README.md). 승인 전이므로 기준선(D01–D158) 변경 없음.
+## D159 승인 — 세계 규칙·자연 적응 (2026-12-08)
+사용자 요청: 젤다(야생의 숨결·왕국의 눈물)처럼 주변 물체에 반응하며 세계에 자연스럽게 적응하는 오픈월드 설계. 제안 C(공통 세계 속성 6개 + 환경 단서 + 시작 항성계 학습 공간)와 질문 3개를 [결정 페이지](https://claude.ai/artifact/CCAeKut6Kp3eym41cKnDGW)로 제시, 사용자 "추천대로 진행해"로 전부 추천안 승인. 기록 [visuals/d159-world-rules](visuals/d159-world-rules/README.md), GDD D159 절. 기준선 D01–D159. 첫 구현: STEP 05 열·전기 규칙([STEP 05 §6](../development/steps/05-first-voyage.md)).
 
 ## 캐릭터 디자인 최신 재개 (2026-12-03)
 [CHAR-VISUAL-QA-01](../design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 필수. V07 시각 불합격, V04 승인 유지. 기존 GDD/DS/DEV 게이트 유지.

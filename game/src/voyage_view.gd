@@ -167,7 +167,7 @@ func edge_hint(ci: CanvasItem, flight, world, sz: Vector2) -> void:
 	center(ci, label, box, 12, RED)
 
 func _hauler(ci: CanvasItem, p: Vector2, ang: float, z: float, v) -> void:
-	ci.draw_set_transform(p, ang, Vector2.ONE * z * 1.5)
+	ci.draw_set_transform(p, ang, Vector2.ONE * z * 2.2)
 	ci.draw_rect(Rect2(-24, -13, 46, 26), INK)
 	ci.draw_rect(Rect2(-22, -11, 34, 22), Color("#9c8a6a"))
 	ci.draw_rect(Rect2(12, -8, 10, 16), Color("#c9b994"))

@@ -9,6 +9,10 @@ const FIRST_VOYAGE = preload("res://src/first_voyage.gd")
 var voyage := FIRST_VOYAGE.new()
 ## Last event the voyage raised this step, for the flight screen to announce.
 var voyage_event := ""
+## D159: shared world rules (heat on ice, lightning on metal) and their last event.
+const WORLD_RULES = preload("res://src/world_rules.gd")
+var rules := WORLD_RULES.new()
+var rules_event := ""
 var cabin := CABIN.new()
 var ship_docked := false
 const LIMIT := Rect2(-1450, -1600, 2900, 3200)
@@ -42,6 +46,7 @@ func step(delta: float, steer: Vector2) -> void:
 	var dt := clampf(delta, 0.0, 0.1)
 	time += dt
 	cabin.crew_step(dt,cargo)
+	if rules.controls_locked(): steer=Vector2.ZERO
 	if landed=="moon":
 		surface.step(dt,steer)
 	elif landed=="ship":
@@ -57,6 +62,9 @@ func step(delta: float, steer: Vector2) -> void:
 		for id in discovery_points.within(position,180.0):
 			if not discovered.has(id):
 				discovered.append(id)
+	var rev := rules.step(self, dt, landed.is_empty() and steer.length() > 0.2)
+	if not rev.is_empty():
+		rules_event = rev
 	var ev := voyage.step(self, dt)
 	if not ev.is_empty():
 		voyage_event = ev
@@ -168,7 +176,7 @@ func launch() -> bool:
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked,"profile":profile,"voyage":voyage.snapshot()}
+	return {"version":1,"x":position.x,"y":position.y,"vx":velocity.x,"vy":velocity.y,"heading":heading,"time":time,"discovered":discovered,"cargo":cargo,"credits":credits,"landed":landed,"collected":collected,"contacted":contacted,"surface":surface.snapshot(),"cabin":cabin.snapshot(),"ship_docked":ship_docked,"profile":profile,"voyage":voyage.snapshot(),"rules":rules.snapshot()}
 
 func restore(data: Dictionary) -> bool:
 	if int(data.get("version", 0)) != 1:
@@ -204,4 +212,8 @@ func restore(data: Dictionary) -> bool:
 	var saved_voyage = data.get("voyage",{})
 	if saved_voyage is Dictionary and not profile.is_empty(): voyage.restore(saved_voyage)
 	voyage_event = ""
+	rules = WORLD_RULES.new()
+	var saved_rules = data.get("rules",{})
+	if saved_rules is Dictionary and not profile.is_empty(): rules.restore(saved_rules)
+	rules_event = ""
 	return true

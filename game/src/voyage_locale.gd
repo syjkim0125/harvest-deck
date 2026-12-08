@@ -1,5 +1,5 @@
 extends RefCounted
-## STEP 05 first-voyage copy (ko/en), DEV-024. Hypothesis text; names (Moth, Teo) are provisional.
+## STEP 05 first-voyage copy (ko/en), DEV-024, and D159 world-rule messages (r_*). Hypothesis text; names (Moth, Teo) are provisional.
 ## The bundled Noto Sans KR subset is built from this file too (tools/prepare_opening_font.py).
 
 const KO := {
@@ -55,6 +55,17 @@ const KO := {
 	"m_safe":"모스가 정거장에 무사히 도착",
 	"hud_carry":"생존자 탑승 중 · 정거장으로",
 	"hud_tow":"견인 중 · 정거장으로",
+	"r_vent":"얼음이 열에 녹아 가스를 뿜는다",
+	"r_melted":"얼음이 다 녹았다 · 안에서 무언가 반짝인다",
+	"r_crystal":"얼음 결정 회수 · 화물 +1",
+	"r_warn":"성운 속에 전하가 모인다",
+	"r_hit":"번개 직격 · 조종이 잠시 흔들린다",
+	"r_hit_hint":"동료: 저 큰 잔해 쪽으로 번개가 자주 치는 것 같아요",
+	"r_dodged":"번개가 비껴갔다",
+	"r_scrap_struck":"번개가 금속 잔해에 떨어졌다",
+	"r_hauler_struck":"번개가 끌고 가던 모스에 떨어졌다",
+	"r_charged_cell":"전하를 머금은 금속 회수 · 화물 +1",
+	"r_fog":"센서 흐림 · 성운 간섭",
 }
 
 const EN := {
@@ -110,6 +121,17 @@ const EN := {
 	"m_safe":"Moth reached the station safely",
 	"hud_carry":"Survivors aboard · to the station",
 	"hud_tow":"Towing · to the station",
+	"r_vent":"The ice melts in the heat and vents gas",
+	"r_melted":"The ice is gone · something glints inside",
+	"r_crystal":"Ice crystal recovered · cargo +1",
+	"r_warn":"Charge gathers in the nebula",
+	"r_hit":"Lightning strike · controls shaken",
+	"r_hit_hint":"Crew: lightning seems to like that big wreck",
+	"r_dodged":"The bolt missed",
+	"r_scrap_struck":"Lightning fell on the metal wreck",
+	"r_hauler_struck":"Lightning hit Moth on the tow line",
+	"r_charged_cell":"Charged metal recovered · cargo +1",
+	"r_fog":"Sensors fogged · nebula interference",
 }
 
 static func text(locale: String, key: String) -> String:

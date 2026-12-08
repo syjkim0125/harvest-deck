@@ -65,6 +65,9 @@ jobs:
           echo "::group::tests/test_first_voyage.gd"
           timeout 60s godot --headless --script tests/test_first_voyage.gd
           echo "::endgroup::"
+          echo "::group::tests/test_world_rules.gd"
+          timeout 60s godot --headless --script tests/test_world_rules.gd
+          echo "::endgroup::"
           echo "::group::tests/test_surface.gd"
           timeout 60s godot --headless --script tests/test_surface.gd
           echo "::endgroup::"
@@ -141,6 +144,15 @@ jobs:
         with:
           name: step05-first-voyage-captures
           path: game/build/first-voyage/*.png
+      - name: Render and verify D159 world rules
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        timeout-minutes: 3
+        run: xvfb-run -a -s '-screen 0 1280x1024x24' godot --audio-driver Dummy --script tests/capture_world_rules.gd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d159-world-rules-captures
+          path: game/build/world-rules/*.png
       - name: Render P0 same-scenario sequence
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
