@@ -111,10 +111,12 @@ def build_one(s, kind, outdir, cache):
     holes = ndimage.binary_fill_holes(k0) & ~k0  # white helmets/coats must not become holes ...
     rgbc = np.asarray(crop).astype(float)
     bgc = np.median(rgbc[m < 0.5], 0)
-    tol = BG_TOL if (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK else 24
+    gaps = kind == "ships" and not s.get("keep_gaps") and (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK
+    tol = BG_TOL if gaps else 0
     keep = k0 | (holes & (np.abs(rgbc - bgc).sum(2) >= tol))  # ... but sky seen between sails stays empty
     m = np.maximum(m, keep.astype(float) * 0.999) * keep
-    m = drop_bg_gaps(np.asarray(crop).astype(float), m)
+    if gaps:  # sky between sails/rings; on pets and dark hulls it ate real parts (Moston, Volt Caravan tests)
+        m = drop_bg_gaps(np.asarray(crop).astype(float), m)
     ys, xs = np.where(m >= 0.5)
     touch = [n for n, t in (("left", xs.min() <= 1), ("top", ys.min() <= 1), ("right", xs.max() >= m.shape[1] - 2),
                             ("bottom", ys.max() >= m.shape[0] - 2)) if t]

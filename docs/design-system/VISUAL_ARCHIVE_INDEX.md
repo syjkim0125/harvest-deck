@@ -121,3 +121,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 
 ## DEV-024 동료 c2 렌 Gate A (2026-12-08)
 [WREN-A-V1–V5 실루엣 맵·native PNG·비교 보드·전후 보드·코드·검토 JSON](companions/c2-wren/README.md). 자체 제작(ASCII 픽셀 맵 손 편집, 코드 재현), 원화 자동 축소/트레이싱/AI 래스터 없음. V5 HUMAN_PENDING(사용자 스타일 레퍼런스로 방향 전환), V9 쿼터뷰 GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING, V1–V4·V6–V8 자체 불합격 보존. 사용자 레퍼런스 3장(제3자 화면 추정)은 해시·관찰만 기록, 공개 레포 미보관(RIGHTS_RESTRICTED). REPO_VERIFIED(이 커밋). B–J NOT_RUN.
+
+## DEV-024/025 픽셀 명단 62종 (2026-12-08)
+[동료 6 · 펫 30 · 함선 26 픽셀 후보 + 원화 비교 보드 + 제작 코드](pixel-roster/README.md). 원화(refs/) 자동 축소·정리(rembg 분리 + pixelcore refkit 팔레트·양자화). REPO_VERIFIED(이 커밋), 사용자 검토 대기, 승인 에셋 아님.
