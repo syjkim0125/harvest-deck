@@ -116,7 +116,7 @@ func run() -> void:
 	var with_cp: Dictionary = P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp3")
 	check(with_cp.get("companion")=="cp3" and P.valid_profile(JSON.parse_string(JSON.stringify(with_cp))),"companion survives JSON round trip")
 	check(P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp9").is_empty(),"unknown companion rejected")
-	check(P.COMPANIONS.size()==5 and P.COMPANIONS.all(func(c): return P.COMPANION_JOBS[c].size()==2 and P.COMPANION_JOBS[c].all(func(j): return P.JOBS.has(j))),"five companions, each offering two general classes (DEV-025)")
+	check(P.COMPANIONS.size()==5 and P.COMPANIONS.all(func(c): return P.COMPANION_JOBS[c].size()==2 and P.COMPANION_JOBS[c].all(func(j): return P.JOBS.has(j))),"five companions, each offering two general classes (DEV-026)")
 	var sets := {}
 	for c in P.COMPANIONS:
 		sets[str(P.COMPANION_JOBS[c])] = true

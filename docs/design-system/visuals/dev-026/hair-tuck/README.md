@@ -1,14 +1,14 @@
-# DEV-025 2단계 · 점원 머리 넘기기 키포즈 정지 3장 (v6 사용자 승인)
+# DEV-026 2단계 · 점원 머리 넘기기 키포즈 정지 3장 (v6 사용자 승인)
 
 2026-12-08 · revision 6d8a364 · 대상: 동료 화면(참고 그림 3) 왼쪽 점원 · 게임 미적용
 
 ## 범위와 예외
-- 이 점원은 사용자가 준 생성 AI 참고 그림 3에 들어 있는 인물입니다. DEV-023에서 사용자가 PIXEL-ART-01 예외로 임시 화면 사용을 허용했고("1번 예외 허용", 3·4번 확장), DEV-025 계획 페이지("2단계는 정지 그림 3장 먼저")에 사용자가 "추천대로 가자"라고 답했습니다.
+- 이 점원은 사용자가 준 생성 AI 참고 그림 3에 들어 있는 인물입니다. DEV-023에서 사용자가 PIXEL-ART-01 예외로 임시 화면 사용을 허용했고("1번 예외 허용", 3·4번 확장), DEV-026 계획 페이지("2단계는 정지 그림 3장 먼저")에 사용자가 "추천대로 가자"라고 답했습니다.
 - 그래서 CHAR-PIXEL-02의 네이티브 캐릭터가 아니며 Gate A–F 승인이 없습니다. 이번 작업은 Gate G(키포즈)에 해당하는 정지 그림만 만들었습니다. [review.json](review.json)을 구조 검사기에 넣으면 preflight·archive·review 모두 "missing prior user approval: A–F"로 실패합니다. 이 실패는 위 예외 때문이며, 검사를 통과했다고 기록하지 않습니다.
 - 애니메이션(H), 게임 적용(J)은 하지 않았습니다. 사용자 승인 전까지 진행하지 않습니다.
 
 ## 실제로 읽은 문서
-AGENTS.md, CHARACTER_VISUAL_REVIEW_PROTOCOL, CHARACTER_DESIGN_GUIDELINES, NATIVE_PIXEL_CHARACTER_STANDARD, PIXEL_RESEARCH_SOURCES(출처표·MOREUM 장면 절), CHARACTER_PIXEL_QA_TEMPLATE, CHARACTER_PRODUCTION_FLOW, PIXEL_BY_CODE, PIXEL_FACE_READABILITY, DS-05, DS-07, ART_ASSET_PIPELINE(1~4절), VISUAL_ARCHIVE_POLICY, VISUAL_ARCHIVE_INDEX, development/SESSION_RESUME(머리말·DEV-025 절). 연구 원문 PDF와 MOREUM 영상은 이번에 다시 열지 않았습니다(미확인).
+AGENTS.md, CHARACTER_VISUAL_REVIEW_PROTOCOL, CHARACTER_DESIGN_GUIDELINES, NATIVE_PIXEL_CHARACTER_STANDARD, PIXEL_RESEARCH_SOURCES(출처표·MOREUM 장면 절), CHARACTER_PIXEL_QA_TEMPLATE, CHARACTER_PRODUCTION_FLOW, PIXEL_BY_CODE, PIXEL_FACE_READABILITY, DS-05, DS-07, ART_ASSET_PIPELINE(1~4절), VISUAL_ARCHIVE_POLICY, VISUAL_ARCHIVE_INDEX, development/SESSION_RESUME(머리말·DEV-026 절). 연구 원문 PDF와 MOREUM 영상은 이번에 다시 열지 않았습니다(미확인).
 적용 규칙: M01, M06, M07, M12, M13, M15, S07, S08, S10.
 
 ## 원본

@@ -6,9 +6,9 @@ extends Control
 ## into the pictures' own boxes, plus the light motion. If a picture cannot load, the DEV-019 code-drawn X1 monitor
 ## and X2 registry (mocks in docs/design-system/visuals/dev-019/pixel-mock/draw.py) and a plain companion list remain.
 ## Answers never show which skill they raise (DEV-020), and the result cannot be edited: only "answer again" (V1).
-## 2026-12-08 (DEV-024): one tap answers (the chosen row lights for a moment, then the next question comes; back undoes it), and
+## 2026-12-08 (DEV-025): one tap answers (the chosen row lights for a moment, then the next question comes; back undoes it), and
 ## the top sign of every screen shows the registration steps (question, record, companion; launch is the ship screen).
-## DEV-025: the first companion's own classes are picked on the hologram (panel over the silhouette, swipe or arrows,
+## DEV-026: the first companion's own classes are picked on the hologram (panel over the silhouette, swipe or arrows,
 ## sign-on plate); the clerk breathes and the screen starts on her.
 const K = preload("res://src/ui/pixel_kit.gd")
 const P = preload("res://src/start_profile.gd")
@@ -83,7 +83,7 @@ var pan_speed := 0.0
 var pan_for := Vector2i.ZERO
 var press_pan := 0.0
 var auto_wait := 0.0
-## DEV-025 hologram: the chosen companion's class (index into P.COMPANION_JOBS), the slide of a class change, and
+## DEV-026 hologram: the chosen companion's class (index into P.COMPANION_JOBS), the slide of a class change, and
 ## whether the current press began on the hologram (a sideways swipe there changes the class instead of panning).
 var job := 0
 var job_dir := 1
@@ -387,7 +387,7 @@ func _layout_wide_ref(W: int, H: int) -> void:
 		pan_for = Vector2i(W,H)
 		auto_wait = 0.0
 		if mode == "companion":
-			# Start on the clerk, then slide to the first two cards (DEV-025); coming back, on the hologram.
+			# Start on the clerk, then slide to the first two cards (DEV-026); coming back, on the hologram.
 			var c0 := REF.box(mode,"card0",Vector2i.ZERO,Vector2i(art.w,art.h))
 			var focus: float = c0.end.x if selected < 0 else REF.box(mode,"holo",Vector2i.ZERO,Vector2i(art.w,art.h)).get_center().x
 			pan = W/2.0-focus
@@ -528,7 +528,7 @@ func activate(id: String) -> void:
 	if id.is_empty() or (signed and mode == "record") or advancing >= 0:
 		return
 	if id.begins_with("card"):
-		# DEV-025: a card chooses the companion and the view slides to the hologram, where its classes are picked;
+		# DEV-026: a card chooses the companion and the view slides to the hologram, where its classes are picked;
 		# "sign on" there confirms.
 		var c := int(id.substr(4))
 		if selected != c:
@@ -920,7 +920,7 @@ func _draw_companion_ref() -> void:
 	var y := mini(bottom+4,int(size.y)-lines.size()*13-8)
 	_plate(y,lines,["amber"] if selected >= 0 else ["ink"])
 
-## DEV-025 clerk idle (stage 1, only the picture's own pixels moved): her head and shoulders rise one pixel on the
+## DEV-026 clerk idle (stage 1, only the picture's own pixels moved): her head and shoulders rise one pixel on the
 ## in-breath, the sleeping cat's back more slowly, and steam leaves her mug. Off with reduced motion.
 func _draw_clerk() -> void:
 	if not motion:

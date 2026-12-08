@@ -12,7 +12,7 @@ const STATS := ["agility","hull","cargo","sensor"]
 ## reference picture; later companions join through encounters (STEP 08). Names (cp0_n..) are provisional and the
 ## choice has no game effect yet.
 const COMPANIONS := ["cp0","cp1","cp2","cp3","cp4"]
-## DEV-025: each companion offers its own two general classes, picked on the hologram (first is the default).
+## DEV-026: each companion offers its own two general classes, picked on the hologram (first is the default).
 ## Companion-only classes are candidates in docs only (STEP 03 §10.8), to be added later (STEP 08).
 const COMPANION_JOBS := {"cp0":["scout","pilot"],"cp1":["vanguard","engineer"],"cp2":["engineer","pilot"],
 	"cp3":["medic","envoy"],"cp4":["envoy","scout"]}
@@ -225,7 +225,7 @@ static func make_profile(answers: Array, main: String, support: String, origin: 
 	# Profiles saved before DEV-023 have no companion; a named one must be a real card.
 	if not companion.is_empty() and not (companion in COMPANIONS):
 		return {}
-	# DEV-025: a companion's class must be one it offers; profiles saved before DEV-025 have none.
+	# DEV-026: a companion's class must be one it offers; profiles saved before DEV-026 have none.
 	if not companion_job.is_empty() and (companion.is_empty() or not (companion_job in COMPANION_JOBS[companion])):
 		return {}
 	var rec := recommend(answers)

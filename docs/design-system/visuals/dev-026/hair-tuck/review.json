@@ -1,5 +1,5 @@
 {
-  "task_id": "DEV025-CLERK-TUCK-G1",
+  "task_id": "DEV026-CLERK-TUCK-G1",
   "target": "동료 화면(참고 그림 3) 왼쪽 점원: 머리 넘기기 대기모션 키포즈 3장",
   "gate": "G",
   "revision": "6d8a364353e5969dafc2f16ab5a924b8db87efb7",
@@ -24,7 +24,7 @@
     "locator": "docs/design-system/visuals/bg-direction/refs/ref3.png (사용자 제공 생성 AI 참고 그림 3, DEV-023 임시 화면으로 사용 승인)",
     "sha256": "d8da6d98408bd8e456ce72d104619ed59027d4bda4f8419e750bb0320976a3da"
   },
-  "target_record": "docs/design-system/visuals/dev-025/hair-tuck/README.md",
+  "target_record": "docs/design-system/visuals/dev-026/hair-tuck/README.md",
   "intent": "턱을 괸 점원이 손을 귀 옆 머리로 올렸다가(머리 넘기기) 다시 턱으로 돌아온다. 시작·귀 뒤·끝 정지 3장.",
   "latest_feedback": "사용자 2026-12-08: 왼쪽 점원이 자연스럽게 머리 넘기는 대기모션 추가 요청; 계획 페이지(2단계는 정지 그림 3장 먼저)에 '추천대로 가자'.",
   "method": "참고 그림을 게임과 같은 방식(Lanczos)으로 세로 427에 맞춘 그림 위에서 픽셀 편집. 손·손목 밴드·팔뚝은 그녀 자신의 픽셀을 이동(위로 29, 행별 기울임 +10→+6, 회전·재표본 없음). 드러난 몸은 그녀의 옷 질감과 목 그림자를 옮겨 채움. 먼 쪽 턱선 15행만 손으로 찍음. paint_v6.py로 바이트 동일 재생성.",
@@ -45,15 +45,15 @@
   "artifact_sha256": "4002bb295fdaa9de056a8a64ccc175b7a498bdae03025efff6bd1c9f5deaa165",
   "evidence": {
     "board_zoom": {
-      "locator": "docs/design-system/visuals/dev-025/hair-tuck/v6/board_zoom.png",
+      "locator": "docs/design-system/visuals/dev-026/hair-tuck/v6/board_zoom.png",
       "sha256": "4002bb295fdaa9de056a8a64ccc175b7a498bdae03025efff6bd1c9f5deaa165"
     },
     "board_x3": {
-      "locator": "docs/design-system/visuals/dev-025/hair-tuck/v6/board_x3.png",
+      "locator": "docs/design-system/visuals/dev-026/hair-tuck/v6/board_x3.png",
       "sha256": "f647fde8474893bfe559154529ba61f05fce06315e7a4f73a453da063476a099"
     },
     "board_1x": {
-      "locator": "docs/design-system/visuals/dev-025/hair-tuck/v6/board_1x.png",
+      "locator": "docs/design-system/visuals/dev-026/hair-tuck/v6/board_1x.png",
       "sha256": "4edcf28d3dc472a9fca1adfe88cae03bad5125831656f28845cf8fd1e08bbc2b"
     }
   },

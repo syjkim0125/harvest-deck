@@ -35,7 +35,7 @@ async function passProfile(page,state,shot){
   await page.waitForTimeout(1000);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
   await holdTarget(-1,1400);
-  // DEV-025: the view starts on the clerk and slides to the cards; a card slides to the hologram; "sign on" is last.
+  // DEV-026: the view starts on the clerk and slides to the cards; a card slides to the hologram; "sign on" is last.
   await state('profile:companion:');
   await page.waitForTimeout(2800);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-companion.png'});

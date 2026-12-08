@@ -85,7 +85,7 @@ func run() -> void:
 		check(s.screen=="companion" and s.stage.visible and s.pixel.mode=="companion" and s.pixel.ref,"%s signing leads to the first companion (DEV-023)" % locale)
 		check(ids(s)==["card0","card1","card2","card3","card4","prev","next"],"%s five companion cards and two arrows" % locale)
 		s.pixel.activate("card2")
-		check(s.screen=="companion" and s.pixel.selected==2 and s.pixel.job==0 and ids(s)==["card0","card1","card2","card3","card4","prev","next","jprev","jnext","job0","job1","join"],"%s a card chooses the companion and shows its classes on the hologram (DEV-025)" % locale)
+		check(s.screen=="companion" and s.pixel.selected==2 and s.pixel.job==0 and ids(s)==["card0","card1","card2","card3","card4","prev","next","jprev","jnext","job0","job1","join"],"%s a card chooses the companion and shows its classes on the hologram (DEV-026)" % locale)
 		check(s.pixel.pan_target<s.pixel.pan or s.pixel.art.w<=int(s.pixel.size.x),"%s the view slides toward the hologram" % locale)
 		s.pixel.activate("card2")
 		check(s.screen=="companion","%s a second tap on the card does not sign on" % locale)

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D159 세계 규칙 설계</title>
+<meta name="claude:search" content="A planning decision page for a space exploration game: how players learn the world by noticing and poking nearby objects instead of tutorials, in the spirit of open-world exploration design. It shows a star-chart of the starting system with one rule-teaching spot per world property, a comparison of three approaches with a recommendation, a table of world properties and their reactions, and the questions to approve. Looks like a navigator's field chart on deep teal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a planning decision for the game's designer, calm and exact
+   IDEA a navigator's field chart of the starting system, each rule pinned where it is first met
+   PICTURE star-chart of Kestrel Reach: station, moon, debris field and six rule spots, free routes between them
+   COLOUR deep teal-black ground, mint for what the player notices, coral for danger/calls, pale ink
+   TYPE IBM Plex Sans KR 700 for titles + Noto Sans KR for text
+   LAYOUT title and ask across the top, chart full width beneath; phone: title, chart, ask */
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f6,#0b161c);--panel:light-dark(#ffffff,#10212a);--ink:light-dark(#10202a,#e8efe9);--mute:light-dark(#4d5f68,#9fb2b5);--line:light-dark(#d3dcdc,#24414b);--mint:light-dark(#0c8a78,#7fe3cf);--coral:light-dark(#c8432f,#ff7a63);--sky:#0b161c;--chip:light-dark(#e6f3ef,#14313a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:"IBM Plex Sans KR","Noto Sans KR",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,46px);margin:0 0 10px}
+h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 12px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.ask{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.ask b{color:var(--mint)}
+.note{font-size:13px;color:var(--mute)}
+.chart{background:var(--sky);border-radius:12px;overflow:hidden}
+.fig{position:relative;min-height:480px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px 18px;margin-top:16px;padding:0;list-style:none}
+.legend li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;font-size:15px}
+.legend i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--chip);color:var(--mint);border:1px solid var(--mint)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card.pick{border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--mint);margin-bottom:8px}
+.tag.no{color:var(--mute)}
+ul.plain{margin:6px 0 0;padding-left:18px}
+ul.plain li{margin:3px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td:first-child{font-weight:700;white-space:nowrap}
+.loop{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;position:relative}
+.step h3{color:var(--mint)}
+.step p{font-size:15px;margin:0}
+.help{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.help .step h3{color:var(--ink)}
+.lvl{font-size:13px;color:var(--coral);font-weight:700}
+.q{display:grid;gap:12px}
+.q .card h3{color:var(--mint)}
+footer{font-size:13px;color:var(--mute)}
+a{color:var(--mint)}
+@media(max-width:900px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.help{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.fig{min-height:420px}.loop,.help{grid-template-columns:minmax(0,1fr)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:500}td:first-child{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none!important}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.9}}
+</style>
+</head>
+<body>
+<section class="band">
+<div class="wrap top">
+<div>
+<h1>설명 대신 세계가 가르치게: 몇 개의 규칙을 모든 물체가 똑같이 따른다</h1>
+<p>젤다(야생의 숨결·왕국의 눈물)에서 가져올 것은 장치나 능력이 아니라 <b>방식</b>입니다. 세계를 이루는 속성(열, 전기, 무게, 빛, 신호, 생명)을 적게 정하고, 소행성이든 풀이든 함선이든 모든 물체가 그 규칙대로 반응하게 만듭니다. 그러면 플레이어는 한 번 본 반응을 다른 곳에서 스스로 응용하며 세계에 적응합니다.</p>
+</div>
+<div class="ask">
+<h3>추천: C안 + 시작 항성계를 학습 공간으로</h3>
+<p style="margin:0">승인하면 새 기획 결정 <b>D159</b>로 기록하고, 이미 만든 STEP 05(조난 수송선)에 규칙 1–2개를 먼저 붙여 실제로 느껴지는지 확인합니다. 아래 세 가지 질문에 답해 주세요.</p>
+<p class="note" style="margin:8px 0 0">기존 승인 D07–12, D19, D24–29, D96, D111, EXP-Z01–06의 상세화 제안. 아직 승인 아님.</p>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<div class="chart"><div class="fig" id="map" role="img" aria-label="시작 항성계 지도: 정거장, 달, 파편 지대와 여섯 규칙이 처음 등장하는 지점, 지점 사이는 자유 항로"></div></div>
+<ul class="legend" id="legend"></ul>
+<p class="note" style="margin-top:10px">지도는 설명용 가설입니다. 위치·이름·수치는 확정이 아니며 정거장·달·파편 지대만 현재 게임에 실제로 있습니다.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>젤다에서 가져올 원리 다섯 가지, 우리 말로</h2>
+<div class="cols">
+<div class="card"><h3>1. 규칙은 적게, 조합은 많이</h3><p>물체마다 따로 만든 퍼즐 대신 공통 속성과 도구가 서로 곱해져 해법이 늘어납니다. 개발자들은 이를 "곱셈 게임플레이"라고 불렀습니다.</p></div>
+<div class="card"><h3>2. 눈이 먼저 끌린다</h3><p>빛, 움직임, 연기, 실루엣이 시선을 당겨 플레이어가 스스로 길을 바꿉니다. 지형이 다음 목표를 가렸다가 넘으면 보여 줍니다.</p></div>
+<div class="card"><h3>3. 안전한 첫 공간에 핵심이 다 있다</h3><p>처음 지역은 닫힌 튜토리얼이 아니라 작은 오픈월드입니다. 핵심 규칙을 한 번씩 만나되 순서는 플레이어가 정합니다.</p></div>
+<div class="card"><h3>4. 실패가 싸다</h3><p>초반의 실수는 튕겨 나가기, 잠깐 지연처럼 가볍습니다. 시험해 보는 것이 손해가 아니어야 사람이 만져 봅니다.</p></div>
+<div class="card"><h3>5. 결과가 남는다</h3><p>녹인 얼음, 쫓아낸 생물, 구한 배는 세계에 남습니다(D19·D29·D114). 반응이 진짜여야 규칙을 믿습니다.</p></div>
+</div>
+<p class="note" style="margin-top:14px">출처는 GDD에 이미 기록된 공개 발표: <a href="https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions-with-The-Legend-of-Zelda-Breath-of-the-Wild">GDC 2017</a>, <a href="https://cedec.cesa.or.jp/2017/session/GD/s59007c6395fd6.html">CEDEC 2017</a>, <a href="https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-9-the-legend-of-zelda-tears-of-the-kingdom-part-4/">Nintendo 개발자 인터뷰</a>, <a href="https://gdcvault.com/play/1034667">GDC 2024</a>. 이번 작업에서 원문을 다시 열어 확인하지는 않았습니다. 젤다의 이름·능력·UI·그림은 쓰지 않습니다.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>세 가지 방법 중 C를 추천합니다</h2>
+<div class="cols">
+<div class="card"><span class="tag no">A</span><h3>단서만 잘 놓기</h3><p>빛·소리·실루엣으로 시선을 끌고 물체는 대부분 장식으로 둡니다.</p><ul class="plain"><li>만들기 가장 쉬움</li><li>보러 가도 할 게 없어 곧 무시하게 됨</li></ul></div>
+<div class="card"><span class="tag no">B</span><h3>물체마다 퍼즐 장치</h3><p>각 장소에 손으로 짠 퍼즐과 정답을 둡니다.</p><ul class="plain"><li>장면마다 완성도가 높음</li><li>배운 것이 다른 곳에 안 통함, 만들 양이 끝없이 늘어남</li></ul></div>
+<div class="card pick"><span class="tag">C · 추천</span><h3>공통 세계 규칙 + 단서 + 안전한 첫 공간</h3><p>여섯 속성을 모든 물체·생물·함선·장비가 공유하고, 단서로 시선을 끌며, 시작 항성계에서 규칙을 한 번씩 만나게 합니다.</p><ul class="plain"><li>배운 것이 우주·행성·함내·턴제 전투 환경(D136)까지 이어짐</li><li>직업·함선마다 다른 해법이 자연히 생김(D111)</li><li>규칙 수를 엄격히 제한해야 함</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>여섯 가지 세계 속성과 반응</h2>
+<p>우주와 지상에서 같은 규칙이 다른 모습으로 나타납니다. 예시는 모두 가설이며, 우주에는 소리가 없으므로 '신호'가 그 자리를 맡습니다.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>속성</th><th>우주에서</th><th>행성에서</th><th>건드리는 도구</th><th>생물의 반응</th></tr></thead>
+<tbody id="rules"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>적응의 고리: 보고, 해 보고, 알고, 써먹고, 남긴다</h2>
+<div class="loop" id="loop"></div>
+<p class="note" style="margin-top:12px">예: 파편 지대에 빨리 들어가면 튕겨 나온다(이미 구현) → 천천히 들어간다 → '빠르면 부딪힌다'를 안다 → 다른 소행성대에서도 속도를 줄이거나, 포탑으로 길을 연다 → 일지에 '파편 지대는 느리게'가 남는다.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>도움은 막혔을 때만, 가벼운 것부터</h2>
+<p>D96(자연스러운 학습 + 선택적 도움)을 단계로 나눕니다. 다음 단계는 진행이 없을 때만 나오고, 설정에서 끌 수 있습니다.</p>
+<div class="help" id="help"></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>하지 않는 것</h2>
+<ul class="plain">
+<li>닫힌 튜토리얼 구역, 화면을 가리는 긴 설명, 순서대로 해야 하는 학습 과제</li>
+<li>보이지 않는 벽. 경계는 성운·중력·연료처럼 세계의 이유로 보여 줌</li>
+<li>예외 물체. 한 번 정한 규칙을 특정 장소에서만 어기지 않음</li>
+<li>초반의 큰 처벌. 첫 항성계의 실패는 튕김·지연·작은 손실까지</li>
+<li>젤다의 능력(손으로 붙이기, 시간 되감기 등)·이름·화면 복제</li>
+</ul>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>정해 주실 세 가지</h2>
+<div class="q">
+<div class="card"><h3>질문 1. 설계 방식</h3><p style="margin:0"><b>C 공통 세계 규칙 + 단서 + 안전한 첫 공간 (추천)</b> · A 단서만 · B 물체별 퍼즐</p></div>
+<div class="card"><h3>질문 2. 처음 배우는 공간</h3><p style="margin:0"><b>시작 항성계 전체를 자연스러운 학습 공간으로, 나가는 시점은 자유 (추천)</b> · 특별한 학습 공간 없이 바로 넓은 세계 · 닫힌 튜토리얼 구역</p></div>
+<div class="card"><h3>질문 3. 먼저 만들 곳</h3><p style="margin:0"><b>STEP 05 첫 항해에 열·전기 규칙 두 개를 먼저 붙여 확인 (추천)</b> · 행성 탐험(STEP 07)부터 · 기획 문서만 먼저</p></div>
+</div>
+<p class="note" style="margin-top:14px">검증: 첫 10분 플레이에서 설명 없이 만져 본 물체 수, 규칙을 말로 설명할 수 있는지, 배운 규칙을 다른 곳에서 쓰는지, 같은 문제에 두 가지 이상 해법이 나오는지를 관찰합니다(IR-04). 테스트 통과와 사람의 재미 평가는 따로 기록합니다.</p>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">VOID CARAVAN 기획 제안 · D159 후보 · 2026-12-08 · 승인 전</div></footer>
+
+<script>
+{
+const rules=[
+ {k:"heat",n:"열·냉기",space:"얼음 소행성은 엔진 열에 녹아 가스를 뿜고 배를 밀어냄. 항성 쪽은 뜨거워 오래 못 머묾",ground:"마른 풀에 불이 번지고 얼음 다리는 녹음. 밤엔 추워 활동 제한",tool:"엔진 분사, 절단기, 보온 장비",life:"열을 좇거나 피함. 얼어붙은 생물은 느려짐"},
+ {k:"charge",n:"전기·전하",space:"전하 성운 안에선 센서가 흐려지고 번개가 금속 잔해로 튐",ground:"비 오면 물웅덩이가 전기를 전함. 금속 광석이 번개를 끌어옴",tool:"견인 빔으로 금속을 옮겨 피뢰침으로, 차폐 장비",life:"전기에 예민한 종은 폭풍 전에 숨어 미리 알려 줌"},
+ {k:"mass",n:"무게·중력",space:"가스 행성 근처에서 연료 없이 휘돌아 가속. 무거운 짐을 끌면 더 끌려감",ground:"무거운 바위로 문을 누르고, 짐이 많으면 느려짐",tool:"견인 빔, 화물 포드, 추진기",life:"큰 생물은 땅을 울려 다가오는 걸 알림"},
+ {k:"light",n:"빛·그림자",space:"그림자 쪽은 적 센서에 덜 보임. 반짝임은 금속·얼음의 표시",ground:"발광 식물이 밤길을 표시. 프리즘 광석이 빛을 꺾어 길을 엶",tool:"조명탄, 탐조등, 스캐너",life:"빛에 모이는 무리, 빛을 피하는 포식자"},
+ {k:"signal",n:"신호·소리",space:"구조 신호, 항로 비컨, 해적 교신. 우주엔 소리 대신 전파",ground:"발소리·폭발음이 생물을 깨우고, 메아리로 동굴 위치를 앎",tool:"통신기, 감청, 미끼 비컨",life:"소리에 놀라 달아나거나 모여듦(루마는 조용히 있어야 다가옴)"},
+ {k:"life",n:"생명·생태",space:"우주 생물 무리가 항로를 따라 이동하며 먹이를 남김",ground:"먹고 먹히는 관계, 계절에 따라 서식지 이동(D24)",tool:"관찰, 먹이, 의료 장비",life:"플레이어가 아니라 서로에게도 반응. 결과가 생태에 남음"}
+];
+const spots=[
+ {i:1,k:"heat",x:.20,y:.66,t:"얼음 소행성 무리",d:"엔진 열로 녹이면 가스가 뿜어져 밀림"},
+ {i:2,k:"charge",x:.80,y:.22,t:"전하 성운 가장자리",d:"센서 흐림, 잔해로 번개가 튐"},
+ {i:3,k:"mass",x:.86,y:.70,t:"가스 행성 궤도",d:"연료 없이 휘돌아 가속"},
+ {i:4,k:"light",x:.58,y:.86,t:"달의 그림자 쪽",d:"숨기 좋고, 반짝임은 금속 표시"},
+ {i:5,k:"signal",x:.22,y:.22,t:"조난 수송선 모스",d:"구조 신호(이미 구현), 파편은 느리게"},
+ {i:6,k:"life",x:.40,y:.12,t:"떠도는 생물 무리",d:"빛을 좇아 이동, 먹이 자리를 남김"}
+];
+document.getElementById("rules").innerHTML=rules.map(r=>`<tr><td data-l="속성">${r.n}</td><td data-l="우주에서">${r.space}</td><td data-l="행성에서">${r.ground}</td><td data-l="건드리는 도구">${r.tool}</td><td data-l="생물의 반응">${r.life}</td></tr>`).join("");
+document.getElementById("legend").innerHTML=spots.map(s=>`<li><i>${s.i}</i><span><b>${s.t}</b> · ${rules.find(r=>r.k===s.k).n}<br><span class="note">${s.d}</span></span></li>`).join("");
+const loop=[["보고","빛·움직임·신호에 시선이 끌림"],["해 보고","가까이 가거나 쏘거나 끌어 봄. 실패해도 작은 손해"],["알고","같은 반응이 다시 일어나 규칙임을 앎"],["써먹고","다른 장소·다른 도구로 응용, 직업·함선마다 다른 방법"],["남긴다","세계가 바뀐 채로 남고 항해 일지에 발견 노트(D112)"]];
+document.getElementById("loop").innerHTML=loop.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+const help=[["0단계","환경 단서","빛·연기·잔해 배치가 답을 가리킴. 항상 있음"],["1단계","동료 한마디","잠시 막히면 동료가 관찰한 것을 한 줄로 말함(D38)"],["2단계","스캐너 강조","센서가 반응 가능한 물체를 잠깐 표시. 센서 좋은 함선은 더 많이"],["3단계","도움말 열기","원할 때만 여는 짧은 설명. 기본은 닫힘"]];
+document.getElementById("help").innerHTML=help.map(s=>`<div class="step"><div class="lvl">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join("");
+const fig=document.getElementById("map");
+const col=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim()||"#7fe3cf";
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const stars=Array.from({length:150},()=>[rnd(),rnd(),rnd()]);
+const draw=()=>{
+ const W=fig.clientWidth,H=fig.clientHeight,small=W<520;
+ const P=(x,y)=>[x*W,y*H];
+ const mint="#7fe3cf",coral="#ff7a63",ink="#e8efe9";
+ let s=`<defs><radialGradient id="neb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5f6fd8" stop-opacity=".55"/><stop offset="1" stop-color="#5f6fd8" stop-opacity="0"/></radialGradient><radialGradient id="gas" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e9c98f"/><stop offset="1" stop-color="#8a5a3a"/></radialGradient><radialGradient id="moon" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#bfe8dc"/><stop offset="1" stop-color="#3f6f74"/></radialGradient></defs>`;
+ s+=`<rect width="${W}" height="${H}" fill="#0b161c"/>`;
+ s+=stars.map(a=>`<circle cx="${a[0]*W}" cy="${a[1]*H}" r="${.4+a[2]*1.1}" fill="#cfe3e0" opacity="${.25+a[2]*.5}"/>`).join("");
+ const [nx,ny]=P(.84,.2);s+=`<ellipse cx="${nx}" cy="${ny}" rx="${W*.2}" ry="${H*.2}" fill="url(#neb)"/>`;
+ for(let i=0;i<5;i++){const a=rnd()*6.28;s+=`<path d="M${nx+Math.cos(a)*W*.06} ${ny+Math.sin(a)*H*.06} l${8+rnd()*10} ${10+rnd()*8} l-6 4 l${10+rnd()*8} ${12}" stroke="#c9d4ff" stroke-width="1.4" fill="none" class="pulse" style="animation-delay:${i*.4}s"/>`}
+ const [gx,gy]=P(.9,.72);const gr=Math.min(W,H)*.13;s+=`<circle cx="${gx}" cy="${gy}" r="${gr*1.9}" fill="none" stroke="${mint}" stroke-opacity=".25" stroke-dasharray="3 6"/><circle cx="${gx}" cy="${gy}" r="${gr}" fill="url(#gas)"/><ellipse cx="${gx}" cy="${gy}" rx="${gr*1.45}" ry="${gr*.28}" fill="none" stroke="#e9c98f" stroke-opacity=".6"/>`;
+ const [mx,my]=P(.6,.68);const mr=Math.min(W,H)*.09;s+=`<circle cx="${mx}" cy="${my}" r="${mr}" fill="url(#moon)"/><path d="M${mx} ${my+mr} L${mx+W*.06} ${H} L${mx-W*.1} ${H} Z" fill="#000" opacity=".35"/>`;
+ const [px,py]=P(.42,.5);s+=`<g transform="translate(${px} ${py})"><circle r="15" fill="#1b2f38" stroke="${ink}" stroke-opacity=".7"/><rect x="-22" y="-4" width="44" height="8" fill="#6f8a93"/><rect x="-4" y="-22" width="8" height="44" fill="#6f8a93"/><circle r="7" fill="${mint}"/></g>`;
+ const [fx,fy]=P(.22,.22);for(let i=0;i<26;i++){const a=i*2.39996,d=18+(i*37)%56;s+=`<rect x="${fx+Math.cos(a)*d}" y="${fy+Math.sin(a)*d*.8}" width="4" height="3" fill="#8794a0" transform="rotate(${i*31} ${fx+Math.cos(a)*d} ${fy+Math.sin(a)*d*.8})"/>`}
+ const [ix,iy]=P(.2,.66);for(let i=0;i<9;i++){const a=i*.7,d=10+i*5;s+=`<polygon points="${ix+Math.cos(a)*d},${iy+Math.sin(a)*d-6} ${ix+Math.cos(a)*d+7},${iy+Math.sin(a)*d} ${ix+Math.cos(a)*d},${iy+Math.sin(a)*d+6} ${ix+Math.cos(a)*d-6},${iy+Math.sin(a)*d}" fill="#d7f1f7" stroke="#7fb8c9"/>`}
+ const [lx,ly]=P(.4,.12);for(let i=0;i<7;i++){s+=`<ellipse cx="${lx+i*14-40}" cy="${ly+Math.sin(i)*8}" rx="6" ry="3" fill="${mint}" opacity=".8"/>`}
+ const route=[[.42,.5],[.22,.22],[.4,.12],[.8,.22],[.86,.7],[.58,.86],[.2,.66],[.42,.5]].map(p=>P(p[0],p[1]));
+ s+=`<path d="M${route.map(p=>p.join(" ")).join(" L")}" fill="none" stroke="${ink}" stroke-opacity=".18" stroke-dasharray="2 7"/>`;
+ spots.forEach(o=>{const[x,y]=P(o.x,o.y);const c=o.k==="signal"?coral:mint;s+=`<circle cx="${x}" cy="${y}" r="${small?24:30}" fill="none" stroke="${c}" stroke-opacity=".7" class="pulse"/><circle cx="${x+ (small?18:24)}" cy="${y-(small?18:24)}" r="11" fill="#0b161c" stroke="${c}"/><text x="${x+(small?18:24)}" y="${y-(small?18:24)+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${c}" font-family="Noto Sans KR,sans-serif">${o.i}</text>`;
+  if(!small){const lab=o.t;const right=o.x<.7;s+=`<text x="${x+(right?40:-40)}" y="${y+5}" text-anchor="${right?"start":"end"}" font-size="14" fill="${ink}" font-family="Noto Sans KR,sans-serif" style="paint-order:stroke;stroke:#0b161c;stroke-width:4px">${lab}</text>`}});
+ s+=`<text x="${px}" y="${py+36}" text-anchor="middle" font-size="13" fill="${ink}" font-family="Noto Sans KR,sans-serif" style="paint-order:stroke;stroke:#0b161c;stroke-width:4px">정거장 · 출발</text>`;
+ s+=`<text x="16" y="${H-16}" font-size="13" fill="#9fb2b5" font-family="Noto Sans KR,sans-serif">점선은 정해진 길이 아니라 예시 한 가지 · 순서와 경로는 자유</text>`;
+ fig.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
+};
+const ro=new ResizeObserver(()=>{seed=7;draw()});ro.observe(fig);
+}
+</script>
+</body>
+</html>

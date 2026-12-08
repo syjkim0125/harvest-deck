@@ -205,7 +205,7 @@ def main():
     cards = [(325, 452, 464, 579), (460, 455, 574, 573), (585, 455, 700, 573), (710, 455, 821, 573), (831, 455, 945, 573)]
     c_extra = {"card%d" % i: c for i, c in enumerate(cards)}
     c_extra.update({"prev": (285, 500, 310, 540), "next": (960, 500, 990, 540)})
-    # DEV-025 hologram job picker: the panel covering the silhouette, the area where a swipe changes the class, and the
+    # DEV-026 hologram job picker: the panel covering the silhouette, the area where a swipe changes the class, and the
     # ring's stations (icon + disc for taps, disc for the light) for the classes that have an icon in the picture:
     # drone = scout, radio = pilot, wrench = engineer, medkit = medic, coins = envoy. The vanguard has no icon there,
     # so the game draws a disc and shield in the ring's gap between the medkit and the coins (st_vanguard). The book
@@ -217,7 +217,7 @@ def main():
                     "st_medic": (450, 243, 539, 302), "d_medic": (452, 266, 537, 300),
                     "st_envoy": (588, 295, 674, 344), "d_envoy": (590, 318, 672, 342),
                     "st_vanguard": (534, 296, 588, 345), "d_vanguard": (536, 326, 586, 343)})
-    # The clerk at the desk (DEV-025 idle, stage 1): head and shoulders that breathe (above where her elbow meets the
+    # The clerk at the desk (DEV-026 idle, stage 1): head and shoulders that breathe (above where her elbow meets the
     # desk), the sleeping cat's back, and the top of her mug for steam.
     c_extra.update({"breath": (55, 200, 250, 368), "cat": (8, 395, 128, 428), "steam": (268, 398, 284, 401)})
     im, spec = build("ref3.png", "c", {}, {}, c_extra)

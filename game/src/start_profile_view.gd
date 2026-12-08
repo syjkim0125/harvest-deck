@@ -284,7 +284,7 @@ func _to_companion() -> void:
 	_render()
 
 ## Card 0, the white-haired companion of reference 4, has a meeting screen first; the others go straight to the ship.
-## job is the index into the companion's own classes, picked on the hologram (DEV-025).
+## job is the index into the companion's own classes, picked on the hologram (DEV-026).
 func _pick_companion(i: int, job: int = 0) -> void:
 	if screen != "companion" or i < 0 or i >= P.COMPANIONS.size():
 		return
@@ -466,7 +466,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif screen == "ship":
 			_launch()
 	elif (event.keycode == KEY_LEFT or event.keycode == KEY_RIGHT) and screen in ["companion","meet"]:
-		# With a companion chosen the arrows change its class on the hologram (DEV-025); otherwise they look around.
+		# With a companion chosen the arrows change its class on the hologram (DEV-026); otherwise they look around.
 		var left: bool = event.keycode == KEY_LEFT
 		if screen == "companion" and pixel.selected >= 0:
 			pixel.activate("jprev" if left else "jnext")
