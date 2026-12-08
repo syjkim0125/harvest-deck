@@ -105,6 +105,16 @@ def build_one(s, kind, outdir, cache):
     x0, y0, x1, y1 = s["box"]
     crop = sheet.crop((x0, y0, x1, y1))
     m = np.asarray(mask_for(crop, os.path.join(cache, s["id"] + "-mask.png"), s.get("model", "birefnet-general-lite"))).astype(float) / 255
+    rgb_full = np.asarray(crop).astype(float)
+    for x0i, y0i, x1i, y1i, tl in s.get("include", []):  # translucent parts the model dropped (glow bubbles):
+        reg = rgb_full[y0i:y1i, x0i:x1i]; mr = m[y0i:y1i, x0i:x1i]  # keep px that differ from the local sky
+        if tl == "cyan":  # glowing cyan glass: bright, blue/green over red
+            add = (reg[..., 2] > 170) & (reg[..., 1] > 150) & (reg[..., 2] - reg[..., 0] > 35)
+            m[y0i:y1i, x0i:x1i] = np.maximum(mr, add.astype(float))
+        elif (mr < 0.5).any():
+            bgl = np.median(reg[mr < 0.5], 0)
+            add = np.abs(reg - bgl).sum(2) > tl
+            m[y0i:y1i, x0i:x1i] = np.maximum(mr, add.astype(float))
     for ex in s.get("exclude", []):  # per-subject rectangles (crop px) of background the model kept
         m[ex[1]:ex[3], ex[0]:ex[2]] = 0
     from scipy import ndimage

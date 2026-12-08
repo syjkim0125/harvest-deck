@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60).",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask.",
  "companions": [
   {
    "id": "c1-riko",
@@ -130,7 +130,12 @@
     640
    ],
    "h": 65,
-   "palette": "warm"
+   "palette": "warm",
+   "n": 16,
+   "ms": [
+    3,
+    12
+   ]
   },
   {
    "id": "p01-bram",
@@ -325,7 +330,16 @@
    ],
    "n": 20,
    "cut": 0.2,
-   "mask_cut": 0.15
+   "mask_cut": 0.15,
+   "include": [
+    [
+     100,
+     20,
+     290,
+     150,
+     "cyan"
+    ]
+   ]
   },
   {
    "id": "p07-robodog",
@@ -372,8 +386,13 @@
     670,
     420
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 71,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 16
   },
   {
    "id": "p08-griffin",
@@ -668,8 +687,13 @@
     500,
     540
    ],
-   "w": 104,
-   "palette": "warm"
+   "w": 125,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "s04-hearth",
