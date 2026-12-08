@@ -259,8 +259,14 @@
     910,
     460
    ],
-   "h": 55,
-   "palette": "warm"
+   "h": 63,
+   "palette": "warm",
+   "ms": [
+    2,
+    8
+   ],
+   "n": 20,
+   "feat_frac": 0.16
   },
   {
    "id": "p05-kaen",
@@ -365,8 +371,14 @@
     1020,
     470
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 71,
+   "palette": "warm",
+   "ms": [
+    2,
+    8
+   ],
+   "n": 20,
+   "feat_frac": 0.16
   },
   {
    "id": "p07-wingcat",
@@ -378,11 +390,11 @@
     1610,
     460
    ],
-   "h": 81,
+   "h": 93,
    "palette": "warm",
    "ms": [
-    3,
-    12
+    2,
+    8
    ],
    "n": 20,
    "gaps_any": true,
@@ -444,8 +456,14 @@
     360,
     420
    ],
-   "h": 55,
-   "palette": "warm"
+   "h": 63,
+   "palette": "warm",
+   "ms": [
+    2,
+    8
+   ],
+   "n": 20,
+   "feat_frac": 0.16
   },
   {
    "id": "p09-lumip",
@@ -817,7 +835,7 @@
     500,
     490,
     1030,
-    720
+    765
    ],
    "w": 142,
    "palette": "void",
@@ -831,7 +849,7 @@
     1030,
     490,
     1510,
-    710
+    760
    ],
    "w": 138,
    "palette": "warm",
@@ -842,7 +860,8 @@
    "n": 20,
    "bridge": 4,
    "cut": 0.25,
-   "mask_cut": 0.25
+   "mask_cut": 0.25,
+   "gap_tol": 80
   },
   {
    "id": "s07-gardenwhale",
@@ -907,7 +926,7 @@
    ],
    "n": 20,
    "gaps_any": true,
-   "gap_tol": 14
+   "gap_tol": 20
   },
   {
    "id": "s08-cargo",
@@ -933,7 +952,9 @@
     840
    ],
    "w": 115,
-   "palette": "warm"
+   "palette": "warm",
+   "gaps_any": true,
+   "gap_tol": 20
   },
   {
    "id": "s09-soleia",
@@ -1043,7 +1064,8 @@
     12
    ],
    "n": 20,
-   "gaps_any": true
+   "gaps_any": true,
+   "gap_tol": 14
   },
   {
    "id": "s12-lighthouse",

@@ -237,16 +237,16 @@
  "p05-moston": {
   "id": "p05-moston",
   "size": [
-   57,
-   55
+   66,
+   63
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 5.82,
-  "speck_fixes": 36,
+  "lone_px_pct": 14.15,
+  "speck_fixes": 43,
   "mask_touches_crop": []
  },
  "p05-kaen": {
@@ -312,31 +312,31 @@
  "p07-robodog": {
   "id": "p07-robodog",
   "size": [
-   66,
-   62
-  ],
-  "colours": 12,
-  "alpha": [
-   0,
-   255
-  ],
-  "lone_px_pct": 6.68,
-  "speck_fixes": 30,
-  "mask_touches_crop": []
- },
- "p07-wingcat": {
-  "id": "p07-wingcat",
-  "size": [
-   95,
-   81
+   75,
+   71
   ],
   "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 16.65,
-  "speck_fixes": 39,
+  "lone_px_pct": 12.9,
+  "speck_fixes": 36,
+  "mask_touches_crop": []
+ },
+ "p07-wingcat": {
+  "id": "p07-wingcat",
+  "size": [
+   109,
+   93
+  ],
+  "colours": 20,
+  "alpha": [
+   0,
+   255
+  ],
+  "lone_px_pct": 14.02,
+  "speck_fixes": 56,
   "mask_touches_crop": []
  },
  "p08-gogglebeast": {
@@ -393,16 +393,16 @@
  "p09-beep3": {
   "id": "p09-beep3",
   "size": [
-   66,
-   55
+   75,
+   63
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.21,
-  "speck_fixes": 38,
+  "lone_px_pct": 21.55,
+  "speck_fixes": 53,
   "mask_touches_crop": []
  },
  "p09-lumip": {
@@ -728,35 +728,31 @@
   "id": "s06-oseon",
   "size": [
    142,
-   59
+   67
   ],
   "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 5.78,
-  "speck_fixes": 29,
-  "mask_touches_crop": [
-   "bottom"
-  ]
+  "lone_px_pct": 6.05,
+  "speck_fixes": 52,
+  "mask_touches_crop": []
  },
  "s06-arka": {
   "id": "s06-arka",
   "size": [
    138,
-   62
+   72
   ],
   "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 15.67,
-  "speck_fixes": 44,
-  "mask_touches_crop": [
-   "bottom"
-  ]
+  "lone_px_pct": 16.22,
+  "speck_fixes": 56,
+  "mask_touches_crop": []
  },
  "s07-gardenwhale": {
   "id": "s07-gardenwhale",
@@ -816,8 +812,8 @@
    0,
    255
   ],
-  "lone_px_pct": 14.2,
-  "speck_fixes": 126,
+  "lone_px_pct": 14.65,
+  "speck_fixes": 127,
   "mask_touches_crop": [
    "top"
   ]
@@ -848,8 +844,8 @@
    0,
    255
   ],
-  "lone_px_pct": 6.49,
-  "speck_fixes": 41,
+  "lone_px_pct": 7.09,
+  "speck_fixes": 50,
   "mask_touches_crop": [
    "bottom"
   ]
@@ -961,8 +957,8 @@
    0,
    255
   ],
-  "lone_px_pct": 16.65,
-  "speck_fixes": 163,
+  "lone_px_pct": 15.76,
+  "speck_fixes": 197,
   "mask_touches_crop": [
    "bottom"
   ]
