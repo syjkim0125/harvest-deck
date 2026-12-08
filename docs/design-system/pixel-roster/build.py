@@ -111,7 +111,7 @@ def build_one(s, kind, outdir, cache):
     holes = ndimage.binary_fill_holes(k0) & ~k0  # white helmets/coats must not become holes ...
     rgbc = np.asarray(crop).astype(float)
     bgc = np.median(rgbc[m < 0.5], 0)
-    gaps = kind == "ships" and not s.get("keep_gaps") and (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK
+    gaps = (kind == "ships" or s.get("gaps")) and not s.get("keep_gaps") and (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK
     tol = BG_TOL if gaps else 0
     keep = k0 | (holes & (np.abs(rgbc - bgc).sum(2) >= tol))  # ... but sky seen between sails stays empty
     m = np.maximum(m, keep.astype(float) * 0.999) * keep
@@ -134,7 +134,7 @@ def build_one(s, kind, outdir, cache):
     K = WORK_K
     wimg = cv2.resize(rgb.astype(np.uint8), (tw * K, th * K), interpolation=cv2.INTER_AREA)
     wa = cv2.resize(a.astype(np.float32), (tw * K, th * K), interpolation=cv2.INTER_AREA)
-    sp, sr = {"companions": (4, 18), "pets": (5, 22)}.get(kind, (SP, SR))  # flat-shaded anime chibis keep small coloured eyes
+    sp, sr = s.get("ms", {"companions": (4, 18), "pets": (5, 22)}.get(kind, (SP, SR)))  # flat-shaded anime chibis keep small coloured eyes
     wimg = cv2.pyrMeanShiftFiltering(np.ascontiguousarray(wimg[..., ::-1]), sp, sr)[..., ::-1]
     inside = wa >= 0.5
     px = wimg[inside]
@@ -142,7 +142,7 @@ def build_one(s, kind, outdir, cache):
     pack = np.zeros((side * side, 3), np.uint8); pack[:len(px)] = px; pack[len(px):] = px[0]
     tmp = os.path.join(cache, s["id"] + "-pack.png")
     Image.fromarray(pack.reshape(side, side, 3)).save(tmp)
-    n = 16 if kind != "pets" else 12
+    n = s.get("n", 16 if kind != "pets" else 12)
     pal_json = os.path.join(cache, s["id"] + "-pal.json")
     refkit("palette", tmp, "--n", str(n), "--accents", "5" if kind == "companions" else "3", "--out", pal_json, "--seed", "1")
     wpng = os.path.join(cache, s["id"] + "-work.png"); Image.fromarray(wimg).save(wpng)
@@ -163,7 +163,7 @@ def build_one(s, kind, outdir, cache):
             v = blk[blk >= 0]
             vals, cnts = np.unique(v, return_counts=True)
             dk = [(c, k) for k, c in zip(vals, cnts) if k in darkset]
-            if dk and sum(c for c, _ in dk) >= DARK_FRAC * len(v):
+            if dk and sum(c for c, _ in dk) >= s.get("dark_frac", DARK_FRAC) * len(v):
                 idx[y, x] = max(dk)[1]
             else:
                 mj = vals[cnts.argmax()]
