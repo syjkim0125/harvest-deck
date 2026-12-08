@@ -15,14 +15,15 @@ const TEAL := Color("#5fb3a9")
 const BRICK := Color("#e0704f")
 const MUTE := Color("#a9b0c2")
 const ART_TINT := [Color("#2a3a5c"),Color("#5a3a2c"),Color("#2f5a4a"),Color("#4a4030"),Color("#3d2a5c")]
-## Captain profile palette (DEV-017), taken from the user's D110 reference layout.
-const SHEET := Color("#1c1c1e")
-const SHEET_LINE := Color("#38383a")
-const SHEET_INK := Color("#f2f2f2")
-const SHEET_MUTE := Color("#8e8e93")
-const SAGE := Color("#7e9d93")
-const TRACK := Color("#2c2c2e")
-const SLOT := Color("#2a2a2d")
+## Captain profile palette (DEV-017), sampled from the user's D110 reference image.
+## Text uses only the reference's two text colours: white and grey.
+const SHEET := Color("#1c1c1c")
+const SHEET_LINE := Color("#363636")
+const SHEET_INK := Color("#ffffff")
+const SHEET_MUTE := Color("#afafaf")
+const SAGE := Color("#7e9e93")
+const TRACK := Color("#2a2a2a")
+const SLOT := Color("#2a2a2a")
 const ROLE_TINT := [Color("#3a2c34"),Color("#26363a"),Color("#2c3142")]
 
 var approved_save_hash := ""
@@ -300,7 +301,7 @@ func _field_button(field: String, value: String, rec_value: String) -> MarginCon
 	var top := HBoxContainer.new()
 	top.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	top.add_child(_label(t(field),14,SHEET_MUTE))
-	var change := _label(t("change"),13,SAGE)
+	var change := _label(t("change"),13,SHEET_MUTE)
 	change.autowrap_mode = TextServer.AUTOWRAP_OFF
 	change.size_flags_horizontal = Control.SIZE_SHRINK_END
 	top.add_child(change)
@@ -312,7 +313,7 @@ func _field_button(field: String, value: String, rec_value: String) -> MarginCon
 	val.autowrap_mode = TextServer.AUTOWRAP_OFF
 	val.size_flags_horizontal = Control.SIZE_FILL
 	line.add_child(val)
-	var tag := _label(t("recommended") if value == rec_value else "",12,UI.GOLD)
+	var tag := _label(t("recommended") if value == rec_value else "",12,SHEET_MUTE)
 	tag.vertical_alignment = VERTICAL_ALIGNMENT_BOTTOM
 	line.add_child(tag)
 	box.add_child(line)
@@ -326,6 +327,15 @@ func _field_button(field: String, value: String, rec_value: String) -> MarginCon
 	row.add_child(b)
 	return row
 
+func _sheet_style(state: String, strong: bool) -> StyleBoxFlat:
+	var st := _rounded(TRACK.lightened(0.0 if state == "normal" else (0.05 if state == "hover" else 0.1)),12)
+	if strong:
+		st.border_color = SAGE
+		st.set_border_width_all(1)
+	st.content_margin_top = 10
+	st.content_margin_bottom = 10
+	return st
+
 func _sheet_button(text: String, strong: bool) -> Button:
 	var b := Button.new()
 	b.text = text
@@ -334,11 +344,10 @@ func _sheet_button(text: String, strong: bool) -> Button:
 	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	b.add_theme_font_override("font",ui_font)
 	b.add_theme_font_size_override("font_size",15)
-	var fill := SAGE if strong else Color("#323236")
 	for state in ["normal","hover","pressed"]:
-		b.add_theme_stylebox_override(state,_rounded(fill.lightened(0.0 if state == "normal" else (0.08 if state == "hover" else 0.16)),10))
+		b.add_theme_stylebox_override(state,_sheet_style(state,strong))
 	for state in ["font_color","font_hover_color","font_pressed_color","font_focus_color","font_hover_pressed_color"]:
-		b.add_theme_color_override(state,SHEET if strong else SHEET_INK)
+		b.add_theme_color_override(state,SHEET_INK if strong else SHEET_MUTE)
 	return b
 
 func _skill_bars() -> VBoxContainer:
@@ -391,9 +400,6 @@ func _role_cards(art_h: float) -> HBoxContainer:
 		var title_label := _label(roles[i][0],15,SHEET_INK)
 		title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		card.add_child(title_label)
-		var desc := _label(roles[i][1],12,SHEET_MUTE)
-		desc.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		card.add_child(desc)
 		row.add_child(card)
 	return row
 
@@ -424,7 +430,7 @@ func _render_summary() -> void:
 		body.add_child(cols)
 	var top := HBoxContainer.new()
 	top.add_theme_constant_override("separation",16)
-	var portrait := _slot("res://art/profile/job-%s.webp" % choice.main,SLOT,Vector2(190,252) if wide else Vector2(140,188),t(choice.main).left(1))
+	var portrait := _slot("res://art/profile/job-%s.webp" % choice.main,SLOT,Vector2(190,252) if wide else Vector2(140,188))
 	portrait.size_flags_horizontal = Control.SIZE_FILL
 	top.add_child(portrait)
 	var fields := VBoxContainer.new()
@@ -435,9 +441,6 @@ func _render_summary() -> void:
 		fields.add_child(_field_button(field,choice[field],rec[field]))
 	top.add_child(fields)
 	left.add_child(top)
-	left.add_child(_label(t(choice.origin+"_s") + " · " + t("contact") + " " + t(choice.origin+"_k") + " · " + t(choice.origin+"_b"),13,SHEET_MUTE))
-	if choice.main == rec.main and not t(choice.main+"_w").is_empty():
-		left.add_child(_label(t(choice.main+"_w"),14,SAGE))
 	for offer in _hidden_offers():
 		var take := _sheet_button(t("hidden_take"),true)
 		take.pressed.connect(_take_hidden.bind(offer))
@@ -447,9 +450,9 @@ func _render_summary() -> void:
 		pair.add_theme_constant_override("separation",8)
 		pair.add_child(take)
 		pair.add_child(keep)
-		var card := _card([_label(t("hidden_found") % t(offer),17,UI.GOLD),_label(_job_lines(offer)[0],14,SHEET_MUTE),pair],UI.GOLD)
-		var panel := _rounded(Color("#26262a"),12)
-		panel.border_color = UI.GOLD.darkened(0.25)
+		var card := _card([_label(t("hidden_found") % t(offer),17,SHEET_INK),pair],SHEET_LINE)
+		var panel := _rounded(SHEET,12)
+		panel.border_color = SHEET_LINE
 		panel.set_border_width_all(1)
 		panel.set_content_margin_all(12)
 		card.add_theme_stylebox_override("panel",panel)
@@ -461,15 +464,9 @@ func _render_summary() -> void:
 	right.add_child(_divider())
 	right.add_child(_label(t("roles"),13,SHEET_MUTE))
 	right.add_child(_role_cards(170.0 if wide else 150.0))
-	(left if wide else body).add_child(_label(t("note"),12,SHEET_MUTE))
-	var go := _button(t("confirm_profile"),"primary")
-	for state in ["normal","hover","pressed"]:
-		var st := _rounded(SAGE if state == "normal" else SAGE.lightened(0.08 if state == "hover" else 0.16),12)
-		st.content_margin_top = 10
-		st.content_margin_bottom = 10
-		go.add_theme_stylebox_override(state,st)
-	for state in ["font_color","font_hover_color","font_pressed_color","font_focus_color","font_hover_pressed_color"]:
-		go.add_theme_color_override(state,SHEET)
+	var go := _sheet_button(t("confirm_profile"),true)
+	go.custom_minimum_size = Vector2(0,UI.MIN_TOUCH+4)
+	go.add_theme_font_size_override("font_size",17)
 	go.pressed.connect(_to_ship)
 	footer.add_child(go)
 
