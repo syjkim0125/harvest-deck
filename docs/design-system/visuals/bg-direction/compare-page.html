@@ -37,7 +37,25 @@ button:focus-visible{outline:2px solid var(--acc)}
 <section class="band">
 <h1>가져온 그림은 그대로 쓰지 않고, 보고 다시 그렸습니다</h1>
 <p>참고 그림 네 장을 보고 코드로 픽셀을 찍어 다시 그렸습니다. 화면 크기는 390×844 아이폰(원본 격자 292×633, 4배)입니다. 가운데 선택지·등록부는 지금 게임 화면을 그대로 붙였고, 새로 그린 것은 배경·단계 표지판·홀로그램뿐입니다.</p>
-<p class="verdict"><b>추천: 지금은 P(세로 방).</b> L(장면 + 홀로그램)의 중심은 앉아 있는 사람인데, 그 캐릭터는 아직 캐릭터 게이트를 통과하지 않아 검은 자리표시로만 둘 수 있습니다. 선장 캐릭터가 정해진 뒤 L을 다시 비교하는 것을 권합니다. 움직임은 어느 쪽이든 넣을 수 있습니다.</p>
+<p class="verdict"><b>업데이트:</b> 요청하신 대로 3·4번을 그대로 픽셀화한 L 시안 2를 바로 아래에 넣었습니다. 움직임은 넣기로, 참고 그림은 저장소에 올리기로 정했습니다.</p>
+<p class="verdict"><b>처음 추천: 지금은 P(세로 방).</b> L(장면 + 홀로그램)의 중심은 앉아 있는 사람인데, 그 캐릭터는 아직 캐릭터 게이트를 통과하지 않아 검은 자리표시로만 둘 수 있습니다. 선장 캐릭터가 정해진 뒤 L을 다시 비교하는 것을 권합니다. 움직임은 어느 쪽이든 넣을 수 있습니다.</p>
+</section>
+
+<section class="band" id="l2">
+<h2>L 시안 2: 3·4번 그림을 그대로 픽셀로 줄인 것</h2>
+<p>캐릭터와 배치는 원본 그대로 두고, 그림을 화면 격자에 맞게 자동으로 줄였습니다(면적 평균 축소, 48색). 가운데 UI는 지금 게임 화면입니다. 띠 안의 홀로그램 주사선, 등불, 창 불빛은 움직입니다.</p>
+<div class="row">
+<figure><img src="L2-question-anim.webp" alt="3번 그림을 위 띠로 둔 질문 화면"><figcaption><b>질문 화면 + 3번</b>띠 아래로 기존 UI를 52칸 내림</figcaption></figure>
+<figure><img src="L2-record-anim.webp" alt="4번 그림을 위 띠로 둔 등록부 화면"><figcaption><b>등록부 + 4번</b>등록부를 60칸 내림</figcaption></figure>
+<figure style="width:min(100%,560px)"><img src="L2-ref3-wide.png" alt="3번 그림을 원래 밀도로 픽셀화"><figcaption><b>가로 화면에서라면 (3번)</b>418×235칸, 한 칸이 4픽셀. 데스크톱·가로로 눕힌 화면 기준</figcaption></figure>
+<figure style="width:min(100%,560px)"><img src="L2-ref4-wide.png" alt="4번 그림을 원래 밀도로 픽셀화"><figcaption><b>가로 화면에서라면 (4번)</b></figcaption></figure>
+</div>
+<ul>
+<li><b>세로 폰에서는 위쪽 띠가 됩니다.</b> 가로 그림을 화면 폭에 맞추면 높이가 164칸, 화면의 약 1/4입니다. 초상 한 칸이 약 30칸이라 얼굴이 작습니다. 가로 화면에서는 그림이 화면 전체가 되고, 3·4번 원본에 가깝게 보입니다.</li>
+<li><b>색이 둘로 나뉩니다.</b> 그림은 보라·주황, 아래 벽과 UI는 청록이라 경계가 보입니다. 채택한다면 벽과 UI 색을 그림 쪽으로 맞춰야 합니다.</li>
+<li><b>정보가 겹칩니다.</b> 4번 그림 안에 이미 초상 줄과 능력치 창이 있어 아래 등록부와 같은 내용이 두 번 나옵니다. 3번의 초상 줄은 "외형 고르기"인데, 지금 흐름에는 그 단계가 없습니다.</li>
+<li><b>이 상태로 출시하지는 못합니다.</b> 자동 축소라서 저장소 규칙(PIXEL-ART-01)상 미리보기일 뿐입니다. 채택하면 이것을 밑그림으로 코드로 다시 찍고, 다섯 인물과 앉은 인물은 각자 캐릭터 게이트를 거칩니다. 게이트는 인물마다 실루엣부터 사용자 승인을 받는 단계라 시간이 가장 많이 듭니다.</li>
+</ul>
 </section>
 
 <section class="band">
@@ -46,7 +64,7 @@ button:focus-visible{outline:2px solid var(--acc)}
 <figure><img src="../dev-021/impl/phone-390x844-dpr3-ko-question.png" alt="지금 게임의 질문 화면"><figcaption><b>지금</b>빈 벽</figcaption></figure>
 <figure><img src="P-question-anim.webp" alt="P안 질문 화면, 움직임 포함"><figcaption><b>P · 세로 방</b>참고 1·2번. 맨 위 VOID CARAVAN 자리에 단계 표지판</figcaption></figure>
 <figure><img src="L-question-anim.webp" alt="L안 질문 화면, 움직임 포함"><figcaption><b>L · 장면 + 홀로그램</b>참고 3·4번을 세로로 재구성. 모니터 대신 홀로그램</figcaption></figure>
-<figure class="ref"><img src="ref2.jpg" alt="참고 그림 2번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 2</b>사용자 제공 AI 그림</figcaption></figure>
+<figure class="ref"><img src="refs/ref2.png" alt="참고 그림 2번"><figcaption><b>참고 2</b>사용자 제공 AI 그림</figcaption></figure>
 </div>
 <p class="mute">P·L 그림은 움직이는 버전입니다(12장, 초당 8장). 등불 깜빡임, 머그 김, 창밖 불빛·지나가는 배, 벽 장치 불, 신호 파형, 홀로그램 주사선, 현재 단계 표시가 움직입니다.</p>
 </section>
@@ -57,15 +75,15 @@ button:focus-visible{outline:2px solid var(--acc)}
 <figure><img src="../dev-021/impl/phone-390x844-dpr3-ko-record.png" alt="지금 게임의 등록부 화면"><figcaption><b>지금</b></figcaption></figure>
 <figure><img src="P-record-anim.webp" alt="P안 등록부"><figcaption><b>P · 세로 방</b>같은 방, 표지판이 2단계로</figcaption></figure>
 <figure><img src="L-record-anim.webp" alt="L안 등록부"><figcaption><b>L · 홀로그램 결과</b>직업 표시가 돌고 주 직업(교섭가)·보조(돌격대원)에 불. 등록부를 92칸 아래로 내림</figcaption></figure>
-<figure class="ref"><img src="ref1.jpg" alt="참고 그림 1번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 1</b></figcaption></figure>
+<figure class="ref"><img src="refs/ref1.png" alt="참고 그림 1번"><figcaption><b>참고 1</b></figcaption></figure>
 </div>
 </section>
 
 <section class="band">
 <h2>참고 3·4번 (가로 그림)</h2>
 <div class="row">
-<figure class="ref" style="width:min(100%,560px)"><img src="ref3.jpg" alt="참고 그림 3번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 3</b>홀로그램 + 초상 줄</figcaption></figure>
-<figure class="ref" style="width:min(100%,560px)"><img src="ref4.jpg" alt="참고 그림 4번 (저장소에는 없음: 해시만 README에 기록)"><figcaption><b>참고 4</b>앉은 인물 + 초상 고르기 + 능력치</figcaption></figure>
+<figure class="ref" style="width:min(100%,560px)"><img src="refs/ref3.png" alt="참고 그림 3번"><figcaption><b>참고 3</b>홀로그램 + 초상 줄</figcaption></figure>
+<figure class="ref" style="width:min(100%,560px)"><img src="refs/ref4.png" alt="참고 그림 4번"><figcaption><b>참고 4</b>앉은 인물 + 초상 고르기 + 능력치</figcaption></figure>
 </div>
 <p>두 장 모두 가로(16:9)라서 세로 휴대폰 화면에 넣으려면 위는 장면, 아래는 UI로 다시 짜야 합니다. L안이 그렇게 짠 것입니다. 아래쪽 초상 줄은 "외형 고르기"로 쓸 수 있습니다. 비어 있는 초상 칸을 채우는 단계입니다. 다만 초상 하나하나가 캐릭터 디자인이라 게이트를 거쳐야 합니다.</p>
 </section>
@@ -112,10 +130,10 @@ Palette: teal-green metal wall, warm amber lamp light, maroon accents, purple ni
 <section class="band">
 <h2>골라 주실 것</h2>
 <div class="pick">
-<div><h3>1. 방향</h3><p><span class="rec">추천: P 지금, L은 선장 캐릭터가 정해진 뒤 다시 비교.</span> 다른 선택지는 L 지금(인물은 자리표시로) 또는 P 방 + 모니터 대신 홀로그램 섞기.</p></div>
-<div><h3>2. 단계 표지판</h3><p>"1 문답 › 2 등록부 › 3 출항". 지금 단계는 노란 불, 지난 단계는 붉게 표시합니다. 문구를 바꿀지 알려 주세요.</p></div>
-<div><h3>3. 움직임</h3><p><span class="rec">추천: 넣기.</span> 시안에 있는 작은 움직임만 넣고, 동작 줄이기 설정이면 멈춥니다.</p></div>
-<div><h3>4. 참고 그림 보관</h3><p>저장소가 공개라서 AI 그림 네 장은 아직 올리지 않고 해시만 기록하려 합니다. 생성 서비스 약관상 공개해도 되면 그림도 함께 올리겠습니다.</p></div>
+<div><h3>1. 방향</h3><p>L 시안 2를 보시고 골라 주세요: (가) L 시안 2처럼 위 띠, (나) L 시안 1처럼 세로로 재배치, (다) P 세로 방. <span class="rec">제 추천은 여전히 (다) P이고, 인물 장면은 선장 캐릭터 게이트 뒤로 미루기입니다.</span></p></div>
+<div><h3>2. 단계 표지판</h3><p>방향이 정해진 뒤 정하기로 했습니다.</p></div>
+<div><h3>3. 움직임</h3><p><b>결정: 넣기.</b> 방향이 정해지면 그 화면에 코드로 넣습니다.</p></div>
+<div><h3>4. 참고 그림 보관</h3><p><b>결정: 저장소에 올림.</b> docs/design-system/visuals/bg-direction/refs/</p></div>
 </div>
 <p class="mute">질문 재작성·직업 균형 페이지의 네 가지 선택도 아직 기다리고 있습니다. 배경과는 따로 정하셔도 됩니다.</p>
 </section>
