@@ -32,7 +32,8 @@ SKILL = os.path.join(HERE, "..", "..", "..", ".claude", "skills", "pixelcore", "
 ALPHA_CUT = 0.5
 WORK_K, SP, SR, DARK_FRAC, DARK_LUM = 6, 7, 34, 0.38, 62
 FEAT_FRAC, FEAT_DL = 0.25, 48
-BG_DARK, BG_TOL = 90, 60  # background-gap removal on dark sheets (bg luminance < BG_DARK)  # a contrasting minority colour covering >= 28% of a cell is kept (lum difference >= 55)
+BG_DARK, BG_TOL = 90, 60
+SPECK_MAX = 3  # detached pieces this small are removed  # background-gap removal on dark sheets (bg luminance < BG_DARK)  # a contrasting minority colour covering >= 28% of a cell is kept (lum difference >= 55)
 # work scale, mean-shift radii, dark-feature share; only near-black (eyes, lines) wins
 
 
@@ -228,6 +229,14 @@ def build_one(s, kind, outdir, cache):
                 vals, cnts = np.unique([v for v in nb if v >= 0], return_counts=True)
                 if len(cnts) and cnts.max() >= 3:
                     idx[y, x] = vals[cnts.argmax()]; fixed += 1
+    # drop detached specks: 8-connected pieces of <= SPECK_MAX px that are not the body (broken-looking dust)
+    from scipy import ndimage as _nd
+    lab, nlab = _nd.label(idx >= 0, structure=np.ones((3, 3)))
+    if nlab > 1:
+        sizes = _nd.sum(idx >= 0, lab, range(1, nlab + 1))
+        for k2, v in enumerate(sizes, start=1):
+            if v <= SPECK_MAX:
+                idx[lab == k2] = -1
     out = np.zeros((th, tw, 4), np.uint8)
     out[idx >= 0, :3] = pal[idx[idx >= 0]]
     out[idx >= 0, 3] = 255
