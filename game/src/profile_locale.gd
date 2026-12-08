@@ -4,7 +4,7 @@ extends RefCounted
 
 const KO := {
 	"px_register":"선장 등록", "px_progress":"질문 %d / %d", "px_prev":"◀ 이전", "px_rx":"수신: %s",
-	"px_pick":"답을 하나 고르세요", "px_again":"한 번 더 누르면 확정", "px_registry":"선장 등록부", "px_portrait":"초상",
+	"px_pick":"답을 하나 고르세요", "st_0":"질문", "st_1":"기록", "st_2":"동료", "st_3":"출항", "px_registry":"선장 등록부", "px_portrait":"초상",
 	"px_name":"성명", "px_no_name":"이름 없음", "px_main":"주 직업", "px_support":"보조", "px_origin":"출신",
 	"px_reviewing":"심사 중…", "px_pending":"심사 대기", "px_sign_line":"서명:", "px_again_short":"다시 답하기",
 	"px_hold_sign":"길게 눌러 서명", "px_signed":"서명 완료",
@@ -60,7 +60,7 @@ const KO := {
 
 const EN := {
 	"px_register":"REGISTRY", "px_progress":"Q %d / %d", "px_prev":"◀ Back", "px_rx":"RX: %s",
-	"px_pick":"Choose one answer", "px_again":"Tap again to confirm", "px_registry":"Captain registry", "px_portrait":"Portrait",
+	"px_pick":"Choose one answer", "st_0":"Quiz", "st_1":"Record", "st_2":"Crew", "st_3":"Launch", "px_registry":"Captain registry", "px_portrait":"Portrait",
 	"px_name":"Name", "px_no_name":"Unnamed", "px_main":"Class", "px_support":"Spec", "px_origin":"Origin",
 	"px_reviewing":"Reviewing…", "px_pending":"Pending", "px_sign_line":"Sign:", "px_again_short":"Redo",
 	"px_hold_sign":"Hold to sign", "px_signed":"Signed",

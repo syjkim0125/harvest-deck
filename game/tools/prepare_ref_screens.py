@@ -4,8 +4,10 @@
 stage's native size at run time, so every device gets whole native pixels.
 
 What this script changes in the pictures: it empties the boxes whose text or values change in play (and records the
-box colour so the game can also cover fixed Korean labels in other languages), takes the baked selection frame off
-the first companion card, and writes light masks used by the motion overlays. Box coordinates are measured on the
+box colour so the game can also cover fixed Korean labels in other languages), empties the VOID CARAVAN signs of the
+question and registry screens (the game writes the registration steps there), paints the question screen's confirm
+bar out (one tap answers, 2026-12-08), takes the baked selection frame off the first companion card, and writes light
+masks used by the motion overlays. Box coordinates are measured on the
 picture shrunk to 633 px tall (the 390x844 phone): see docs/design-system/visuals/bg-direction/README.md.
 
 Output: game/art/ref-screens/<screen>.webp (lossless) and <screen>-warm.webp / <screen>-cyan.webp (white with the
@@ -125,6 +127,25 @@ def card_frame_off(im, plain):
                 px[x, y] = s[qx, qy]
     ImageDraw.Draw(im).line(FRAME_OUT + [FRAME_OUT[0]], fill=plain, width=2)
 
+def erase_rows(im, box, rows, alt):
+    # Paints a measured box (633 px space) over with the panel just outside it: each column takes the median of that
+    # column over the given rows (633 px space). The wall and panel seams run vertically, so they continue through the
+    # box; the median drops the single-pixel noise a copied row would stretch into streaks. Where something else stands
+    # in those rows (the mug's rim at the left), the column takes the median of the alt rows instead. Only colours
+    # already in the column are used, never invented ones.
+    f = MASTER_H / MEASURE_H
+    x0, y0, x1, y1 = round(box[0] * f), round(box[1] * f), round((box[2] + 1) * f), round((box[3] + 1) * f)
+    px = im.load()
+    def median(x, rr):
+        col = sorted((px[x, y] for y in range(round(rr[0] * f), round((rr[1] + 1) * f))), key=sum)
+        return col[len(col) // 2]
+    for x in range(x0, x1):
+        c, a = median(x, rows), median(x, alt)
+        if abs(sum(c) - sum(a)) > 60:
+            c = a
+        for y in range(y0, y1):
+            px[x, y] = c
+
 def save(im, stem):
     im.save(os.path.join(OUT, stem + ".webp"), "WEBP", lossless=True, quality=100, method=6)
 
@@ -135,8 +156,9 @@ def main():
             os.remove(os.path.join(OUT, f))
     specs = {}
     # Question screen (reference 2). Option rows: y0 = 342 + 29 i, text box from x 77.
+    # "sign": the VOID CARAVAN plate's face; the game writes the registration steps on it.
     q_clear = {"progress": (120, 89, 194, 102), "caption": (95, 252, 180, 267), "text": (53, 297, 290, 329),
-               "confirm": (88, 465, 256, 481)}
+               "sign": (93, 17, 255, 35)}
     for i in range(4):
         q_clear["opt%d" % i] = (77, 345 + 29 * i, 290, 362 + 29 * i)
     # the SIGNAL plate becomes the back button after the first question
@@ -145,8 +167,10 @@ def main():
                "ui": (44, 56, 298, 488)}
     for i in range(4):
         q_extra["optbox%d" % i] = (48, 342 + 29 * i, 294, 365 + 29 * i)
-    q_extra["confirmbox"] = (49, 462, 294, 484)
     im, spec = build("ref2.png", "q", q_clear, q_labels, q_extra)
+    # The confirm bar (x 48-295, y 461-485) goes: one tap answers. The panel strip just below it continues up (the
+    # strip just above it where the mug stands below).
+    erase_rows(im, (48, 460, 295, 486), (487, 496), (455, 459))
     specs["question"] = spec
     save(im, "question")
     # Registry (reference 1). Skill rows y = 255 + 14 i, faction rows y = 380 + 13.8 i.
@@ -161,6 +185,8 @@ def main():
         y = 380 + round(i * 13.8)
         r_clear["fac%d" % i] = (140, y - 6, 292, y + 6)
     r_clear["stamp"] = (224, 473, 284, 501)
+    # The VOID CARAVAN / INTAKE TERMINAL plate's face; the game writes the registration steps on it.
+    r_clear["sign"] = (97, 34, 259, 58)
     r_labels = {"head": ((136, 110, 232, 130), "px_registry"), "portrait": ((84, 174, 116, 190), "px_portrait"),
                 "l_name": ((139, 144, 182, 156), "px_name"), "l_main": ((139, 164, 182, 176), "px_main"),
                 "l_support": ((139, 184, 182, 196), "px_support"), "l_origin": ((139, 204, 182, 216), "px_origin"),

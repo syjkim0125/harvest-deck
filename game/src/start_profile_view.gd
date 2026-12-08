@@ -258,8 +258,11 @@ func _render_ship() -> void:
 func _answer(option: int) -> void:
 	if screen != "question" or option < 0 or option >= P.QUESTIONS[q].size():
 		return
-	answers.resize(q)
-	answers.append(option)
+	# Later answers stay (shown again on the way forward) until they are answered again.
+	if q < answers.size():
+		answers[q] = option
+	else:
+		answers.append(option)
 	if q < P.QUESTIONS.size()-1:
 		q += 1
 	else:
@@ -312,9 +315,9 @@ func _back() -> void:
 			if q > 0:
 				q -= 1
 		"summary":
+			# "Answer again" returns to the last question with every answer kept; back goes further (2026-12-08).
 			screen = "question"
-			q = 0
-			answers.clear()
+			q = P.QUESTIONS.size()-1
 		"companion":
 			screen = "summary"
 		"meet", "ship":

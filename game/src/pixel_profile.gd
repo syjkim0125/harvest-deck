@@ -6,12 +6,17 @@ extends Control
 ## into the pictures' own boxes, plus the light motion. If a picture cannot load, the DEV-019 code-drawn X1 monitor
 ## and X2 registry (mocks in docs/design-system/visuals/dev-019/pixel-mock/draw.py) and a plain companion list remain.
 ## Answers never show which skill they raise (DEV-020), and the result cannot be edited: only "answer again" (V1).
+## 2026-12-08 (DEV-024): one tap answers (the chosen row lights for a moment, then the next question comes; back undoes it), and
+## the top sign of every screen shows the registration steps (question, record, companion; launch is the ship screen).
 const K = preload("res://src/ui/pixel_kit.gd")
 const P = preload("res://src/start_profile.gd")
 const REF = preload("res://src/ui/ref_screen.gd")
 const COLUMN := 240
 const STAMP_AT := 0.6
 const SIGN_SECONDS := 1.0
+## One tap answers: the chosen row stays lit this long before the next question.
+const ADVANCE_AFTER := 0.35
+const STEPS := ["st_0","st_1","st_2","st_3"]
 const LEAVE_AFTER := 0.45
 const SLOP := 7.0
 const KEYS := ["A","B","C","D"]
@@ -25,6 +30,15 @@ const Q_PROGRESS := Color("#e8bea8")
 const Q_CAPTION := Color("#78e696")
 const Q_HINT := Color("#d2aaaa")
 const Q_TITLE := Color("#f0dcc4")
+const Q_INK_DIM := Color("#7c8784")
+## Step words on the question's red sign, the registry's green sign, and the wide screens' dark plate.
+const Q_STEP_DONE := Color("#c99888")
+const Q_STEP_OFF := Color("#94616a")
+const R_STEP_ON := Color("#a6f7c0")
+const R_STEP_DONE := Color("#4c936c")
+const R_STEP_OFF := Color("#335f4c")
+const STEP_DONE := Color("#b08a58")
+const STEP_OFF := Color("#6c6478")
 const R_INK := Color("#342824")
 const R_RED := Color("#a8302c")
 const R_CELL := Color("#ded4be")
@@ -36,6 +50,9 @@ const R_LIGHT := Color("#f3e6d0")
 var host
 var mode := "question"
 var selected := -1
+## The answer being taken (-1 when none) and how long its row has been lit.
+var advancing := -1
+var advance_t := 0.0
 var hits: Array = []
 ## Layout cache (native pixels), rebuilt by _layout().
 var lay := {}
@@ -82,7 +99,9 @@ func t(key: String) -> String:
 
 func show_question() -> void:
 	mode = "question"
-	selected = -1
+	# Back on an answered question shows the answer given.
+	selected = int(host.answers[host.q]) if host.q < host.answers.size() else -1
+	advancing = -1
 	_reset_press()
 	refresh()
 	_update_process()
@@ -132,6 +151,14 @@ func _process(dt: float) -> void:
 			_update_process()
 			host._report()
 		return
+	if advancing >= 0:
+		advance_t += dt
+		if advance_t >= ADVANCE_AFTER:
+			var a := advancing
+			advancing = -1
+			host._answer(a)
+			return
+		queue_redraw()
 	clock += dt
 	var redraw := false
 	if mode == "record":
@@ -166,7 +193,7 @@ func _process(dt: float) -> void:
 	_update_process()
 
 func _update_process() -> void:
-	var busy := loading or (motion and ref)
+	var busy := loading or (motion and ref) or advancing >= 0
 	if mode == "record":
 		busy = busy or not revealed or clock <= STAMP_AT+0.2 or holding or signed
 	if mode == "companion" or mode == "meet":
@@ -244,7 +271,6 @@ func _layout_classic(W: int, H: int) -> void:
 		lay = {"options":options,"hint_y":hint_y,"text":text_lines,"wy":wy,"wh":wh,"mb":mb,"top":top}
 		if host.q > 0:
 			hits.append([Rect2(ox+170,12+top,66,34),"back"])
-		hits.append([Rect2(ox+8,hint_y,224,27),"confirm"])
 	else:
 		var ph := mini(H-59,PAPER_MAX)
 		var py := 20+(H-59-ph)/2
@@ -320,7 +346,6 @@ func _layout_question_ref(W: int, H: int) -> void:
 		hits.append([Rect2(_box("optbox%d" % i)),"opt%d" % i])
 	if host.q > 0:
 		hits.append([Rect2(_box("signal")).grow(3),"back"])
-	hits.append([Rect2(_box("confirmbox")),"confirm"])
 	lay = {"ref":true,"lines":lines,"size_t":size_t,"opts":opts}
 
 func _layout_record_ref(W: int, H: int) -> void:
@@ -440,7 +465,7 @@ func release(pos: Vector2) -> void:
 		host._report()
 
 func activate(id: String) -> void:
-	if id.is_empty() or (signed and mode == "record"):
+	if id.is_empty() or (signed and mode == "record") or advancing >= 0:
 		return
 	if id.begins_with("card"):
 		var c := int(id.substr(4))
@@ -455,14 +480,11 @@ func activate(id: String) -> void:
 	elif id == "go":
 		host._to_ship()
 	elif id.begins_with("opt"):
-		var i := int(id.substr(3))
-		if selected == i:
-			host._answer(i)
-		else:
-			selected = i
-			queue_redraw()
-	elif id == "confirm" and selected >= 0:
-		host._answer(selected)
+		selected = int(id.substr(3))
+		advancing = selected
+		advance_t = 0.0
+		queue_redraw()
+		_update_process()
 	elif id == "back":
 		host._back()
 	elif id == "again":
@@ -617,23 +639,67 @@ func _draw_question_ref() -> void:
 	var lh: float = lay.size_t*1.4
 	for i in range(lines.size()):
 		body_items.append([tb.position.x+4,tb.position.y+tb.size.y/2.0-(lines.size()-1)*lh/2.0+i*lh,lines[i],lay.size_t,Q_INK])
+	_steps_in(_box("sign"),0,Q_TITLE,Q_STEP_DONE,Q_STEP_OFF)
 	for i in range(lay.opts.size()):
 		var o: Dictionary = lay.opts[i]
 		var ob := _box("opt%d" % i)
 		var sel := i == selected
+		var ink: Color = Q_INK
 		if sel:
 			var bb := _box("optbox%d" % i)
-			var dim := motion and (frame/2) % 2 == 1
+			# Taking the answer: the row fills with light, brightest at first; an earlier answer (after back) blinks.
+			if advancing >= 0:
+				draw_rect(Rect2(bb),Color(K.C.amber,0.34 if motion and advance_t < 0.12 else 0.18))
+			var dim := advancing < 0 and motion and (frame/2) % 2 == 1
 			K.rect(self,bb.position.x,bb.position.y,bb.end.x-1,bb.end.y-1,null,"amber")
 			K.rect(self,bb.position.x-1,bb.position.y-1,bb.end.x,bb.end.y,null,Color("#96642a") if dim else K.C.amber)
-		body_items.append([ob.position.x+2,ob.position.y+ob.size.y/2.0,o.text,o.size,"amber" if sel else Q_INK])
-	_text_in(_box("confirm"),t("px_again") if selected >= 0 else t("px_pick"),"amber" if selected >= 0 else Q_HINT)
+			ink = K.C.amber
+		elif advancing >= 0:
+			ink = Q_INK_DIM
+		body_items.append([ob.position.x+2,ob.position.y+ob.size.y/2.0,o.text,o.size,ink])
 	_steam("steam")
+
+## The registration steps on a sign: done steps half lit, this one lit (bold where the face has a bold), later ones
+## dim, joined by dots.
+func _steps_in(r: Rect2i, current: int, on: Color, done: Color, off: Color) -> void:
+	var words := []
+	for k in STEPS:
+		words.append(t(k))
+	var sep := " · "
+	var f := _face_for(sep.join(words),r.size.x-12,r.size.y)
+	var fb := "f11b" if f == "f11" else f
+	var w := K.width(sep,f)*(words.size()-1)
+	for i in range(words.size()):
+		w += K.width(words[i],fb if i == current else f)
+	var x := r.position.x+(r.size.x-w)/2
+	var y := r.position.y+r.size.y/2
+	for i in range(words.size()):
+		var face := fb if i == current else f
+		K.text(self,x,y,words[i],face,on if i == current else (done if i < current else off),"lm")
+		x += K.width(words[i],face)
+		if i < words.size()-1:
+			K.text(self,x,y,sep,f,off,"lm")
+			x += K.width(sep,f)
+
+## Wide pictures: a plate fixed to the top of the screen with the steps over the screen's title.
+func _top_plate(current: int, title: String) -> void:
+	var W := int(size.x)
+	var words := []
+	for k in STEPS:
+		words.append(t(k))
+	var steps := " · ".join(words)
+	var f := "f9" if maxi(K.width(steps,"f9"),K.width(title,"f9")) <= W-36 else "f7"
+	var w := maxi(K.width(steps,f)+12,K.width(title,f))+16
+	var r := Rect2i(W/2-w/2,4,w,K.size_of(f)*2+13)
+	K.rect(self,r.position.x,r.position.y,r.end.x-1,r.end.y-1,Color(0.08,0.07,0.12,0.9),Color("#8a6a3a"))
+	_steps_in(Rect2i(r.position.x,r.position.y+3,r.size.x,K.size_of(f)+2),current,K.C.amber,STEP_DONE,STEP_OFF)
+	K.text(self,W/2,r.end.y-4-K.size_of(f)/2,title,f,"amber","mm")
 
 func _draw_record_ref() -> void:
 	var c: Dictionary = host.choice
 	var ko: bool = host.locale == "ko"
 	var labels: Dictionary = REF.spec(mode).labels
+	_steps_in(_box("sign"),1,R_STEP_ON,R_STEP_DONE,R_STEP_OFF)
 	# Skill names: the picture's own Korean names, or this language's names in the same column; a longer name pushes
 	# the bars right rather than running under them.
 	var name_end := 0
@@ -748,7 +814,7 @@ func _draw_companion_ref() -> void:
 		var dim := motion and (frame/3) % 2 == 1
 		K.rect(self,r.position.x-1,r.position.y-1,r.end.x,r.end.y,null,"amber")
 		K.rect(self,r.position.x-2,r.position.y-2,r.end.x+1,r.end.y+1,null,Color("#fff0b0") if dim else K.C.amber)
-	_plate(4,[t("cp_title")],["amber"])
+	_top_plate(2,t("cp_title"))
 	var bottom := 0
 	for i in range(P.COMPANIONS.size()):
 		bottom = maxi(bottom,_box("card%d" % i).end.y)
@@ -757,7 +823,7 @@ func _draw_companion_ref() -> void:
 	_plate(y,lines,["amber","mute"] if selected >= 0 else ["ink"])
 
 func _draw_meet_ref() -> void:
-	_plate(4,[t("cp_joined") % t(P.COMPANIONS[0]+"_n")],["amber"])
+	_top_plate(2,t("cp_joined") % t(P.COMPANIONS[0]+"_n"))
 	if motion and (frame/3) % 2 == 0:
 		var g := _box("go")
 		K.rect(self,g.position.x-1,g.position.y-1,g.end.x,g.end.y,null,"amber")
@@ -825,8 +891,8 @@ func _draw_question() -> void:
 		for j in range(n):
 			body_items.append([ox+32,y+o.h/2-(n-1)*7+j*14,o.lines[j],o.font,"amber" if sel else "ink"])
 	var hy: int = lay.hint_y
-	K.rect(self,ox+8,hy,ox+231,hy+26,"well","amber" if selected >= 0 else "teald")
-	K.text(self,ox+120,hy+13,t("px_again") if selected >= 0 else t("px_pick"),"f9","amber" if selected >= 0 else "mute","mm")
+	K.rect(self,ox+8,hy,ox+231,hy+26,"well","teald")
+	K.text(self,ox+120,hy+13,t("px_pick"),"f9","mute","mm")
 
 ## Smooth body text, drawn by the PixelStage above the pixels at screen resolution (DEV-019 option C).
 func draw_overlay(ci: CanvasItem, stage) -> void:

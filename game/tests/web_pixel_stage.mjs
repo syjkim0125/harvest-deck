@@ -1,7 +1,7 @@
 // DEV-019: the pixel screens must show every native pixel as an exact k x k block of physical pixels.
 // Opens the profile questions directly (?profileqa=1) at several phone/desktop sizes and device pixel ratios,
 // reads the stage report (k, native size, offset), checks the question and record screenshots block by block,
-// and walks the flow by touch (tap to select, tap again to confirm, hold to sign, then the first companion of DEV-023:
+// and walks the flow by touch (one tap answers, hold to sign, then the first companion of DEV-023:
 // half the cases take card 1 straight to the ship, half take the white-haired card 0 through its meeting screen).
 // DEV-023 screens are the user's reference pictures shrunk to native size: they are checked block by block too.
 // Body text (dialogue, answers) is smooth by design (DEV-019 option C): blocks inside the stage's reported
@@ -54,7 +54,7 @@ for(const c of cases){
   await page.waitForTimeout(600);
   const report=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
   const q=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-question.png`,scale:'device'})),report);
-  for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);await page.waitForTimeout(100);await tap(i%4);}
+  for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);}
   await state('profile:summary:');
   await page.waitForTimeout(1000);
   const recReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
