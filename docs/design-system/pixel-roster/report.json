@@ -547,13 +547,13 @@
    67,
    65
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.01,
-  "speck_fixes": 18,
+  "lone_px_pct": 8.07,
+  "speck_fixes": 10,
   "mask_touches_crop": [
    "bottom"
   ]
