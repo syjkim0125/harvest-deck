@@ -244,6 +244,20 @@ def build_one(s, kind, outdir, cache):
                 vals, cnts = np.unique([v for v in nb if v >= 0], return_counts=True)
                 if len(cnts) and cnts.max() >= 3:
                     idx[y, x] = vals[cnts.argmax()]; fixed += 1
+    # optional: fill small enclosed holes (see-through pin holes inside a solid body) with the darkest neighbour colour
+    if s.get("fill_holes_max"):
+        from scipy import ndimage as _nd2
+        empty = idx < 0
+        lab, nl = _nd2.label(empty)
+        border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+        for k3 in range(1, nl + 1):
+            reg = lab == k3
+            if k3 in border or reg.sum() > s["fill_holes_max"]:
+                continue
+            ring = _nd2.binary_dilation(reg) & ~reg
+            vals = idx[ring]; vals = vals[vals >= 0]
+            if len(vals):
+                idx[reg] = vals[np.argmin([lums[v] for v in vals])]
     # drop detached specks: 8-connected pieces of <= SPECK_MAX px that are not the body (broken-looking dust)
     from scipy import ndimage as _nd
     lab, nlab = _nd.label(idx >= 0, structure=np.ones((3, 3)))
@@ -255,6 +269,8 @@ def build_one(s, kind, outdir, cache):
     out = np.zeros((th, tw, 4), np.uint8)
     out[idx >= 0, :3] = pal[idx[idx >= 0]]
     out[idx >= 0, 3] = 255
+    for px_, py_, rgb_ in s.get("paint", []):  # hand-placed face/feature px read from the concept (recorded per subject)
+        out[py_, px_, :3] = rgb_; out[py_, px_, 3] = 255
     path = os.path.join(outdir, s["id"] + ".png")
     Image.fromarray(out).save(path)
     lone = 0

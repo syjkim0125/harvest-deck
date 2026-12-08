@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette.",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette. fill_holes_max: enclosed transparent holes up to this px count are filled. paint: [[x,y,[r,g,b]]] hand-placed native px applied last (features the reduction loses; positions mapped from the concept crop).",
  "companions": [
   {
    "id": "c1-riko",
@@ -418,7 +418,173 @@
     3,
     12
    ],
-   "n": 16
+   "n": 16,
+   "feat_frac": 0.14,
+   "fill_holes_max": 40,
+   "paint": [
+    [
+     78,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     79,
+     27,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     80,
+     27,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     81,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     67,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     68,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     69,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     70,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     71,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     72,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     73,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     74,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     75,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     76,
+     29,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     77,
+     28,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     69,
+     30,
+     [
+      250,
+      244,
+      232
+     ]
+    ],
+    [
+     76,
+     30,
+     [
+      250,
+      244,
+      232
+     ]
+    ],
+    [
+     74,
+     26,
+     [
+      196,
+      112,
+      96
+     ]
+    ]
+   ]
   },
   {
    "id": "p08-griffin",
@@ -1018,7 +1184,9 @@
     12
    ],
    "n": 20,
-   "bridge": 2
+   "bridge": 3,
+   "gap_tol": 30,
+   "fill_holes_max": 160
   },
   {
    "id": "s10-dreadmine",
