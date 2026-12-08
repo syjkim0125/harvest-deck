@@ -273,6 +273,13 @@ def build_one(s, kind, outdir, cache):
         blk = out[ey0:ey1, ex0:ex1]
         hit = (np.abs(blk[..., :3].astype(int) - np.array(rgb_)).sum(2) <= tl_) & (blk[..., 3] > 0)
         blk[hit] = 0
+    if s.get("erase"):  # erasing can leave tiny islands: drop pieces of <= SPECK_MAX px again
+        from scipy import ndimage as _nd3
+        al = out[..., 3] > 0
+        lab3, n3 = _nd3.label(al, structure=np.ones((3, 3)))
+        for k4, v in enumerate(_nd3.sum(al, lab3, range(1, n3 + 1)), start=1):
+            if v <= SPECK_MAX:
+                out[lab3 == k4] = 0
     for px_, py_, rgb_ in s.get("paint", []):  # hand-placed face/feature px read from the concept (recorded per subject)
         out[py_, px_, :3] = rgb_; out[py_, px_, 3] = 255
     path = os.path.join(outdir, s["id"] + ".png")
