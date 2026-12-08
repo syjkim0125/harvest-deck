@@ -5,28 +5,28 @@
    60,
    96
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 14.93,
-  "speck_fixes": 34,
+  "lone_px_pct": 18.26,
+  "speck_fixes": 51,
   "mask_touches_crop": []
  },
  "p07-frog": {
   "id": "p07-frog",
   "size": [
-   74,
-   55
+   92,
+   69
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 4.86,
-  "speck_fixes": 34,
+  "lone_px_pct": 6.36,
+  "speck_fixes": 20,
   "mask_touches_crop": []
  },
  "s02-sparrow": {
@@ -112,13 +112,13 @@
    76,
    96
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 16.68,
-  "speck_fixes": 34,
+  "lone_px_pct": 24.35,
+  "speck_fixes": 67,
   "mask_touches_crop": []
  },
  "p01-momo": {
@@ -139,16 +139,16 @@
  "p01-bram": {
   "id": "p01-bram",
   "size": [
-   78,
-   58
+   94,
+   70
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.11,
-  "speck_fixes": 19,
+  "lone_px_pct": 9.42,
+  "speck_fixes": 54,
   "mask_touches_crop": [
    "bottom"
   ]
@@ -181,7 +181,7 @@
    0,
    255
   ],
-  "lone_px_pct": 9.27,
+  "lone_px_pct": 9.13,
   "speck_fixes": 24,
   "mask_touches_crop": [
    "right"
@@ -282,22 +282,22 @@
  "p06-niol": {
   "id": "p06-niol",
   "size": [
-   71,
-   70
+   85,
+   84
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.52,
-  "speck_fixes": 23,
+  "lone_px_pct": 10.06,
+  "speck_fixes": 51,
   "mask_touches_crop": []
  },
  "p06-morpin": {
   "id": "p06-morpin",
   "size": [
-   70,
+   60,
    62
   ],
   "colours": 12,
@@ -305,11 +305,9 @@
    0,
    255
   ],
-  "lone_px_pct": 4.69,
-  "speck_fixes": 21,
-  "mask_touches_crop": [
-   "top"
-  ]
+  "lone_px_pct": 6.77,
+  "speck_fixes": 28,
+  "mask_touches_crop": []
  },
  "p07-robodog": {
   "id": "p07-robodog",
@@ -329,16 +327,16 @@
  "p07-wingcat": {
   "id": "p07-wingcat",
   "size": [
-   76,
-   65
+   95,
+   81
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.01,
-  "speck_fixes": 43,
+  "lone_px_pct": 10.59,
+  "speck_fixes": 32,
   "mask_touches_crop": []
  },
  "p08-gogglebeast": {
@@ -410,16 +408,16 @@
  "p09-lumip": {
   "id": "p09-lumip",
   "size": [
-   75,
-   62
+   94,
+   78
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.7,
-  "speck_fixes": 20,
+  "lone_px_pct": 7.83,
+  "speck_fixes": 41,
   "mask_touches_crop": []
  },
  "p09-nexer": {
@@ -433,8 +431,8 @@
    0,
    255
   ],
-  "lone_px_pct": 9.14,
-  "speck_fixes": 50,
+  "lone_px_pct": 15.1,
+  "speck_fixes": 66,
   "mask_touches_crop": []
  },
  "p10-skip": {
@@ -491,33 +489,31 @@
  "p11-moku": {
   "id": "p11-moku",
   "size": [
-   62,
+   71,
    58
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.72,
-  "speck_fixes": 29,
-  "mask_touches_crop": [
-   "right"
-  ]
+  "lone_px_pct": 11.54,
+  "speck_fixes": 28,
+  "mask_touches_crop": []
  },
  "p11-neo": {
   "id": "p11-neo",
   "size": [
-   65,
-   62
+   77,
+   74
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.79,
-  "speck_fixes": 21,
+  "lone_px_pct": 11.85,
+  "speck_fixes": 23,
   "mask_touches_crop": [
    "right"
   ]
@@ -525,26 +521,22 @@
  "p11-kalen": {
   "id": "p11-kalen",
   "size": [
-   67,
-   62
+   66,
+   74
   ],
-  "colours": 12,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 8.97,
-  "speck_fixes": 53,
-  "mask_touches_crop": [
-   "top",
-   "right",
-   "bottom"
-  ]
+  "lone_px_pct": 15.81,
+  "speck_fixes": 42,
+  "mask_touches_crop": []
  },
  "p12-hoa": {
   "id": "p12-hoa",
   "size": [
-   67,
+   64,
    65
   ],
   "colours": 20,
@@ -552,11 +544,9 @@
    0,
    255
   ],
-  "lone_px_pct": 8.07,
-  "speck_fixes": 10,
-  "mask_touches_crop": [
-   "bottom"
-  ]
+  "lone_px_pct": 9.66,
+  "speck_fixes": 14,
+  "mask_touches_crop": []
  },
  "p12-tork": {
   "id": "p12-tork",
@@ -610,16 +600,16 @@
  "s02-halo": {
   "id": "s02-halo",
   "size": [
-   106,
-   74
+   132,
+   92
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 6.07,
-  "speck_fixes": 26,
+  "lone_px_pct": 9.63,
+  "speck_fixes": 31,
   "mask_touches_crop": [
    "top"
   ]
@@ -722,13 +712,13 @@
    127,
    68
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.02,
-  "speck_fixes": 51,
+  "lone_px_pct": 12.68,
+  "speck_fixes": 59,
   "mask_touches_crop": [
    "left",
    "bottom"
@@ -757,13 +747,13 @@
    138,
    62
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 10.03,
-  "speck_fixes": 35,
+  "lone_px_pct": 15.44,
+  "speck_fixes": 54,
   "mask_touches_crop": [
    "bottom"
   ]
@@ -823,13 +813,13 @@
    106,
    88
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 5.53,
-  "speck_fixes": 80,
+  "lone_px_pct": 17.21,
+  "speck_fixes": 89,
   "mask_touches_crop": [
    "top"
   ]
@@ -869,16 +859,16 @@
  "s09-soleia": {
   "id": "s09-soleia",
   "size": [
-   115,
-   55
+   144,
+   68
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.99,
-  "speck_fixes": 67,
+  "lone_px_pct": 16.35,
+  "speck_fixes": 88,
   "mask_touches_crop": [
    "bottom"
   ]
@@ -887,18 +877,16 @@
   "id": "s09-gravrig",
   "size": [
    120,
-   50
+   53
   ],
   "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 7.86,
-  "speck_fixes": 66,
-  "mask_touches_crop": [
-   "bottom"
-  ]
+  "lone_px_pct": 8.24,
+  "speck_fixes": 60,
+  "mask_touches_crop": []
  },
  "s09-vaylis": {
   "id": "s09-vaylis",
@@ -920,16 +908,16 @@
  "s10-serenity": {
   "id": "s10-serenity",
   "size": [
-   115,
-   59
+   144,
+   75
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.37,
-  "speck_fixes": 46,
+  "lone_px_pct": 18.42,
+  "speck_fixes": 72,
   "mask_touches_crop": []
  },
  "s10-dreadmine": {
@@ -969,16 +957,16 @@
  "s11-caravan01": {
   "id": "s11-caravan01",
   "size": [
-   134,
-   62
+   168,
+   78
   ],
-  "colours": 16,
+  "colours": 20,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 6.29,
-  "speck_fixes": 71,
+  "lone_px_pct": 13.01,
+  "speck_fixes": 125,
   "mask_touches_crop": [
    "bottom"
   ]
