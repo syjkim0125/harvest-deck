@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs.",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet.",
  "companions": [
   {
    "id": "c1-riko",
@@ -34,10 +34,10 @@
    "palette": "warm",
    "from": "sheet SD chibi #1",
    "ms": [
-    4,
-    18
+    3,
+    12
    ],
-   "n": 16
+   "n": 20
   },
   {
    "id": "c3-dax",
@@ -110,10 +110,10 @@
    "palette": "warm",
    "from": "sheet SD chibi #1",
    "ms": [
-    4,
-    18
+    3,
+    12
    ],
-   "n": 16
+   "n": 20
   }
  ],
  "pets": [
@@ -140,8 +140,13 @@
     990,
     620
    ],
-   "h": 58,
-   "palette": "warm"
+   "h": 70,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p01-luma",
@@ -167,7 +172,8 @@
     600
    ],
    "h": 65,
-   "palette": "warm"
+   "palette": "warm",
+   "bridge": 3
   },
   {
    "id": "p03-pipkin",
@@ -257,13 +263,13 @@
     880,
     440
    ],
-   "h": 70,
+   "h": 84,
    "palette": "void",
    "ms": [
-    4,
-    18
+    3,
+    12
    ],
-   "n": 16
+   "n": 20
   },
   {
    "id": "p06-morpin",
@@ -271,9 +277,9 @@
    "sheet": "set06-dark-lumis-niol-morpin-nomad-oseon-arka.png",
    "box": [
     860,
-    220,
-    1120,
-    450
+    150,
+    1130,
+    460
    ],
    "h": 62,
    "palette": "warm"
@@ -288,8 +294,13 @@
     530,
     450
    ],
-   "h": 55,
-   "palette": "warm"
+   "h": 69,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p07-robodog",
@@ -314,8 +325,13 @@
     1610,
     460
    ],
-   "h": 65,
-   "palette": "warm"
+   "h": 81,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p08-gogglebeast",
@@ -379,8 +395,13 @@
     870,
     420
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 78,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p09-nexer",
@@ -398,7 +419,8 @@
     4,
     18
    ],
-   "n": 16
+   "n": 16,
+   "no_fill": true
   },
   {
    "id": "p10-skip",
@@ -445,12 +467,17 @@
    "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
    "box": [
     20,
-    120,
-    350,
-    430
+    110,
+    440,
+    440
    ],
    "h": 58,
-   "palette": "warm"
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p11-neo",
@@ -462,32 +489,42 @@
     900,
     430
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 74,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p11-kalen",
    "name": "카렌 Kalen",
    "sheet": "set11-warm-moku-neo-kalen-caravan01.png",
    "box": [
-    1100,
-    160,
-    1430,
-    420
+    1050,
+    80,
+    1520,
+    490
    ],
-   "h": 62,
+   "h": 74,
    "palette": "warm",
-   "model": "isnet-anime"
+   "model": "isnet-anime",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p12-hoa",
    "name": "호아 Hoa",
    "sheet": "set12-warm-hoa-tork-nebl-lighthouse-drifter.png",
    "box": [
-    22,
-    282,
-    292,
-    548
+    2,
+    200,
+    300,
+    556
    ],
    "h": 65,
    "palette": "warm",
@@ -495,8 +532,8 @@
     [
      0,
      0,
-     45,
-     150
+     70,
+     110
     ]
    ],
    "ms": [
@@ -579,8 +616,13 @@
     1448,
     580
    ],
-   "w": 106,
-   "palette": "warm"
+   "w": 132,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "s04-needle",
@@ -684,12 +726,13 @@
    "palette": "warm",
    "model": "isnet-general-use",
    "ms": [
-    4,
-    18
+    3,
+    12
    ],
-   "bridge": 2,
+   "bridge": 3,
    "cut": 0.3,
-   "mask_cut": 0.3
+   "mask_cut": 0.3,
+   "n": 20
   },
   {
    "id": "s06-oseon",
@@ -716,7 +759,15 @@
     710
    ],
    "w": 138,
-   "palette": "warm"
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20,
+   "bridge": 3,
+   "cut": 0.35,
+   "mask_cut": 0.35
   },
   {
    "id": "s07-gardenwhale",
@@ -768,7 +819,13 @@
     870
    ],
    "w": 106,
-   "palette": "warm"
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20,
+   "gaps_any": true
   },
   {
    "id": "s08-cargo",
@@ -806,8 +863,14 @@
     600,
     740
    ],
-   "w": 115,
-   "palette": "warm"
+   "w": 144,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20,
+   "bridge": 2
   },
   {
    "id": "s09-gravrig",
@@ -817,7 +880,7 @@
     550,
     460,
     1140,
-    730
+    810
    ],
    "w": 120,
    "palette": "warm"
@@ -845,8 +908,14 @@
     590,
     750
    ],
-   "w": 115,
-   "palette": "warm"
+   "w": 144,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20,
+   "bridge": 2
   },
   {
    "id": "s10-dreadmine",
@@ -885,8 +954,13 @@
     1200,
     890
    ],
-   "w": 134,
-   "palette": "warm"
+   "w": 168,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "s12-lighthouse",
