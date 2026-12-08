@@ -3,11 +3,23 @@ extends RefCounted
 ## All names, numbers and effects are hypotheses; see docs/development/steps/03-character-creation.md and 04-ship-selection.md.
 
 const JOBS := ["pilot","scout","vanguard","engineer","medic","envoy"]
-const HIDDEN := ["smuggler","pilgrim","beastmaster"]
+const HIDDEN := ["smuggler","pilgrim","beastmaster","resonant"]
 const ORIGINS := ["dock_kid","frontier","veteran","refugee","choir_orphan","pirate_hand"]
 const SHIPS := ["sparrow","lantern","mule"]
 const GEAR := ["scanner","cargo_pod","thruster","turret"]
 const STATS := ["agility","hull","cargo","sensor"]
+## Captain proficiencies (DEV-017): one per general class plus communion, 0..100, grown by real activity (D34).
+const SKILLS := ["piloting","survey","combat","engineering","medicine","negotiation","communion"]
+## Skill each class trains. Hidden-class mapping is a hypothesis (DEV-017).
+const JOB_SKILL := {"pilot":"piloting","scout":"survey","vanguard":"combat","engineer":"engineering","medic":"medicine","envoy":"negotiation",
+	"smuggler":"piloting","pilgrim":"communion","beastmaster":"communion","resonant":"communion"}
+## Start values (hypothesis, DEV-017): base, main class, specialization, each of the origin's two jobs.
+const SKILL_BASE := 10
+const SKILL_MAIN := 30
+const SKILL_SUPPORT := 15
+const SKILL_ORIGIN := 5
+## Factions shown on the captain profile (DEV-018), in display order. Standing is -2..+2.
+const FACTIONS := ["vela","outriders","helion","ashline","choir","corsairs"]
 
 ## QUESTIONS[q][option] = [main job (+2), support job (+1), hidden mark or ""]
 const QUESTIONS := [
@@ -19,10 +31,10 @@ const QUESTIONS := [
 ]
 
 const ROW := {"pilot":"back","scout":"back","vanguard":"front","engineer":"both","medic":"back","envoy":"back",
-	"smuggler":"back","pilgrim":"back","beastmaster":"back"}
+	"smuggler":"back","pilgrim":"back","beastmaster":"back","resonant":"back"}
 ## Recommended ships per job; the first entry is shown as the recommendation.
 const JOB_SHIPS := {"pilot":["sparrow"],"scout":["lantern"],"vanguard":["mule"],"engineer":["mule"],"medic":["lantern"],"envoy":["mule","sparrow"],
-	"smuggler":["sparrow"],"pilgrim":["lantern"],"beastmaster":["lantern"]}
+	"smuggler":["sparrow"],"pilgrim":["lantern"],"beastmaster":["lantern"],"resonant":["lantern"]}
 
 ## ORIGIN_DATA[id] = {jobs: two recommended jobs, standing: faction -> -2..+2}
 const ORIGIN_DATA := {
@@ -102,6 +114,9 @@ static func hidden_unlocked(answers: Array) -> Array:
 		found.append("pilgrim")
 	if m.beastmaster >= 2:
 		found.append("beastmaster")
+	# Resonant (DEV-017): Q3B "follow the strange creature" + Q4C "a home we share".
+	if answers.size() >= 4 and int(answers[2]) == 1 and int(answers[3]) == 2:
+		found.append("resonant")
 	return found
 
 ## Origin recommendation (DEV-015): highest sum of its two job scores.
@@ -134,6 +149,28 @@ static func recommend(answers: Array) -> Dictionary:
 	return {"main":main,"support":ranked[1],"origin":recommended_origin(answers),
 		"ship":JOB_SHIPS[main][0],"hidden":hidden_unlocked(answers)}
 
+## Starting proficiencies derived from the chosen profile, never from raw answer scores (D30).
+static func skills(main: String, support: String, origin: String) -> Dictionary:
+	var out := {}
+	for k in SKILLS:
+		out[k] = SKILL_BASE
+	if JOB_SKILL.has(main):
+		out[JOB_SKILL[main]] += SKILL_MAIN
+	if JOB_SKILL.has(support):
+		out[JOB_SKILL[support]] += SKILL_SUPPORT
+	if ORIGIN_DATA.has(origin):
+		for job in ORIGIN_DATA[origin].jobs:
+			out[JOB_SKILL[job]] += SKILL_ORIGIN
+	return out
+
+## Every faction's starting standing for an origin; factions the origin does not name start at 0.
+static func standing(origin: String) -> Dictionary:
+	var out := {}
+	var named: Dictionary = ORIGIN_DATA[origin].standing if ORIGIN_DATA.has(origin) else {}
+	for f in FACTIONS:
+		out[f] = clampi(int(named.get(f,0)),-2,2)
+	return out
+
 static func recommended_ship(job: String) -> String:
 	return JOB_SHIPS.get(job,["sparrow"])[0]
 
@@ -159,7 +196,7 @@ static func make_profile(answers: Array, main: String, support: String, origin: 
 		return {}
 	var rec := recommend(answers)
 	return {"version":1,"answers":answers.duplicate(),"main":main,"support":support,"origin":origin,
-		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":ORIGIN_DATA[origin].standing.duplicate(),
+		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":ORIGIN_DATA[origin].standing.duplicate(),"skills":skills(main,support,origin),
 		"accepted_recommendation":main == rec.main}
 
 static func valid_profile(data: Variant) -> bool:
