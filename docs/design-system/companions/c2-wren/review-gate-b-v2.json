@@ -1,0 +1,128 @@
+{
+  "revision": "283d2cb23007aeda4641d8fed3fb382a14e90f22",
+  "read_files": [
+    "AGENTS.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/planning/SESSION_RESUME.md",
+    "docs/DEV_EXECUTION_CONTRACT.md",
+    "docs/design-system/DESIGN_SYSTEM.md",
+    "docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md",
+    "docs/ART_DIRECTION.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/PIXEL_RESEARCH_ARCHIVE.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/PIXEL_FACE_READABILITY.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/design-system/VISUAL_ARCHIVE_INDEX.md",
+    "docs/design-system/starter/CHAR-01.md",
+    "docs/design-system/starter/char01-v07/README.md",
+    "docs/design-system/character-review/review-template.json",
+    "docs/design-system/character-review/validate-review.mjs",
+    "docs/design-system/visuals/crew-pet-ship-concepts/README.md",
+    "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png",
+    "docs/design-system/visuals/bg-direction/refs/ref4.png",
+    "user upload IMG_6726.jpeg (sha256 0bff0ffd6e35a6849f681f3ae045ca7361d71f4a00a9ce6a21d58a4b28119d1e)",
+    "user upload IMG_6725.jpeg (sha256 db413d932d2cd59176319fb61ff6a141bc20cbac7deac30f6a49b8825c38a756)",
+    "user upload IMG_6684.gif (sha256 718e76f09ca3ac94a028c5be72f872f11186115cbfd1cd89ef7417df4733f04a)"
+  ],
+  "approved_reference": {
+    "locator": "docs/design-system/visuals/crew-pet-ship-concepts/refs/c2-scout-wren.png (user-provided concept sheet, DEV-024; REFERENCE art, not an approved SD/identity sheet; the sheet's own SD chibi row, first standing chibi, sheet box x34-126 y1122-1263, is used as the SD stand-in)",
+    "sha256": "ced992d1e6a1415a9b3533fd6e8eb9559d5d07ed5e14cfe238764471b2ba581e"
+  },
+  "rules": [
+    "M01",
+    "M02",
+    "M03",
+    "M05",
+    "M06",
+    "M12",
+    "M13",
+    "M15",
+    "S03",
+    "S04",
+    "S08",
+    "S10",
+    "O05"
+  ],
+  "method": "Editable ASCII pixel grid (each character = one pixel) edited by hand, rendered after every edit to an 8x grid board beside the reference at equal display height with manually-read landmark lines (reference ratios dashed over the candidate). No pixel editor (Aseprite/LibreSprite/Pixelorama) is installed in this container; the ASCII grid is the reviewable pixel-editing surface. render.py copies '#' cells only; no auto downsample, trace, threshold, outline extraction or AI raster. v1, v2 and v6 grids were first laid out from hand-chosen per-row spans, then all later changes were made as row edits on the grid.",
+  "task_id": "WREN-B-V2 (DEV-024 companion c2, Gate B flat colour over approved V9 silhouette)",
+  "target": "c2 Wren (provisional), one standing pose, quarter-view (top-down 3/4) facing down-right, flat colour masses, no shading, for planet exploration.",
+  "gate": "B",
+  "target_record": "docs/design-system/companions/c2-wren/README.md",
+  "intent": "Big flat masses only: white hair mop, dark goggle frames with amber lenses, skin, yellow scarf, grey fur collar, dark slate jacket, olive pack, beige pants, dark boots with amber cuff and cream sole. Warm companion palette (DEV-025).",
+  "latest_feedback": "뭔가 제대로 안찍힐 것 같은데... 그냥 차라리 내가 준 레퍼런스 이미지처럼 다른 곳에서 그려오면 그거 그대러 픽셀로 찍어주는게 나아? 픽셀 스킬 써도 이렇게 찍히는 거야? 한 번 실제로 만들어서 보여줘봐. V9 게이트 B로",
+  "change_hypothesis": "Same hand-edited grid method; colour regions are letter cells over the unchanged V9 mask (board checks silhouette identity). Palette picked by eye from the concept sheet swatches, then value-adjusted.",
+  "prior_approvals": {
+    "A": {
+      "status": "ACCEPTED",
+      "reference": "2026-12-08 user chat message in DEV-024 pixel session",
+      "quote": "뭔가 제대로 안찍힐 것 같은데... 그냥 차라리 내가 준 레퍼런스 이미지처럼 다른 곳에서 그려오면 그거 그대러 픽셀로 찍어주는게 나아? 픽셀 스킬 써도 이렇게 찍히는 거야? 한 번 실제로 만들어서 보여줘봐. V9 게이트 B로",
+      "artifact_sha256": "325f845fd32f154213314457e20967cbb6d0718dbf2d6375eaa386a0019d5e39"
+    }
+  },
+  "dev_authorization": "",
+  "artifact_sha256": "8ee66fb1c5f941ea4308b534f4c75b7b3e44d5bbe728adec9b9f4576be6ddb99",
+  "evidence": {
+    "native": {
+      "locator": "docs/design-system/companions/c2-wren/native/wren-b-v2.png",
+      "sha256": "8ee66fb1c5f941ea4308b534f4c75b7b3e44d5bbe728adec9b9f4576be6ddb99"
+    },
+    "board": {
+      "locator": "docs/design-system/companions/c2-wren/boards/board-b-v2.png",
+      "sha256": "02fa3798062e9f74e1fd7e31d5a852150237672680e50f5eafb1fb6a6aea06ff"
+    },
+    "compare": {
+      "locator": "docs/design-system/companions/c2-wren/boards/compare-auto-vs-hand.png",
+      "sha256": "6c7a030e08b83a9e3daa8324544cd1d7a8f14bda5745bfd5f087722d3b6d72ab"
+    }
+  },
+  "checks": {
+    "flat_masses": {
+      "status": "PASS",
+      "observation": "Board-b-v2 panel B: no shading, about 12 flat masses, silhouette identical to V9 (board header True). Masses are large and contiguous.",
+      "evidence": [
+        "board"
+      ]
+    },
+    "value_separation": {
+      "status": "FAIL",
+      "observation": "Panel C grayscale: hair (about 229) and skin (about 205) are close, and the scarf (about 185) sits between skin and pants (about 192). The head reads as one pale blob in gray; only goggles, jacket and boots separate clearly.",
+      "evidence": [
+        "board"
+      ]
+    },
+    "identity": {
+      "status": "FAIL",
+      "observation": "Goggles now read as goggles and the boots as boots, but the face is a large blank egg under the hair, and the body is a flat box with no jacket structure (pockets, sleeve volume, fur). It does not carry the concept's appeal and looks like placeholder art. Side-by-side with an automatic conversion of the concept chibi (compare board), the automatic preview is noisy but reads more like Wren.",
+      "evidence": [
+        "board",
+        "compare"
+      ]
+    },
+    "native_comparison": {
+      "status": "PASS",
+      "observation": "Native 1x-4x on light/green/dark: hair, goggles, scarf, pack and boots are distinguishable at 1x. Separation is legible but not attractive.",
+      "evidence": [
+        "board"
+      ]
+    }
+  },
+  "reviewer": "Claude (producing session) — SELF review",
+  "review_mode": "SELF",
+  "review_summary": "B-V1: huge peach face egg, giant orange visor-like goggles, strap reading as a stick through the head. B-V2: bangs lowered, smaller lens holes in dark frames, fur collar, cream cuff and soles. B-V2 is NOT a pass candidate: value separation and identity/appeal fail. Shown to the user as a failure draft with an honest limitation report (protocol §3.3–3.4).",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}

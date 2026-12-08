@@ -141,9 +141,10 @@
   "review_summary": "Quarter-view restart after user style refs. v6: proportion lines match but hair is a burst of thin spikes, flat T shoulders, stilt legs. v7: fewer, larger hair clusters and puffier pants, but a pinched-knee kink. v8: notch separating pack from shoulder, knee kink removed. v9: puffy near sleeve and slight jacket flare for the quarter turn. Self-judged Gate A PASS candidate with stated weaknesses (subtle turn, goggles/scarf need colour). Not visual acceptance.",
   "technical_status": "PASS",
   "user_approval": {
-    "status": "PENDING",
-    "reference": "",
-    "quote": "",
-    "artifact_sha256": ""
-  }
+    "status": "ACCEPTED",
+    "reference": "2026-12-08 user chat message in DEV-024 pixel session",
+    "quote": "뭔가 제대로 안찍힐 것 같은데... 그냥 차라리 내가 준 레퍼런스 이미지처럼 다른 곳에서 그려오면 그거 그대러 픽셀로 찍어주는게 나아? 픽셀 스킬 써도 이렇게 찍히는 거야? 한 번 실제로 만들어서 보여줘봐. V9 게이트 B로",
+    "artifact_sha256": "325f845fd32f154213314457e20967cbb6d0718dbf2d6375eaa386a0019d5e39"
+  },
+  "user_approval_note": "Recorded as an explicit instruction to proceed to Gate B with V9 (conditional, with the user doubting overall quality), not as enthusiastic visual approval."
 }

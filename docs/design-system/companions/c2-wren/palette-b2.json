@@ -1,0 +1,63 @@
+{
+ "_note": "WREN-B2 flat masses. Hues picked by eye from the concept sheet palette swatches (charcoal 72,62,72 / amber 254,177,22 / beige 234,201,174 / olive 185,168,109 / slate 127,129,167 / cream 251,231,214), then value-adjusted by hand for grayscale separation. Warm companion palette per DEV-025. B2 adds F fur collar, C cream cuff/sole; hair slightly cooler.",
+ "H": [
+  232,
+  226,
+  236
+ ],
+ "G": [
+  58,
+  48,
+  60
+ ],
+ "L": [
+  236,
+  158,
+  40
+ ],
+ "S": [
+  238,
+  192,
+  156
+ ],
+ "Y": [
+  250,
+  190,
+  40
+ ],
+ "J": [
+  84,
+  76,
+  100
+ ],
+ "P": [
+  150,
+  138,
+  92
+ ],
+ "T": [
+  212,
+  188,
+  150
+ ],
+ "D": [
+  48,
+  40,
+  50
+ ],
+ "A": [
+  222,
+  150,
+  34
+ ],
+ "F": [
+  170,
+  158,
+  168
+ ],
+ "C": [
+  240,
+  228,
+  210
+ ]
+}
