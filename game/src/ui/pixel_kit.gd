@@ -21,7 +21,13 @@ const C := {
 	"well":Color("#16181c"), "shadow":Color("#121417"), "ring":Color("#8a8f94"),
 }
 
+## Smooth body text (DEV-019 option C, approved 2026-12-08): dialogue and answer text use the opening's
+## Noto Sans KR, drawn by the PixelStage overlay at screen resolution. Key -> size in native pixels.
+const BODY_FONT := "res://art/opening/NotoSansKR-Medium.ttf"
+const BODY := {"b10":10, "b9":9}
+
 static var _fonts := {}
+static var _body: Font
 
 ## Galmuri faces with antialiasing and hinting off; missing files fall back to the engine font.
 static func font(key: String) -> Font:
@@ -53,7 +59,29 @@ static func col(c) -> Color:
 	return C[c] if c is String else c
 
 static func width(s: String, key: String) -> int:
+	if BODY.has(key):
+		return body_width(s,key)
 	return int(ceil(font(key).get_string_size(s,HORIZONTAL_ALIGNMENT_LEFT,-1,size_of(key)).x))
+
+## Body face with the engine's normal antialiasing; missing file falls back to the engine font.
+static func body_font() -> Font:
+	if _body == null:
+		_body = load(BODY_FONT) as Font if ResourceLoader.exists(BODY_FONT) else ThemeDB.fallback_font
+	return _body
+
+## Width of body text in native pixels, measured at 4x for precision (glyph widths scale linearly).
+static func body_width(s: String, key: String) -> int:
+	var px: int = BODY[key]
+	return int(ceil(body_font().get_string_size(s,HORIZONTAL_ALIGNMENT_LEFT,-1,px*4).x/4.0))
+
+## Draws one body line in an overlay canvas: left edge and vertical centre given in overlay units,
+## size in physical pixels times unit (overlay units per physical pixel).
+static func body_line(ci: CanvasItem, left_mid: Vector2, s: String, phys_px: float, unit: float, c) -> void:
+	var f := body_font()
+	var sz := maxi(1,roundi(phys_px*unit))
+	var asc := f.get_ascent(sz)
+	var desc := f.get_descent(sz)
+	ci.draw_string(f,Vector2(left_mid.x,left_mid.y+(asc-desc)*0.5),s,HORIZONTAL_ALIGNMENT_LEFT,-1,sz,col(c))
 
 ## Text with a PIL-style anchor: first letter l/m/r (horizontal), second a/m (ascender top / middle).
 static func text(ci: CanvasItem, x: int, y: int, s: String, key: String = "f11", c = "ink", anchor: String = "la") -> void:
@@ -132,7 +160,8 @@ static func poly(ci: CanvasItem, pts: Array, fill, outline = null) -> void:
 			var b = pts[(i+1) % pts.size()]
 			line(ci,a[0],a[1],b[0],b[1],outline)
 
-## Station wall: riveted plates, a purple pipe along the top and fixed grime specks.
+## Station wall: riveted plates, a purple pipe along the top and a few fixed grime specks (fewer since
+## 2026-12-08: single dark pixels read as noise on phones).
 static func wall(ci: CanvasItem, w: int, h: int) -> void:
 	rect(ci,0,0,w,h,"wall1")
 	for x in range(0,w,40):
@@ -149,7 +178,7 @@ static func wall(ci: CanvasItem, w: int, h: int) -> void:
 		line(ci,x,4,x+4,4,"pipe2")
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 3
-	for i in range(maxi(120,w*h/850)):
+	for i in range(maxi(30,w*h/3200)):
 		point(ci,rng.randi_range(0,w-1),rng.randi_range(0,h-1),"wall0")
 
 static func frame(ci: CanvasItem, x: int, y: int, w: int, h: int, fill = "panel", outline = "pline", lite = "plite") -> void:

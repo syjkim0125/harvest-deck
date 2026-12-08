@@ -33,6 +33,8 @@ var press_at := Vector2.ZERO
 var press_ms := 0
 var moved := false
 var pressed := false
+## Body lines for the stage overlay: [left x, centre y (native), text, key, colour], rebuilt on each draw.
+var body_items: Array = []
 
 func _init(owner_view) -> void:
 	host = owner_view
@@ -112,16 +114,16 @@ func _layout() -> void:
 		var options := []
 		var total := 0
 		for i in range(P.QUESTIONS[host.q].size()):
-			var lines := K.wrap(t("%s_%d" % [key,i]),"f11",192)
-			var font := "f11"
+			var lines := K.wrap(t("%s_%d" % [key,i]),"b10",192)
+			var font := "b10"
 			if lines.size() > 2:
-				font = "f9"
-				lines = K.wrap(t("%s_%d" % [key,i]),"f9",192)
+				font = "b9"
+				lines = K.wrap(t("%s_%d" % [key,i]),"b9",192)
 			var h := 24 if lines.size() == 1 else 36
 			options.append({"lines":lines,"font":font,"h":h})
 			total += h
 		total += 5*(options.size()-1)
-		var text_lines := K.wrap(t(key),"f11",210)
+		var text_lines := K.wrap(t(key),"b10",210)
 		var wh := 19+text_lines.size()*15+4
 		# Bottom block (dialogue, answers, confirm strip) sits on the bottom edge; the monitor takes the space above.
 		# Tall screens: the monitor stops at a cap and the leftover is split above the sign and below the strip.
@@ -234,6 +236,7 @@ func _sign() -> void:
 
 # ---------- drawing ----------
 func _draw() -> void:
+	body_items.clear()
 	if lay.is_empty():
 		return
 	K.wall(self,int(size.x),int(size.y))
@@ -274,7 +277,7 @@ func _draw_question() -> void:
 	var wy: int = lay.wy
 	K.window(self,ox+8,wy,224,lay.wh,t(key+"_t"))
 	for i in range(lay.text.size()):
-		K.text(self,ox+15,wy+19+i*15,lay.text[i],"f11","ink","la")
+		body_items.append([ox+15,wy+25+i*15,lay.text[i],"b10","ink"])
 	# Answers: a device key letter, no skill hints (DEV-020)
 	for i in range(lay.options.size()):
 		var o: Dictionary = lay.options[i]
@@ -286,10 +289,27 @@ func _draw_question() -> void:
 		K.text(self,ox+19,ky+7,KEYS[i],"f9","amber" if sel else "tealb","mm")
 		var n: int = o.lines.size()
 		for j in range(n):
-			K.text(self,ox+32,y+o.h/2-(n-1)*7+j*14,o.lines[j],o.font,"ink","lm")
+			body_items.append([ox+32,y+o.h/2-(n-1)*7+j*14,o.lines[j],o.font,"amber" if sel else "ink"])
 	var hy: int = lay.hint_y
 	K.rect(self,ox+8,hy,ox+231,hy+26,"well","amber" if selected >= 0 else "teald")
 	K.text(self,ox+120,hy+13,t("px_again") if selected >= 0 else t("px_pick"),"f9","amber" if selected >= 0 else "mute","mm")
+
+## Smooth body text, drawn by the PixelStage above the pixels at screen resolution (DEV-019 option C).
+func draw_overlay(ci: CanvasItem, stage) -> void:
+	var px: float = float(stage.k)
+	for b in body_items:
+		K.body_line(ci,stage.to_overlay(Vector2(b[0],b[1])),b[2],K.BODY[b[3]]*px,stage.unit(),b[4])
+
+## Native rectangles that hold smooth text (the web pixel check skips them).
+func smooth_rects() -> Array:
+	var out := []
+	if mode != "question" or lay.is_empty():
+		return out
+	var ox := _ox()
+	out.append(Rect2(ox+13,lay.wy+16,216,lay.text.size()*15+5))
+	for o in lay.options:
+		out.append(Rect2(ox+29,o.y+1,201,o.h-2))
+	return out
 
 func _draw_record() -> void:
 	var x: int = lay.x
@@ -343,7 +363,7 @@ func _draw_record() -> void:
 			K.rect(self,bx+i*pitch,yy+1,bx+i*pitch+pitch-2,yy+8,"red" if revealed and i < roundi(v/5.0) else "cell")
 		K.text(self,x+w-12,yy+5,str(v) if revealed else "?","f9","pink","rm")
 		yy += 13
-	# Factions (DEV-018 ladder)
+	# Factions (DEV-018 ladder; DEV-021 -100..+100 values in five named bands)
 	var fy := yy+5
 	K.rect(self,x+8,fy,x+w-9,fy+12,"red")
 	K.text(self,x+12,fy+6,t("factions"),"f9","paper","lm")
@@ -361,12 +381,19 @@ func _draw_record() -> void:
 	var fx := maxi(lad_l,mini(x+82,rx-step*5))
 	for f in P.FACTIONS:
 		var v: int = standing[f]
+		var bnd := P.band(v)
 		K.text(self,x+12,yy+5,t("f_"+f),"f9","pink","lm")
 		for s in range(5):
-			var on := s-2 == v
-			var fill = ("redl" if v < 0 else ("ally" if v > 0 else "faded")) if on else "cell"
+			var on := s-2 == bnd
+			var fill = ("redl" if bnd < 0 else ("ally" if bnd > 0 else "faded")) if on else "cell"
 			K.rect(self,fx+s*step,yy,fx+s*step+step-3,yy+9,fill,"cellline")
-		K.text(self,x+w-12,yy+5,t("rel_%d" % v),"f9","pink","rm")
+		# Exact value as a tick inside the lit cell (DEV-021: a +10 lean shows right of centre in "neutral").
+		var lo: int = ([-100]+P.BAND_EDGES)[bnd+2]
+		var hi: int = (P.BAND_EDGES+[100])[bnd+2]
+		var cx := fx+(bnd+2)*step
+		var tx := cx+1+clampi(roundi(float(v-lo)/float(hi-lo)*(step-5)),0,step-5)
+		K.line(self,tx,yy-1,tx,yy+10,"pink")
+		K.text(self,x+w-12,yy+5,t("rel_%d" % bnd),"f9","pink","rm")
 		yy += 13
 	# Stamp: waits, then lands with two shrinking rings (no fractional scaling of pixels)
 	var sx := x+w-62

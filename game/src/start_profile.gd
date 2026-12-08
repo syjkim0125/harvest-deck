@@ -36,14 +36,16 @@ const ROW := {"pilot":"back","scout":"back","vanguard":"front","engineer":"both"
 const JOB_SHIPS := {"pilot":["sparrow"],"scout":["lantern"],"vanguard":["mule"],"engineer":["mule"],"medic":["lantern"],"envoy":["mule","sparrow"],
 	"smuggler":["sparrow"],"pilgrim":["lantern"],"beastmaster":["lantern"],"resonant":["lantern"]}
 
-## ORIGIN_DATA[id] = {jobs: two recommended jobs, standing: faction -> -2..+2}
+## ORIGIN_DATA[id] = {jobs: two recommended jobs, standing: faction -> -100..+100}
+## DEV-021 (2026-12-08): most origins lean only slightly (+10, still "neutral"); the two insider origins start
+## "friendly" (+30); no origin starts hostile. The player picks a direction later in play.
 const ORIGIN_DATA := {
-	"dock_kid":{"jobs":["engineer","envoy"],"standing":{"vela":2}},
-	"frontier":{"jobs":["scout","medic"],"standing":{"outriders":2,"helion":-1}},
-	"veteran":{"jobs":["vanguard","pilot"],"standing":{"helion":1,"ashline":-1}},
-	"refugee":{"jobs":["envoy","scout"],"standing":{"ashline":2,"helion":-2}},
-	"choir_orphan":{"jobs":["medic","envoy"],"standing":{"choir":2}},
-	"pirate_hand":{"jobs":["pilot","scout"],"standing":{"corsairs":1,"vela":-1,"helion":-1}},
+	"dock_kid":{"jobs":["engineer","envoy"],"standing":{"vela":10}},
+	"frontier":{"jobs":["scout","medic"],"standing":{"outriders":10}},
+	"veteran":{"jobs":["vanguard","pilot"],"standing":{"helion":30,"ashline":-10}},
+	"refugee":{"jobs":["envoy","scout"],"standing":{"ashline":10,"helion":-10}},
+	"choir_orphan":{"jobs":["medic","envoy"],"standing":{"choir":10}},
+	"pirate_hand":{"jobs":["pilot","scout"],"standing":{"corsairs":30,"helion":-15}},
 }
 
 ## SHIP_DATA[id] = {stats: agility/hull/cargo/sensor 1..5, crew, lab}
@@ -163,13 +165,31 @@ static func skills(main: String, support: String, origin: String) -> Dictionary:
 			out[JOB_SKILL[job]] += SKILL_ORIGIN
 	return out
 
-## Every faction's starting standing for an origin; factions the origin does not name start at 0.
+## Standing every origin starts from unless it names the faction: the corsairs are wary of everyone (DEV-021,
+## like pirates in Starsector and RimWorld); all other factions start at 0.
+const BASE_STANDING := {"corsairs":-20}
+## Upper bounds of the five named bands (-2 hostile .. +2 allied): <= -60, <= -20, < 20, < 60, else allied.
+const BAND_EDGES := [-60,-20,20,60]
+
+## Every faction's starting standing for an origin, -100..+100.
 static func standing(origin: String) -> Dictionary:
 	var out := {}
 	var named: Dictionary = ORIGIN_DATA[origin].standing if ORIGIN_DATA.has(origin) else {}
 	for f in FACTIONS:
-		out[f] = clampi(int(named.get(f,0)),-2,2)
+		out[f] = clampi(int(named.get(f,BASE_STANDING.get(f,0))),-100,100)
 	return out
+
+## Named band of a standing value: -2 hostile, -1 wary, 0 neutral, 1 friendly, 2 allied.
+static func band(v: int) -> int:
+	if v <= BAND_EDGES[0]:
+		return -2
+	if v <= BAND_EDGES[1]:
+		return -1
+	if v < BAND_EDGES[2]:
+		return 0
+	if v < BAND_EDGES[3]:
+		return 1
+	return 2
 
 static func recommended_ship(job: String) -> String:
 	return JOB_SHIPS.get(job,["sparrow"])[0]
@@ -196,7 +216,7 @@ static func make_profile(answers: Array, main: String, support: String, origin: 
 		return {}
 	var rec := recommend(answers)
 	return {"version":1,"answers":answers.duplicate(),"main":main,"support":support,"origin":origin,
-		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":ORIGIN_DATA[origin].standing.duplicate(),"skills":skills(main,support,origin),
+		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":standing(origin),"skills":skills(main,support,origin),
 		"accepted_recommendation":main == rec.main}
 
 static func valid_profile(data: Variant) -> bool:
