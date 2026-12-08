@@ -24,6 +24,9 @@ const SHEET_MUTE := Color("#afafaf")
 const SAGE := Color("#7e9e93")
 const TRACK := Color("#2a2a2a")
 const SLOT := Color("#2a2a2a")
+## Faction ladder (DEV-018): the active step is sage when friendly, muted rose when hostile, grey when neutral.
+const RIVAL := Color("#b07a7a")
+const NEUTRAL_STEP := Color("#8a8a8a")
 const ROLE_TINT := [Color("#3a2c34"),Color("#26363a"),Color("#2c3142")]
 
 var approved_save_hash := ""
@@ -350,6 +353,40 @@ func _sheet_button(text: String, strong: bool) -> Button:
 		b.add_theme_color_override(state,SHEET_INK if strong else SHEET_MUTE)
 	return b
 
+## Step ladder per faction (reference style C: tier ladder), five steps for -2..+2.
+func _faction_ladder() -> VBoxContainer:
+	var box := VBoxContainer.new()
+	box.add_theme_constant_override("separation",10)
+	var values := P.standing(choice.origin)
+	for f in P.FACTIONS:
+		var v: int = values[f]
+		var row := VBoxContainer.new()
+		row.name = "faction_" + f
+		row.set_meta("level",v)
+		row.add_theme_constant_override("separation",5)
+		var head := HBoxContainer.new()
+		head.add_child(_label(t("f_"+f),15,SHEET_INK))
+		var word := _label(t("rel_%d" % v),13,SHEET_MUTE)
+		word.autowrap_mode = TextServer.AUTOWRAP_OFF
+		word.size_flags_horizontal = Control.SIZE_SHRINK_END
+		head.add_child(word)
+		row.add_child(head)
+		var steps := HBoxContainer.new()
+		steps.add_theme_constant_override("separation",3)
+		for s in range(-2,3):
+			var cell := Panel.new()
+			cell.custom_minimum_size = Vector2(0,8)
+			cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			cell.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			var fill := TRACK
+			if s == v:
+				fill = SAGE if v > 0 else (RIVAL if v < 0 else NEUTRAL_STEP)
+			cell.add_theme_stylebox_override("panel",_rounded(fill,2))
+			steps.add_child(cell)
+		row.add_child(steps)
+		box.add_child(row)
+	return box
+
 func _skill_bars() -> VBoxContainer:
 	var box := VBoxContainer.new()
 	box.add_theme_constant_override("separation",12)
@@ -443,10 +480,18 @@ func _render_summary() -> void:
 	left.add_child(top)
 	# Hidden-path offer card removed for now (2026-12-08): how hidden classes are shown
 	# will be decided with the user after the basic screen is approved.
-	if not wide:
+	if wide:
+		left.add_child(_divider())
+		left.add_child(_label(t("factions"),13,SHEET_MUTE))
+		left.add_child(_faction_ladder())
+	else:
 		body.add_child(_divider())
 	right.add_child(_label(t("skills"),13,SHEET_MUTE))
 	right.add_child(_skill_bars())
+	if not wide:
+		body.add_child(_divider())
+		body.add_child(_label(t("factions"),13,SHEET_MUTE))
+		body.add_child(_faction_ladder())
 	right.add_child(_divider())
 	right.add_child(_label(t("roles"),13,SHEET_MUTE))
 	right.add_child(_role_cards(170.0 if wide else 150.0))

@@ -64,6 +64,15 @@ func run() -> void:
 				if total != 125:
 					skills_ok = false
 	check(skills_ok,"every profile's skills stay in 10..100 and total 125")
+	# Faction standing (DEV-018): all six factions, unnamed ones neutral.
+	var st: Dictionary = P.standing("refugee")
+	check(st.keys().size()==6 and st.ashline==2 and st.helion==-2 and st.vela==0 and st.corsairs==0,"refugee standing covers six factions")
+	var st_ok := true
+	for o in P.ORIGINS:
+		for f in P.ORIGIN_DATA[o].standing:
+			if not (f in P.FACTIONS):
+				st_ok = false
+	check(st_ok,"every origin names only known factions")
 	# Every answer combination yields a complete, distinct recommendation.
 	var all_ok := true
 	for code in range(1024):

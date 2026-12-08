@@ -18,6 +18,8 @@ const SKILL_BASE := 10
 const SKILL_MAIN := 30
 const SKILL_SUPPORT := 15
 const SKILL_ORIGIN := 5
+## Factions shown on the captain profile (DEV-018), in display order. Standing is -2..+2.
+const FACTIONS := ["vela","outriders","helion","ashline","choir","corsairs"]
 
 ## QUESTIONS[q][option] = [main job (+2), support job (+1), hidden mark or ""]
 const QUESTIONS := [
@@ -159,6 +161,14 @@ static func skills(main: String, support: String, origin: String) -> Dictionary:
 	if ORIGIN_DATA.has(origin):
 		for job in ORIGIN_DATA[origin].jobs:
 			out[JOB_SKILL[job]] += SKILL_ORIGIN
+	return out
+
+## Every faction's starting standing for an origin; factions the origin does not name start at 0.
+static func standing(origin: String) -> Dictionary:
+	var out := {}
+	var named: Dictionary = ORIGIN_DATA[origin].standing if ORIGIN_DATA.has(origin) else {}
+	for f in FACTIONS:
+		out[f] = clampi(int(named.get(f,0)),-2,2)
 	return out
 
 static func recommended_ship(job: String) -> String:
