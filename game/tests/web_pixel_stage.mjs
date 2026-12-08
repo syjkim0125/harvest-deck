@@ -1,0 +1,65 @@
+// DEV-019: the pixel screens must show every native pixel as an exact k x k block of physical pixels.
+// Opens the profile questions directly (?profileqa=1) at several phone/desktop sizes and device pixel ratios,
+// reads the stage report (k, native size, offset), checks the question and record screenshots block by block,
+// and walks the flow by touch (tap to select, tap again to confirm, hold to sign).
+import {chromium} from 'playwright';
+import {PNG} from 'pngjs';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const base=process.env.GAME_URL||'http://127.0.0.1:8765/';
+const out='build/pixel-stage-qa';await fs.mkdir(out,{recursive:true});
+const cases=[
+  {name:'phone-480x854-dpr1-en',width:480,height:854,dpr:1,locale:'en-US'},
+  {name:'phone-390x844-dpr3-ko',width:390,height:844,dpr:3,locale:'ko-KR'},
+  {name:'phone-360x780-dpr2-ko',width:360,height:780,dpr:2,locale:'ko-KR'},
+  {name:'wide-1518x854-dpr1-ko',width:1518,height:854,dpr:1,locale:'ko-KR'},
+];
+function uneven(png,report){
+  const k=report.k,[ox,oy]=report.offset,[nw,nh]=report.native;
+  let blocks=0,bad=0;
+  for(let ny=0;ny<nh;ny++)for(let nx=0;nx<nw;nx++){
+    const x0=ox+nx*k,y0=oy+ny*k;
+    if(x0+k>png.width||y0+k>png.height)continue;
+    const i0=(y0*png.width+x0)*4;let same=true;
+    for(let dy=0;dy<k&&same;dy++)for(let dx=0;dx<k;dx++){
+      const i=((y0+dy)*png.width+x0+dx)*4;
+      if(Math.abs(png.data[i]-png.data[i0])>2||Math.abs(png.data[i+1]-png.data[i0+1])>2||Math.abs(png.data[i+2]-png.data[i0+2])>2){same=false;break;}
+    }
+    blocks++;if(!same)bad++;
+  }
+  return {blocks,bad,coverage:blocks/(nw*nh)};
+}
+const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
+const results=[];let failed=0;
+for(const c of cases){
+  const ctx=await browser.newContext({viewport:{width:c.width,height:c.height},deviceScaleFactor:c.dpr,hasTouch:true,isMobile:c.width<900,locale:c.locale});
+  const page=await ctx.newPage();const errors=[];
+  page.on('pageerror',e=>errors.push(String(e)));
+  const state=p=>page.waitForFunction(x=>document.documentElement.dataset.gameState?.startsWith(x),p,{timeout:60000});
+  const hits=async()=>JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
+  const at=async i=>{const h=await hits();const n=i<0?h.length+i:i;assert(h[n],'missing target '+i);const r=await page.locator('canvas').boundingBox();const s=Math.min(r.width/480,r.height/854);return {x:r.x+h[n][0]*s,y:r.y+h[n][1]*s};};
+  const tap=async i=>{const p=await at(i);await page.touchscreen.tap(p.x,p.y);};
+  await page.goto(base+'?profileqa=1',{waitUntil:'domcontentloaded'});
+  await state('profile:question:1');
+  await page.waitForTimeout(600);
+  const report=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
+  const q=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-question.png`,scale:'device'})),report);
+  for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);await page.waitForTimeout(100);await tap(i%4);}
+  await state('profile:summary:');
+  await page.waitForTimeout(1000);
+  const rec=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-record.png`,scale:'device'})),report);
+  const p=await at(-1);const cdp=await ctx.newCDPSession(page);
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[p]});
+  await page.waitForTimeout(1400);
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  await state('profile:ship:');
+  const expectK=Math.max(1,Math.floor(Math.min(c.width*c.dpr/240,c.height*c.dpr/427)));
+  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&q.coverage>0.95&&report.k===expectK;
+  if(!ok)failed++;
+  results.push({...c,report,question:q,record:rec,errors});
+  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} record uneven=${rec.bad}/${rec.blocks} signed->ship`);
+  await ctx.close();
+}
+await browser.close();
+await fs.writeFile(`${out}/results.json`,JSON.stringify(results,null,1));
+assert.equal(failed,0,'pixel stage check failed');

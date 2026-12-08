@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숨은 능력치 문답 설계</title>
+<meta name="claude:search" content="A design note for a space deckbuilding RPG's opening character quiz: answers secretly add to hidden proficiencies with a little randomness, and the totals decide the captain's job, revealed at the end with almost no buttons. It compares Ultima IV, Dragon Quest III, Pokemon Mystery Dungeon and Langrisser, shows a simulation of how much randomness changes results, and asks the reader to pick the randomness level and whether results can be changed.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE design decision note: plain, numbers checked, one recommendation
+   IDEA a fortune teller's reading: questions in, a sealed result out, shown as a flow strip and a tally
+   PICTURE the flow strip of four screens with the button count under each, then the simulation bars
+   COLOUR station night #17151f, panel #23202e, teal #5fb8a8, amber #f2b45a for the pick, rust #d9773d for warnings
+   TYPE Galmuri11 headings (shipped), Noto Sans KR body
+   LAYOUT verdict + flow first; references; simulation; choices */
+@font-face{font-family:Galmuri;src:url(Galmuri11.woff2) format("woff2")}
+@font-face{font-family:Galmuri;font-weight:700;src:url(Galmuri11-Bold.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#17151f;--panel:#23202e;--line:#3a3650;--ink:#e3e6ea;--mute:#a19eb0;--teal:#5fb8a8;--tealb:#8fe3cf;--amber:#f2b45a;--rust:#d9773d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--amber)}
+.band{padding:clamp(24px,4vw,52px) max(4vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:Galmuri,"Noto Sans KR",sans-serif;font-weight:700}
+h1{font-size:clamp(30px,4.4vw,42px);line-height:1.18;margin:0 0 12px;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:0 0 10px;color:var(--tealb)}
+h3{font-size:18px;margin:10px 0 4px}
+p{margin:6px 0}
+.lede{max-width:68ch;color:#c9ccd6}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.st{background:var(--panel);border:2px solid var(--line);padding:12px;position:relative}
+.st .n{font-family:Galmuri,sans-serif;color:var(--amber);font-size:15px}
+.st .scr{height:120px;background:#14121b;border:2px solid #0d0c12;margin:8px 0;position:relative;overflow:hidden;font-family:Galmuri,sans-serif;font-size:13px;padding:8px}
+.st .btns{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:6px;margin-top:6px}
+.st .btns b{color:var(--amber)}
+.opt{display:block;border:1px solid #4a4560;padding:2px 6px;margin-top:4px;color:#d7dcdc}
+.bar{height:10px;background:#2b2838;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--teal)}
+.stamp{position:absolute;right:10px;bottom:12px;border:2px solid var(--rust);color:var(--rust);padding:2px 8px;transform:rotate(-8deg)}
+.sign{position:absolute;left:8px;right:8px;bottom:10px;border-bottom:2px dashed var(--mute);height:26px;color:var(--mute)}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.refs article{background:var(--panel);border-left:3px solid var(--teal);padding:10px 14px}
+.refs b{color:var(--tealb)}
+.src{font-size:14px;color:var(--mute)}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:14px}
+.row{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
+.row .t{height:14px;background:#2b2838}
+.row .t i{display:block;height:100%}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.warn{border:2px solid var(--rust);background:#24170f;padding:12px 16px;margin-top:14px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.pick article{background:var(--panel);border:2px solid var(--line);padding:12px}
+.pick article.rec{border-color:var(--amber)}
+.id{font-family:Galmuri,sans-serif;color:var(--amber);margin-right:6px}
+.tag{font-family:Galmuri,sans-serif;font-size:13px;background:var(--amber);color:#17151f;padding:0 6px;margin-left:6px}
+.ask{border:2px solid var(--amber);background:#211d16;padding:16px 20px;margin-top:22px}
+.ask b{color:var(--amber)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.refs,.sim,.pick{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<section class="band">
+ <div class="wrap">
+  <h1>문답은 점쟁이처럼: 숨은 숙련이 쌓이고, 직업은 마지막에 정해집니다</h1>
+  <p class="lede">질문에 답하는 동안 무엇이 오르는지 보이지 않습니다. 답마다 숨은 숙련 점수가 조금씩 흔들리며 쌓이고, 다섯 번째 답이 끝나면 합계가 가장 큰 숙련으로 직업이 정해져 등록부에 찍힙니다. 누르는 것은 선택지와 마지막 서명뿐입니다.</p>
+  <div class="flow">
+   <div class="st"><span class="n">1. 질문 ×5</span><div class="scr">조난 신호가 깜빡인다.<span class="opt">바로 들어간다</span><span class="opt">드론부터 띄운다</span><span class="opt">통신부터 건다</span></div><p>선택지를 누르면 바로 다음 질문. 태그·숫자 없음.</p><div class="btns">누를 것: <b>선택지 하나</b> · 확인 버튼 없음</div></div>
+   <div class="st"><span class="n">2. 계산</span><div class="scr">숨은 합계<div class="bar"><i style="width:82%"></i></div><div class="bar"><i style="width:55%"></i></div><div class="bar"><i style="width:30%"></i></div><div class="bar"><i style="width:18%"></i></div></div><p>답마다 +2/+1에 작은 흔들림. 플레이어에게는 보이지 않습니다.</p><div class="btns">누를 것: <b>없음</b></div></div>
+   <div class="st"><span class="n">3. 결과 공개</span><div class="scr">선장 등록부<br>숙련이 한 줄씩 채워짐…<span class="stamp">교섭가</span></div><p>숙련 막대가 차오르고 직업 도장이 쾅. 이때 처음으로 숫자를 봅니다.</p><div class="btns">누를 것: <b>없음</b>(화면 누르면 연출 빨리 감기)</div></div>
+   <div class="st"><span class="n">4. 서명</span><div class="scr">이 기록으로 출항합니까?<div class="sign">서명란을 길게 누르기</div></div><p>오프닝의 길게 눌러 넘기기와 같은 손동작으로 서명 → 함선 고르기.</p><div class="btns">누를 것: <b>길게 누르기 한 번</b> · 구석에 작은 "다시 답하기"</div></div>
+  </div>
+  <p class="src" style="margin-top:10px">지금 화면과 비교: 요약 화면의 "변경" 3개, "추천" 표시, "다시 답하기", 확정 버튼이 사라집니다.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>같은 방식을 쓰는 게임들</h2>
+  <div class="refs">
+   <article><b>Ultima IV</b> · 집시가 두 덕목 중 하나를 고르는 질문 7개를 던지고, 마지막까지 남은 덕목이 직업이 됩니다. 시작 능력치·장소·장비까지 정해집니다.<div class="src"><a href="https://wiki.ultimacodex.com/wiki/The_Gypsy">Ultima Codex: The Gypsy</a> · <a href="https://crpgaddict.blogspot.com/2010/05/ultima-iv-character-creation.html">CRPG Addict</a></div></article>
+   <article><b>랑그릿사</b> · 맞습니다. 여신의 질문으로 시작합니다. 옛 판본에서는 시작 직업, 능력치, 고용 병사까지 정했지만, I&amp;II 리메이크에서는 시작 장비와 스킬만 정한다는 공략이 많습니다(공식 문서는 못 찾음).<div class="src"><a href="https://steamah.com/langrisser-i-ii-character-creation-guide/">Langrisser I&amp;II 생성 가이드</a> · <a href="https://steamcommunity.com/app/1060220/discussions/0/1747899228764220937">Steam 토론</a></div></article>
+   <article><b>드래곤 퀘스트 III</b> · 시작 질문으로 성격이 정해지고, 성격이 레벨업 때 능력치가 오르는 방식을 바꿉니다. 성격은 나중에 책으로 바꿀 수 있습니다.<div class="src"><a href="https://strategywiki.org/wiki/Dragon_Warrior_III/Personality">StrategyWiki</a> · <a href="https://rpgsite.net/guide/16534-dragon-quest-iii-hd-2d-remake-how-personalities-work">RPG Site</a></div></article>
+   <article><b>포켓몬 불가사의 던전</b> · 질문 자체가 무작위로 뽑히고, 답의 합계로 성격과 시작 포켓몬이 정해집니다. 구작은 결과를 못 바꿔서 공략을 보고 답을 맞추는 사람이 많았고, DX는 결과를 거절할 수 있게 바꿨습니다.<div class="src"><a href="https://bulbapedia.bulbagarden.net/wiki/Personality_Quiz_(Mystery_Dungeon)">Bulbapedia</a> · <a href="https://www.imore.com/pokemon-mystery-dungeon-rescue-team-dx-all-personality-test-answers">iMore</a></div></article>
+  </div>
+  <div class="warn"><b>시드 마이어 말과 부딪히는 지점.</b> "게임은 흥미로운 선택의 연속"에서 흥미로운 선택은 플레이어가 무엇을 걸고 무엇을 얻는지 아는 선택입니다. 결과를 전혀 모르면 동전 던지기가 됩니다. 그래서 숫자를 숨기는 대신 <b>질문 자체가 고민되는 딜레마</b>여야 합니다. Ultima IV처럼 "정직 vs 연민" 같이 둘 다 옳아 보이는 선택이면, 능력치를 몰라도 "나는 어떤 선장인가"를 고르는 재미가 남습니다. 지금 질문 다섯 개는 이 기준으로 다시 써야 합니다.<div class="src"><a href="https://gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions">Game Developer: GDC 2012 Sid Meier</a> · <a href="https://gdcvault.com/play/1015756/Interesting">GDC Vault</a></div></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>흔들림을 얼마나 줄까: 시뮬레이션</h2>
+  <p class="lede">지금 질문표(답마다 주 직업 +2, 보조 +1)로 가능한 답 조합 1,024개를 각각 20번씩 돌렸습니다. 흔들림은 세 단계입니다. 없음: 지금과 같음. 작게: 주 +2~3, 보조 +0~2. 크게: 주 +1~3, 보조 +0~2, 아무 숙련에 +0~1.</p>
+  <div class="sim">
+   <div>
+    <h3>흔들림 없이 나온 직업과 같은 결과가 나올 확률</h3>
+    <div class="row"><span>없음</span><span class="t"><i style="width:100%;background:#6b6880"></i></span><span class="v">100%</span></div>
+    <div class="row"><span>작게</span><span class="t"><i style="width:75.5%;background:var(--amber)"></i></span><span class="v">75.5%</span></div>
+    <div class="row"><span>크게</span><span class="t"><i style="width:62%;background:var(--rust)"></i></span><span class="v">62.0%</span></div>
+    <p>작게 흔들면 넷 중 하나가 다른 직업이 됩니다. 바뀌는 건 주로 1·2위 점수가 비슷했던 경우라 "섞였다"는 느낌에 가깝습니다. 답을 한쪽으로 몰아 준 경우(예: 테스트에 쓰는 4·2·1·3·1 답은 교섭가)는 작게 흔들어도 98.5% 그대로입니다.</p>
+   </div>
+   <div>
+    <h3>모든 답 조합을 고르게 골랐을 때 직업 비율(흔들림 없음)</h3>
+    <div class="row"><span>교섭가</span><span class="t"><i style="width:100%;background:var(--rust)"></i></span><span class="v">32.1%</span></div>
+    <div class="row"><span>의무관</span><span class="t"><i style="width:65.4%;background:var(--teal)"></i></span><span class="v">21.0%</span></div>
+    <div class="row"><span>엔지니어</span><span class="t"><i style="width:60.7%;background:var(--teal)"></i></span><span class="v">19.5%</span></div>
+    <div class="row"><span>수색대원</span><span class="t"><i style="width:45.5%;background:var(--teal)"></i></span><span class="v">14.6%</span></div>
+    <div class="row"><span>파일럿</span><span class="t"><i style="width:20.2%;background:var(--rust)"></i></span><span class="v">6.5%</span></div>
+    <div class="row"><span>돌격대원</span><span class="t"><i style="width:19.3%;background:var(--rust)"></i></span><span class="v">6.2%</span></div>
+    <p>덤으로 발견한 문제: 지금 질문표는 교섭가가 다섯 배쯤 잘 나옵니다. 지금은 화면에서 바꿀 수 있어 덜 드러났지만, 결과를 못 바꾸게 하면 바로 문제가 됩니다. 질문을 다시 쓸 때 직업별로 약 1/6이 되게 맞춰야 합니다. 동점도 24%라 지금은 동점 규칙이 결과를 꽤 정합니다.</p>
+   </div>
+  </div>
+  <p class="src">계산은 지금 코드의 질문표와 동점 규칙을 그대로 옮긴 파이썬 스크립트입니다(quizsim.py.txt). 실제 플레이어는 답을 고르게 고르지 않으므로 비율은 질문표의 치우침을 보는 지표입니다.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>골라 주실 것</h2>
+  <h3>흔들림</h3>
+  <div class="pick">
+   <article><span class="id">K1</span><b>없음</b><p>같은 답이면 항상 같은 직업. 공략으로 답을 맞출 수 있습니다.</p></article>
+   <article class="rec"><span class="id">K2</span><b>작게</b><span class="tag">추천</span><p>뚜렷한 성향은 그대로, 애매하면 섞입니다. "읽혔다"는 느낌과 의외성이 같이 있습니다.</p></article>
+   <article><span class="id">K3</span><b>크게</b><p>열에 넷이 다른 결과. 고른 답과 결과가 어긋나 보일 수 있습니다.</p></article>
+  </div>
+  <h3>결과를 바꿀 수 있나</h3>
+  <div class="pick">
+   <article class="rec"><span class="id">V1</span><b>못 바꿈, 다시 답하기만</b><span class="tag">추천</span><p>Ultima·DQ3처럼 결과를 받아들입니다. 마음에 안 들면 구석의 "다시 답하기"로 처음부터. 버튼이 가장 적습니다.</p></article>
+   <article><span class="id">V2</span><b>한 번 거절</b><p>PMD DX처럼 결과를 한 번 거절하면 두 번째로 높은 직업을 제안합니다.</p></article>
+   <article><span class="id">V3</span><b>지금처럼 항목별 변경</b><p>직업·보조·출신을 각각 바꿉니다. 자유롭지만 문답의 의미가 약해지고 버튼이 많습니다.</p></article>
+  </div>
+  <div class="ask">
+   <p>제 추천은 <b>K2 + V1</b>입니다. 함께 바뀌는 것:</p>
+   <p>① 선택지의 능력 태그(지난 목업에 제가 넣었던 것)는 빼고, 숫자는 결과 공개 때 처음 보입니다. ② 숙련은 지금 "직업에서 계산"하던 것을 "답에서 쌓인 값"으로 뒤집습니다. 총합 125 같은 규칙은 새로 정해야 합니다. ③ 질문 다섯 개를 딜레마형으로 다시 쓰고 직업 비율을 맞춥니다. ④ 출신과 숨은 직업도 같은 합계에서 정해집니다. 숨은 직업은 지금의 특정 답 조합 규칙을 유지할지 따로 정합니다.</p>
+   <p class="src" style="margin-top:8px">이 페이지는 설계 제안입니다. 고르시기 전까지 코드와 문서는 바꾸지 않습니다. 앞 페이지의 분위기(D1–D3)와 프로필 틀(X2/X3) 선택도 아직 열려 있습니다.</p>
+  </div>
+ </div>
+</section>
+</body>
+</html>

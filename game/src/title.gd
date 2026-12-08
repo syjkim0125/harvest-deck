@@ -112,6 +112,10 @@ func _ready() -> void:
 		var query := str(JavaScriptBridge.eval("window.location.search", true)).trim_prefix("?").split("&")
 		report_qa = query.has("titleqa=1")
 		print("VOID TITLE READY / query=", query, " / QA=", report_qa)
+		# QA-only entry to the pixel profile screens (tests/web_pixel_stage.mjs); never writes a save.
+		if query.has("profileqa=1"):
+			get_tree().call_deferred("change_scene_to_file","res://profile.tscn")
+			return
 		if query.has("qa=1"):
 			if probe() in ["empty","valid"]:
 				call_deferred("_launch", probe(), true)

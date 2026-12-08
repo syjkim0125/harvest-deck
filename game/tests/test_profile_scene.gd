@@ -21,110 +21,126 @@ func screen_touch(at: Vector2, down: bool) -> InputEventScreenTouch:
 	e.position = at
 	e.pressed = down
 	return e
+func ids(s) -> Array:
+	return s.pixel.hits.map(func(h): return h[1])
+func tap_root(s, native: Vector2) -> void:
+	var at: Vector2 = s.stage.to_root(native)
+	s._input(screen_touch(at,true))
+	s._input(screen_touch(at,false))
+func center_of(s, id: String) -> Vector2:
+	for h in s.pixel.hits:
+		if h[1] == id:
+			return h[0].get_center()
+	return Vector2(-100,-100)
 func run() -> void:
+	# DEV-019 integer scale: whole-number factor that fits 240x427, never below 1.
+	var ST = load("res://src/ui/pixel_stage.gd")
+	check(ST.scale_for(Vector2(480,854))==2 and ST.scale_for(Vector2(1170,2532))==4 and ST.scale_for(Vector2(1518,854))==2 and ST.scale_for(Vector2(390,844))==1,"integer pixel scale per window size")
+	var KIT = load("res://src/ui/pixel_kit.gd")
+	var f11 = KIT.font("f11")
+	check(KIT.has_pixel_fonts() and f11 is FontFile and f11.antialiasing==TextServer.FONT_ANTIALIASING_NONE,"Galmuri pixel font loads without antialiasing")
 	for locale in ["ko","en"]:
 		var s = SCENE.instantiate()
 		s.test_mode = true
 		s.locale = locale
 		root.add_child(s)
-		check(s.qa_state()=="profile:question:1","%s starts at question 1" % locale)
-		check(buttons(s.body).size()==4,"%s four answers shown" % locale)
-		check(not s.top_left.visible,"%s no back on first question" % locale)
-		for a in [3,1,0,2]:
+		await process_frame
+		check(s.qa_state()=="profile:question:1" and s.stage.visible and not s.classic.visible,"%s starts at question 1 on the pixel stage" % locale)
+		check(s.stage.k>=1 and s.stage.native.x>=240 and s.stage.native.y>=427 and s.stage.native.x*s.stage.k<=s.stage.physical_size().x+0.5,"%s stage uses a whole-number scale" % locale)
+		check(ids(s)==["opt0","opt1","opt2","opt3","confirm"],"%s four answers, no back on the first question" % locale)
+		s.pixel.activate("opt3")
+		check(s.q==0 and s.pixel.selected==3,"%s first tap only selects" % locale)
+		s.pixel.activate("opt3")
+		check(s.q==1 and s.answers==[3],"%s second tap on the same answer confirms" % locale)
+		s.pixel.activate("opt1")
+		s.pixel.activate("confirm")
+		check(s.q==2 and s.answers==[3,1],"%s confirm strip confirms the selection" % locale)
+		check("back" in ids(s),"%s back appears after the first question" % locale)
+		for a in [0,2]:
 			s._answer(a)
-		check(s.qa_state()=="profile:question:5" and s.top_left.visible,"%s reaches question 5 with back" % locale)
-		s._back()
-		check(s.q==3,"%s back returns to previous question" % locale)
+		check(s.qa_state()=="profile:question:5","%s reaches question 5" % locale)
+		s.pixel.activate("back")
+		check(s.q==3 and s.pixel.selected==-1,"%s back returns to the previous question" % locale)
 		s._answer(2)
 		s._answer(0)
 		check(s.answers==[3,1,0,2,0],"%s re-answer replaces later answer" % locale)
-		check(s.screen=="summary" and s.choice.main=="envoy" and s.choice.support=="scout" and s.choice.origin=="refugee","%s summary shows recommendation" % locale)
-		s._open_picker("main")
-		check(s.qa_state()=="profile:picker:main" and buttons(s.body).size()==6,"%s main picker lists six classes" % locale)
-		s._pick("scout")
-		check(s.choice.main=="scout" and s.choice.support=="envoy","%s picking support as main swaps them" % locale)
-		s._open_picker("support")
-		check(not ("scout" in s._picker_options()),"%s support excludes main" % locale)
-		s._pick("medic")
-		s._to_ship()
-		check(s.screen=="ship" and s.choice.ship=="lantern","%s ship preselects scout recommendation" % locale)
+		check(s.screen=="summary" and s.choice.main=="envoy" and s.choice.support=="scout" and s.choice.origin=="refugee","%s record shows the result" % locale)
+		check(ids(s)==["again","sign"] and s.pixel.mode=="record" and s.pixel.revealed,"%s record offers only answer-again and sign (V1)" % locale)
+		check(not s.has_method("_open_picker") and not s.has_method("_pick"),"%s no way to change the result (V1)" % locale)
+		s.pixel.sign_now()
+		s.pixel._process(0.5)
+		check(s.screen=="ship" and s.choice.ship=="mule" and not s.stage.visible and s.classic.visible,"%s signing leads to the ship screen" % locale)
 		check(s.profile().is_empty(),"%s launch needs a module" % locale)
-		s._pick_ship("mule")
-		s._pick_gear("cargo_pod")
+		s._pick_gear("scanner")
 		s._launch()
 		var prof: Dictionary = s.launched_profile
-		check(prof.get("ship")=="mule" and prof.get("stats")==[2,5,6,2] and prof.get("main")=="scout" and prof.get("support")=="medic","%s launch builds edited profile" % locale)
+		check(prof.get("ship")=="mule" and prof.get("main")=="envoy" and prof.get("support")=="scout" and prof.get("origin")=="refugee","%s launch builds the profile" % locale)
+		s._back()
+		check(s.screen=="summary" and s.stage.visible,"%s ship back returns to the record" % locale)
+		s.pixel.activate("again")
+		check(s.screen=="question" and s.q==0 and s.answers.is_empty(),"%s answer again restarts at question 1" % locale)
 		s.queue_free()
-	# Hidden offer appears only when unlocked and can be taken.
+	# Hold to sign: a short press does nothing, sliding off cancels, a full hold signs.
 	var h = SCENE.instantiate()
 	h.test_mode = true
 	root.add_child(h)
-	for a in [0,2,0,0,3]:
-		h._answer(a)
-	check(h._hidden_offer()=="smuggler","smuggler offered after Q2C and Q5D")
-	h._take_hidden("smuggler")
-	check(h.choice.main=="smuggler" and h._hidden_offer()=="","taking hidden path sets main")
-	h._to_ship()
-	check(h.choice.ship=="sparrow","smuggler suggests sparrow")
-	h._pick_gear("thruster")
-	h._launch()
-	check(h.launched_profile.get("main")=="smuggler","hidden profile launches")
-	h.queue_free()
-	var plain = SCENE.instantiate()
-	plain.test_mode = true
-	root.add_child(plain)
+	await process_frame
 	for a in [3,1,0,2,0]:
-		plain._answer(a)
-	check(plain._hidden_offer()=="","no hidden offer without its answers")
-	var bars := plain.find_children("*","ProgressBar",true,false)
-	check(bars.size()==7 and int(bars[5].value)==45,"summary shows seven skill bars")
-	check(plain.bg.color==plain.SHEET and not plain.top_left.visible,"summary uses the profile sheet layout")
-	var helion = plain.find_child("faction_helion",true,false)
-	var ashline = plain.find_child("faction_ashline",true,false)
-	check(helion != null and helion.get_meta("level")==-2 and ashline.get_meta("level")==2 and plain.find_children("faction_*","",true,false).size()==6,"summary shows the faction ladder")
-	plain._open_picker("main")
-	plain._pick("pilot")
-	bars = plain.find_children("*","ProgressBar",true,false)
-	check(int(bars[0].value)==40 and int(bars[5].value)==15,"changing class updates the bars")
-	plain._back()
-	plain._back()
-	check(plain.screen=="question" and plain.q==0,"restart from the sheet returns to question 1")
-	plain.queue_free()
-	var two = SCENE.instantiate()
-	two.test_mode = true
-	root.add_child(two)
-	for a in [1,0,1,2,0]:
-		two._answer(a)
-	check(two._hidden_offers()==["beastmaster","resonant"],"two hidden paths offered together")
-	check(buttons(two.body).size()==4,"summary shows no hidden-path card for now")
-	two._take_hidden("resonant")
-	check(two.choice.main=="resonant" and two._hidden_offers().is_empty(),"resonant can be taken")
-	two.queue_free()
-	# Touch: emulate_mouse_from_touch is off, so a tap must reach the button through the scene itself.
+		h._answer(a)
+	var sign_at := center_of(h,"sign")
+	h.pixel.press(sign_at)
+	h.pixel._process(0.4)
+	h.pixel.release(sign_at)
+	check(not h.pixel.signed and h.pixel.hold==0.0 and h.screen=="summary","short press does not sign")
+	h.pixel.press(sign_at)
+	h.pixel._process(0.5)
+	h.pixel.drag(Vector2(sign_at.x,sign_at.y-60))
+	h.pixel._process(0.8)
+	check(not h.pixel.signed,"sliding off the button cancels the hold")
+	h.pixel.release(Vector2(sign_at.x,sign_at.y-60))
+	h.pixel.press(sign_at)
+	h.pixel._process(0.6)
+	h.pixel._process(0.5)
+	check(h.pixel.signed and h.screen=="summary","full hold signs")
+	h.pixel._process(0.5)
+	check(h.screen=="ship","signed record moves on to the ship")
+	h.queue_free()
+	# A slow device may handle the press and the release in one frame: the real time held still counts.
+	var slow = SCENE.instantiate()
+	slow.test_mode = true
+	root.add_child(slow)
+	await process_frame
+	for a in [3,1,0,2,0]:
+		slow._answer(a)
+	var at_sign := center_of(slow,"sign")
+	slow.pixel.press(at_sign)
+	slow.pixel.press_ms -= 1200
+	slow.pixel.release(at_sign)
+	check(slow.pixel.signed,"a full hold counts real time even without frames in between")
+	slow.pixel._process(0.5)
+	check(slow.screen=="ship","slow-frame signature moves on to the ship")
+	slow.queue_free()
+	# Touch through the scene: emulate_mouse_from_touch is off, so taps reach the pixel screen via _input.
 	var touch = SCENE.instantiate()
 	touch.test_mode = true
 	root.add_child(touch)
 	await process_frame
-	await process_frame
-	var first: Button = touch.tap_targets()[0]
-	var at: Vector2 = first.get_global_rect().get_center()
-	touch._input(screen_touch(at,true))
-	touch._input(screen_touch(at,false))
-	check(touch.q==1 and touch.answers==[0],"tap on an answer advances the question")
-	await process_frame
-	await process_frame
-	at = touch.tap_targets()[1].get_global_rect().get_center()
+	tap_root(touch,center_of(touch,"opt0"))
+	check(touch.q==0 and touch.pixel.selected==0,"tap selects an answer")
+	tap_root(touch,center_of(touch,"opt0"))
+	check(touch.q==1 and touch.answers==[0],"second tap answers")
+	var at: Vector2 = touch.stage.to_root(center_of(touch,"opt1"))
 	touch._input(screen_touch(at,true))
 	var drag := InputEventScreenDrag.new()
 	drag.position = at+Vector2(0,-40)
 	drag.relative = Vector2(0,-40)
 	touch._input(drag)
 	touch._input(screen_touch(at+Vector2(0,-40),false))
-	check(touch.q==1,"dragging does not count as a tap")
-	at = touch.top_left.get_global_rect().get_center()
-	touch._input(screen_touch(at,true))
-	touch._input(screen_touch(at,false))
+	check(touch.q==1 and touch.pixel.selected==-1,"dragging does not count as a tap")
+	tap_root(touch,center_of(touch,"back"))
 	check(touch.q==0,"tap on back returns to the previous question")
+	var round_trip: Vector2 = touch.stage.to_native(touch.stage.to_root(Vector2(37,211)))
+	check(round_trip.distance_to(Vector2(37,211))<0.01,"native and root coordinates round-trip")
 	touch.queue_free()
 	# Saved voyage keeps the profile; agility changes top speed only with a profile.
 	var w := MODEL.new()

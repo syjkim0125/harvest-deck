@@ -1,3 +1,5 @@
 .godot/
 build/
 export_credentials.cfg
+game/tools/vendor/
+game/art/font-pixel/
