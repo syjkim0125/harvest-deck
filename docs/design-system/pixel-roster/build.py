@@ -155,8 +155,13 @@ def build_one(s, kind, outdir, cache):
     Image.fromarray(pack.reshape(side, side, 3)).save(tmp)
     n = s.get("n", 16 if kind != "pets" else 12)
     pal_json = os.path.join(cache, s["id"] + "-pal.json")
-    refkit("palette", tmp, "--n", str(n), "--accents", "5" if kind == "companions" else "3", "--out", pal_json, "--seed", "1")
+    refkit("palette", tmp, "--n", str(n), "--accents", str(s.get("accents", 5 if kind == "companions" else 3)), "--out", pal_json, "--seed", "1")
     wpng = os.path.join(cache, s["id"] + "-work.png"); Image.fromarray(wimg).save(wpng)
+    if s.get("keep_colors"):  # signature colours k-means drops (e.g. a small red bandana) are forced into the palette
+        pj = json.load(open(pal_json))
+        for c in s["keep_colors"]:
+            pj["colors"].append({"hex": "#%02x%02x%02x" % tuple(c), "rgb": list(c)})
+        json.dump(pj, open(pal_json, "w"))
     qpng = os.path.join(cache, s["id"] + "-q.png")
     refkit("quantize", wpng, qpng, "--palette", pal_json, "--dither", "none")
     q = np.asarray(Image.open(qpng).convert("RGB")).astype(int)

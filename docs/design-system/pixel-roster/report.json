@@ -127,13 +127,13 @@
    59,
    65
   ],
-  "colours": 16,
+  "colours": 19,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 8.98,
-  "speck_fixes": 12,
+  "lone_px_pct": 9.89,
+  "speck_fixes": 9,
   "mask_touches_crop": []
  },
  "p01-bram": {
