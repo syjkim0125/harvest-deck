@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>동료·펫·함선 기획안</title>
+<meta name="claude:search" content="게임 VOID CARAVAN의 동료 6명, 펫, 함선 기획안을 비교하고 고르는 결정 페이지. 비슷한 콘셉트 그림을 한 종의 변이나 한 함선의 개조 갈래로 묶은 통합 지도, 동료별 직업·능력치·성장, 펫 교감과 변이, 함선 확장·개조를 콘셉트 그림 썸네일과 함께 보여 준다. 고를 항목을 누르면 답장 문구를 복사할 수 있다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a decision page the game designer reads and answers
+   IDEA the caravan's crew-and-fleet registry: every concept sheet filed under one species or hull line
+   PICTURE the merge map: each line shows its base design large, its variants or refits beside it
+   COLOUR night charcoal from the game's profile screen, paper ink, pilot-jacket orange accent, teal for pets, violet for ships
+   TYPE IBM Plex Sans KR for headings + Noto Sans KR text
+   LAYOUT title and summary figures across the top, map in two columns, then decisions, crew, pets, ships; one column on phones */
+:root{color-scheme:dark;--bg:#17151a;--pn:#211e25;--ln:#38333d;--ink:#f3ede3;--mu:#b5ada2;--ac:#f08a4b;--pt:#7cc3b4;--sh:#a996e0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans KR","Noto Sans KR",sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,48px)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+h3{font-size:19px}
+p{margin:.4em 0}
+img{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mu);max-width:68ch;font-size:17px}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fg{border-top:2px solid var(--ln);padding-top:8px}
+.fg b{display:block;font:700 clamp(30px,4vw,42px)/1 "IBM Plex Sans KR",sans-serif;white-space:nowrap}
+.fg span{color:var(--mu);font-size:14px}
+.fg.c b{color:var(--ac)}.fg.p b{color:var(--pt)}.fg.s b{color:var(--sh)}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;margin-top:22px;padding-bottom:4px}
+nav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--ln);border-radius:99px;padding:8px 14px;font-size:14px}
+nav a:hover,nav a:focus-visible{border-color:var(--ac);outline:none}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,540px),1fr));gap:10px;margin-top:18px}
+.ln{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:10px}
+.ln .nm b{display:block;font-size:16px}.ln .nm span{color:var(--mu);font-size:13px;display:block}
+.ln .nm i{font-style:normal;font-size:13px;color:var(--pt)}
+.ln.s .nm i{color:var(--sh)}
+.row{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+.th{position:relative;border-radius:6px;overflow:hidden;background:#0e0d10}
+.th img{height:78px;width:auto;object-fit:cover}
+.th.base img{height:108px}
+.th em{position:absolute;left:0;bottom:0;right:0;font:normal 12px/1.3 "Noto Sans KR",sans-serif;background:rgba(14,13,16,.82);padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.th.base em{color:var(--ac)}
+.arw{color:var(--mu);font-size:18px;align-self:center}
+.sec{border-top:1px solid var(--ln)}
+.qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:12px;margin-top:16px}
+.q{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:14px}
+.q h3{font-size:17px;margin-bottom:8px}
+.op{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;border:1px solid transparent;cursor:pointer;min-height:44px}
+.op:hover{border-color:var(--ln)}
+.op input{accent-color:var(--ac);width:18px;height:18px;margin-top:3px;flex:none}
+.op small{display:block;color:var(--mu);font-size:13px}
+.op .rc{color:var(--ac);font-size:13px;font-weight:700;white-space:nowrap}
+.ans{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px;padding:12px 0;border-top:1px solid var(--ln)}
+.ans code{font:15px/1.4 "Noto Sans KR",sans-serif;background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;flex:1 1 260px;overflow-wrap:anywhere}
+button{font:700 15px "Noto Sans KR",sans-serif;background:var(--ac);color:#1b120c;border:0;border-radius:8px;padding:0 18px;min-height:44px;cursor:pointer}
+button:focus-visible,.op:focus-within{outline:2px solid var(--ac);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:14px;margin-top:16px}
+.cd{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:14px}
+.cd>img{width:96px;height:auto;border-radius:6px;background:#efe7da}
+.cd.w{grid-template-columns:minmax(0,1fr)}
+.cd.w>img{width:100%;max-height:200px;object-fit:contain;background:#0e0d10}
+.cd h3 small{font:500 14px "Noto Sans KR",sans-serif;color:var(--mu);margin-left:6px}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--ln);border-radius:99px;padding:1px 9px;margin:4px 4px 0 0;color:var(--mu)}
+dl{margin:8px 0 0;display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:4px 10px;font-size:14.5px}
+dt{color:var(--mu)}dd{margin:0}
+.bars{display:grid;grid-template-columns:3.2em minmax(0,1fr) 1.4em;gap:4px 8px;align-items:center;font-size:14px;margin-top:8px}
+.bar{height:10px;background:#2d2932;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pt)}
+.s .bar i{background:var(--sh)}
+.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.br{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.br div{flex:1 1 150px;border:1px solid var(--ln);border-radius:8px;padding:8px;font-size:14px}
+.br img{height:64px;width:auto;border-radius:4px;margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin-top:12px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{color:var(--mu);font-weight:500}
+.note{color:var(--mu);font-size:14px}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ln{grid-template-columns:minmax(0,1fr)}.th img{height:64px}.th.base img{height:88px}.cd{grid-template-columns:72px minmax(0,1fr)}.cd>img{width:72px}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:6px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mu);flex:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<div class="top">
+<div>
+<h1>동료·펫·함선 기획안</h1>
+<p class="lead">비슷한 펫과 함선은 하나만 남기고 버리지 않고, <b>한 종의 변이</b>나 <b>한 함선의 개조 갈래</b>로 묶자는 제안입니다. 그러면 가져오신 그림 대부분을 성장했을 때의 모습으로 쓸 수 있어요. 이름·수치는 모두 가설이고, 아래 6가지를 고르시면 레포에 기록하겠습니다.</p>
+</div>
+<div class="figs">
+<div class="fg c"><b>6명</b><span>처음 고르는 동료</span></div>
+<div class="fg p"><b>11종</b><span>펫 (시작 3 + 만남 8)</span></div>
+<div class="fg s"><b>3×3</b><span>함선 계열 × 개조 갈래, 특별 1</span></div>
+</div>
+</div>
+<nav class="scroll"><a href="#map">통합 지도</a><a href="#pick">고를 것 6개</a><a href="#crew">동료 6명</a><a href="#pets">펫</a><a href="#ships">함선</a><a href="#growth">성장 공통 규칙</a></nav>
+</div></header>
+
+<section class="band sec" id="map"><div class="wrap">
+<h2>통합 지도: 비슷한 그림을 한 줄로</h2>
+<p class="lead">주황 글씨가 기본 모습, 나머지는 같은 종의 변이(펫)나 같은 함선의 개조 결과(함선)입니다. 변이끼리는 몸 구조를 같이 쓰므로 픽셀 작업량도 줄어요.</p>
+<div class="map" id="mapP"></div>
+<div class="map" id="mapS"></div>
+</div></section>
+
+<section class="band sec" id="pick"><div class="wrap">
+<h2>고를 것 6개</h2>
+<p class="lead">추천안이 미리 골라져 있습니다. 바꿀 것만 누르고 문구를 복사해 보내 주세요.</p>
+<div class="qs" id="qs"></div>
+<div class="ans"><code id="out"></code><button id="cp" type="button">답장 문구 복사</button></div>
+</div></section>
+
+<section class="band sec" id="crew"><div class="wrap">
+<h2>동료 6명: 직업마다 하나씩, 저만의 행동 하나씩</h2>
+<p class="lead">게임의 주 직업 6개(파일럿·수색대원·돌격대원·엔지니어·의무관·교섭가)와 한 명씩 짝입니다. 숙련은 선장과 같은 7개(0–100)를 씁니다: 모두 10에서 시작해 주 숙련 40, 보조 숙련 25. 체력과 카드는 전투 시험 전 가설입니다. 시트 속 탈것·기계는 성장하면 <b>함선 모듈</b>이 됩니다.</p>
+<div class="cards" id="crewC"></div>
+</div></section>
+
+<section class="band sec" id="pets"><div class="wrap">
+<h2>펫: 처음 한 마리를 고르고, 나머지는 길에서 만납니다</h2>
+<p class="lead">시작 3종은 컨셉 그림들이 반복해서 고른 조합(정찰 여우 · 일꾼 바위 · 감지 해파리)입니다. 능력치는 힘·감각·민첩·공명 4개(1–5, 시작 합 10). 나머지 8종은 D40대로 교감해서 동행합니다.</p>
+<div class="cards" id="petC"></div>
+<h3 style="margin-top:28px">만나서 동행하는 8종</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>종</th><th>기본 → 변이</th><th>잘하는 일</th><th>만나는 곳 (예)</th></tr></thead><tbody id="petT"></tbody></table></div>
+</div></section>
+
+<section class="band sec s" id="ships"><div class="wrap">
+<h2>함선: 시작 3척, 각자 개조 갈래 3개</h2>
+<p class="lead">능력치는 이미 정한 기동·선체·화물·센서(1–5, 합 12, DEV-013)를 그대로 씁니다. <b>확장</b>은 선체 구역을 붙여 칸과 정원을 늘리는 것, <b>개조</b>는 갈래 하나를 골라 성능과 외형을 바꾸는 것입니다.</p>
+<div class="cards" id="shipC"></div>
+<h3 style="margin-top:28px">확장 3단계 (모든 함선 공통, 수치 가설)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>단계</th><th>조건 (예)</th><th>모듈 칸</th><th>정원</th><th>외형</th></tr></thead><tbody>
+<tr><td data-l="단계">1 기본 선체</td><td data-l="조건">시작</td><td data-l="모듈 칸">3</td><td data-l="정원">기본</td><td data-l="외형">컨셉 기본 모습</td></tr>
+<tr><td data-l="단계">2 구역 추가</td><td data-l="조건">조선소 + 선체 자재</td><td data-l="모듈 칸">5</td><td data-l="정원">+1</td><td data-l="외형">선체가 길어지고 갑판 하나 추가</td></tr>
+<tr><td data-l="단계">3 대형 선체</td><td data-l="조건">2단계 + 희귀 자재 + 엔지니어</td><td data-l="모듈 칸">7 (동료 모듈 전용 1칸 포함)</td><td data-l="정원">+2</td><td data-l="외형">계열 고유 대형 구조물</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:28px">모듈</h3>
+<p>일반 모듈: 연구실 · 제작실 · 화물칸 · 생태 온실 · 생활 구역 · 센서 탑 · 보조 추진기 · 보호막 발생기. <b>동료 모듈</b>(그 동료가 전문화하면 해금): 격납고(리코) · 탐사차 격납고(렌) · 방어 포탑(닥스) · 작업 크레인(미오) · 의무실(하루) · 상점(세이지). 동료가 떠나도 모듈은 남지만 고유 성능은 그 동료가 있어야 나옵니다(D63과 같은 원리).</p>
+<h3 style="margin-top:28px">개조 3단계 (갈래마다 같은 틀)</h3>
+<p>2단계 확장 뒤에 갈래 하나를 고릅니다. 1단: 능력치 하나 +1, 외형 일부 변경 → 2단: 갈래 고유 특성·함선전 카드 → 3단: 완성 외형, 그 능력치만 6까지 허용(가설). 갈래를 바꾸려면 개조를 되돌리는 비용이 듭니다.</p>
+</div></section>
+
+<section class="band sec" id="growth"><div class="wrap">
+<h2>성장 공통 규칙</h2>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>오르는 방법</th><th>갈림길</th><th>외형 변화</th><th>근거</th></tr></thead><tbody>
+<tr><td data-l="">동료</td><td data-l="오르는 방법">그 숙련을 쓰는 실제 활동</td><td data-l="갈림길">주 숙련 70에서 전문화 2갈래 중 하나, 관계가 깊어지면 고유 카드</td><td data-l="외형 변화">전문화 장비 1개 추가</td><td data-l="근거">D34·D35·D41·D44</td></tr>
+<tr><td data-l="">펫</td><td data-l="오르는 방법">함께한 탐험·돌봄·지낸 환경</td><td data-l="갈림길">교감 5단계(낯섦·호기심·신뢰·유대·공명), 3단계에서 변이 2갈래 중 하나</td><td data-l="외형 변화">변이 = 통합 지도의 다른 그림</td><td data-l="근거">D40·D44</td></tr>
+<tr><td data-l="">함선</td><td data-l="오르는 방법">자재·조선소·엔지니어</td><td data-l="갈림길">확장 3단계 + 개조 3갈래 중 하나 + 모듈 배치</td><td data-l="외형 변화">확장은 크기, 개조는 실루엣</td><td data-l="근거">D17·D32·D48</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:18px">이 페이지의 이름·수치·카드는 가설입니다. 고르신 뒤에도 전투 시험(STEP 09)과 실제 플레이로 다시 맞춥니다. 픽셀은 별도 세션에서 렌부터 한 명씩 Gate A로 진행 중입니다.</p>
+</div></section>
+
+<script>
+{
+const T=(n,l,b)=>`<div class="th${b?' base':''}"><img src="img/${n}.webp" alt="${l}" loading="lazy"><em>${l}</em></div>`;
+const P=[
+['여우','정찰·기동','시작',[['momo','새끼 모모'],['hoa','호아',1],['kaen','변이: 카엔 불꽃'],['niol','변이: 니올 공허']]],
+['바위 골렘','채집·운반·수리','시작',[['tork','토르크',1],['moston','변이: 모스톤 이끼'],['lumis','변이: 루미스 결정']]],
+['빛 해파리','감지·지원','시작',[['luma','루마',1],['nebl','네볼'],['lumiel','변이: 루미엘 성운'],['neo','변이: 네오 에너지']]],
+['털 짐꾼','운반·채굴','만남',[['moku','모쿠',1],['gogglebeast','변이: 고글 짐승'],['lumip','변이: 루미프 결정']]],
+['굴착 갑각','굴착·방어','만남',[['bram','브램',1],['teragon','변이: 테라곤']]],
+['기계 동물','자원 탐지·해킹','만남',[['beep3','비프-3',1],['robodog','변이: 짐 로봇'],['robocat','변이: 등불 고양이']]],
+['길잡이 날짐승','정찰·유적 감지','만남',[['skip','스키프',1],['griffin','변이: 그리핀'],['kalen','변이: 카렌']]],
+['그림자 활공체','은신·보호막','만남',[['nyx','닉스',1],['nexer','변이: 넥서'],['wingcat','변이: 날개 고양이']]],
+['숲 치유체','채집·회복','만남',[['pipkin','핍킨',1],['morpin','변이: 모르핀'],['frog','변이: 버섯 개구리']]],
+['등반 도둑','등반·훔치기','만남',[['tiko','티코',1]]],
+['변신 슬라임','수리·정화','만남',[['glim','글림',1]]]];
+const S=[
+['스패로우급','고속 쿠리어','시작',[['sparrow','스패로우',1],['needle','개조: 니들 타격'],['caravan01','개조: 카라반호 유랑'],['nomad','개조: 노마드 상선']]],
+['랜턴급','탐사선','시작',[['lighthouse','바람의 등대',1],['halo','개조: 고리 연구'],['crescent','개조: 은신 측량'],['soleia','개조: 생태 돔']]],
+['뮬급','다목적 작업선','시작',[['mastodon','마스토돈',1],['gravrig','개조: 채굴 드릴'],['voltcaravan','개조: 무역 화물'],['hearth','개조: 하스 거주']]],
+['생체 고래선','특별 함선','나중',[['aetherwhale','에테르 웨일',1],['oseon','오세온 전투형'],['whale7','정원 고래']]]];
+const line=(r,c)=>`<div class="ln ${c}"><div class="nm"><b>${r[0]}</b><span>${r[1]}</span><i>${r[2]}</i></div><div class="row">${r[3].map((x,i)=>(i==1?'<span class="arw">→</span>':'')+T(x[0],x[1],x[2])).join('')}</div></div>`;
+document.getElementById('mapP').innerHTML=P.map(r=>line(r,'p')).join('');
+document.getElementById('mapS').innerHTML=S.map(r=>line(r,'s')).join('');
+
+const Q=[
+['비슷한 펫·함선은 어떻게 할까요?',[['대표 하나만 남긴다','그림 대부분은 쓰지 않음'],['변이·개조 갈래로 묶는다','통합 지도대로, 그림을 성장 모습으로 씀',1],['모두 따로 둔다','펫 20종·함선 20척, 역할이 많이 겹침']]],
+['시작 펫 3종은?',[['호아 · 토르크 · 루마','정찰 · 일꾼 · 감지',1],['모쿠 · 비프-3 · 스키프','운반 · 기계 · 날짐승'],['다른 조합','답장에 적어 주세요']]],
+['시작 함선의 기본 외형은?',[['스패로우 · 바람의 등대 · 마스토돈','따뜻한 그림, 랜턴=등대가 이름과 맞음',1],['스패로우 · 헤일로 · 마스토돈','함선 세트 1장 그대로'],['솔레이아 · 그라브리거 · 베일리스','어두운 보라 세트']]],
+['생체 고래선은?',[['나중에 얻는 특별 함선','고대 생물 골격을 개조, 시작 3척과 별도',1],['랜턴급의 생태 개조 갈래로','생태 돔 대신'],['이번엔 보류','']]],
+['파일럿 동료 이름은?',[['리코 (Riko)','짧고 빠른 느낌',1],['키토 (Kito)',''],['직접 정하기','답장에 적어 주세요']]],
+['픽셀 색은 어느 그림을 따를까요?',[['따뜻한 쪽','동료 시트·양피지 세트, 기존 따뜻한 사이버펑크 UI와 맞음',1],['어두운 보라 쪽','보라 선택 화면 세트'],['섞기','생물은 따뜻하게, 공허 계열만 보라']]]];
+const qs=document.getElementById('qs');
+qs.innerHTML=Q.map((q,i)=>`<fieldset class="q" style="margin:0"><h3>${i+1}. ${q[0]}</h3>${q[1].map((o,j)=>`<label class="op"><input type="radio" name="q${i}" id="q${i}o${j}" value="${'ABC'[j]}"${o[2]?' checked':''}><span>${'ABC'[j]}. ${o[0]}${o[2]?' <span class="rc">추천</span>':''}${o[1]?`<small>${o[1]}</small>`:''}</span></label>`).join('')}</fieldset>`).join('');
+const out=document.getElementById('out');
+const upd=()=>{out.textContent=Q.map((q,i)=>`${i+1}-${(qs.querySelector(`input[name=q${i}]:checked`)||{}).value||'?'}`).join(', ')};
+qs.addEventListener('change',upd);upd();
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(out.textContent);cp.textContent='복사됨'}catch(e){cp.textContent='위 문구를 직접 복사해 주세요'}setTimeout(()=>cp.textContent='답장 문구 복사',2200)});
+
+const C=[
+['c1','리코','파일럿','가칭 제안','전·후열 교대 · 체력 24','조종 40 · 탐색 25','겁 없는 속도광. 목표: 은하 최단 항로 기록에 자기 이름 남기기.','급선회: 한 턴에 한 번, 아군 두 명의 자리를 비용 없이 바꾼다.','기총 소사(공격) · 회피 기동(방어) · 교란 비행(교란) · 엄호 진입(지원)','조종석: 함선전 좌우 이동·회피 카드 +1','위험 항로 단축, 추격 따돌리기','에이스(함선전: 회피 뒤 반격) / 항로꾼(숨은 항로·밀수 항로 발견)','빈 조종석: 함선이 위험할 때 조종을 넘겨받아 무료 회피 1회','소형 전투기 → 격납고: 함선전에 호위기 출격'],
+['c2','렌','수색대원','가칭','후열 · 체력 20','탐색 40 · 전투 25','말수 적고 침착. 목표: 지도에 없는 별을 직접 찍기.','망원 판독: 적의 행동 예고를 다음 턴 것까지 미리 본다.','조준 사격(공격, 후열 가능) · 표식(교란: 받는 피해 증가) · 엄폐 안내(방어) · 정찰 드론(지원: 카드 1장)','센서실: 탐지 거리, 숨은 신호','숨은 길·자원 지점 발견','저격 정찰수(표식 연계 큰 피해) / 개척 지도사(미개척 경로 공개, 지도 판매)','같은 하늘: 렌의 별 지도로 새 목적지 해금','토끼귀 드론 · 6륜 탐사차 → 탐사차 격납고: 행성 이동·험지 통과'],
+['c3','닥스','돌격대원','가칭','전열 · 체력 32','전투 40 · 공학 25','시끄럽고 의리 있음, 밥이 최고. 목표: 흩어진 옛 부대원 찾기.','대신 맞기: 아군이 쓰러질 피해를 대신 받는다 (전투당 1회).','견갑 돌진(공격+밀치기) · 로켓포(적 전체 약한 피해) · 방벽 설치(방어, 다음 턴까지) · 도발(교란)','포탑·보안: 함선전 화력, 승선 방어','막힌 길 부수기, 무거운 짐','방벽 수호자(진형 보호) / 파괴 전문가(잔해를 부숴 자원 추가)','등 맡기기: 선장과 같은 파티면 방어 카드가 선장도 보호','방벽 포탑 → 방어 포탑: 함선·거점 방어'],
+['c4','미오','엔지니어','가칭','후열 · 체력 22','공학 40 · 조종 25','밝고 손이 먼저 나감. 목표: 자기 설계도로 함선 한 척 완성.','즉석 개조: 손패 카드 1장을 그 전투 동안 한 단계 강화.','렌치 타격(공격) · 응급 수리(방어: 보호막) · 함정 설치(교란) · 드론 배치(지원: 매 턴 작은 피해)','기관실: 수리 속도, 개조 비용 감소','고장 난 장치·문 고치기, 잔해에서 부품','기관장(함선 수리·전력) / 드론 공학자(드론 소환·자동화)','공동 설계: 함선 개조 3단계를 미오와 함께 해금','크레인 보행기 → 작업 크레인: 잔해 인양, 대형 개조'],
+['c5','하루','의무관','가칭','후열 · 체력 20','의술 40 · 교감 25','활기차고 걱정 많음. 목표: 원정에서 아무도 잃지 않기.','응급 소생: 쓰러진 아군을 체력 일부로 일으킨다 (전투당 1회).','응급 처치(지원: 회복) · 진통 주사(지원: 다음 공격 강화) · 진단 스캔(교란: 약점 공개) · 정화(방어: 나쁜 상태 해제)','의무실: 부상 회복 시간 단축 (D45)','부상자 구조, 다친 생물 치료 → 펫 만남','전장 의무관(전투 회복) / 생물 의학자(생물 치료, 펫 교감 빨라짐)','같이 귀환: 원정 뒤 오래가는 부상 확률 감소','의료 드론 · 이동 의무실 → 의무실 모듈, 거점 진료소'],
+['c6','세이지','교섭가','가칭','후열 · 체력 20','교섭 40 · 탐색 25','여유롭고 속을 알 수 없음, 고양이와 다님. 목표: 자기 이름의 상단 세우기.','거래 제안: 크레딧을 걸고 적 하나를 매수해 전투에서 빼낸다 (교섭·세력 관계로 성공 판정).','말 돌리기(교란: 적 행동 바꾸기) · 계약서(지원: 승리 보상 증가) · 동전 던지기(약한 공격) · 시세 읽기(지원: 카드 1장)','교역소: 사고파는 값 개선, 정보 구매','협상, 통행 허가, 숨은 상인 찾기','상단주(교역·독립 상단, D17) / 외교관(세력 관계, 전투 피하기)','동업: 세이지 상단 지분, 정기 수입·희귀 물건','노점 함선 → 상점 모듈, 독립 상단 함선']];
+const L=['자리·체력','숙련','성격·목표','고유 행동','카드 (예)','함선 업무','탐험','전문화','관계 카드','장비 → 모듈'];
+document.getElementById('crewC').innerHTML=C.map(c=>`<article class="cd"><img src="img/${c[0]}.webp" alt="${c[1]} 콘셉트"><div><h3>${c[1]}<small>${c[2]} · ${c[3]}</small></h3><dl>${L.map((l,i)=>`<dt>${l}</dt><dd>${c[i+4]}</dd>`).join('')}</dl></div></article>`).join('');
+
+const bars=(v,n)=>`<div class="bars">${n.map((k,i)=>`<span>${k}</span><div class="bar"><i style="width:${v[i]*20}%"></i></div><b>${v[i]}</b>`).join('')}</div>`;
+const SP=[
+['hoa','호아','여우 · 정찰·기동',[1,3,4,2],'꼬리불: 어두운 곳을 밝히고, 냄새로 숨은 길을 찾는다.','여우불(약한 공격+화상) · 재빠른 발(아군 하나 자리 이동)','따뜻한 곳을 좋아하고 추위에 약함','모모(새끼) → 호아 → 카엔(불꽃: 공격·화상) / 니올(공허: 은신, 전투 뒤 자원 추가)'],
+['tork','토르크','바위 골렘 · 채집·운반·수리',[4,2,1,3],'돌 몸: 무거운 짐을 나르고(화물 +), 함선 수리를 돕는다.','돌 방패(아군 하나 보호) · 땅 울림(적 행동 한 턴 늦춤)','비 오는 날 이끼가 자라 기분이 좋아짐, 느림','토르크 → 모스톤(이끼 수호: 방어·회복) / 루미스(결정 정원사: 유물·광맥 탐지)'],
+['luma','루마','빛 해파리 · 감지·지원',[1,4,2,3],'신호 감지: 숨은 신호와 이상 현상을 찾고, 은은히 빛난다.','빛의 막(작은 보호막) · 신호 교란(적 예고 하나 약화)','습하고 무중력인 곳을 좋아함, 뜨거운 곳 싫어함','루마 → 루미엘(성운: 탐지·스캔 강화) / 네오(에너지 공생: 함선 전력 보조)']];
+document.getElementById('petC').innerHTML=SP.map(p=>`<article class="cd p"><img src="img/${p[0]}.webp" alt="${p[1]} 콘셉트" style="background:#0e0d10"><div><h3>${p[1]}<small>${p[2]}</small></h3>${bars(p[3],['힘','감각','민첩','공명'])}<dl><dt>종 특성</dt><dd>${p[4]}</dd><dt>전투 카드</dt><dd>${p[5]}</dd><dt>기질</dt><dd>${p[6]}</dd><dt>성장</dt><dd>${p[7]}</dd></dl></div></article>`).join('');
+const PT=[['털 짐꾼','모쿠 → 고글 짐승 / 루미프','운반(화물 +), 결정 채굴','사막 교역로'],['굴착 갑각','브램 → 테라곤','땅굴 파기, 몸으로 막기','광산 행성'],['기계 동물','비프-3 → 짐 로봇 / 등불 고양이','자원 탐지, 잠긴 장치 해킹','버려진 탐사선'],['길잡이 날짐승','스키프 → 그리핀 / 카렌','하늘 정찰, 유적·비밀 감지','고대 유적'],['그림자 활공체','닉스 → 넥서 / 날개 고양이','은신, 보호막, 적 교란','차원 균열 근처'],['숲 치유체','핍킨 → 모르핀 / 버섯 개구리','채집, 휴식 때 회복','버섯 숲'],['등반 도둑','티코','절벽 오르기, 물건 훔쳐 오기','바위 협곡'],['변신 슬라임','글림','형태 바꿔 수리·정화','우주 먼지 성운']];
+const PL=['종','기본 → 변이','잘하는 일','만나는 곳 (예)'];
+document.getElementById('petT').innerHTML=PT.map(r=>`<tr>${r.map((x,i)=>`<td data-l="${PL[i]}">${x}</td>`).join('')}</tr>`).join('');
+
+const SH=[
+['sparrow','스패로우급 고속 쿠리어','기존 Courier 재사용',[5,2,2,3],'정원 3 · 제작 Lab 1칸','매 턴 첫 좌우 이동 무료','화물이 작음',[['needle','니들 타격','기동 +1, 돌진 공격 카드'],['caravan01','카라반호 유랑','생활 구역, 장거리 항해 보급'],['nomad','노마드 상선','화물 +1, 교역 가격 개선']]],
+['lighthouse','랜턴급 탐사선 · 바람의 등대','등대 = 랜턴',[3,3,3,5],'정원 4 · 연구 Lab','적 행동 예고 1단계 더, 험지 착륙','무장이 약함',[['halo','고리 연구','유물 해독, 연구 속도'],['crescent','은신 측량','은신 항해, 먼 곳 측량'],['soleia','생태 돔','재배, 펫 거주·교감 +']]],
+['mastodon','뮬급 다목적 작업선 · 마스토돈','',[2,5,5,2],'정원 5 · 제작 Lab + 넓은 생활 구역','두꺼운 선체, 근거리 화력, 견인 빔','느려서 추격을 떨치기 어려움',[['gravrig','채굴 드릴','소행성 채굴, 돌파 공격'],['voltcaravan','무역 화물','화물 +1, 컨테이너 교역'],['hearth','하스 거주','정원 +1, 수리 공방, 동료 사기']]]];
+document.getElementById('shipC').innerHTML=SH.map(s=>`<article class="cd w s"><img src="img/${s[0]}.webp" alt="${s[1]} 콘셉트"><div><h3>${s[1]}${s[2]?`<small>${s[2]}</small>`:''}</h3>${bars(s[3],['기동','선체','화물','센서'])}<dl><dt>구성</dt><dd>${s[4]}</dd><dt>특성</dt><dd>${s[5]}</dd><dt>약점</dt><dd>${s[6]}</dd></dl><div class="br">${s[7].map(b=>`<div><img src="img/${b[0]}.webp" alt="${b[1]}"><b>${b[1]}</b><br>${b[2]}</div>`).join('')}</div></div></article>`).join('')+`<article class="cd w s"><img src="img/aetherwhale.webp" alt="생체 고래선 콘셉트"><div><h3>생체 고래선<small>특별 함선 · 나중에 얻음 (추천안)</small></h3><p>고대 우주 생물의 뼈대를 개조한 배. 에테르 웨일(탐사), 오세온(전투), 정원 고래(생태) 세 모습. 얻는 조건, 능력치, 3척과의 관계는 고르신 뒤 정합니다.</p></div></article>`;
+}
+</script>
+</body>
+</html>
