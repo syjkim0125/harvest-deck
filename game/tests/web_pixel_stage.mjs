@@ -2,6 +2,10 @@
 // Opens the profile questions directly (?profileqa=1) at several phone/desktop sizes and device pixel ratios,
 // reads the stage report (k, native size, offset), checks the question and record screenshots block by block,
 // and walks the flow by touch (tap to select, tap again to confirm, hold to sign).
+// Body text (dialogue, answers) is smooth by design (DEV-019 option C): blocks inside the stage's reported
+// "smooth" rectangles are skipped and counted separately.
+// Fractional ratios use sizes whose device pixels are whole numbers, as on real screens; Chromium's emulation
+// of a fractional device size (e.g. 412 x 2.625 = 1081.5) resamples the whole page and is not a real-device case.
 import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import fs from 'node:fs/promises';
@@ -13,11 +17,15 @@ const cases=[
   {name:'phone-390x844-dpr3-ko',width:390,height:844,dpr:3,locale:'ko-KR'},
   {name:'phone-360x780-dpr2-ko',width:360,height:780,dpr:2,locale:'ko-KR'},
   {name:'wide-1518x854-dpr1-ko',width:1518,height:854,dpr:1,locale:'ko-KR'},
+  {name:'phone-408x912-dpr2.625-ko',width:408,height:912,dpr:2.625,locale:'ko-KR'},
+  {name:'phone-392x872-dpr2.75-ko',width:392,height:872,dpr:2.75,locale:'ko-KR'},
 ];
 function uneven(png,report){
   const k=report.k,[ox,oy]=report.offset,[nw,nh]=report.native;
-  let blocks=0,bad=0;
+  const smooth=report.smooth||[];
+  let blocks=0,bad=0,skipped=0;
   for(let ny=0;ny<nh;ny++)for(let nx=0;nx<nw;nx++){
+    if(smooth.some(([x,y,w,h])=>nx>=x&&nx<x+w&&ny>=y&&ny<y+h)){skipped++;continue;}
     const x0=ox+nx*k,y0=oy+ny*k;
     if(x0+k>png.width||y0+k>png.height)continue;
     const i0=(y0*png.width+x0)*4;let same=true;
@@ -27,7 +35,7 @@ function uneven(png,report){
     }
     blocks++;if(!same)bad++;
   }
-  return {blocks,bad,coverage:blocks/(nw*nh)};
+  return {blocks,bad,skipped,coverage:(blocks+skipped)/(nw*nh)};
 }
 const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
 const results=[];let failed=0;
@@ -47,17 +55,18 @@ for(const c of cases){
   for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);await page.waitForTimeout(100);await tap(i%4);}
   await state('profile:summary:');
   await page.waitForTimeout(1000);
-  const rec=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-record.png`,scale:'device'})),report);
+  const recReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
+  const rec=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-record.png`,scale:'device'})),recReport);
   const p=await at(-1);const cdp=await ctx.newCDPSession(page);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[p]});
   await page.waitForTimeout(1400);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   await state('profile:ship:');
   const expectK=Math.max(1,Math.floor(Math.min(c.width*c.dpr/240,c.height*c.dpr/427)));
-  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&q.coverage>0.95&&report.k===expectK;
+  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&q.coverage>0.95&&report.k===expectK&&q.skipped>0&&q.skipped<(q.blocks+q.skipped)*0.35&&rec.skipped===0;
   if(!ok)failed++;
   results.push({...c,report,question:q,record:rec,errors});
-  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} record uneven=${rec.bad}/${rec.blocks} signed->ship`);
+  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} smooth=${q.skipped} record uneven=${rec.bad}/${rec.blocks} signed->ship`);
   await ctx.close();
 }
 await browser.close();

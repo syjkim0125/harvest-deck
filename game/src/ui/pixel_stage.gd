@@ -2,11 +2,13 @@ extends Control
 ## DEV-019 integer-scale stage for native pixel screens.
 ## The screen is drawn at native resolution inside a SubViewport (nearest filtering, no font oversampling),
 ## then shown at a whole-number scale k of physical pixels, so every art pixel is exactly k x k on screen.
-## The rest of the game keeps the project's canvas_items stretch; PIXEL-ART-01 keeps nearest and linear
-## rendering on separate screens.
+## The rest of the game keeps the project's canvas_items stretch. Body text (dialogue, answers) is the one
+## smooth layer, approved after comparison on 2026-12-08 (DEV-019 option C, PIXEL-ART-01 mixing rule): the
+## screen lists it in draw_overlay() and the stage draws it above the pixels at screen resolution.
 const DESIGN := Vector2i(240,427)
 var viewport: SubViewport
 var view: TextureRect
+var overlay: Control
 var screen: Control
 var k := 1
 var native := DESIGN
@@ -39,6 +41,12 @@ func _ready() -> void:
 	view.stretch_mode = TextureRect.STRETCH_SCALE
 	view.texture = viewport.get_texture()
 	add_child(view)
+	overlay = Control.new()
+	overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	overlay.draw.connect(_draw_overlay)
+	add_child(overlay)
+	screen.draw.connect(overlay.queue_redraw)
 	resized.connect(_fit)
 	get_viewport().size_changed.connect(_fit)
 	_fit()
@@ -82,9 +90,22 @@ func _fit() -> void:
 	view.size = Vector2(native*k) / _scale
 	queue_redraw()
 	screen.queue_redraw()
+	overlay.queue_redraw()
 
 func _draw() -> void:
 	draw_rect(Rect2(Vector2.ZERO,size),backdrop)
+
+func _draw_overlay() -> void:
+	if screen.has_method("draw_overlay"):
+		screen.draw_overlay(overlay,self)
+
+## Native pixel position -> overlay position (canvas units).
+func to_overlay(pos: Vector2) -> Vector2:
+	return to_root(pos) - overlay.global_position
+
+## Canvas units per physical pixel, vertically (for overlay font sizes).
+func unit() -> float:
+	return 1.0/_scale.y
 
 ## Root canvas position -> native pixel position.
 func to_native(pos: Vector2) -> Vector2:
@@ -95,4 +116,8 @@ func to_root(pos: Vector2) -> Vector2:
 	return (pos*float(k) + _offset - _origin) / _scale
 
 func pixel_report() -> Dictionary:
-	return {"k":k,"native":[native.x,native.y],"scale":[_scale.x,_scale.y],"origin":[_origin.x,_origin.y],"offset":[_offset.x,_offset.y]}
+	var smooth := []
+	if screen.has_method("smooth_rects"):
+		for r in screen.smooth_rects():
+			smooth.append([int(r.position.x),int(r.position.y),int(r.size.x),int(r.size.y)])
+	return {"k":k,"native":[native.x,native.y],"scale":[_scale.x,_scale.y],"origin":[_origin.x,_origin.y],"offset":[_offset.x,_offset.y],"smooth":smooth}

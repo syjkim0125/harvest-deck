@@ -1,6 +1,6 @@
 # 디자인 시스템 시각 자료 인덱스
 
-## DEV-019 픽셀 UI · DEV-020 숨은 능력치 문답 (2026-12-08)
+## DEV-019 픽셀 UI · DEV-020 숨은 능력치 문답 · DEV-021 본문 글자·세력 시작 (2026-12-08)
 | 결정 | 자료 | 저장 위치 | 상태 | 의미 |
 |---|---|---|---|---|
 | DEV-019 | [1차 CSS 시안 + 당시 화면 캡처](visuals/dev-019/css-mock/) | GitHub | REPO_VERIFIED (이 커밋) | 사용자 "너무 ai티" 기각, 보존 |
@@ -10,6 +10,10 @@
 | DEV-019 | Probably Stolen Steam 스크린샷 6장 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 검토 페이지만, 저장소 미보관 |
 | DEV-019 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-019/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 시각 확인 전 |
 | DEV-020 | [설계 페이지 원문 + quizsim.py](visuals/dev-020/) | GitHub | REPO_VERIFIED | 규칙 방향 승인 근거 |
+| DEV-021 | [글자 밀도 시안 A·B·C + mock.py, 배율 번짐 전후](visuals/dev-021/text-density/) | GitHub | REPO_VERIFIED, mock.py 재생성 동일 확인 | C 승인, A·B 보존 |
+| DEV-021 | [세력 시작 관계 페이지 원문](visuals/dev-021/faction-start-page.html) | GitHub | REPO_VERIFIED | 승인 근거 |
+| DEV-021 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-021/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 폰 확인 전 |
+| DEV-021 | Probably Stolen 대사창·표지판 확대 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 비교 페이지만, 저장소 미보관 |
 
 ## 우주 배달원 원화 · 2026-12-03
 

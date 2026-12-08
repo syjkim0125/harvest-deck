@@ -64,9 +64,26 @@ func run() -> void:
 				if total != 125:
 					skills_ok = false
 	check(skills_ok,"every profile's skills stay in 10..100 and total 125")
-	# Faction standing (DEV-018): all six factions, unnamed ones neutral.
+	# Faction standing (DEV-018, rescaled by DEV-021): all six factions on -100..+100, corsairs wary by default.
 	var st: Dictionary = P.standing("refugee")
-	check(st.keys().size()==6 and st.ashline==2 and st.helion==-2 and st.vela==0 and st.corsairs==0,"refugee standing covers six factions")
+	check(st.keys().size()==6 and st.ashline==10 and st.helion==-10 and st.vela==0 and st.corsairs==-20,"refugee standing covers six factions")
+	check(P.band(st.ashline)==0 and P.band(st.helion)==0 and P.band(st.corsairs)==-1,"refugee leans inside neutral; corsairs wary")
+	check(P.standing("pirate_hand").corsairs==30 and P.band(30)==1,"pirate deckhand starts friendly with the corsairs")
+	check(P.standing("veteran").helion==30,"veteran starts friendly with Helion")
+	check([P.band(-100),P.band(-60),P.band(-59),P.band(-20),P.band(-19),P.band(19),P.band(20),P.band(59),P.band(60),P.band(100)]==[-2,-2,-1,-1,0,0,1,1,2,2],"band edges")
+	var mild := true
+	var insiders := []
+	for o in P.ORIGINS:
+		var so := P.standing(o)
+		for f in P.FACTIONS:
+			if P.band(so[f]) == -2 or P.band(so[f]) == 2:
+				mild = false
+			if P.band(so[f]) == 1:
+				insiders.append(o)
+	check(mild,"no origin starts hostile or allied with anyone")
+	check(insiders == ["veteran","pirate_hand"] or insiders == ["pirate_hand","veteran"],"only the two insider origins start friendly")
+	var made: Dictionary = P.make_profile([0,0,0,0,0],"pilot","scout","pirate_hand","sparrow","scanner")
+	check(made.standing == P.standing("pirate_hand") and made.standing.size()==6,"profile keeps the full standing map")
 	var st_ok := true
 	for o in P.ORIGINS:
 		for f in P.ORIGIN_DATA[o].standing:
