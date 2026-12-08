@@ -188,5 +188,5 @@ func restore(data: Dictionary) -> bool:
 	if START_PROFILE.valid_profile(saved_profile):
 		var answers: Array = []
 		for a in saved_profile.answers: answers.append(int(a))
-		profile = START_PROFILE.make_profile(answers,saved_profile.main,saved_profile.support,saved_profile.origin,saved_profile.ship,saved_profile.gear)
+		profile = START_PROFILE.make_profile(answers,saved_profile.main,saved_profile.support,saved_profile.origin,saved_profile.ship,saved_profile.gear,str(saved_profile.get("companion","")))
 	return true

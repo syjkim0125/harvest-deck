@@ -8,6 +8,11 @@ const ORIGINS := ["dock_kid","frontier","veteran","refugee","choir_orphan","pira
 const SHIPS := ["sparrow","lantern","mule"]
 const GEAR := ["scanner","cargo_pod","thruster","turret"]
 const STATS := ["agility","hull","cargo","sensor"]
+## DEV-023 (D39 changed 2026-12-08): the first companion is chosen at the start, in the order of the cards in the
+## reference picture; later companions join through encounters (STEP 08). Names (cp0_n..) are provisional and the
+## choice has no game effect yet: the role is the class the companion stands for in the crew.
+const COMPANIONS := ["cp0","cp1","cp2","cp3","cp4"]
+const COMPANION_ROLE := {"cp0":"scout","cp1":"vanguard","cp2":"engineer","cp3":"medic","cp4":"envoy"}
 ## Captain proficiencies (DEV-017): one per general class plus communion, 0..100, grown by real activity (D34).
 const SKILLS := ["piloting","survey","combat","engineering","medicine","negotiation","communion"]
 ## Skill each class trains. Hidden-class mapping is a hypothesis (DEV-017).
@@ -204,7 +209,7 @@ static func ship_stats(ship: String, gear: String) -> Array:
 
 ## A confirmed profile is what the voyage saves. Main and support must differ;
 ## a hidden main job is only valid when unlocked by the answers.
-static func make_profile(answers: Array, main: String, support: String, origin: String, ship: String, gear: String) -> Dictionary:
+static func make_profile(answers: Array, main: String, support: String, origin: String, ship: String, gear: String, companion: String = "") -> Dictionary:
 	if not valid_answers(answers):
 		return {}
 	var unlocked := hidden_unlocked(answers)
@@ -214,10 +219,16 @@ static func make_profile(answers: Array, main: String, support: String, origin: 
 		return {}
 	if not (origin in ORIGINS) or not (ship in SHIPS) or not (gear in GEAR):
 		return {}
+	# Profiles saved before DEV-023 have no companion; a named one must be a real card.
+	if not companion.is_empty() and not (companion in COMPANIONS):
+		return {}
 	var rec := recommend(answers)
-	return {"version":1,"answers":answers.duplicate(),"main":main,"support":support,"origin":origin,
+	var out := {"version":1,"answers":answers.duplicate(),"main":main,"support":support,"origin":origin,
 		"ship":ship,"gear":gear,"stats":ship_stats(ship,gear),"standing":standing(origin),"skills":skills(main,support,origin),
 		"accepted_recommendation":main == rec.main}
+	if not companion.is_empty():
+		out["companion"] = companion
+	return out
 
 static func valid_profile(data: Variant) -> bool:
 	if typeof(data) != TYPE_DICTIONARY or int(data.get("version",0)) != 1:
@@ -231,4 +242,4 @@ static func valid_profile(data: Variant) -> bool:
 			return false
 		ints.append(int(a))
 	return not make_profile(ints,str(data.get("main","")),str(data.get("support","")),str(data.get("origin","")),
-		str(data.get("ship","")),str(data.get("gear",""))).is_empty()
+		str(data.get("ship","")),str(data.get("gear","")),str(data.get("companion",""))).is_empty()

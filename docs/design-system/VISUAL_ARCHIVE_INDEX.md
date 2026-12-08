@@ -18,7 +18,8 @@
 | 배경 방향 (미결) | [사용자 제공 생성 AI 참고 그림 4장](visuals/bg-direction/refs/) | GitHub (사용자 지시 "참고그림 다 저장소에 올려", 해시 README) | REPO_VERIFIED | 참고용만, 게임 에셋 아님 |
 | 배경 방향 (미결) | [L 시안 2: 3·4번 자동 픽셀화 미리보기 + pixelize_l.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 미리보기만 (자동 축소, PIXEL-ART-01상 원본 아님) |
 | 배경 방향 (미결) | [L 시안 3: 3·4번 그림만으로 질문·등록부 + l3_only_refs.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 장면은 자동 축소 미리보기, 아래 UI는 코드 픽셀 |
-| 배경 방향 (미결) | [시안 4: 참고 1–4를 화면 자체로 (선장 등록 1·2, 첫 동료 3·4) + refs_as_screens.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 자동 축소 미리보기, 게임 반영은 규칙 예외·D39 결정 후 |
+| 배경 방향 (미결) | [시안 4: 참고 1–4를 화면 자체로 (선장 등록 1·2, 첫 동료 3·4) + refs_as_screens.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 자동 축소 미리보기. 2026-12-08 DEV-023으로 게임 반영 |
+| DEV-023 게임 화면 (임시 아트) | [참고 1–4 화면용 그림 + 마스크](../../game/art/ref-screens/) · [준비 도구](../../game/tools/prepare_ref_screens.py) · [칸 비율](../../game/src/ui/ref_screen_spec.gd) | GitHub (사용자 제공 그림, PIXEL-ART-01·CHAR 게이트 예외) | REPO_VERIFIED, 도구 재실행으로 재생성 | 게임 사용 중(임시), 인물은 캐릭터 승인 아님 |
 
 ## 우주 배달원 원화 · 2026-12-03
 
