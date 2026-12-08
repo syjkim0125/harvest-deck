@@ -31,20 +31,21 @@ REFS = os.path.join(HERE, "..", "visuals", "crew-pet-ship-concepts", "refs")
 SKILL = os.path.join(HERE, "..", "..", "..", ".claude", "skills", "pixelcore", "scripts", "refkit.mjs")
 ALPHA_CUT = 0.5
 WORK_K, SP, SR, DARK_FRAC, DARK_LUM = 6, 7, 34, 0.38, 62
-FEAT_FRAC, FEAT_DL = 0.28, 55  # a contrasting minority colour covering >= 28% of a cell is kept (lum difference >= 55)
+FEAT_FRAC, FEAT_DL = 0.25, 48
+BG_DARK, BG_TOL = 90, 60  # background-gap removal on dark sheets (bg luminance < BG_DARK)  # a contrasting minority colour covering >= 28% of a cell is kept (lum difference >= 55)
 # work scale, mean-shift radii, dark-feature share; only near-black (eyes, lines) wins
 
 
-def mask_for(crop, cache_png):
+_SESSIONS = {}
+
+
+def mask_for(crop, cache_png, model="birefnet-general-lite"):
     if os.path.exists(cache_png):
         return Image.open(cache_png).convert("L")
     from rembg import new_session, remove  # imported lazily: only needed when the cache is cold
-    global _SESSION
-    try:
-        _SESSION
-    except NameError:
-        _SESSION = new_session("birefnet-general-lite")
-    m = remove(crop, session=_SESSION, only_mask=True)
+    if model not in _SESSIONS:
+        _SESSIONS[model] = new_session(model)
+    m = remove(crop, session=_SESSIONS[model], only_mask=True)
     m.save(cache_png)
     return m
 
@@ -66,6 +67,27 @@ def keep_main(mask):
     return keep
 
 
+def drop_bg_gaps(rgb, m):
+    """Dark sheets only: px inside the mask that match the sheet background colour and either connect to the outside
+    through such px or form a large blob (sky seen between sails, masts and inside rings) are removed."""
+    from scipy import ndimage
+    out = m < 0.5
+    if out.sum() < 50:
+        return m
+    bg = np.median(rgb[out], 0)
+    if (0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2]) > BG_DARK:
+        return m
+    near = np.abs(rgb - bg).sum(2) < BG_TOL
+    cand = near & ~out
+    lab, n = ndimage.label(cand)
+    touch = np.unique(lab[ndimage.binary_dilation(out) & cand])
+    sizes = ndimage.sum(cand, lab, range(1, n + 1)) if n else []
+    big = [k + 1 for k, v in enumerate(sizes) if v >= 0.004 * m.size]  # large sky blobs inside rings, even if enclosed
+    gone = np.isin(lab, [t for t in touch if t > 0] + big)
+    m = m.copy(); m[gone] = 0
+    return m
+
+
 def refkit(*args):
     r = subprocess.run(["node", SKILL, *args], capture_output=True, text=True)
     if r.returncode:
@@ -81,10 +103,18 @@ def build_one(s, kind, outdir, cache):
     sheet = Image.open(os.path.join(REFS, s["sheet"])).convert("RGB")
     x0, y0, x1, y1 = s["box"]
     crop = sheet.crop((x0, y0, x1, y1))
-    m = np.asarray(mask_for(crop, os.path.join(cache, s["id"] + "-mask.png"))).astype(float) / 255
+    m = np.asarray(mask_for(crop, os.path.join(cache, s["id"] + "-mask.png"), s.get("model", "birefnet-general-lite"))).astype(float) / 255
+    for ex in s.get("exclude", []):  # per-subject rectangles (crop px) of background the model kept
+        m[ex[1]:ex[3], ex[0]:ex[2]] = 0
     from scipy import ndimage
-    keep = ndimage.binary_fill_holes(keep_main(m >= 0.5))  # white helmets/coats must not become holes
+    k0 = keep_main(m >= 0.5)
+    holes = ndimage.binary_fill_holes(k0) & ~k0  # white helmets/coats must not become holes ...
+    rgbc = np.asarray(crop).astype(float)
+    bgc = np.median(rgbc[m < 0.5], 0)
+    tol = BG_TOL if (0.299 * bgc[0] + 0.587 * bgc[1] + 0.114 * bgc[2]) < BG_DARK else 24
+    keep = k0 | (holes & (np.abs(rgbc - bgc).sum(2) >= tol))  # ... but sky seen between sails stays empty
     m = np.maximum(m, keep.astype(float) * 0.999) * keep
+    m = drop_bg_gaps(np.asarray(crop).astype(float), m)
     ys, xs = np.where(m >= 0.5)
     touch = [n for n, t in (("left", xs.min() <= 1), ("top", ys.min() <= 1), ("right", xs.max() >= m.shape[1] - 2),
                             ("bottom", ys.max() >= m.shape[0] - 2)) if t]
@@ -102,7 +132,7 @@ def build_one(s, kind, outdir, cache):
     K = WORK_K
     wimg = cv2.resize(rgb.astype(np.uint8), (tw * K, th * K), interpolation=cv2.INTER_AREA)
     wa = cv2.resize(a.astype(np.float32), (tw * K, th * K), interpolation=cv2.INTER_AREA)
-    sp, sr = (4, 18) if kind == "companions" else (SP, SR)  # flat-shaded anime chibis keep small coloured eyes
+    sp, sr = {"companions": (4, 18), "pets": (5, 22)}.get(kind, (SP, SR))  # flat-shaded anime chibis keep small coloured eyes
     wimg = cv2.pyrMeanShiftFiltering(np.ascontiguousarray(wimg[..., ::-1]), sp, sr)[..., ::-1]
     inside = wa >= 0.5
     px = wimg[inside]
