@@ -270,7 +270,7 @@
    55,
    58
   ],
-  "colours": 12,
+  "colours": 13,
   "alpha": [
    0,
    255
@@ -335,7 +335,7 @@
    0,
    255
   ],
-  "lone_px_pct": 14.02,
+  "lone_px_pct": 13.55,
   "speck_fixes": 56,
   "mask_touches_crop": []
  },
