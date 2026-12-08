@@ -14,6 +14,12 @@
 | DEV-021 | [세력 시작 관계 페이지 원문](visuals/dev-021/faction-start-page.html) | GitHub | REPO_VERIFIED | 승인 근거 |
 | DEV-021 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-021/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 폰 확인 전 |
 | DEV-021 | Probably Stolen 대사창·표지판 확대 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 비교 페이지만, 저장소 미보관 |
+| 배경 방향 (미결) | [P·L 배경 시안 + mock.py + 움직임 webp + 페이지 원문](visuals/bg-direction/) | GitHub | REPO_VERIFIED, mock.py 재생성 동일 확인 | 비교 중, 사용자 선택 대기 |
+| 배경 방향 (미결) | [사용자 제공 생성 AI 참고 그림 4장](visuals/bg-direction/refs/) | GitHub (사용자 지시 "참고그림 다 저장소에 올려", 해시 README) | REPO_VERIFIED | 참고용만, 게임 에셋 아님 |
+| 배경 방향 (미결) | [L 시안 2: 3·4번 자동 픽셀화 미리보기 + pixelize_l.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 미리보기만 (자동 축소, PIXEL-ART-01상 원본 아님) |
+| 배경 방향 (미결) | [L 시안 3: 3·4번 그림만으로 질문·등록부 + l3_only_refs.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 장면은 자동 축소 미리보기, 아래 UI는 코드 픽셀 |
+| 배경 방향 (미결) | [시안 4: 참고 1–4를 화면 자체로 (선장 등록 1·2, 첫 동료 3·4) + refs_as_screens.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 자동 축소 미리보기. 2026-12-08 DEV-023으로 게임 반영 |
+| DEV-023 게임 화면 (임시 아트) | [참고 1–4 화면용 그림 + 마스크](../../game/art/ref-screens/) · [준비 도구](../../game/tools/prepare_ref_screens.py) · [칸 비율](../../game/src/ui/ref_screen_spec.gd) | GitHub (사용자 제공 그림, PIXEL-ART-01·CHAR 게이트 예외) | REPO_VERIFIED, 도구 재실행으로 재생성 | 게임 사용 중(임시), 인물은 캐릭터 승인 아님 |
 
 ## 우주 배달원 원화 · 2026-12-03
 

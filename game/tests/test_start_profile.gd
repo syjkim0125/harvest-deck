@@ -111,6 +111,12 @@ func run() -> void:
 	check(P.valid_profile(JSON.parse_string(JSON.stringify(prof))),"profile survives JSON round trip")
 	check(prof.skills.piloting==45 and prof.skills.engineering==25 and prof.skills.combat==15,"profile carries skills from its choices")
 	check(not P.valid_profile({"version":1,"answers":[0,0],"main":"pilot"}),"incomplete profile rejected")
+	# DEV-023: the first companion is part of the profile; older profiles without one stay valid.
+	check(not prof.has("companion"),"profile without a companion (saved before DEV-023) has none")
+	var with_cp: Dictionary = P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp3")
+	check(with_cp.get("companion")=="cp3" and P.valid_profile(JSON.parse_string(JSON.stringify(with_cp))),"companion survives JSON round trip")
+	check(P.make_profile(ex,"pilot","engineer","veteran","sparrow","thruster","cp9").is_empty(),"unknown companion rejected")
+	check(P.COMPANIONS.size()==5 and P.COMPANIONS.all(func(c): return P.COMPANION_ROLE.has(c) and P.JOBS.has(P.COMPANION_ROLE[c])),"five companions, each standing for a general class")
 	check(P.ship_stats("lantern","scanner")==[3,3,3,6] and P.ship_stats("mule","turret")==[2,5,5,2],"gear stat effects")
 	print("START PROFILE %d failures" % failures)
 	quit(1 if failures else 0)

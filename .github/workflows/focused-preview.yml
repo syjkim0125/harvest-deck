@@ -78,12 +78,15 @@ jobs:
         timeout-minutes: 3
         run: |
           set -euo pipefail
-          mkdir -p build/web/opening
+          mkdir -p build/web/opening build/web/ref-screens
           touch build/.gdignore
           godot --headless --export-release Web "build/web/game-$GITHUB_SHA.html"
           mv "build/web/game-$GITHUB_SHA.html" build/web/index.html
           cp art/opening/op-*.webp build/web/opening/
           for i in 01 02 03 04 05 06; do test -s "build/web/opening/op-$i.webp"; done
+          # DEV-023 reference screens: not packed (.gdignore), fetched next to index.html.
+          cp art/ref-screens/*.webp build/web/ref-screens/
+          for n in question record companion meet; do test -s "build/web/ref-screens/$n.webp"; done
           python3 tools/build_title_hq.py
           test -s "build/web/game-$GITHUB_SHA.wasm"
           test -s "build/web/game-$GITHUB_SHA.pck"

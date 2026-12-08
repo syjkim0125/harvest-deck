@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {sampleCadence,resourceSnapshot} from './perf_sample.mjs';
 async function passProfile(page,state,shot){
-  // STEP 03/04: answer five questions, accept the profile, pick a module, launch — all by touch taps.
+  // STEP 03/04: answer five questions, sign the record, pick the first companion, pick a module, launch — all by touch.
   const tapTarget=async i=>{
     const hits=JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
     const n=i<0?hits.length+i:i; assert(hits[n],'missing profile tap target '+i+' in '+JSON.stringify(hits));
@@ -35,7 +35,13 @@ async function passProfile(page,state,shot){
   await state('profile:summary:envoy');
   await page.waitForTimeout(1000);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
-  await holdTarget(-1,1400);await state('profile:ship:');
+  await holdTarget(-1,1400);
+  // DEV-023: the first companion. Card 1 is on screen at the start: tap to select, tap again to sign on.
+  await state('profile:companion:');
+  await page.waitForTimeout(700);
+  if(shot)await page.locator('canvas').screenshot({path:shot+'-companion.png'});
+  await tapTarget(1);await page.waitForTimeout(900);await tapTarget(1);
+  await state('profile:ship:');
   await page.waitForTimeout(150);
   await tapTarget(3);
   await page.waitForTimeout(150);

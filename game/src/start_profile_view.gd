@@ -1,8 +1,9 @@
 extends Control
-## STEP 03/04 (DEV-012..016, DEV-019/020): five questions -> captain record -> ship + module -> first flight.
-## Questions and the captain record are native pixel screens (src/pixel_profile.gd) on an integer-scale
-## stage (src/ui/pixel_stage.gd). The result cannot be edited, only answered again (DEV-020 V1).
-## The ship screen keeps the earlier engine-drawn layout.
+## STEP 03/04 (DEV-012..016, DEV-019/020/023): five questions -> captain record -> first companion (DEV-023, D39 as
+## changed on 2026-12-08; the white-haired card adds a meeting screen) -> ship + module -> first flight.
+## Questions, record and companion are native pixel screens (src/pixel_profile.gd) on an integer-scale
+## stage (src/ui/pixel_stage.gd), drawn on the user's reference pictures (src/ui/ref_screen.gd).
+## The result cannot be edited, only answered again (DEV-020 V1). The ship screen keeps the engine-drawn layout.
 const P = preload("res://src/start_profile.gd")
 const T = preload("res://src/profile_locale.gd")
 const L = preload("res://src/opening_locale.gd")
@@ -11,6 +12,7 @@ const STYLE_CACHE = preload("res://src/ui/style_cache.gd")
 const ARCHIVE = preload("res://src/journey_archive.gd")
 const PIXEL_STAGE = preload("res://src/ui/pixel_stage.gd")
 const PIXEL_PROFILE = preload("res://src/pixel_profile.gd")
+const REF = preload("res://src/ui/ref_screen.gd")
 const SAVE := "user://first_light_v1.json"
 const NIGHT := Color("#141a2b")
 const PANEL := Color("#1d2538")
@@ -26,7 +28,7 @@ var qa := false
 var screen := "question"
 var q := 0
 var answers: Array = []
-var choice := {"main":"","support":"","origin":"","ship":"","gear":""}
+var choice := {"main":"","support":"","origin":"","ship":"","gear":"","companion":""}
 var ship_chosen := false
 var launching := false
 var launched_profile := {}
@@ -58,6 +60,7 @@ func _ready() -> void:
 		get_tree().root.content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND
 	if OS.has_feature("web"):
 		qa = str(JavaScriptBridge.eval("window.location.search",true)).contains("qa=1")
+	REF.request_all()
 	ui_font = ThemeDB.fallback_font
 	if ResourceLoader.exists("res://art/opening/NotoSansKR-Medium.ttf"):
 		ui_font = load("res://art/opening/NotoSansKR-Medium.ttf")
@@ -114,8 +117,20 @@ func _build() -> void:
 	footer.add_theme_constant_override("separation",8)
 	column.add_child(footer)
 	pixel = PIXEL_PROFILE.new(self)
+	pixel.motion = not _reduced_motion()
 	stage = PIXEL_STAGE.new(pixel)
 	add_child(stage)
+
+## The game's own setting, or the browser's prefers-reduced-motion: either turns the picture motion off.
+func _reduced_motion() -> bool:
+	if test_mode:
+		return false
+	var cfg := ConfigFile.new()
+	if cfg.load(L.SETTINGS) == OK and bool(cfg.get_value("accessibility","reduced_motion",false)):
+		return true
+	if OS.has_feature("web"):
+		return bool(JavaScriptBridge.eval("!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)",true))
+	return false
 
 func _label(text: String, px: int = 16, color: Color = UI.IVORY) -> Label:
 	var node := Label.new()
@@ -189,7 +204,7 @@ func _clear() -> void:
 
 # ---------- screens ----------
 func pixel_screen() -> bool:
-	return screen == "question" or screen == "summary"
+	return screen in ["question","summary","companion","meet"]
 
 func _render() -> void:
 	_clear()
@@ -198,10 +213,11 @@ func _render() -> void:
 	classic.visible = not px
 	bg.visible = not px
 	if px:
-		if screen == "question":
-			pixel.show_question()
-		else:
-			pixel.show_record(test_mode)
+		match screen:
+			"question": pixel.show_question()
+			"summary": pixel.show_record(test_mode)
+			"companion": pixel.show_companion()
+			_: pixel.show_meet()
 		_report()
 		return
 	match screen:
@@ -211,7 +227,7 @@ func _render() -> void:
 	_report()
 
 func _render_ship() -> void:
-	top_left.text = t("to_profile")
+	top_left.text = t("to_companion")
 	top_left.visible = true
 	top_right.text = t("ship_title")
 	var rec := P.recommended_ship(choice.main)
@@ -253,9 +269,26 @@ func _answer(option: int) -> void:
 		choice.origin = rec.origin
 		choice.ship = ""
 		choice.gear = ""
+		choice.companion = ""
 		ship_chosen = false
 		screen = "summary"
 	_render()
+
+## After signing: the first companion (DEV-023).
+func _to_companion() -> void:
+	screen = "companion"
+	_render()
+
+## Card 0, the white-haired companion of reference 4, has a meeting screen first; the others go straight to the ship.
+func _pick_companion(i: int) -> void:
+	if screen != "companion" or i < 0 or i >= P.COMPANIONS.size():
+		return
+	choice.companion = P.COMPANIONS[i]
+	if i == 0 and REF.status("meet") != "failed":
+		screen = "meet"
+		_render()
+	else:
+		_to_ship()
 
 func _to_ship() -> void:
 	if not ship_chosen:
@@ -282,12 +315,14 @@ func _back() -> void:
 			screen = "question"
 			q = 0
 			answers.clear()
-		"ship":
+		"companion":
 			screen = "summary"
+		"meet", "ship":
+			screen = "companion"
 	_render()
 
 func profile() -> Dictionary:
-	return P.make_profile(answers,choice.main,choice.support,choice.origin,choice.ship,choice.gear)
+	return P.make_profile(answers,choice.main,choice.support,choice.origin,choice.ship,choice.gear,choice.companion)
 
 func _launch() -> void:
 	if launching:
@@ -405,7 +440,8 @@ func _find_button(node: Node, pos: Vector2) -> Button:
 			return hit
 	return null
 
-## Keyboard (desktop/QA): 1-4 answer; on the ship screen 1-3 ship and 4-7 module; Enter confirms; Esc goes back.
+## Keyboard (desktop/QA): 1-4 answer; 1-5 companion card (twice to confirm), arrows look around; on the ship screen
+## 1-3 ship and 4-7 module; Enter confirms; Esc goes back.
 func _unhandled_input(event: InputEvent) -> void:
 	if not (event is InputEventKey) or not event.pressed or event.echo or launching:
 		return
@@ -415,11 +451,19 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event.keycode == KEY_ENTER or event.keycode == KEY_KP_ENTER:
 		if screen == "summary":
 			pixel.sign_now()
+		elif screen == "companion" and pixel.selected >= 0:
+			_pick_companion(pixel.selected)
+		elif screen == "meet":
+			_to_ship()
 		elif screen == "ship":
 			_launch()
+	elif (event.keycode == KEY_LEFT or event.keycode == KEY_RIGHT) and screen in ["companion","meet"]:
+		pixel.activate("prev" if event.keycode == KEY_LEFT else "next")
 	elif n >= 0 and n <= 6:
 		if screen == "question" and n < 4:
 			_answer(n)
+		elif screen == "companion" and n < 5:
+			pixel.activate("card%d" % n)
 		elif screen == "ship" and n < 3:
 			_pick_ship(P.SHIPS[n])
 		elif screen == "ship":
@@ -429,6 +473,8 @@ func _unhandled_input(event: InputEvent) -> void:
 	get_viewport().set_input_as_handled()
 
 func qa_state() -> String:
+	if stage.visible and pixel.loading:
+		return "profile:loading:" + screen
 	match screen:
 		"question": return "profile:question:%d" % (q+1)
 	return "profile:" + screen + ":" + str(choice.main)

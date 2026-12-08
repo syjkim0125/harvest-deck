@@ -46,6 +46,7 @@ func run() -> void:
 		root.add_child(s)
 		await process_frame
 		check(s.qa_state()=="profile:question:1" and s.stage.visible and not s.classic.visible,"%s starts at question 1 on the pixel stage" % locale)
+		check(s.pixel.ref and s.pixel.art.has("art") and s.pixel.art.h<=s.stage.native.y and s.pixel.art.h>=s.stage.native.y/2,"%s question is drawn on reference picture 2 (DEV-023)" % locale)
 		check(s.stage.k>=1 and s.stage.native.x>=240 and s.stage.native.y>=427 and s.stage.native.x*s.stage.k<=s.stage.physical_size().x+0.5,"%s stage uses a whole-number scale" % locale)
 		check(ids(s)==["opt0","opt1","opt2","opt3","confirm"],"%s four answers, no back on the first question" % locale)
 		s.pixel.activate("opt3")
@@ -67,16 +68,30 @@ func run() -> void:
 		check(s.screen=="summary" and s.choice.main=="envoy" and s.choice.support=="scout" and s.choice.origin=="refugee","%s record shows the result" % locale)
 		check(ids(s)==["again","sign"] and s.pixel.mode=="record" and s.pixel.revealed,"%s record offers only answer-again and sign (V1)" % locale)
 		check(not s.has_method("_open_picker") and not s.has_method("_pick"),"%s no way to change the result (V1)" % locale)
+		check(s.pixel.ref,"%s record is drawn on reference picture 1 (DEV-023)" % locale)
 		s.pixel.sign_now()
 		s.pixel._process(0.5)
-		check(s.screen=="ship" and s.choice.ship=="mule" and not s.stage.visible and s.classic.visible,"%s signing leads to the ship screen" % locale)
+		check(s.screen=="companion" and s.stage.visible and s.pixel.mode=="companion" and s.pixel.ref,"%s signing leads to the first companion (DEV-023)" % locale)
+		check(ids(s)==["card0","card1","card2","card3","card4","prev","next"],"%s five companion cards and two arrows" % locale)
+		s.pixel.activate("card2")
+		check(s.screen=="companion" and s.pixel.selected==2,"%s first tap on a card only selects" % locale)
+		s.pixel.activate("card2")
+		check(s.screen=="ship" and s.choice.companion=="cp2" and s.choice.ship=="mule" and not s.stage.visible and s.classic.visible,"%s second tap signs the companion on and goes to the ship" % locale)
 		check(s.profile().is_empty(),"%s launch needs a module" % locale)
 		s._pick_gear("scanner")
 		s._launch()
 		var prof: Dictionary = s.launched_profile
-		check(prof.get("ship")=="mule" and prof.get("main")=="envoy" and prof.get("support")=="scout" and prof.get("origin")=="refugee","%s launch builds the profile" % locale)
+		check(prof.get("ship")=="mule" and prof.get("main")=="envoy" and prof.get("support")=="scout" and prof.get("origin")=="refugee" and prof.get("companion")=="cp2","%s launch builds the profile with the companion" % locale)
 		s._back()
-		check(s.screen=="summary" and s.stage.visible,"%s ship back returns to the record" % locale)
+		check(s.screen=="companion" and s.stage.visible and s.pixel.selected==2,"%s ship back returns to the companion, still chosen" % locale)
+		s.pixel.activate("card0")
+		s.pixel.activate("card0")
+		check(s.screen=="meet" and s.choice.companion=="cp0" and ids(s)==["go"],"%s the white-haired companion has a meeting screen" % locale)
+		s.pixel.activate("go")
+		check(s.screen=="ship","%s meeting goes on to the ship" % locale)
+		s._back()
+		s._back()
+		check(s.screen=="summary" and s.stage.visible,"%s companion back returns to the record" % locale)
 		s.pixel.activate("again")
 		check(s.screen=="question" and s.q==0 and s.answers.is_empty(),"%s answer again restarts at question 1" % locale)
 		s.queue_free()
@@ -103,7 +118,22 @@ func run() -> void:
 	h.pixel._process(0.5)
 	check(h.pixel.signed and h.screen=="summary","full hold signs")
 	h.pixel._process(0.5)
-	check(h.screen=="ship","signed record moves on to the ship")
+	check(h.screen=="companion","signed record moves on to the companion")
+	# Wide picture: a sideways drag pans it and is not a tap; the arrows step one card.
+	var start_pan: float = h.pixel.pan
+	var mid := Vector2(h.pixel.size.x/2.0,h.pixel.size.y/2.0)
+	h.pixel.press(mid)
+	h.pixel.drag(mid+Vector2(-60,0))
+	h.pixel.release(mid+Vector2(-60,0))
+	check(h.pixel.art.w>int(h.pixel.size.x) and h.pixel.pan<start_pan and h.pixel.selected==-1,"dragging pans the companion picture without selecting")
+	var before: float = h.pixel.pan_target
+	h.pixel.activate("next")
+	check(h.pixel.pan_target<before,"next arrow slides toward the later cards")
+	for i in range(30):
+		h.pixel._process(0.05)
+	check(is_equal_approx(h.pixel.pan,h.pixel.pan_target),"the slide settles")
+	tap_root(h,center_of(h,"card3"))
+	check(h.pixel.selected==3,"tap on a card through the scene selects it")
 	h.queue_free()
 	# A slow device may handle the press and the release in one frame: the real time held still counts.
 	var slow = SCENE.instantiate()
@@ -118,7 +148,7 @@ func run() -> void:
 	slow.pixel.release(at_sign)
 	check(slow.pixel.signed,"a full hold counts real time even without frames in between")
 	slow.pixel._process(0.5)
-	check(slow.screen=="ship","slow-frame signature moves on to the ship")
+	check(slow.screen=="companion","slow-frame signature moves on to the companion")
 	slow.queue_free()
 	# Touch through the scene: emulate_mouse_from_touch is off, so taps reach the pixel screen via _input.
 	var touch = SCENE.instantiate()
@@ -142,6 +172,27 @@ func run() -> void:
 	var round_trip: Vector2 = touch.stage.to_native(touch.stage.to_root(Vector2(37,211)))
 	check(round_trip.distance_to(Vector2(37,211))<0.01,"native and root coordinates round-trip")
 	touch.queue_free()
+	# Without the pictures the DEV-019 code-drawn screens and a plain companion list remain.
+	var REF = load("res://src/ui/ref_screen.gd")
+	REF.reset()
+	for n in REF.NAMES:
+		REF.failed[n] = true
+	var bare = SCENE.instantiate()
+	bare.test_mode = true
+	root.add_child(bare)
+	await process_frame
+	check(not bare.pixel.ref and ids(bare)==["opt0","opt1","opt2","opt3","confirm"],"missing picture falls back to the code-drawn question")
+	for a in [3,1,0,2,0]:
+		bare._answer(a)
+	bare.pixel.sign_now()
+	bare.pixel._process(0.5)
+	check(bare.screen=="companion" and ids(bare)==["card0","card1","card2","card3","card4"],"missing picture shows the companions as a list")
+	bare.pixel.activate("card0")
+	bare.pixel.activate("card0")
+	check(bare.screen=="ship" and bare.choice.companion=="cp0","without the meeting picture the first card goes straight to the ship")
+	bare.queue_free()
+	REF.reset()
+	REF.request_all()
 	# Saved voyage keeps the profile; agility changes top speed only with a profile.
 	var w := MODEL.new()
 	check(is_equal_approx(w.speed_factor(),1.0),"voyage without profile keeps original speed")
