@@ -171,7 +171,7 @@ def build_one(s, kind, outdir, cache):
                 idx[y, x] = mj
                 # small high-contrast features (eyes, mouths, emblems) win over the majority and are protected
                 cand = [(abs(lums[k] - lums[mj]), k) for k, c in zip(vals, cnts)
-                        if k != mj and c >= FEAT_FRAC * len(v) and abs(lums[k] - lums[mj]) >= FEAT_DL]
+                        if k != mj and c >= s.get("feat_frac", FEAT_FRAC) * len(v) and abs(lums[k] - lums[mj]) >= FEAT_DL]
                 if cand and kind != "ships":
                     idx[y, x] = max(cand)[1]; feat[y, x] = True
     opaque = idx >= 0

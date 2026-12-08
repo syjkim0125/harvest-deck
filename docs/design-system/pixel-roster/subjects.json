@@ -37,7 +37,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "dark_frac": 0.6,
+   "feat_frac": 0.4
   },
   {
    "id": "c3-dax",
@@ -140,7 +142,7 @@
     990,
     620
    ],
-   "h": 70,
+   "h": 80,
    "palette": "warm",
    "ms": [
     3,
@@ -198,8 +200,13 @@
     1448,
     590
    ],
-   "h": 58,
-   "palette": "void"
+   "h": 70,
+   "palette": "void",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p05-lumiel",
@@ -212,7 +219,8 @@
     480
    ],
    "h": 62,
-   "palette": "warm"
+   "palette": "warm",
+   "gaps_any": true
   },
   {
    "id": "p05-moston",
@@ -237,8 +245,13 @@
     1430,
     480
    ],
-   "h": 62,
-   "palette": "warm"
+   "h": 74,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "p06-lumis",
@@ -269,7 +282,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "no_fill": true,
+   "model": "isnet-anime"
   },
   {
    "id": "p06-morpin",
@@ -331,7 +346,8 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "gaps_any": true
   },
   {
    "id": "p08-gogglebeast",
@@ -420,7 +436,10 @@
     18
    ],
    "n": 16,
-   "no_fill": true
+   "no_fill": true,
+   "cut": 0.3,
+   "mask_cut": 0.3,
+   "bridge": 2
   },
   {
    "id": "p10-skip",
@@ -732,7 +751,8 @@
    "bridge": 3,
    "cut": 0.3,
    "mask_cut": 0.3,
-   "n": 20
+   "n": 20,
+   "keep_gaps": true
   },
   {
    "id": "s06-oseon",
@@ -765,9 +785,9 @@
     12
    ],
    "n": 20,
-   "bridge": 3,
-   "cut": 0.35,
-   "mask_cut": 0.35
+   "bridge": 4,
+   "cut": 0.25,
+   "mask_cut": 0.25
   },
   {
    "id": "s07-gardenwhale",
@@ -779,8 +799,13 @@
     600,
     850
    ],
-   "w": 118,
-   "palette": "warm"
+   "w": 142,
+   "palette": "warm",
+   "ms": [
+    3,
+    12
+   ],
+   "n": 20
   },
   {
    "id": "s07-cargo",
@@ -789,11 +814,12 @@
    "box": [
     540,
     510,
-    1100,
+    1140,
     830
    ],
    "w": 115,
-   "palette": "warm"
+   "palette": "warm",
+   "keep_gaps": true
   },
   {
    "id": "s07-ring",
@@ -824,8 +850,7 @@
     3,
     12
    ],
-   "n": 20,
-   "gaps_any": true
+   "n": 20
   },
   {
    "id": "s08-cargo",
@@ -939,7 +964,7 @@
     1090,
     440,
     1672,
-    740
+    810
    ],
    "w": 118,
    "palette": "warm"
@@ -960,7 +985,8 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "gaps_any": true
   },
   {
    "id": "s12-lighthouse",
