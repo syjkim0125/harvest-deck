@@ -269,6 +269,10 @@ def build_one(s, kind, outdir, cache):
     out = np.zeros((th, tw, 4), np.uint8)
     out[idx >= 0, :3] = pal[idx[idx >= 0]]
     out[idx >= 0, 3] = 255
+    for ex0, ey0, ex1, ey1, rgb_, tl_ in s.get("erase", []):  # native-px rects: clear leftover sheet-colour px
+        blk = out[ey0:ey1, ex0:ex1]
+        hit = (np.abs(blk[..., :3].astype(int) - np.array(rgb_)).sum(2) <= tl_) & (blk[..., 3] > 0)
+        blk[hit] = 0
     for px_, py_, rgb_ in s.get("paint", []):  # hand-placed face/feature px read from the concept (recorded per subject)
         out[py_, px_, :3] = rgb_; out[py_, px_, 3] = 255
     path = os.path.join(outdir, s["id"] + ".png")

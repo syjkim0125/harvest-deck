@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette. fill_holes_max: enclosed transparent holes up to this px count are filled. paint: [[x,y,[r,g,b]]] hand-placed native px applied last (features the reduction loses; positions mapped from the concept crop). fill_holes_ymin: only holes whose top row is at or below this are filled.",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette. fill_holes_max: enclosed transparent holes up to this px count are filled. paint: [[x,y,[r,g,b]]] hand-placed native px applied last (features the reduction loses; positions mapped from the concept crop). fill_holes_ymin: only holes whose top row is at or below this are filled. erase: [[x0,y0,x1,y1,[r,g,b],tol]] native-px rects where px near that colour are cleared.",
  "companions": [
   {
    "id": "c1-riko",
@@ -1137,7 +1137,21 @@
    ],
    "n": 20,
    "gaps_any": true,
-   "gap_tol": 20
+   "gap_tol": 20,
+   "erase": [
+    [
+     0,
+     30,
+     106,
+     88,
+     [
+      247,
+      233,
+      217
+     ],
+     40
+    ]
+   ]
   },
   {
    "id": "s08-cargo",
@@ -1278,7 +1292,33 @@
    ],
    "n": 20,
    "gaps_any": true,
-   "gap_tol": 14
+   "gap_tol": 14,
+   "erase": [
+    [
+     131,
+     24,
+     153,
+     64,
+     [
+      123,
+      111,
+      121
+     ],
+     36
+    ],
+    [
+     131,
+     24,
+     153,
+     64,
+     [
+      247,
+      233,
+      217
+     ],
+     40
+    ]
+   ]
   },
   {
    "id": "s12-lighthouse",
