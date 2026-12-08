@@ -93,6 +93,7 @@ func run() -> void:
 	for a in [1,0,1,2,0]:
 		two._answer(a)
 	check(two._hidden_offers()==["beastmaster","resonant"],"two hidden paths offered together")
+	check(buttons(two.body).size()==4,"summary shows no hidden-path card for now")
 	two._take_hidden("resonant")
 	check(two.choice.main=="resonant" and two._hidden_offers().is_empty(),"resonant can be taken")
 	two.queue_free()

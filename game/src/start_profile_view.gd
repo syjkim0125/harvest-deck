@@ -441,22 +441,8 @@ func _render_summary() -> void:
 		fields.add_child(_field_button(field,choice[field],rec[field]))
 	top.add_child(fields)
 	left.add_child(top)
-	for offer in _hidden_offers():
-		var take := _sheet_button(t("hidden_take"),true)
-		take.pressed.connect(_take_hidden.bind(offer))
-		var keep := _sheet_button(t("hidden_keep"),false)
-		keep.pressed.connect(_keep_hidden)
-		var pair := HBoxContainer.new()
-		pair.add_theme_constant_override("separation",8)
-		pair.add_child(take)
-		pair.add_child(keep)
-		var card := _card([_label(t("hidden_found") % t(offer),17,SHEET_INK),pair],SHEET_LINE)
-		var panel := _rounded(SHEET,12)
-		panel.border_color = SHEET_LINE
-		panel.set_border_width_all(1)
-		panel.set_content_margin_all(12)
-		card.add_theme_stylebox_override("panel",panel)
-		left.add_child(card)
+	# Hidden-path offer card removed for now (2026-12-08): how hidden classes are shown
+	# will be decided with the user after the basic screen is approved.
 	if not wide:
 		body.add_child(_divider())
 	right.add_child(_label(t("skills"),13,SHEET_MUTE))
