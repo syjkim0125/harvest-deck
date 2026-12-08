@@ -112,10 +112,10 @@
    "palette": "warm",
    "from": "sheet SD chibi #1",
    "ms": [
-    3,
-    12
+    2,
+    8
    ],
-   "n": 20
+   "n": 24
   }
  ],
  "pets": [
@@ -212,7 +212,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "gaps_any": true,
+   "gap_tol": 28
   },
   {
    "id": "p05-lumiel",
@@ -322,8 +324,8 @@
     12
    ],
    "n": 20,
-   "cut": 0.3,
-   "mask_cut": 0.3
+   "cut": 0.2,
+   "mask_cut": 0.15
   },
   {
    "id": "p07-robodog",
@@ -652,7 +654,9 @@
     3,
     12
    ],
-   "n": 20
+   "n": 20,
+   "gaps_any": true,
+   "gap_tol": 28
   },
   {
    "id": "s04-needle",
@@ -678,7 +682,9 @@
     510
    ],
    "w": 109,
-   "palette": "warm"
+   "palette": "warm",
+   "gaps_any": true,
+   "gap_tol": 28
   },
   {
    "id": "s04-crescent",
@@ -863,7 +869,7 @@
    ],
    "n": 20,
    "gaps_any": true,
-   "gap_tol": 22
+   "gap_tol": 14
   },
   {
    "id": "s08-cargo",
