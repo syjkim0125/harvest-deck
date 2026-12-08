@@ -282,16 +282,16 @@
  "p06-niol": {
   "id": "p06-niol",
   "size": [
-   59,
-   58
+   71,
+   70
   ],
-  "colours": 12,
+  "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 6.08,
-  "speck_fixes": 15,
+  "lone_px_pct": 7.52,
+  "speck_fixes": 23,
   "mask_touches_crop": []
  },
  "p06-morpin": {
@@ -425,16 +425,16 @@
  "p09-nexer": {
   "id": "p09-nexer",
   "size": [
-   68,
-   62
+   86,
+   78
   ],
-  "colours": 12,
+  "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 9.13,
-  "speck_fixes": 28,
+  "lone_px_pct": 9.14,
+  "speck_fixes": 50,
   "mask_touches_crop": []
  },
  "p10-skip": {
@@ -547,13 +547,13 @@
    67,
    65
   ],
-  "colours": 12,
+  "colours": 16,
   "alpha": [
    0,
    255
   ],
-  "lone_px_pct": 6.84,
-  "speck_fixes": 14,
+  "lone_px_pct": 7.01,
+  "speck_fixes": 18,
   "mask_touches_crop": [
    "bottom"
   ]
@@ -712,8 +712,8 @@
    0,
    255
   ],
-  "lone_px_pct": 9.87,
-  "speck_fixes": 28,
+  "lone_px_pct": 9.68,
+  "speck_fixes": 67,
   "mask_touches_crop": []
  },
  "s06-nomad": {
@@ -727,8 +727,8 @@
    0,
    255
   ],
-  "lone_px_pct": 7.01,
-  "speck_fixes": 25,
+  "lone_px_pct": 9.05,
+  "speck_fixes": 51,
   "mask_touches_crop": [
    "left",
    "bottom"

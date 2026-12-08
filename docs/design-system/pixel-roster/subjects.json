@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls).",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs.",
  "companions": [
   {
    "id": "c1-riko",
@@ -257,8 +257,13 @@
     880,
     440
    ],
-   "h": 58,
-   "palette": "void"
+   "h": 70,
+   "palette": "void",
+   "ms": [
+    4,
+    18
+   ],
+   "n": 16
   },
   {
    "id": "p06-morpin",
@@ -387,8 +392,13 @@
     1430,
     430
    ],
-   "h": 62,
-   "palette": "void"
+   "h": 78,
+   "palette": "void",
+   "ms": [
+    4,
+    18
+   ],
+   "n": 16
   },
   {
    "id": "p10-skip",
@@ -488,7 +498,12 @@
      45,
      150
     ]
-   ]
+   ],
+   "ms": [
+    4,
+    16
+   ],
+   "n": 16
   },
   {
    "id": "p12-tork",
@@ -643,7 +658,15 @@
     810
    ],
    "w": 134,
-   "palette": "void"
+   "palette": "void",
+   "ms": [
+    4,
+    18
+   ],
+   "bridge": 3,
+   "model": "isnet-general-use",
+   "cut": 0.3,
+   "mask_cut": 0.3
   },
   {
    "id": "s06-nomad",
@@ -657,7 +680,14 @@
    ],
    "w": 127,
    "palette": "warm",
-   "model": "isnet-general-use"
+   "model": "isnet-general-use",
+   "ms": [
+    4,
+    18
+   ],
+   "bridge": 2,
+   "cut": 0.3,
+   "mask_cut": 0.3
   },
   {
    "id": "s06-oseon",

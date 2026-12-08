@@ -136,7 +136,7 @@ def build_one(s, kind, outdir, cache):
     wa = cv2.resize(a.astype(np.float32), (tw * K, th * K), interpolation=cv2.INTER_AREA)
     sp, sr = s.get("ms", {"companions": (4, 18), "pets": (5, 22)}.get(kind, (SP, SR)))  # flat-shaded anime chibis keep small coloured eyes
     wimg = cv2.pyrMeanShiftFiltering(np.ascontiguousarray(wimg[..., ::-1]), sp, sr)[..., ::-1]
-    inside = wa >= 0.5
+    inside = wa >= s.get("mask_cut", 0.5)
     px = wimg[inside]
     side = int(np.ceil(np.sqrt(len(px))))
     pack = np.zeros((side * side, 3), np.uint8); pack[:len(px)] = px; pack[len(px):] = px[0]
@@ -158,7 +158,7 @@ def build_one(s, kind, outdir, cache):
     for y in range(th):
         for x in range(tw):
             blk = qi[y * K:(y + 1) * K, x * K:(x + 1) * K].ravel()
-            if (blk >= 0).mean() < ALPHA_CUT:
+            if (blk >= 0).mean() < s.get("cut", ALPHA_CUT):
                 continue
             v = blk[blk >= 0]
             vals, cnts = np.unique(v, return_counts=True)
@@ -189,6 +189,19 @@ def build_one(s, kind, outdir, cache):
                 vals, cnts = np.unique(blk, return_counts=True)
                 if cnts.max() >= 4:
                     idx[y, x] = vals[cnts.argmax()]
+    # bridge 1 px breaks: a transparent px with opaque px on both sides (left/right or up/down) inside the body's
+    # reach takes the darker of the two (thin masts, ring arcs, tails cut by the reduction)
+    for _b in range(s.get("bridge", 1)):
+        src = idx.copy()
+        for y in range(1, th - 1):
+            for x in range(1, tw - 1):
+                if src[y, x] >= 0:
+                    continue
+                for (a, b) in (((y, x - 1), (y, x + 1)), ((y - 1, x), (y + 1, x))):
+                    ca, cb = src[a], src[b]
+                    if ca >= 0 and cb >= 0:
+                        idx[y, x] = ca if lums[ca] <= lums[cb] else cb
+                        break
     # selective outline: edge px -> the palette colour nearest to 45% of their own colour
     edge = np.zeros_like(opaque)
     for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
