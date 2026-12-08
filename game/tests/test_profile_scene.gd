@@ -105,6 +105,21 @@ func run() -> void:
 	h.pixel._process(0.5)
 	check(h.screen=="ship","signed record moves on to the ship")
 	h.queue_free()
+	# A slow device may handle the press and the release in one frame: the real time held still counts.
+	var slow = SCENE.instantiate()
+	slow.test_mode = true
+	root.add_child(slow)
+	await process_frame
+	for a in [3,1,0,2,0]:
+		slow._answer(a)
+	var at_sign := center_of(slow,"sign")
+	slow.pixel.press(at_sign)
+	slow.pixel.press_ms -= 1200
+	slow.pixel.release(at_sign)
+	check(slow.pixel.signed,"a full hold counts real time even without frames in between")
+	slow.pixel._process(0.5)
+	check(slow.screen=="ship","slow-frame signature moves on to the ship")
+	slow.queue_free()
 	# Touch through the scene: emulate_mouse_from_touch is off, so taps reach the pixel screen via _input.
 	var touch = SCENE.instantiate()
 	touch.test_mode = true

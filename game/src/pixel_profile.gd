@@ -30,6 +30,7 @@ var holding := false
 var signed := false
 var signed_at := 0.0
 var press_at := Vector2.ZERO
+var press_ms := 0
 var moved := false
 var pressed := false
 
@@ -77,7 +78,7 @@ func _process(dt: float) -> void:
 	if not revealed and clock >= STAMP_AT:
 		revealed = true
 	if holding and not signed:
-		hold += dt
+		hold = maxf(hold+dt,_held_seconds())
 		if hold >= SIGN_SECONDS:
 			_sign()
 	if signed and clock - signed_at >= LEAVE_AFTER:
@@ -85,6 +86,14 @@ func _process(dt: float) -> void:
 		host._to_ship()
 		return
 	queue_redraw()
+	# Idle once the stamp has landed and nothing is held: no per-frame redraw.
+	if revealed and clock > STAMP_AT+0.2 and not holding and not signed:
+		set_process(false)
+
+## Wall-clock time since the hold began, so a slow frame (or a press and release handled in the same frame)
+## still counts the real time the finger stayed down.
+func _held_seconds() -> float:
+	return (Time.get_ticks_msec()-press_ms)/1000.0
 
 # ---------- layout ----------
 func _ox() -> int:
@@ -164,6 +173,7 @@ func press(pos: Vector2) -> void:
 	if mode == "record" and not signed and hit_at(pos) == "sign":
 		holding = true
 		hold = 0.0
+		press_ms = Time.get_ticks_msec()
 		set_process(true)
 
 func drag(pos: Vector2) -> void:
@@ -181,6 +191,9 @@ func release(pos: Vector2) -> void:
 		return
 	pressed = false
 	if holding:
+		if not signed and maxf(hold,_held_seconds()) >= SIGN_SECONDS:
+			_sign()
+			return
 		holding = false
 		if not signed:
 			hold = 0.0
