@@ -17,6 +17,7 @@
 | 배경 방향 (미결) | [P·L 배경 시안 + mock.py + 움직임 webp + 페이지 원문](visuals/bg-direction/) | GitHub | REPO_VERIFIED, mock.py 재생성 동일 확인 | 비교 중, 사용자 선택 대기 |
 | 배경 방향 (미결) | [사용자 제공 생성 AI 참고 그림 4장](visuals/bg-direction/refs/) | GitHub (사용자 지시 "참고그림 다 저장소에 올려", 해시 README) | REPO_VERIFIED | 참고용만, 게임 에셋 아님 |
 | 배경 방향 (미결) | [L 시안 2: 3·4번 자동 픽셀화 미리보기 + pixelize_l.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 미리보기만 (자동 축소, PIXEL-ART-01상 원본 아님) |
+| 배경 방향 (미결) | [L 시안 3: 3·4번 그림만으로 질문·등록부 + l3_only_refs.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 장면은 자동 축소 미리보기, 아래 UI는 코드 픽셀 |
 
 ## 우주 배달원 원화 · 2026-12-03
 
