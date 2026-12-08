@@ -252,7 +252,7 @@ def build_one(s, kind, outdir, cache):
         border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
         for k3 in range(1, nl + 1):
             reg = lab == k3
-            if k3 in border or reg.sum() > s["fill_holes_max"]:
+            if k3 in border or reg.sum() > s["fill_holes_max"] or np.where(reg)[0].min() < s.get("fill_holes_ymin", 0):
                 continue
             ring = _nd2.binary_dilation(reg) & ~reg
             vals = idx[ring]; vals = vals[vals >= 0]

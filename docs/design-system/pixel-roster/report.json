@@ -345,7 +345,7 @@
    90,
    71
   ],
-  "colours": 19,
+  "colours": 18,
   "alpha": [
    0,
    255
@@ -910,8 +910,8 @@
    0,
    255
   ],
-  "lone_px_pct": 14.71,
-  "speck_fixes": 66,
+  "lone_px_pct": 17.21,
+  "speck_fixes": 72,
   "mask_touches_crop": []
  },
  "s10-dreadmine": {

@@ -1,5 +1,5 @@
 {
- "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette. fill_holes_max: enclosed transparent holes up to this px count are filled. paint: [[x,y,[r,g,b]]] hand-placed native px applied last (features the reduction loses; positions mapped from the concept crop).",
+ "_note": "DEV-024/025 pixel roster. box = [x0,y0,x1,y1] in the original concept sheet (read by eye from gridded previews). size = target native px: companions by height, pets by height, ships by width. palette = warm | void (DEV-025 colour mix rule, informational). Optional per subject: model (rembg model, default birefnet-general-lite), exclude = [[x0,y0,x1,y1]] crop-px rectangles removed from the mask. keep_gaps: true skips sky-gap removal (dark hulls). bridge: passes of 1 px gap repair (default 1). cut/mask_cut: coverage thresholds (default 0.5) lowered for thin arcs. no_fill: do not fill mask holes; gaps_any: sky-gap removal on any sheet. gap_tol: colour distance for sky-gap removal (default 60). include: [[x0,y0,x1,y1,tol]] crop-px rectangles where px differing from local background by > tol are added to the mask. keep_colors: rgb colours forced into the palette. fill_holes_max: enclosed transparent holes up to this px count are filled. paint: [[x,y,[r,g,b]]] hand-placed native px applied last (features the reduction loses; positions mapped from the concept crop). fill_holes_ymin: only holes whose top row is at or below this are filled.",
  "companions": [
   {
    "id": "c1-riko",
@@ -423,35 +423,35 @@
    "fill_holes_max": 40,
    "paint": [
     [
+     75,
+     26,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     76,
+     25,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
+     77,
+     25,
+     [
+      66,
+      42,
+      40
+     ]
+    ],
+    [
      78,
-     28,
-     [
-      66,
-      42,
-      40
-     ]
-    ],
-    [
-     79,
-     27,
-     [
-      66,
-      42,
-      40
-     ]
-    ],
-    [
-     80,
-     27,
-     [
-      66,
-      42,
-      40
-     ]
-    ],
-    [
-     81,
-     28,
+     26,
      [
       66,
       42,
@@ -576,12 +576,57 @@
      ]
     ],
     [
+     66,
+     27,
+     [
+      250,
+      216,
+      186
+     ]
+    ],
+    [
+     72,
+     27,
+     [
+      250,
+      216,
+      186
+     ]
+    ],
+    [
+     76,
+     28,
+     [
+      250,
+      216,
+      186
+     ]
+    ],
+    [
+     74,
+     24,
+     [
+      250,
+      216,
+      186
+     ]
+    ],
+    [
      74,
      26,
      [
-      196,
-      112,
-      96
+      250,
+      216,
+      186
+     ]
+    ],
+    [
+     75,
+     27,
+     [
+      250,
+      216,
+      186
      ]
     ]
    ]
@@ -1185,8 +1230,8 @@
    ],
    "n": 20,
    "bridge": 3,
-   "gap_tol": 30,
-   "fill_holes_max": 160
+   "fill_holes_max": 60,
+   "fill_holes_ymin": 31
   },
   {
    "id": "s10-dreadmine",
