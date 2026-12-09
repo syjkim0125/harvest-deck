@@ -94,3 +94,17 @@ Source https://youtu.be/-nomd_TO3pg. PENDING_SOURCE_VERIFICATION; vidIQ credit b
 
 ## User video — _srMXMIRVA8 (2026-11-29)
 Source https://youtu.be/_srMXMIRVA8?si=RK2hhX8uIFam7Dl5. User requested review for pixel sprite sheet production before adoption. PENDING_SOURCE_VERIFICATION: direct YouTube access failed, exact ID web search returned no result, vidIQ transcript request rejected for insufficient credits; balance confirmed 0, refill 2026-12-25, no credits charged. No title, method, scene, timestamp or adoption claim. Do not repeat paid calls unless user confirms new credits; no purchase. Independent official-doc-based candidate workflow and A/B acceptance gates: [sprite sheet pipeline review](planning/SPRITE_SHEET_PIPELINE_REVIEW_20261129.md). Keep D109 pending; not a new design decision.
+
+## U-010~U-012 — AI 픽셀 아트 도구 영상 3편 (2026-12-09, 사용자가 스크립트 붙여넣음)
+근거: 사용자가 YouTube '스크립트 표시' 내용을 붙여넣음(`TRANSCRIPT_USER_PASTED`). 영상 화면·설명란 링크는 확인 못 함(이 서버에서 YouTube 페이지는 봇 확인으로 막힘, 제목·채널만 oEmbed로 확인). 발표자 주장은 검증된 사실이 아님.
+
+| ID | 영상 | 핵심 내용(스크립트 기준) | 우리 게임 관련성 |
+|---|---|---|---|
+| U-010 | [I Created a NEW 4K Pixel Animation Style With Claude AI (FREE Plugin)](https://www.youtube.com/watch?v=80A7nWA3LJY) · Grow With Kaz · 10:36 | 유튜브 이야기 영상(역사·동기부여)용. 대본 → ElevenLabs 음성 → 설명란의 무료 Claude 스킬 설치 → Claude가 등장인물·소품 '캐릭터 시트'를 먼저 만들고 승인받은 뒤 영상 생성. 유료 커뮤니티 홍보 비중 큼 | **낮음.** 게임 스프라이트가 아니라 영상 제작. 배울 점은 "애니메이션 전에 캐릭터 시트 승인" 하나 — 이미 우리 Gate 절차와 같음. 플러그인 자체는 링크 미확인 |
+| U-011 | [Claude Opus 5.5 Creates … Pixel Art Godot Game At Two Resolutions (Pixel Engine)](https://www.youtube.com/watch?v=OEhwzNVn5Ds) · Letta Corporation · 15:00 | **Pixel Engine MCP**(claude.ai '사용자 지정 커넥터'로 추가, Pixel Engine 계정 로그인)로 Claude가 캐릭터·소품·애니메이션 직접 생성. 같은 게임을 저해상도(예 30×33)·고해상도(예 82×95) 두 벌로. 걷기 앞·뒤·옆, 대기, 휘파람 동작. Godot 편집기를 조작하는 무료 오픈소스 MCP(Godot 에셋 라이브러리 'Godot AI')도 사용. 안드로이드에서 실행. 비용 주장: Pixel Engine 약 $5(2,000크레딧 $12), Claude Max로 약 3시간 | **높음.** Godot·모바일·방향별 걷기가 우리와 같음. 교훈: "모든 에셋의 픽셀 크기를 하나로 통일"(32/64/128 섞지 말 것) — 우리 roster의 높이 기준과 같은 원칙 |
+| U-012 | [I Created a Pixel Art Godot Game With Claude Opus 5.5 and Meowa](https://www.youtube.com/watch?v=QDF3eGyTy5A) · Letta Corporation · 13:33 | **Meowa**(웹 화이트보드 + 내장 AI 에이전트): 원화 한 장에서 특정 캐릭터만 뽑아 픽셀화, '애니메이트'(8프레임·720p·배경 제거·루프), 해상도 최대 256, 소품·UI 시트, '유니버설 편집'(무기 교체 등), **Godot 패키지 내보내기**(AnimatedSprite2D 장면 + SpriteFrames 자동 구성). 그 뒤 Claude + Godot AI MCP로 게임 제작 | **높음.** "원화 → 픽셀 캐릭터 → 동작 → Godot" 전 과정이 우리 요구와 가장 가까움. 가격·라이선스 미확인 |
+
+### 판정·주의
+- 두 도구(Pixel Engine, Meowa)는 **AI가 그린 래스터**다. 저장소 규칙 CHAR-PIXEL-02(M01/M12)는 AI 래스터를 '승인된 원본 픽셀 지도'로 인정하지 않으므로, 쓰려면 앞서 Gemini 정리본과 같은 **예외 범위를 사용자가 결정**해야 함.
+- 다음 시험 후보(사용자 결정 대기): 렌 원화로 Meowa 또는 Pixel Engine에서 걷기 4방향 생성 → pixel-roster·KayKit+FormFrame 결과와 같은 크기로 비교. 계정·크레딧은 사용자 몫. Pixel Engine은 커넥터로 추가되면 이 세션에서 직접 호출 가능할 수 있음(미확인).
+- 'Godot AI' 편집기 MCP는 로컬 편집기 작업용 — 클라우드 세션은 파일을 직접 고치므로 필수 아님.
