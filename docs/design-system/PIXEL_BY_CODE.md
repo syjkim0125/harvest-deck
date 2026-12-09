@@ -3,13 +3,6 @@
 ## 2026-12-09 DEV-027 — 생성형 AI 제작 허용
 사용자 "생성형 AI로 모델 만들기 가능하도록 해" → 범위 "픽셀 그림까지 전면 허용", 캐릭터 게이트 "유지". 생성형 AI(이미지 생성, 3D 모델 생성 → .glb 등)와 자동 픽셀화/축소로 만든 결과물을 게임 에셋 원본으로 쓸 수 있다. 코드 직접 제작은 선택지로 계속 유지. 조건: ① 캐릭터·생물은 CHAR-PIXEL-02 Gate A–J와 CHAR-VISUAL-QA-01 증거 기록, 단계별 사용자 승인 그대로(방법만 바뀜). ② ART-POLICY-01 매니페스트에 도구·모델/버전·프롬프트/설정·seed·생성 ID·라이선스/이용약관·후처리(축소 배율, 팔레트 수, 수작업 수정)를 기록하고 생성 원본 보존(VISUAL-ARCHIVE-01). ③ 방법을 정직하게 표기: 생성/자동 축소 결과를 "손으로 찍은 네이티브 픽셀"이라고 부르지 않는다. ④ 제작 방법 허용이지 특정 에셋 채택, 3D 런타임 도입, STEP/DEV 진행 승인이 아니다. 아래 "이미지 생성 AI 없이" 문구는 코드 제작 방식을 쓸 때의 설명이다.
 
-## 2026-12-03 현행 우선 기준
-[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md). RESEARCH_INTEGRATED. pixel-map-first, code-reproduced: 승인 native pixel map이 진실원본, 코드/JSON 정확 재현. Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 순서는 역사이며 현행 규범 우선. V04 SD 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. DEV 게이트 유지.
-
-
-## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 승인 및 DEV 게이트 유지.
-
 사용자 승인: 2026-12-01~02. “픽셀로 ~~디자인해줘”를 코드 기반 픽셀 제작 요청으로 해석한다. 다른 세션에서도 이 문서를 먼저 읽고 작업한다. 제작 방법 승인이지 게임 전체 픽셀 스타일, 실제 에셋 채택, 개발 단계 해제 승인이 아니다.
 ## 1. 요청 처리
 - "픽셀로", "도트로" 요청: 코드 직접 제작(정수 픽셀 격자와 수동 정의 좌표/색) 또는 생성형 AI·자동 픽셀 변환/축소(DEV-027) 중 맞는 방법을 고르거나 비교한다. "코드로 도트"를 명시하면 코드 직접 제작. 어느 방법이든 무엇으로 만들었는지 기록한다.
@@ -42,10 +35,8 @@ python docs/design-system/pixel-by-code/draw_pet.py --out /tmp/void-pet
 ## 5. 새 세션 체크리스트
 DESIGN_SYSTEM.md → 캐릭터는 CHARACTER_PRODUCTION_FLOW.md → 이 문서 → 해당 DS 및 ART_ASSET_PIPELINE.md → 예제 코드 확인 → 요청한 대상 제작 → 원본/미리보기/코드/검증 제공 → 별도 승인 후 실제 게임 적용. 이전 대화 접근 필요 없음.
 
-
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
-
+[통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
 [필수 캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 실제 픽셀은 직접 좌표/색 코드 또는 생성형 AI·자동 축소(DEV-027), 어느 쪽이든 같은 게이트와 사용자 승인. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

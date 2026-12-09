@@ -55,11 +55,11 @@
 
 
 ## 후속 정합성 감사
-[6개 공통 묶음 및 중복 금지](AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md). 24개 항목 모두 보존하되 개별 엔진/구현 백로그가 아님. A/B는 기존 승인된 기능의 참고/검증 후보, C는 신규 연구 기능 보류. 기존 승인 기능 삭제/순서 변경 금지. 기존 재고/관계/정보망/작업/시간/전투 결과에 연결하고 별도 상태·보상 중복 금지. DS-03 미결 유지.
+6개 공통 묶음 및 중복 금지 (삭제됨). 24개 항목 모두 보존하되 개별 엔진/구현 백로그가 아님. A/B는 기존 승인된 기능의 참고/검증 후보, C는 신규 연구 기능 보류. 기존 승인 기능 삭제/순서 변경 금지. 기존 재고/관계/정보망/작업/시간/전투 결과에 연결하고 별도 상태·보상 중복 금지. DS-03 미결 유지.
 
 
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
 
 ## 2026-12-07 추가 조사 (BOB-25–28)
-사용자 요청: 기존 정리 확인 + 추가로 쓸만한 내용. 사이트 메인 목록이 28개로 늘어 새 4개(monster-roles, ranged-balance, bow-juice, procedural-forest 1·2편)의 상세 페이지 본문을 조회해 위 표에 추가. 기존 24행·분류는 변경 없음. 데모 실행/영상/소스는 여전히 NOT_RUN, 원문 복제 없이 독자 요약만. 묶음 배치: BOB-25/26 턴제 전술, BOB-27 시청각 피드백, BOB-28 탐험 지도([감사](AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md) 갱신). 새 기능/수치/단계 승인 아님.
+사용자 요청: 기존 정리 확인 + 추가로 쓸만한 내용. 사이트 메인 목록이 28개로 늘어 새 4개(monster-roles, ranged-balance, bow-juice, procedural-forest 1·2편)의 상세 페이지 본문을 조회해 위 표에 추가. 기존 24행·분류는 변경 없음. 데모 실행/영상/소스는 여전히 NOT_RUN, 원문 복제 없이 독자 요약만. 묶음 배치: BOB-25/26 턴제 전술, BOB-27 시청각 피드백, BOB-28 탐험 지도(감사 (삭제됨) 갱신). 새 기능/수치/단계 승인 아님.

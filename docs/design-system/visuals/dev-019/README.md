@@ -15,7 +15,7 @@
 | [pixel-mock/](pixel-mock/) `px-question/record/panel(-1x).png`, `draw.py` | 240×427 네이티브 픽셀 시안(2x=480×854), 코드로 재현 | REPO_VERIFIED, 자체 제작. `GALMURI_DIR=… OUT_DIR=… python3 draw.py`로 동일 PNG 재생성 확인 |
 | [pixel-mock/review-page.html](pixel-mock/review-page.html) | 2차 검토 페이지 원문 | 페이지가 참조하는 `ps*.jpg`(Probably Stolen 스크린샷)는 저장소에 넣지 않음 → 이미지 깨져 보임 |
 | [pixel-mock/scale-compare.png](pixel-mock/scale-compare.png) | 1.54배(비정수) vs 3배(정수) 비교 | REPO_VERIFIED |
-| [tool-trials/](tool-trials/) | pixelfx 효과 시트 3종(PNG+Aseprite JSON), sprite-stacking 시험 함선(`views.py` 연구용, 승인된 함선 아님) | 연구, 채택 미승인. 상류 커밋은 [upstream-commits.txt](tool-trials/upstream-commits.txt), 모두 MIT |
+| tool-trials/ (삭제됨) | pixelfx 효과 시트 3종(PNG+Aseprite JSON), sprite-stacking 시험 함선(`views.py` 연구용, 승인된 함선 아님) | 연구, 채택 미승인. 상류 커밋은 upstream-commits.txt (삭제됨), 모두 MIT |
 
 ## 구현 캡처 (2026-12-08, 구현 후보)
 [impl/](impl/): 웹 빌드(Chromium, SwiftShader)에서 `game/tests/web_pixel_stage.mjs`가 찍은 질문·등록부 화면(480×854 DPR1 영어, 360×780 DPR2 한국어), 비교 묶음 `combo.png`(오른쪽은 390×844 DPR3 한국어를 절반 크기로 줄인 것), 검사 결과 `results.json`(모든 원본 픽셀이 k×k 칸으로 고른지 전수 검사: 4/4 화면 크기에서 어긋난 칸 0). 실제 폰 확인 전.

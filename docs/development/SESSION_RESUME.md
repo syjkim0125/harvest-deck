@@ -3,18 +3,6 @@
 ## 생성형 AI 제작 허용 — DEV-027 (2026-12-09)
 생성형 AI(이미지·3D 모델)와 자동 픽셀화/축소로 만든 그림·스프라이트를 게임 에셋 원본으로 허용, 코드 직접 제작도 유지. 캐릭터·생물은 Gate A–J와 단계별 사용자 승인 그대로. 생성 원본·도구·프롬프트/설정·라이선스·후처리 기록, 방법 정직 표기. 제작 방법 허용일 뿐 에셋 채택·3D 런타임·STEP 진행 승인 아님. [결정](DECISION_HISTORY.md) · [PIXEL-ART-01](../design-system/PIXEL_BY_CODE.md).
 
-## 캐릭터 디자인 최신 재개 (2026-12-03)
-[CHAR-VISUAL-QA-01](../design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 필수. V07 Gate A 시각 불합격, V04 승인 유지. 새 Gate A는 원화 기준점/비례·외곽선/실제 크기 검증부터. STEP03 잠금 유지, 게임 개발 상태 변경 없음.
-
-
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](../design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../design-system/PIXEL_RESEARCH_SOURCES.md) · [QA](../design-system/CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 승인 및 DEV 게이트 유지.
-
-
 ## GDD v1.0 개발 인계 (2026-12-01)
 - IR-05 C 승인으로 핵심 기획 D01–D158 + IR-01–05 + CR-01 기준선 확정. [필수 인계 문서](GDD_V1_HANDOFF.md) · [통합 GDD](../LIVING_GALAXY_VISION.md) · [통합 검토](../planning/INTEGRATION_REVIEW.md).
 - 기존 순차 개발 승인/잠금 및 DEV-010 제한적 feature 구현 예외 유지. 이 인계는 단계 진입/PR 병합/배포/실제 플레이 통과를 승인하지 않는다. 아래 상태 기록과 실제 PR/CI/공개 SHA를 매번 재확인.
@@ -74,6 +62,5 @@
 ## STEP 02 구현 착수 승인 — DEV-010 (2026-12-01)
 사용자가 지금 구현을 명시 요청. 별도 feature 브랜치 [PR #42](https://github.com/syjkim0125/harvest-deck/pull/42)에서 구현 후보 커밋 3d616b115bef0e53fd974f769eb673cad144046e, Godot 테스트 및 브라우저 검증 시작. main 공개 배포 잠금 유지: TITLE-HQ-01 PR #41 통합/검증, 6개 무자막 무손실 WebP 바이너리 전송(브랜치 game/art/opening/README.md 해시), 실제 ko/en 글꼴/TTS/전체 재생/스킵/저장 보호 검증 필요. 실제 STEP 03은 잠금; 완료 및 스킵은 기존 flight 브리지. 중복 구현 금지.
 
-
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

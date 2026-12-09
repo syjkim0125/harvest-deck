@@ -1087,7 +1087,7 @@ C. 읽기 쉬운 전장·손패·행동 예고 + 맥락별 정보·제한적 지
 [출처 페이지](https://commons.wikimedia.org/wiki/File:Outer_Wilds_-_Nomai_statue_screenshot.jpg) · Alex Beachum · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 변경 없음. 새로운 참고 이미지 REF-47, 기존 D113-IMG03 원본 복구 아님. 직접 다운로드 실패, 정확한 이미지 URL과 출처 확보. 원작 에셋으로 사용 금지.
 
 ### D114 Firecrawl 재검색 시험 (2026-11-29)
-[REF-48](REFERENCE_GALLERY.md#ref-48) — D114-IMG03 대체 후보, 과거 채팅 원본 동일성 미확인. [시험 기록](FIRECRAWL_IMAGE_RECOVERY_PILOT.md). D114-IMG02 원본도 미확보.
+[REF-48](REFERENCE_GALLERY.md#ref-48) — D114-IMG03 대체 후보, 과거 채팅 원본 동일성 미확인. 시험 기록 (삭제됨). D114-IMG02 원본도 미확보.
 
 
 ## CR-01 — 파티 턴제 덱빌딩 전투 예시

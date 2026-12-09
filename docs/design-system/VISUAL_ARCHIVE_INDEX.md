@@ -6,7 +6,7 @@
 | DEV-019 | [1차 CSS 시안 + 당시 화면 캡처](visuals/dev-019/css-mock/) | GitHub | REPO_VERIFIED (이 커밋) | 사용자 "너무 ai티" 기각, 보존 |
 | DEV-019 | [네이티브 픽셀 시안 3장 + draw.py](visuals/dev-019/pixel-mock/) | GitHub | REPO_VERIFIED, 코드 재생성 동일 확인 | X1·X2·패널 방향 승인, 런타임 아님 |
 | DEV-019 | [정수/비정수 배율 비교](visuals/dev-019/pixel-mock/scale-compare.png) | GitHub | REPO_VERIFIED | 깨짐 원인 근거 |
-| DEV-019 | [pixelfx·sprite-stacking 시험 출력](visuals/dev-019/tool-trials/) | GitHub | REPO_VERIFIED, MIT 도구 출력 | 연구, 채택 미승인 |
+| DEV-019 | pixelfx·sprite-stacking 시험 출력 (삭제됨) | GitHub | REPO_VERIFIED, MIT 도구 출력 | 연구, 채택 미승인 |
 | DEV-019 | Probably Stolen Steam 스크린샷 6장 | https://store.steampowered.com/app/4348910/ | SOURCE_ONLY / RIGHTS_RESTRICTED | 비공개 검토 페이지만, 저장소 미보관 |
 | DEV-019 | [구현 캡처 + 픽셀 칸 검사 결과](visuals/dev-019/impl/) | GitHub | REPO_VERIFIED (이 커밋) | 구현 후보, 사용자 시각 확인 전 |
 | DEV-020 | [설계 페이지 원문 + quizsim.py](visuals/dev-020/) | GitHub | REPO_VERIFIED | 규칙 방향 승인 근거 |
@@ -28,7 +28,7 @@
 
 
 ## 최신 CHAR01-V07 상태 (2026-12-03)
-[V07](starter/char01-v07/README.md) HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE; 기존 PENDING은 당시 기록. 원본 그대로 보존. [실행 검증 규칙](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 추가. 신규 시각 자료 없음.
+V07 (삭제됨) HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE; 기존 PENDING은 당시 기록. 원본 그대로 보존. [실행 검증 규칙](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 추가. 신규 시각 자료 없음.
 
 2026-12-02 초기 목록. [보존 규칙](VISUAL_ARCHIVE_POLICY.md). 아래 자체 자료는 기존 DS 문서 및 현재 프로젝트 Library 목록, 이전 GitHub 저장 검증에 근거한 시작점이며 전체 과거 대화 이미지 전수 복구는 아니다. Library 기본 경로: /VOID CARAVAN/Design System. 해시/원본 세부 정보는 연결된 DS 문서. 파일 목록의 존재 확인은 재해시 검사와 다르다.
 
@@ -54,7 +54,7 @@
 
 
 ## 2026-12-02 시각 자료 추가 회수 감사
-[회수·전수 목록 감사](VISUAL_RECOVERY_AUDIT_20261202.md): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
+회수·전수 목록 감사 (삭제됨): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
 
 ## DS-08 신규 자료 (2026-12-02)
 | ID | 파일 | 종류 / 출처 | 상태 / 용도 |
@@ -73,9 +73,9 @@
 ## v1.0 통합 원본·자료 탐색 경로
 - [DS-01 원본 기준](DS-01-source-extraction.md): B-3 및 DEV-003 원본의 Library 경로/ID/해시, 승인 원본과 비교 보드 구분. 나머지 타이틀 5개는 기존 Library STEP 01 - Title 보존 기록.
 - [GDD D01–158 시각 인덱스](../planning/DECISION_VISUAL_INDEX.md) · [예시 아카이브](../planning/EXAMPLE_ARCHIVE.md) · [갤러리](../planning/REFERENCE_GALLERY.md) · [전체 이미지 매니페스트](../planning/reference-images/manifest.json) · [복구 후보](../planning/RECOVERY_CANDIDATE_GALLERY.md).
-- [개발 시각 기록](../development/VISUAL_REFERENCES.md) · [이전 실제 회수 9개 매니페스트](visual-recovery-20261202.json) · [회수 감사](VISUAL_RECOVERY_AUDIT_20261202.md). D110 사용자 캡처 및 Pixel-by-Code 외부 캡처는 비공개 보존 기록, 공개 권리 미확인 재호스팅 금지.
+- [개발 시각 기록](../development/VISUAL_REFERENCES.md) · 이전 실제 회수 9개 매니페스트 (삭제됨) · 회수 감사 (삭제됨). D110 사용자 캡처 및 Pixel-by-Code 외부 캡처는 비공개 보존 기록, 공개 권리 미확인 재호스팅 금지.
 - [Pixel-by-Code 제작 지침](PIXEL_BY_CODE.md) · [재현 예제](pixel-by-code/) · [아트 파이프라인](../development/ART_ASSET_PIPELINE.md). DS02 기존 토큰 표/DS09 폴더 구조는 텍스트/JSON 및 상세 문서로 재현 가능; 별도 런타임 캡처라고 주장하지 않음.
-- [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md) 및 [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md). 기존 외부/과거 인라인 미확보 항목은 미확보 유지; 이번 신규 외부 이미지·자체 시안 제시 없음. 기존 자료 위치를 통합 연결하는 작업이지 과거 전체 원본 복구 완료가 아님.
+- 정합성 감사 (삭제됨) 및 [통합 실행 지침](DESIGN_SYSTEM_V1_EXECUTION.md). 기존 외부/과거 인라인 미확보 항목은 미확보 유지; 이번 신규 외부 이미지·자체 시안 제시 없음. 기존 자료 위치를 통합 연결하는 작업이지 과거 전체 원본 복구 완료가 아님.
 
 
 ## CHAR-01 시작 캐릭터 (2026-12-02)
@@ -89,7 +89,7 @@
 | ID | 자료 | 보존 및 상태 |
 |---|---|---|
 | CHAR01-V02 | 픽셀풍 남녀 스타일 참고 생성 PNG 1448×1086 | Library Starter Characters/CHAR-01-pixel-style-reference.png, libfile_7d8c11d7f878819190f1fc2104c0a9ee; 1991109 bytes, SHA256 32e60f80aaa43d22d254f6b8c43b882bc589edeea23746e27b9a2760a771c597; 사용자 스타일 긍정, 런타임 아트 아님 |
-| CHAR01-V03 | 코드 기반 남주 [비교 PNG](starter/char01-native-male/captain_male_comparison.png), [걷기 GIF](starter/char01-native-male/captain_male_walk_preview.gif), [전체 ZIP/제작 코드/manifest](starter/char01-native-male/README.md) | 실제 repo 파일 및 Library Starter Characters/CHAR-01-male-native-pixel.zip (libfile_86406f67eb988191ae460ef60656b33c), 비교 PNG/GIF 각각 Library 보존; 32/48px 연구 시안, 렌더·레이어·JSON 검증 PASS, 실제 게임 NOT_RUN |
+| CHAR01-V03 | 코드 기반 남주 비교 PNG (삭제됨), 걷기 GIF (삭제됨), 전체 ZIP/제작 코드/manifest (삭제됨) | 실제 repo 파일 및 Library Starter Characters/CHAR-01-male-native-pixel.zip (libfile_86406f67eb988191ae460ef60656b33c), 비교 PNG/GIF 각각 Library 보존; 32/48px 연구 시안, 렌더·레이어·JSON 검증 PASS, 실제 게임 NOT_RUN |
 
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
@@ -104,10 +104,10 @@
 
 
 ## CHAR01-V05 (2026-12-02)
-CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코드 및 소스 ZIP](starter/char01-sd-native/README.md) GitHub 실제 파일 보존, 기술 PASS, 시각 승인 대기. 비교 PNG 1220×1110, SHA256 ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614, Library Starter Characters/CHAR-01-SD-native-comparison.png, libfile_41a6679424408191b9861eeccf201847. 비교 보드 포함 전체 ZIP libfile_f79852afc7ec8191b311f4274a13dda4. [manifest](starter/char01-sd-native/manifest.json). 승인 SD 원본 및 이전 연구 유지.
+CHAR01-V04 SD 사용자 승인. CHAR01-V05 네이티브 64/96px 남녀 PNG, 코드 및 소스 ZIP (삭제됨) GitHub 실제 파일 보존, 기술 PASS, 시각 승인 대기. 비교 PNG 1220×1110, SHA256 ebdc44acf2794e3c3e227c8ea188d5de19c2be9fca7ba898423ce95c2f5f6614, Library Starter Characters/CHAR-01-SD-native-comparison.png, libfile_41a6679424408191b9861eeccf201847. 비교 보드 포함 전체 ZIP libfile_f79852afc7ec8191b311f4274a13dda4. manifest (삭제됨). 승인 SD 원본 및 이전 연구 유지.
 
 ## CHAR01-V06 (2026-12-02)
-[코드/PNG/JSON ZIP 및 Work 근거](starter/char01-v06/README.md). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 기존 SD/V05 유지.
+코드/PNG/JSON ZIP 및 Work 근거 (삭제됨). 비교 PNG Library libfile_5b73b89c6ef88191b5452e2429303754, SHA256 c9b61e6309e8386f134a010951138a0995cd54fcd371c365511a46a33a4c3002, 1240x1000; ZIP libfile_8c00fd79e90c819199ca9236acac98d6. Work HTML 원본(외부 이미지 포함, 공개 재호스팅 없음) libfile_b31a451fd3f08191a657cb14639f0752. 신규 정지 포즈 기술 PASS, HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 기존 SD/V05 유지.
 
 ## CHAR-PIXEL-02 연구 자료 (2026-12-03)
 [출처 및 페이지 매핑](PIXEL_RESEARCH_SOURCES.md) · [원본·참고 이미지 보존 및 해시](PIXEL_RESEARCH_ARCHIVE.md). SOURCE_ARCHIVE_VERIFIED: MD/PDF 15쪽, PDF 내장 PNG 4장, ZIP/manifest 재다운로드 바이트 및 SHA-256 일치. MD의 기타 미확보 이미지/원 웹사이트 바이트 및 공개 재배포 권리는 미확인.
@@ -115,7 +115,7 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 현행 상태: CHAR01-V04 SD_DIRECTION_APPROVED. CHAR01-V06 HUMAN_REJECTED / TECHNICAL_PASS / PRESERVED_FAILURE. 과거 artifact/manifest 상태는 당시 기록이며 변경하지 않음.
 
 ## CHAR01-V07 (2026-12-03)
-[Gate A 제작 기록 및 원본](starter/char01-v07/README.md), [native PNG](starter/char01-v07/silhouette.png). Library 비교 보드 libfile_fb0a933b90e48191aa0d489759c509cc, 소스 ZIP libfile_c96e74965a848191b8ffc50da26b4f0d, native PNG libfile_b82f92bb61b8819180f8e2482ee6cfec. 로컬 해시·RGBA 재현 검증 완료, Library 재다운로드 미실시. GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING. B–J NOT_RUN.
+Gate A 제작 기록 및 원본 (삭제됨), native PNG (삭제됨). Library 비교 보드 libfile_fb0a933b90e48191aa0d489759c509cc, 소스 ZIP libfile_c96e74965a848191b8ffc50da26b4f0d, native PNG libfile_b82f92bb61b8819180f8e2482ee6cfec. 로컬 해시·RGBA 재현 검증 완료, Library 재다운로드 미실시. GATE_A_CANDIDATE / TECHNICAL_PASS / HUMAN_PENDING. B–J NOT_RUN.
 
 ## D159 후보 세계 규칙 (2026-12-08)
 - `docs/planning/visuals/d159-world-rules/index.html` — 자체 제작 결정 페이지(코드 SVG 지도·표), SHA-256 204a73c6dd3e…, REPO_VERIFIED 대상. 공개 artifact 링크 https://claude.ai/artifact/CCAeKut6Kp3eym41cKnDGW (비공개). 외부 이미지 없음. 상태 APPROVED(C 선택, A·B 미선택 보존), [README](../planning/visuals/d159-world-rules/README.md). 게임 내 첫 구현 렌더는 CI 아티팩트 d159-world-rules-captures(`game/build/world-rules`, 저장소 미포함).

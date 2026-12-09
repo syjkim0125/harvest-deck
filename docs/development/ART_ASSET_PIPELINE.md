@@ -1,12 +1,5 @@
 # ART-POLICY-01 — 아트 에셋 제작·최적화 실행 표준 v1.0
 
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](../design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../design-system/PIXEL_RESEARCH_SOURCES.md) · [QA](../design-system/CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
-
 승인: 2026-12-01 사용자 요청. 신규/변경 에셋과 해당 화면의 QA에 의무 적용. 기존 승인 아트의 스타일·구도·게임 기획을 변경할 권한이 아님. 승인 당시 STEP 01 범위였으며 현재 실행 범위는 최신 SESSION_RESUME.md/DEV 결정 이력 우선(DEV-010 STEP 02 제한 feature 예외 포함). 기존 공개 및 다음 단계 잠금 유지.
 
 ## 1. 클래스별 산출물 및 예산
@@ -59,18 +52,14 @@ DPR 에뮬레이션은 실제 Retina 기기 검증과 구분; 실기기 미검�
 - Google WebP lossless study: https://developers.google.com/speed/webp/docs/webp_lossless_alpha_study
 위 근거는 엔진·웹 성능 일반 지침. 특정 상용 게임이 동일 내부 구조를 사용한다고 검증한 것은 아님.
 
-
 ## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
 [Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. “픽셀로/도트로 디자인” 요청은 코드로 네이티브 격자에 직접 찍거나, 생성형 AI(이미지·3D 모델)·자동 축소로 만들 수 있다(DEV-027, 2026-12-09); 어느 방법이든 같은 게이트와 사용자 승인을 거친다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
-
 
 ## VISUAL-ARCHIVE-01 — 모든 제시 시각 자료 보존 (2026-12-02)
 [의무 보존 지침](../design-system/VISUAL_ARCHIVE_POLICY.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). 자체 그림·코드/SVG·비교 시안(미선택 포함)·인라인 도식·외부 레퍼런스를 실제 파일/출처와 연결하고 미확보를 명시. 공개 권리 미확인 자료는 공개 GitHub 재호스팅 금지. 매 기획에서 커밋 및 저장 위치 검증. 기존 승인/DEV 게이트 유지.
 
-
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
-
+[통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
 [필수 캐릭터 제작 Flow](../design-system/CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 실제 픽셀은 직접 좌표/색 코드 또는 생성형 AI·자동 축소(DEV-027), 어느 쪽이든 같은 게이트와 사용자 승인. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

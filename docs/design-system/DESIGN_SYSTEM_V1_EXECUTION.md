@@ -2,15 +2,7 @@
 
 색·선·생활감은 [우주 배달원 전신 및 얼굴 원화](../ART_DIRECTION.md#courier-style)와 대조한다. 타이틀·로고의 구도와 인터랙션은 해당 화면의 승인 시안을 따른다.
 
-
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
-
-2026-12-02 · DESIGN_BASELINE_APPROVED · DS-01~09 승인 완료 (DS01/02 방향, DS03~09 C). 사용자 DS09 C 승인. 이 문서는 새 세션용 실행 기준선이며 [상세 승인 인덱스](DESIGN_SYSTEM.md), [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md), [정합성 감사](DS_V1_CONSISTENCY_AUDIT_20261202.md)를 함께 사용한다. 게임 구현/최종 에셋/수치/다음 단계/배포 승인과 다르다. 
+2026-12-02 · DESIGN_BASELINE_APPROVED · DS-01~09 승인 완료 (DS01/02 방향, DS03~09 C). 사용자 DS09 C 승인. 이 문서는 새 세션용 실행 기준선이며 [상세 승인 인덱스](DESIGN_SYSTEM.md), [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md), 정합성 감사 (삭제됨)를 함께 사용한다. 게임 구현/최종 에셋/수치/다음 단계/배포 승인과 다르다. 
 
 ## 0. 먼저 읽을 것 / 우선순위
 1. 최신 명시적 사용자 지시, [DEV 재개 위치](../development/SESSION_RESUME.md), [DEV 결정 이력](../development/DECISION_HISTORY.md), [실행 계약](../DEV_EXECUTION_CONTRACT.md)으로 작업 승인 범위 결정. 현재 main·진행 PR·CI·배포·사용자 수용 별도 조회. 역사적 DEV 기록을 현행 게이트로 쓰지 않는다.
@@ -50,12 +42,11 @@ UI는 표시 모델(read-only), 사용자 intent signal; 기존 권위 로직이
 ## 6. 제작 완료 절차
 - 승인 ID·현재 STEP·요청 목표(감정/선택/결과) 확인 → 관련 DS/원본/참조 상태 확인 → 시안과 후보 비교 및 실제 원본 저장 → 구체 변경 승인 → 필요한 최소 범위 구현 → 같은 seed/상태/언어/뷰포트 등으로 비교/회귀 → 보고 및 사용자 수용. 승인 대기에는 unrelated implementation 금지.
 - 검증: 360×640,390×844 DPR3,480×854,844×390,1280×720 DPR2,1920×1080 DPR1/2 후보, ko/en/긴 번역/텍스트 확대/무음/감소 모션·터치·키보드/회전. 실제 렌더·대비·로딩·메모리·프레임/오입력·세이브/동일 결과. 캡처는 SHA/engine/renderer/viewport+canvas/DPR/locale/text scale/input/settings/fixture/seed, 원본/파생 해시 포함. 게임 코드 변경 시 실제 CI/head/공개 SHA 검증. NOT_RUN/ FUNCTIONAL_PASS/ FEEL_CANDIDATE/ HUMAN_ACCEPTED/ HUMAN_REJECTED 구분. 문서 완료≠런타임 통과.
-- VISUAL-ARCHIVE-01: 보여준 모든 A/B/C(미선택 포함), 직접 그린 도식·UI·코드·PNG/SVG·스프라이트·캡처 보존. 공개 가능 자체 파일 repo, 큰 원본 Library+경로/ID/해시. 외부 이미지 정확한 원본/출처/권리·실제 바이트 확인; 허용 범위 Library, 공개 권리 미확인 재호스팅 금지. 미확보는 명시하고 유사 이미지로 대체하지 않음. [인덱스](VISUAL_ARCHIVE_INDEX.md), [이전 회수 감사](VISUAL_RECOVERY_AUDIT_20261202.md), [회수 매니페스트](visual-recovery-20261202.json), [전체 GDD 시각 인덱스](../planning/DECISION_VISUAL_INDEX.md), [레퍼런스 매니페스트](../planning/reference-images/manifest.json), [개발 시각 기록](../development/VISUAL_REFERENCES.md). 기존 미확보는 그대로 유지.
-- 연구: [BOB 24개](../planning/BOBTHIEF_GAMEDEV_RESEARCH.md), [연구 범위 감사](../planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md), [재미 연구](../planning/FUN_FIRST_DESIGN_STUDY.md), [스프라이트 제작 검토](../planning/SPRITE_SHEET_PIPELINE_REVIEW_20261129.md). 참고 가설만, 신규 기능/엔진/시각 복제/실행 순서 아님.
+- VISUAL-ARCHIVE-01: 보여준 모든 A/B/C(미선택 포함), 직접 그린 도식·UI·코드·PNG/SVG·스프라이트·캡처 보존. 공개 가능 자체 파일 repo, 큰 원본 Library+경로/ID/해시. 외부 이미지 정확한 원본/출처/권리·실제 바이트 확인; 허용 범위 Library, 공개 권리 미확인 재호스팅 금지. 미확보는 명시하고 유사 이미지로 대체하지 않음. [인덱스](VISUAL_ARCHIVE_INDEX.md), 이전 회수 감사 (삭제됨), 회수 매니페스트 (삭제됨), [전체 GDD 시각 인덱스](../planning/DECISION_VISUAL_INDEX.md), [레퍼런스 매니페스트](../planning/reference-images/manifest.json), [개발 시각 기록](../development/VISUAL_REFERENCES.md). 기존 미확보는 그대로 유지.
+- 연구: [BOB 24개](../planning/BOBTHIEF_GAMEDEV_RESEARCH.md), 연구 범위 감사 (삭제됨), [재미 연구](../planning/FUN_FIRST_DESIGN_STUDY.md), [스프라이트 제작 검토](../planning/SPRITE_SHEET_PIPELINE_REVIEW_20261129.md). 참고 가설만, 신규 기능/엔진/시각 복제/실행 순서 아님.
 
 ## 7. 다음 단계
 9/9 디자인 방향 승인 완료. [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) 및 최신 DEV 게이트에서 해당 승인 단계만 진행. 문서상 승인과 실제 제품 승인 분리. 새로운 DS나 D번호 자동 신설 없음. 디자인 시스템 변경은 사용자 승인, 관련 DS/토큰/원본/인덱스/회귀 증거 기록 후 버전 갱신.
-
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
 [필수 캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 실제 픽셀은 직접 좌표/색 코드 또는 생성형 AI·자동 축소(DEV-027), 어느 쪽이든 같은 게이트와 사용자 승인. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.

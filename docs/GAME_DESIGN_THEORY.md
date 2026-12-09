@@ -5,7 +5,7 @@
 > **2026-11-25 / independent review & development reference / version 1**  
 > Primary purpose: turn **player-observable game design principles** into specific experiments and acceptance tests, **not** turn videos into endless inspiration lists.
 >
-> [User-supplied video inbox](VIDEO_RESEARCH_INBOX.md) · [Actual game vision-gap review](SF_VISION_GAP_REVIEW.md) · [mechanic reference router](REFERENCE_ROUTER.md) · [art reference router](DESIGN_REFERENCE_ROUTER.md) · [Living Galaxy Vision](LIVING_GALAXY_VISION.md) · [Art Direction](ART_DIRECTION.md)
+> [User-supplied video inbox](VIDEO_RESEARCH_INBOX.md) · Actual game vision-gap review (삭제됨) · [mechanic reference router](REFERENCE_ROUTER.md) · [art reference router](DESIGN_REFERENCE_ROUTER.md) · [Living Galaxy Vision](LIVING_GALAXY_VISION.md) · [Art Direction](ART_DIRECTION.md)
 
 ## 1. Raph Koster's fun theory → operational rules
 

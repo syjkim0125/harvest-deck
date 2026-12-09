@@ -65,7 +65,7 @@
 - REF-26: [Space Haven — boarding](https://store.steampowered.com/app/979110/Space_Haven/) · [이미지 URL](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/ss_f0565ff50257d42717da10052cc8cd643745da88.1920x1080.jpg?t=1694086997) — 이미지 검색에서 실제 화면 확인; 파일 미다운로드, 공개 재호스팅 권리 미확인.
 
 ## 2026-11-27 원본 확보 재시도
-[복구 기록](IMAGE_RECOVERY_20261127.md). GitHub API public 확인. 26개 URL의 20개 호스트 전체 DNS 실패 및 REF-26 다운로드 실패. 실제 신규 외부 파일 0개. 기존 59 검색 기록은 정확 원본 미확보. 별도 로컬 복구 도구 추가(네트워크 정상 환경에서 수동 실행).
+복구 기록 (삭제됨). GitHub API public 확인. 26개 URL의 20개 호스트 전체 DNS 실패 및 REF-26 다운로드 실패. 실제 신규 외부 파일 0개. 기존 59 검색 기록은 정확 원본 미확보. 별도 로컬 복구 도구 추가(네트워크 정상 환경에서 수동 실행).
 
 ## 2026-11-29 FUN FIRST 보강 이미지
 실제 이미지 검색 결과에서 표시·URL 확인. 파일 다운로드/재호스팅 권리·정확한 원본 채팅 동일성 미확인. 정지 이미지에서 실제 타이밍/시스템 결과는 판정하지 않는다. [적용 연구](FUN_FIRST_DESIGN_STUDY.md).
@@ -105,8 +105,8 @@
 REF-04 동일 이미지 URL(닌텐도 식당 장면) 검색 표시 재확인: [출처](https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/DAVE-THE-DIVER-2439847.html) · [이미지](https://www.nintendo.com/eu/media/images/06_screenshots/games_5/nintendo_switch_download_software_2/nswitchds_davethediver/NSwitchDS_DaveTheDiver_02_DEde.jpg). Bugbyte Press 페이지 직접 open 404; Steam 공식 업데이트로 업무 우선순위 보강, 원본 압축 파일 미확보. MINTROCKET 공식 PR 본문 탐험→식당→재투자 확인. Chainsaw Juice King 공식 소개 및 홍보물 확인, 실제 타격 영상 미확인.
 
 
-> 2026-11-30 재감사 이후 이 페이지는 역사적 출처 증거만 보존하며 이미지 직접 삽입을 제거했다. 최신 검토 통과 여부와 제한 범위는 [현재 갤러리](REFERENCE_GALLERY.md), [재감사](VISUAL_REAUDIT_20261130.md)를 따른다. 기존 장면 설명을 최신 이미지 검증 또는 채택 지시로 사용하지 않는다.
+> 2026-11-30 재감사 이후 이 페이지는 역사적 출처 증거만 보존하며 이미지 직접 삽입을 제거했다. 최신 검토 통과 여부와 제한 범위는 [현재 갤러리](REFERENCE_GALLERY.md), 재감사 (삭제됨)를 따른다. 기존 장면 설명을 최신 이미지 검증 또는 채택 지시로 사용하지 않는다.
 
 
 ## 2026-12-02 시각 자료 추가 회수 감사
-[회수·전수 목록 감사](../design-system/VISUAL_RECOVERY_AUDIT_20261202.md): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
+회수·전수 목록 감사 (삭제됨): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.

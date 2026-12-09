@@ -1,6 +1,6 @@
 # FUN FIRST — current quality gates (2026-11-30)
 
-User rejected v0.6 and the later realtime action campaign despite ten verified technical cycles. Historical P0/P0b instructions are retired; see [archived quality gate](https://github.com/syjkim0125/harvest-deck/blob/08be498c42c062618d8ea7f873dc4f53857f8590/docs/FUN_FIRST_QUALITY_GATE.md) and [campaign ledger](COMBAT_ITERATION_LEDGER.md). No technical pass implies fun.
+User rejected v0.6 and the later realtime action campaign despite ten verified technical cycles. Historical P0/P0b instructions are retired; see [archived quality gate](https://github.com/syjkim0125/harvest-deck/blob/08be498c42c062618d8ea7f873dc4f53857f8590/docs/FUN_FIRST_QUALITY_GATE.md) and campaign ledger (삭제됨). No technical pass implies fun.
 
 ## CR-01 최신 사용자 평가 (2026-11-30)
 실시간 전투 10회 기술 검증 후 사용자 재미 불합격(HUMAN_REJECTED). 기존 P0/P0b 액션 방향은 종료; CR-01이 상충 지시보다 우선.
