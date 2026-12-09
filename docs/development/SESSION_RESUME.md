@@ -1,5 +1,8 @@
 # 현재 개발 위치
 
+## 생성형 AI 제작 허용 — DEV-027 (2026-12-09)
+생성형 AI(이미지·3D 모델)와 자동 픽셀화/축소로 만든 그림·스프라이트를 게임 에셋 원본으로 허용, 코드 직접 제작도 유지. 캐릭터·생물은 Gate A–J와 단계별 사용자 승인 그대로. 생성 원본·도구·프롬프트/설정·라이선스·후처리 기록, 방법 정직 표기. 제작 방법 허용일 뿐 에셋 채택·3D 런타임·STEP 진행 승인 아님. [결정](DECISION_HISTORY.md) · [PIXEL-ART-01](../design-system/PIXEL_BY_CODE.md).
+
 ## 캐릭터 디자인 최신 재개 (2026-12-03)
 [CHAR-VISUAL-QA-01](../design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 필수. V07 Gate A 시각 불합격, V04 승인 유지. 새 Gate A는 원화 기준점/비례·외곽선/실제 크기 검증부터. STEP03 잠금 유지, 게임 개발 상태 변경 없음.
 

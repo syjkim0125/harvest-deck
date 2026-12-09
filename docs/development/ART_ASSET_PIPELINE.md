@@ -27,6 +27,8 @@
 4. sRGB, 투명도 보존, 동일한 픽셀의 PNG와 lossless WebP 크기 비교. 무손실 판정은 디코딩한 RGBA 픽셀 일치(업스케일 후 마스터 대비) 및 WebP lossless 청크 확인. 단순 확장자만으로 판정 금지.
 5. 파생본 이름: <asset-id>-<landscape|portrait|square>-<width>x<height>-<tier>-<contenthash12>.webp (또는 .png). 마스터는 Library/원본 보관소에, 런타임 파생본은 game/art 또는 웹 선택 다운로드 디렉터리에. 중복 마스터/폐기 후보가 런타임 패키지에 포함되지 않도록 명시적 제외.
 6. 에셋 매니페스트에 source_id/source_sha256, derived_sha256, dimensions, bytes, format, lossless, color_space, orientation, tier, tool/settings, intended_screen, import_policy, fallback, qa_evidence를 기록. 기존 원본과 이전 배포본은 삭제하지 않는다.
+   - 생성형 AI·자동 축소 에셋(DEV-027): generator(도구), model_version, prompt/negative_prompt, seed/settings, generation_id, license_terms(도구 이용약관·상업 이용 가능 여부), postprocess(축소 배율, 팔레트 수, 정리·수작업 수정), method_label(ai_generated / auto_downsampled / code_native / hand_edited)을 추가 기록. 생성 원본(축소 전 이미지, 3D 모델 .glb 등)은 VISUAL-ARCHIVE-01로 보존.
+   - 생성형 AI 3D 모델: 지금 게임은 2D(Godot)이므로 렌더해서 스프라이트/배경으로 쓰는 것은 위 규칙으로 가능. 게임 안에서 3D로 직접 쓰는 것(3D 런타임 도입)은 별도 DEV 승인.
 
 ## 3. 렌더링 및 다운로드 구현 요구
 - Godot 회화적 2D 핵심 아트: lossless import (compress/mode=0), VRAM/Basis 손실 압축 금지. linear 필터; 다운스케일 시 mipmap 비용/선명도 비교. 픽셀 아트 예외는 nearest 및 정수 배율. 명시적인 import 설정 또는 실제 import 결과를 CI에서 검증. WebP 디코딩 및 Godot 재압축을 포함해 최종 화질 검증.
@@ -59,7 +61,7 @@ DPR 에뮬레이션은 실제 Retina 기기 검증과 구분; 실기기 미검�
 
 
 ## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
-[Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. 사용자의 “픽셀로/도트로 디자인” 요청 시 이미지 생성 AI 대신 코드로 네이티브 격자에 제작한다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
+[Pixel-by-Code 제작 지침](../design-system/PIXEL_BY_CODE.md) 및 저장소 내 재현 예제. “픽셀로/도트로 디자인” 요청은 코드로 네이티브 격자에 직접 찍거나, 생성형 AI(이미지·3D 모델)·자동 축소로 만들 수 있다(DEV-027, 2026-12-09); 어느 방법이든 같은 게이트와 사용자 승인을 거친다. 원본/해상도별 분기/투명 PNG/소스/검증을 보존. 기존 회화적 아트, DS 및 GDD/DEV 게이트 유지; 예제는 연구용이며 런타임 채택 승인 아님. DS-01~09 디자인 방향 승인 완료; 실제 구현 미결.
 
 
 ## VISUAL-ARCHIVE-01 — 모든 제시 시각 자료 보존 (2026-12-02)
@@ -71,4 +73,4 @@ DPR 에뮬레이션은 실제 Retina 기기 검증과 구분; 실기기 미검�
 
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
-[필수 캐릭터 제작 Flow](../design-system/CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 생성 AI는 참고 원화/SD에만; 실제 픽셀은 PIXEL-ART-01 직접 좌표/색 코드. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.
+[필수 캐릭터 제작 Flow](../design-system/CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 실제 픽셀은 직접 좌표/색 코드 또는 생성형 AI·자동 축소(DEV-027), 어느 쪽이든 같은 게이트와 사용자 승인. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.
