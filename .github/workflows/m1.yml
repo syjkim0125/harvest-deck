@@ -34,9 +34,10 @@ jobs:
           mkdir -p "$HOME/.local/share/godot/export_templates/4.6.3.stable"
           unzip -j -q /tmp/templates.tpz 'templates/web*' -d "$HOME/.local/share/godot/export_templates/4.6.3.stable"
       - name: Prepare opening font
+        timeout-minutes: 6
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y python3-fonttools
+          # pip, as in the preview workflow: apt-get update hung for 25 minutes on four runs (2026-12-08).
+          python3 -m pip install --break-system-packages fonttools
           python3 tools/prepare_opening_font.py
           python3 tools/prepare_pixel_font.py
       - name: Detect duplicate top-level GDScript methods
