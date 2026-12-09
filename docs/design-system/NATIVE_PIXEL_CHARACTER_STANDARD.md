@@ -9,13 +9,13 @@
 
 ## 제작 철학
 **pixel-map-first, code-reproduced.** 원화 → SD identity sheet 승인 → native silhouette → flat masses → face topology → hair → cluster sculpt/shading → 정지 캐릭터 승인 → 승인 픽셀 맵 코드/JSON 재현 → 표정 → 키포즈 → 애니메이션 → modular parts → 실제 화면 검증.
-의도적으로 조형한 정수 격자 pixel map이 진실원본. 직접 코드/배열로 픽셀 맵을 작성하거나 Aseprite 등에서 먼저 편집 후 데이터화 가능. 코드는 보존/재현/검증. AI 픽셀풍 래스터·자동 축소/추적·primitive만으로 완료 금지. 도형은 보조 초안, 수작업 픽셀 조형 필수. 승인된 PNG/JSON/코드 불일치 시 승인 원본 판정 전 덮어쓰기 금지.
+의도적으로 조형한 정수 격자 pixel map이 진실원본. 직접 코드/배열로 픽셀 맵을 작성하거나 Aseprite 등에서 먼저 편집 후 데이터화 가능. 코드는 보존/재현/검증. 생성형 AI 래스터·3D 모델 렌더·자동 축소/추적도 제작 방법으로 허용(DEV-027, 2026-12-09)하되, 결과는 같은 Gate A–J 시각 검토와 사용자 승인을 통과해야 하고 방법·도구·설정을 기록한다. primitive만으로 완료 금지. 도형은 보조 초안, 수작업 픽셀 조형 필수. 승인된 PNG/JSON/코드 불일치 시 승인 원본 판정 전 덮어쓰기 금지.
 근거 A 연구/공식 문서, B 제작자 경험칙, C 프로젝트 가설/채택 정책. A/B에서 도출한 프로젝트 적용은 C임을 구분. 아래 R 번호는 출처 문서 참조.
 
 ## MUST (보고서 pp.11–12, 15개)
 | ID | 규칙 | 근거/페이지 | 확인 |
 |---|---|---|---|
-| M01 | 자동 축소·nearest 축소·polygon 단순화만으로 완료 금지, 특징 재설계 | A R01 pp.1–2,8,11 | 원화/SD/독립 픽셀 맵 |
+| M01 | 자동 축소·생성형 AI 결과도 허용(DEV-027)하되 실제 표시 크기에서 특징이 뭉개지면 재설계/재생성/수작업 보정; 검토 없이 완료 금지 | A R01 pp.1–2,8,11 | 원화/SD/독립 픽셀 맵 |
 | M02 | silhouette→flat masses→face topology→hair→shading 순 승인, 실패 시 중단 | C pp.10–12 | Gate A–E |
 | M03 | 점보다 cluster 형태/경계 관계 우선 | B R02 pp.2–3,12 | 경계 검사 |
 | M04 | 눈/눈썹/입의 상대 관계 우선, 모든 해부 특징 강제 금지 | A R05/06; C pp.4–5,12 | neutral/1px A/B/고글 off/on |
