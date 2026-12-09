@@ -95,3 +95,11 @@
 | [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) (MIT, three.js+Spark) | glTF/GLB(뼈대·동작 포함)를 '가우시안 스플랫'으로 바꿔 브라우저에서 **픽셀 아트로 렌더**: 2×2 표본 → 덮인 면적으로 픽셀 결정, 팔레트 '투표'(두 재질 평균색 없음), 외곽선은 자기 색의 어두운 단계 | **실행함(E10)** — 렌 KayKit 모델 변환(14.4만 점), 시점 고정용 `yaw` 패치(`render/splat-viewer-yaw.patch`), 헤드리스 Chromium 캡처(`render/splat_capture.cjs`) | **기술 합격(자체)**: `results/e10-splat-quarter-walk-8dir.png`·`e10-splat-top-walk-8dir.png`. 흐림 없음, 팔레트 일관, 얼굴·고글 읽힘, 탑뷰도 읽힘. 다만 모델이 같아 렌 닮음은 E8과 같은 한계. 웹(three.js)용이라 Godot 게임엔 시트로 구워 넣거나 같은 방식을 셰이더로 옮겨야 함 |
 | [lurkar/just-add-z](https://github.com/lurkar/just-add-z) (MIT, Claude Code 플러그인) | 그림 1장/3면도 → 3D(Pixal3D·TRELLIS.2 무료) → 뼈대(SkinTokens, Mixamo 이름) → 문장으로 동작 생성(Kimodo) → 동작 검사 → 이펙트 → GLB/FBX 내보내기 | **실행 불가**: Windows 10/11 전용 + 무료 엔진은 NVIDIA GPU(뼈대 16 GB 이상, 전체 약 86 GB). 이 서버는 리눅스·GPU 없음. GPU 없으면 유료 Tripo뿐 | **잠재력 최고(미검증)**: 원화→3D 단계가 지금 병목인데, 사용자 PC가 Windows + NVIDIA 16 GB 이상이면 무료로 해결 가능. 사용자 PC 사양 확인 필요 |
 | [gracelungu/cosprite](https://github.com/gracelungu/cosprite) (MIT, 로컬 웹 편집기) | 픽셀 편집기(레이어·프레임·어니언스킨·타임라인) + Claude Code가 옆에서 그리는 협업 도구, Godot 폴더 구조 지원, 2D 벡터 리그(뼈·IK) | 설치는 가능하나 화면(127.0.0.1)은 사용자 PC에서 열어야 의미 있음 | **보조 도구**: 내장 '참조 그림→스프라이트' 스킬은 축소·색 줄이기·손 정리로, 우리 pixel-roster 과정과 같은 원리(우리 쪽이 더 정교). 사용자가 직접 프레임을 보고 고치는 편집기로는 유용 |
+
+## 6차 시험 (2026-12-09, 사용자 "둘 다 진행해")
+
+### E11 — 코드로 조립한 꼬마 렌 (AI·외부 모델 없음)
+- `render/build_chibi.py`: 기본 도형 66개(구·캡슐·원뿔·고리·상자)를 12개 관절 뼈대에 고정해 렌을 조립. 색은 원화에서 읽음. 걷기·펀치·대기 동작도 코드로 계산. 같은 코드를 돌리면 언제나 같은 결과(저장소의 '코드 재현' 규칙에 맞음). 정지 모델 `models/wren-codechibi.glb`.
+- 렌더: `mesh2pixel.py` (쿼터뷰 40°, 8방향, 96 px 칸, 2 px 블록 다수결, 1 px 외곽선). 공용 팔레트(20색)를 켜면 큰 은발이 색을 독차지해 남색 재킷이 검게 뭉개져서, 이미 단색인 이 모델은 팔레트 축소 없이 렌더.
+- 결과: `results/e11-codechibi-model-hires.png`, `e11-codechibi-walk-8dir.png`, `e11-codechibi-punch-4dir.png`.
+- 판정(자체): **기술 합격, 렌 닮음은 KayKit 개조(E8)보다 가까움** — 고글(이마 위)·노란 스카프·털 깃·남색 재킷+올리브 패치·크림 바지·노란 테 부츠가 모두 원화 요소. 한계: 게임 크기에서 뻗친 머리 끝이 둥근 덩어리로 보임, 얼굴 비중이 원화보다 작음, 도형이 단순해 '손그림 맛'은 없음. 조정은 숫자만 바꾸면 되므로 반복 수정이 쉬움.
