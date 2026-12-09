@@ -86,3 +86,23 @@
 | `forma` (절차 모델링) | 리눅스에선 별도 설치 필요(저장소엔 윈도 exe만) → 이번엔 못 씀 |
 | 정점색 | 선형값으로 해석 → sRGB 색을 미리 변환해야 의도한 색이 나옴 |
 - 결론: **"모델이 이미 있을 때 렌더·부착·검사"는 Blender 대신 충분.** 모델을 새로 만들거나 크게 고치는 일(머리 교체 등)은 Forma 설치 또는 Blender가 여전히 필요.
+
+## 4차 시험: Godot 안에서 바로 픽셀 렌더 (E9) — 준비만, 실행 못 함 (2026-12-09)
+목표: 미리 구운 스프라이트 시트 대신 Godot 4.6(GL Compatibility)이 직접 (a) 코드로 만든 부품을 3D 캐릭터에 붙이고 (b) 쿼터뷰·탑뷰 8방향 동작을 선명한 픽셀로 렌더할 수 있는지 시험.
+
+### 준비한 것 (`godot-trial/`, 게임 `game/`과 분리된 시험용 프로젝트)
+- `project.godot` — GL Compatibility, 3D MSAA 끔, 2D 기본 필터 nearest. 모델은 `models/wren.glb`(→ `../models/wren-kaykit-rogue-goggles.glb` 심볼릭 링크).
+- `scripts/wren_parts.gd` — 렌 부품을 기본 도형으로 생성해 BoneAttachment3D로 부착: 짧게 뻗친 머리(원뿔 13개, `head`), 베이지 털 깃(납작한 토러스, `chest`), 올리브 위장 조각(납작한 구, `chest`·양 `upperarm`). 위치는 모델의 휴지 자세 뼈·메시 AABB에서 계산(손으로 만든 메시 없음).
+- `shaders/toon3.gdshader` — unshaded 3단 툰 음영(빛 방향을 카메라 공간에 고정해 방향·프레임마다 같은 명암).
+- `shaders/outline_post.gdshader` — 원래 해상도에서 1 px 실루엣 외곽선(4방향 알파 검사).
+- `scripts/capture.gd` — SubViewport(기본 72×88) → 외곽선 SubViewport → 창에 nearest 정수 확대 미리보기. 직교 카메라 쿼터뷰 35°·탑뷰 70°, 모델 45°씩 8방향, `Walking_A`·`Unarmed_Melee_Attack_Punch_A` 8프레임씩 PNG 저장.
+- 실행 예정 명령: `godot --headless --import --path godot-trial` 후 `xvfb-run -a -s "-screen 0 1280x720x24" godot --rendering-driver opengl3 --path godot-trial -- --out=<dir>`.
+
+### 결과
+- Godot 4.6.3 공식 리눅스 빌드 내려받기·압축 풀기는 성공(스크래치 공간).
+- **실행 못 함**: 이 세션의 자동 권한 판정이 내려받은 Godot 실행 파일 실행(가져오기 단계부터)을 막음. 지시대로 우회하지 않음. 따라서 `results/e9-*.png`는 **없음**, 스크립트도 실제로 돌려 보지 않았으므로 오류가 있을 수 있음(미검증).
+- 판정: 기술·닮음 모두 **NOT_RUN**. 승인된 그림 아님, Gate 진행 없음.
+
+### 다음에 필요한 것
+- 사용자가 Godot 실행을 허락(권한 설정에 Godot 실행 허용 규칙 추가)하면 같은 스크립트로 바로 시험 가능. 또는 사용자 PC의 Godot 4.6에서 `godot-trial/`을 열어 위 명령을 실행해도 됨.
+- 게임 반영은 별도 DEV 승인 필요(이 시험은 증거용).

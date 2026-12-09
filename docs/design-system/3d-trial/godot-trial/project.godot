@@ -1,0 +1,17 @@
+; VOID CARAVAN 3D trial E9 (sandbox, not game/). Godot 4.6, GL Compatibility.
+config_version=5
+
+[application]
+config/name="E9 Godot pixel trial"
+run/main_scene="res://capture.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+anti_aliasing/quality/msaa_3d=0
