@@ -1,0 +1,7 @@
+# Trial patch applied to cobanov/pixelart-gaussiansplat src/viewer.js (scratch copy only):
+# ?yaw=<deg> fixes the orbit angle and zoom so the 8 directions can be captured exactly.
+-    const angle = t * (SCENE ? 0.17 : 0.25) + 0.6, dist = fit * zoom, elev = num("elev", world?.meta.elev ?? 0.22);
++    const fixed = params.has("yaw");
++    const angle = fixed ? THREE.MathUtils.degToRad(num("yaw", 0)) : t * (SCENE ? 0.17 : 0.25) + 0.6, dist = fit * (fixed ? 1 : zoom), elev = num("elev", world?.meta.elev ?? 0.22);
+-    camera.position.set(..., target.y + dist * (elev + 0.06 * Math.sin(t * 0.2)), ...);
++    camera.position.set(..., target.y + dist * (elev + (fixed ? 0 : 0.06 * Math.sin(t * 0.2))), ...);

@@ -86,3 +86,12 @@
 | `forma` (절차 모델링) | 리눅스에선 별도 설치 필요(저장소엔 윈도 exe만) → 이번엔 못 씀 |
 | 정점색 | 선형값으로 해석 → sRGB 색을 미리 변환해야 의도한 색이 나옴 |
 - 결론: **"모델이 이미 있을 때 렌더·부착·검사"는 Blender 대신 충분.** 모델을 새로 만들거나 크게 고치는 일(머리 교체 등)은 Forma 설치 또는 Blender가 여전히 필요.
+
+## 5차 검토: 사용자가 준 무료 오픈소스 3개 (2026-12-09)
+사용자: "유료인 것들은 쓰지 말자" → Pixel Engine·Meowa·PixelLab 등 유료 서비스 제외.
+
+| 저장소 | 정체 | 이 서버에서 | 판정 |
+|---|---|---|---|
+| [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) (MIT, three.js+Spark) | glTF/GLB(뼈대·동작 포함)를 '가우시안 스플랫'으로 바꿔 브라우저에서 **픽셀 아트로 렌더**: 2×2 표본 → 덮인 면적으로 픽셀 결정, 팔레트 '투표'(두 재질 평균색 없음), 외곽선은 자기 색의 어두운 단계 | **실행함(E10)** — 렌 KayKit 모델 변환(14.4만 점), 시점 고정용 `yaw` 패치(`render/splat-viewer-yaw.patch`), 헤드리스 Chromium 캡처(`render/splat_capture.cjs`) | **기술 합격(자체)**: `results/e10-splat-quarter-walk-8dir.png`·`e10-splat-top-walk-8dir.png`. 흐림 없음, 팔레트 일관, 얼굴·고글 읽힘, 탑뷰도 읽힘. 다만 모델이 같아 렌 닮음은 E8과 같은 한계. 웹(three.js)용이라 Godot 게임엔 시트로 구워 넣거나 같은 방식을 셰이더로 옮겨야 함 |
+| [lurkar/just-add-z](https://github.com/lurkar/just-add-z) (MIT, Claude Code 플러그인) | 그림 1장/3면도 → 3D(Pixal3D·TRELLIS.2 무료) → 뼈대(SkinTokens, Mixamo 이름) → 문장으로 동작 생성(Kimodo) → 동작 검사 → 이펙트 → GLB/FBX 내보내기 | **실행 불가**: Windows 10/11 전용 + 무료 엔진은 NVIDIA GPU(뼈대 16 GB 이상, 전체 약 86 GB). 이 서버는 리눅스·GPU 없음. GPU 없으면 유료 Tripo뿐 | **잠재력 최고(미검증)**: 원화→3D 단계가 지금 병목인데, 사용자 PC가 Windows + NVIDIA 16 GB 이상이면 무료로 해결 가능. 사용자 PC 사양 확인 필요 |
+| [gracelungu/cosprite](https://github.com/gracelungu/cosprite) (MIT, 로컬 웹 편집기) | 픽셀 편집기(레이어·프레임·어니언스킨·타임라인) + Claude Code가 옆에서 그리는 협업 도구, Godot 폴더 구조 지원, 2D 벡터 리그(뼈·IK) | 설치는 가능하나 화면(127.0.0.1)은 사용자 PC에서 열어야 의미 있음 | **보조 도구**: 내장 '참조 그림→스프라이트' 스킬은 축소·색 줄이기·손 정리로, 우리 pixel-roster 과정과 같은 원리(우리 쪽이 더 정교). 사용자가 직접 프레임을 보고 고치는 편집기로는 유용 |
