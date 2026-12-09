@@ -1,13 +1,5 @@
 # 작은 캐릭터의 얼굴과 장비를 설계하는 법
 
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
-
-
 [캐릭터 기본 제작 흐름](CHARACTER_PRODUCTION_FLOW.md) 02–03단계에서 쓴다. 작은 전신에서도 어느 쪽을 보고 어떤 표정을 짓는지, 머리에 무엇을 쓰고 있는지 읽히는 것이 목표다.
 
 ## 찍기 전에 결정할 세 가지

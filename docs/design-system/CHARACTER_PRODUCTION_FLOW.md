@@ -3,14 +3,6 @@
 ## 2026-12-03 최신 제작 검토
 [CHAR-VISUAL-QA-01](CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 적용. 원화 기준점/비례·포즈 분석→픽셀 직접 조형→시각 비교·수정→승인→코드 재현. V07도 Gate A 시각 불합격, 다음 새 Gate A. 반복 실패 시 방법을 바꾸고 검증 증거를 남긴다. 다음 Gate 자동 진입 금지.
 
-
-## 2026-12-03 현행 우선 기준
-[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md). RESEARCH_INTEGRATED. pixel-map-first, code-reproduced: 승인 native pixel map이 진실원본, 코드/JSON 정확 재현. Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 순서는 역사이며 현행 규범 우선. V04 SD 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. DEV 게이트 유지.
-
-
-## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 승인 및 DEV 게이트 유지.
-
 2026-12-02. 사용자 지시: “너무 생김새가 좀 다르잖아…? 차라리 sd화 시킨 시안을 뽑고 거기에 맞춰서 픽셀을 찍는게 더 나아?” → “이 제작 flow를 내 레포에 업데이트해서 캐릭터 디자인할 때 기본으로 설정해”.
 목표: 원화와 실제 게임용 스프라이트가 같은 인물/생명체로 읽히게 한다. 기존 [DS-05](DS-05.md), [DS v1.0](DESIGN_SYSTEM_V1_EXECUTION.md), [PIXEL-ART-01](PIXEL_BY_CODE.md), [ART-POLICY-01](../development/ART_ASSET_PIPELINE.md), [VISUAL-ARCHIVE-01](VISUAL_ARCHIVE_POLICY.md) 유지. 이 지침은 기본 제작 절차 승인이지 게임 전체 픽셀화·종족/해상도/외형·새 DEV 단계·실제 구현 승인 아님.
 
@@ -42,10 +34,8 @@
 [CHAR-01](starter/CHAR-01.md) 회화 원화 분위기 수용, 픽셀풍 참고 보드 긍정 피드백 및 원본 보존. 남주 네이티브 v1 (삭제됨) 32/48px 코드·PNG·시트·레이어·JSON 검증 PASS 및 보존. **사용자가 원화와 생김새 차이를 지적했으므로 시각 승인 보류, 정체성 개선 필요; 기존 v1은 역사적 연구 결과로 보존하며 최종 에셋으로 사용하지 않음.**
 다음: 남녀 SD 중립 캐릭터 시안 제작/원화 비교→사용자 방향 확인→남주 64/96px 정지 포즈 직접 픽셀 비교→수정/승인→여주/필요 방향/파츠/모션 확장. 실제 새 SD/64/96 이미지 제작 및 게임 검증은 이 문서 갱신에서 수행하지 않음. STEP03 잠금 및 현재 DEV 게이트 유지. 신규 시각 자료 없음.
 
-
 ## CHAR-01 진행 갱신
 [CHAR01-V04 남녀 SD 시안 v1](starter/CHAR-01-SD-v1.md) 제작·원본 Library 보존 완료, 외형 검토 대기. 다음 사용자 검토 후 64/96px 정지 포즈. 실제 픽셀/애니메이션/런타임 미제작. 이전 상태는 당시 기록.
-
 
 ## CHAR-01 진행 갱신 (2026-12-02)
 CHAR01-V04 사용자 SD 승인 → CHAR01-V05 남녀 64/96px 코드 기반 정지 포즈 (삭제됨) 제작·재생성/JSON 검증 및 원본 보존 완료. 외형/해상도 검토 대기. 다음 사용자 수용 후 필요한 방향/파츠/모션. 기존 단계 잠금 유지.

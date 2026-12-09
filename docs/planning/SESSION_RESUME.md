@@ -3,19 +3,7 @@
 ## D159 승인 — 세계 규칙·자연 적응 (2026-12-08)
 사용자 요청: 젤다(야생의 숨결·왕국의 눈물)처럼 주변 물체에 반응하며 세계에 자연스럽게 적응하는 오픈월드 설계. 제안 C(공통 세계 속성 6개 + 환경 단서 + 시작 항성계 학습 공간)와 질문 3개를 [결정 페이지](https://claude.ai/artifact/CCAeKut6Kp3eym41cKnDGW)로 제시, 사용자 "추천대로 진행해"로 전부 추천안 승인. 기록 [visuals/d159-world-rules](visuals/d159-world-rules/README.md), GDD D159 절. 기준선 D01–D159. 첫 구현: STEP 05 열·전기 규칙([STEP 05 §6](../development/steps/05-first-voyage.md)).
 
-## 캐릭터 디자인 최신 재개 (2026-12-03)
-[CHAR-VISUAL-QA-01](../design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md) 필수. V07 시각 불합격, V04 승인 유지. 기존 GDD/DS/DEV 게이트 유지.
-
-
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](../design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](../design-system/PIXEL_RESEARCH_SOURCES.md) · [QA](../design-system/CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 2026-12-03 캐릭터 디자인 필수 확인
-[CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)을 먼저 열고 연구 편입 상태·최신 피드백·세션 확인표를 기록한다. V04 SD 승인 유지, V06 사용자 “모든게 뭉개저서 기괴해”로 HUMAN_REJECTED (시각); 기술 PASS 별도. 이전 검토 대기는 당시 기록. V03/V05/V06 최종 에셋 사용/미승인 파츠·모션 확장 금지, 기존 시안 보존. 얼굴·고글 지침은 기존 등록, 심층 리서치 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 승인 및 DEV 게이트 유지.
-
 2026-12-01 · 현재 위치 STEP 13 완료 / IR-01–05 C 승인 / GDD v1.0 핵심 기준선 확정. 승인 여부는 결정 이력 표 기준.
-
 
 ## 2026-11-30 — CR-01 전투 방향 변경 (사용자 승인 C)
 사용자: "전투가 너무 꾸졌는데… 차라리 슬더스나 다키스트 던전 같은 느낌으로 갈까?" → 제안 A 단일 캐릭터 덱빌딩 / B 파티 RPG / C 파티 기반 턴제 덱빌딩 → "C로 가자".
@@ -161,9 +149,7 @@ v0.6 및 이후 액션 10회 기술 개선도 사용자 재미 평가 불합격.
 ## 새 채팅에 붙여 넣을 문장
 `VOID CARAVAN 기획 세션을 이어서 진행해. GitHub syjkim0125/harvest-deck main의 docs/planning/SESSION_RESUME.md부터 읽고 D01–D158 및 IR-01–05 승인 완료된 GDD v1.0 기준으로 해당 DEV 단계의 요청된 상세 기획부터 이어가. 개별 상세 미결은 자동 승인하지 마. 개발은 별도 순차 실행 계약의 현재 승인 단계만 진행하며 이 세션은 승인·예시·시각 자료·출처를 함께 갱신하고 검증해.`
 
-
 시각 자료 재점검: 감사 결과 (삭제됨). 이후 신규 웹 참고는 정확한 원본 페이지/이미지 URL 및 용도를 확보한 뒤 표시하고, 원본 미확보 검색 기록을 이미지 저장 완료로 보고하지 않는다.
-
 
 ## STEP 13 현재 재개 위치
 IR-01 C 승인(2026-12-01): 발견과 모험 중심 통합형. 발견 → 자유로운 문제 해결 → 동료·자원·능력 획득 → 자신만의 성장 → 새로운 발견. 전투·교역·연구·수집·함선 운영은 새로운 모험 가능성을 여는 수단이며 어느 한 활동이나 강제 귀환/전투를 모든 성장의 필수 관문으로 만들지 않는다. 기존 D01–D158 및 CR-01 유지; 개별 보상·콘텐츠·수치·UI·구현 순서의 추가 승인 아님.
@@ -172,7 +158,6 @@ IR-03 C 승인(2026-12-01): 승인 비전과 기능 방향 유지 + 공통 규�
 IR-04 C 승인(2026-12-01): 기존 STEP 01–11 순차 개발을 유지하고 각 단계에서 의도한 감정·선택·실제 결과·기술 품질·사용자 수용을 검증한다. 첫 플레이는 발견과 자율 선택 중심이며 첫 10분에 전투·동료 영입·착륙·귀환·모든 기능을 강제하지 않는다. FUNCTIONAL_PASS/FEEL_CANDIDATE/HUMAN_ACCEPTED를 구분하고 사용자 수용 불합격 시 해당 승인 단계 개선, 다음 단계 자동 진입 금지. 첫 10분 타이밍 및 구체 콘텐츠·수치·UI는 가설. D01–D158/CR-01/IR-01–03/DEV-POLICY-01 유지, DEV-010의 제한적 feature 구현 예외 및 공개 게이트 유지; 새로운 구현/배포 승인 아님.
 IR-05 C 승인(2026-12-01): D01–D158 및 IR-01–05를 VOID CARAVAN GDD v1.0 핵심 기획 기준선으로 확정한다. CR-01이 과거 실시간 전투 등 상충 규칙을 대체하며 비상충 승인·세계 상태·비전투 경로는 유지한다. 폐기된 기획과 역사/예시/연구 자료를 현재 구현 요구사항에서 분리한다. 상세 콘텐츠·수치·UI·아트·기술·출시 범위는 해당 순차 개발 단계에서 근거·시안·실제 플레이를 통해 별도 승인하고, 변경은 결정 이력에 명시한다. DEV-POLICY-01 및 최신 명시적 DEV 승인/잠금 유지. 전체 구현·배포·최종 사용자 수용 승인 아님.
 다음: [개발 인계](../development/GDD_V1_HANDOFF.md)와 최신 DEV 게이트에 따라 진행. 새 D번호/IR 자동 생성 없음. [통합 검토 상세](INTEGRATION_REVIEW.md). DEV-POLICY-01 유지.
-
 
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
 [통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](../design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

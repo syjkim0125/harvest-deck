@@ -2,14 +2,6 @@
 
 색·선·생활감은 [우주 배달원 전신 및 얼굴 원화](../ART_DIRECTION.md#courier-style)와 대조한다. 타이틀·로고의 구도와 인터랙션은 해당 화면의 승인 시안을 따른다.
 
-
-## 2026-12-03 현행 캐릭터 픽셀 기준
-[CHAR-PIXEL-02](NATIVE_PIXEL_CHARACTER_STANDARD.md) · [출처](PIXEL_RESEARCH_SOURCES.md) · [QA](CHARACTER_PIXEL_QA_TEMPLATE.md) 필수 열람. pixel-map-first, code-reproduced; Gate A–E 정지 승인→F 표정→G 키포즈→H 애니메이션→I 파츠→J 런타임. 아래 과거 code-first/파츠 우선 기록은 역사. V04 SD 승인 유지, V06 시각 불합격 보존. 다음 남주 한 명/한 방향/한 포즈 Gate A. 기존 DS/DEV 게이트 유지.
-
-
-## 캐릭터 작업 필수 확인 (2026-12-03)
-[CHAR-DESIGN-GATE-01](CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
-
 2026-12-02 · DESIGN_BASELINE_APPROVED · DS-01~09 승인 완료 (DS01/02 방향, DS03~09 C). 사용자 DS09 C 승인. 이 문서는 새 세션용 실행 기준선이며 [상세 승인 인덱스](DESIGN_SYSTEM.md), [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md), 정합성 감사 (삭제됨)를 함께 사용한다. 게임 구현/최종 에셋/수치/다음 단계/배포 승인과 다르다. 
 
 ## 0. 먼저 읽을 것 / 우선순위
@@ -55,7 +47,6 @@ UI는 표시 모델(read-only), 사용자 intent signal; 기존 권위 로직이
 
 ## 7. 다음 단계
 9/9 디자인 방향 승인 완료. [개발 인계](../development/DESIGN_SYSTEM_V1_HANDOFF.md) 및 최신 DEV 게이트에서 해당 승인 단계만 진행. 문서상 승인과 실제 제품 승인 분리. 새로운 DS나 D번호 자동 신설 없음. 디자인 시스템 변경은 사용자 승인, 관련 DS/토큰/원본/인덱스/회귀 증거 기록 후 버전 갱신.
-
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
 [필수 캐릭터 제작 Flow](CHARACTER_PRODUCTION_FLOW.md): 원화/정체성 → SD/게임용 단순화 시안 및 방향 승인 → 코드 기반 네이티브 정지 포즈(주인공 64/96px 비교 후보) 및 외형 확인 → 모델시트/파츠 → 필요한 애니메이션 → 기술/시각 QA 및 VISUAL-ARCHIVE-01 보존. 이미 승인된 동일 SD 재사용 가능. SD는 역할별 조절, 실제 픽셀은 직접 좌표/색 코드 또는 생성형 AI·자동 축소(DEV-027), 어느 쪽이든 같은 게이트와 사용자 승인. CHAR-01 32/48px v1 기술 PASS이나 생김새 차이 사용자 지적, 시각 승인 보류/연구 보존. 다음 SD→64/96 정지 포즈 비교부터. 새 시안/런타임/DEV 승인 아님.
