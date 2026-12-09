@@ -1,0 +1,100 @@
+{
+ "task_id": "WREN-WALK-S-V3",
+ "target": "c2 Wren, quarter S, walk contact, 1 frame (user-requested trial)",
+ "gate": "G",
+ "revision": "8e7f2f9cce38a022ae00165ae9e9d4a6ef257b21",
+ "read_files": [
+  "AGENTS.md",
+  "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+  "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+  "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+  "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+  "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+  "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+  "docs/design-system/DS-05.md",
+  "docs/design-system/DS-07.md",
+  "docs/design-system/PIXEL_BY_CODE.md",
+  "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+  "docs/development/SESSION_RESUME.md",
+  "docs/design-system/PIXEL_FACE_READABILITY.md",
+  "docs/design-system/companions/c2-wren/README.md",
+  "docs/design-system/companions/c2-wren/gemini-cleanup/README.md"
+ ],
+ "read_notes": "PIXEL_RESEARCH_SOURCES, DS-05, DS-07, CHARACTER_PRODUCTION_FLOW, SESSION_RESUME, VISUAL_ARCHIVE_POLICY: opening sections only (character-relevant). ART_ASSET_PIPELINE, VISUAL_ARCHIVE_INDEX (only Wren lines), planning resume, DEV contract: not read in full. Library-only research originals: not openable here.",
+ "approved_reference": {
+  "locator": "docs/design-system/companions/c2-wren/native/wren-g1-clean.png (NOT approved: user Gemini source cleanup, PENDING)",
+  "sha256": "aceb1b03b74c1b575f582ac2a237fb9f351fb6d0d9516bd814510618bd78380f"
+ },
+ "target_record": "docs/design-system/companions/c2-wren/walk-trial/README.md",
+ "intent": "Test whether one walk key frame can be hand-made on-model, using the E9 3D render only as a pose guide.",
+ "latest_feedback": "User on E9: '전혀 원화캐릭터처럼 보이질 않네...?' then '응 한 프레임만 그려봐'.",
+ "method": "ASCII letter map, hand edits on top of g1-clean (body down 1, near leg/boot moved, far heel lifted, arms swapped); render_b.py reproduces 1:1.",
+ "change_hypothesis": "Previous hand maps failed on face/mass from scratch (A-V1..V9, B-V1/V2). Keeping an on-model base and only re-posing limbs avoids redrawing the face.",
+ "rules": [
+  "M06",
+  "M07",
+  "M08",
+  "M12",
+  "M13",
+  "M15",
+  "S08",
+  "S10"
+ ],
+ "prior_approvals": {},
+ "dev_authorization": "",
+ "artifact_sha256": "4bdf97f843226642285bd1043df03b8d0a7869c32c06080f5cfe146a4a6245d2",
+ "evidence": {
+  "board": {
+   "locator": "docs/design-system/companions/c2-wren/boards/walk-s-v3.png",
+   "sha256": "039b6487646ee83bc0d990f650e53029f63f09d7c89a23d4c50a47b1c8a06111"
+  },
+  "history": {
+   "locator": "docs/design-system/companions/c2-wren/boards/walk-s-history.png",
+   "sha256": "0e59aff1d690693b7f436b79122447756e69340eb97fa3022bcefa460d3a0571"
+  },
+  "native": {
+   "locator": "docs/design-system/companions/c2-wren/native/wren-walk-s-v3.png",
+   "sha256": "4bdf97f843226642285bd1043df03b8d0a7869c32c06080f5cfe146a4a6245d2"
+  },
+  "map": {
+   "locator": "docs/design-system/companions/c2-wren/walk-trial/wren-walk-s-v3.txt",
+   "sha256": "5d126f9e04f324db399fb6a093decb72f2057621a0a597ee712a97f191620b17"
+  }
+ },
+ "checks": {
+  "key_pose_readability": {
+   "status": "PASS",
+   "observation": "SELF: at 1x/2x the near leg forward and far heel lifted read as a step (contact). Arm swing is weak (right hand only 2px lower).",
+   "evidence": [
+    "board",
+    "native"
+   ]
+  },
+  "weight_contact_pivot": {
+   "status": "NOT_RUN",
+   "observation": "Only one frame; no cycle, ground line or pivot overlay across frames.",
+   "evidence": [
+    "board",
+    "native"
+   ]
+  },
+  "on_model": {
+   "status": "PASS",
+   "observation": "SELF: head, goggles, scarf, jacket, backpack are the g1 pixels unchanged, so on-model to g1 by construction; legs keep g1 boot shapes/colours.",
+   "evidence": [
+    "board",
+    "native"
+   ]
+  }
+ },
+ "reviewer": "Claude (same session)",
+ "review_mode": "SELF",
+ "review_summary": "SELF: board walk-s-v3.png. near (viewer-left) leg 3px lower & 1px forward, far heel lifted; reads as a stride at 1x/2x. Upper body is g1 unchanged except right hand down 2, left hand hidden; arm swing weak.",
+ "technical_status": "PASS",
+ "user_approval": {
+  "status": "PENDING",
+  "reference": "",
+  "quote": "",
+  "artifact_sha256": ""
+ }
+}
