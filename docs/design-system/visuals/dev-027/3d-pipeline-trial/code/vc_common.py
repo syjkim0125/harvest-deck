@@ -150,3 +150,22 @@ def post_dir(D, names, cuts=(0.42, 0.80), lineless=("eye", "lens", "glow", "jet"
         ys = np.where(alpha.any(1))[0]; xs = np.where(alpha.any(0))[0]
         stats.append((n, int(ys.max() - ys.min() + 1) if len(ys) else 0, int(xs.max() - xs.min() + 1) if len(xs) else 0))
     return stats
+
+
+def export_glb(path, objs):
+    """Same model for other renderers (e.g. PixelSprite FX): palette base colours as plain Principled materials
+    (the pixel passes above use unlit emission), skinned parts + armature action, GLB."""
+    import bpy
+    for m in bpy.data.materials:
+        if not m.name.startswith("mat_"): continue
+        key = m.name[4:]; t = m.node_tree; t.nodes.clear()
+        b = t.nodes.new("ShaderNodeBsdfPrincipled"); o = t.nodes.new("ShaderNodeOutputMaterial")
+        b.inputs["Base Color"].default_value = [lin(c / 255) for c in base_rgb(key)] + [1.0]
+        b.inputs["Roughness"].default_value = 1.0
+        if "Specular IOR Level" in b.inputs: b.inputs["Specular IOR Level"].default_value = 0.0
+        t.links.new(b.outputs[0], o.inputs["Surface"])
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in objs: o.select_set(True)
+    bpy.ops.export_scene.gltf(filepath=path, export_format="GLB", use_selection=True, export_animations=True,
+                              export_apply=False, export_yup=True)
+    print("EXPORTED", path)

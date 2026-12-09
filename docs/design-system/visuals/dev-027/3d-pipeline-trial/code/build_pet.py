@@ -118,6 +118,10 @@ for i, b in enumerate(tb):
     G.ellipsoid("tail_%d" % i, "fur", (hd(b) + tl(b)) / 2 + V((0, -0.01 * i, 0.05 + 0.055 * i)), (r, r * 1.1, r * 1.1), bone=b, **A, seg=(10, 7))
 G.ellipsoid("tailtip", "cream", hd("tail_tip") + V((0, -0.04, 0.26)), (0.07, 0.07, 0.07), bone="tail_4", **A, seg=(8, 6))
 
+if os.environ.get("VC_EXPORT"):
+    bpy.context.scene.frame_start, bpy.context.scene.frame_end = f0, f1
+    C.export_glb(os.environ["VC_EXPORT"], [arm] + G.PARTS); sys.exit(0)
+
 # ---- render ----
 sc, cam, R = C.blender_setup(W, H, PIV)
 idm = C.id_material(); ids = C.tag_parts(G.PARTS)

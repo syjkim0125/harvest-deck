@@ -232,6 +232,10 @@ def apply_cheat(d):
     Rw = Matrix.Rotation(math.radians(FACE_CHEAT * CHEAT[d]), 3, "Z")   # armature space (object only turns about Z)
     pb.rotation_quaternion = (Mr.inverted() @ Rw @ Mr).to_quaternion(); bpy.context.view_layer.update()
 
+if os.environ.get("VC_EXPORT"):
+    bpy.context.scene.frame_start, bpy.context.scene.frame_end = f0, f1
+    C.export_glb(os.environ["VC_EXPORT"], [arm] + G.PARTS); sys.exit(0)
+
 # ---- render ----
 sc, cam, R = C.blender_setup(W, H, PIV)
 idm = C.id_material(); ids = C.tag_parts(G.PARTS)

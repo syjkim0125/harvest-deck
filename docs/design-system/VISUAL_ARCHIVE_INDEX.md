@@ -21,7 +21,7 @@
 | 배경 방향 (미결) | [시안 4: 참고 1–4를 화면 자체로 (선장 등록 1·2, 첫 동료 3·4) + refs_as_screens.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 자동 축소 미리보기. 2026-12-08 DEV-023으로 게임 반영 |
 | DEV-023 게임 화면 (임시 아트) | [참고 1–4 화면용 그림 + 마스크](../../game/art/ref-screens/) · [준비 도구](../../game/tools/prepare_ref_screens.py) · [칸 비율](../../game/src/ui/ref_screen_spec.gd) | GitHub (사용자 제공 그림, PIXEL-ART-01·CHAR 게이트 예외) | REPO_VERIFIED, 도구 재실행으로 재생성 | 게임 사용 중(임시), 인물은 캐릭터 승인 아님 |
 | DEV-026 점원 머리 넘기기 (임시 아트) | [키포즈 정지 3장 v6 + 실패 시안 v1–v5 + paint_v1–v6.py + review.json](visuals/dev-026/hair-tuck/README.md) | GitHub | REPO_VERIFIED, paint_v6.py 재생성 동일 확인 | v6 사용자 승인 2026-12-08 "그대로 승인", v1–v5 보존 (Gate A–F 없음, 참고 그림 예외) |
-| DEV-027 3D→픽셀 실험 (캐릭터·펫·함선) | [시트·GIF·장면·반복 과정·코드·CC0 모캡 클립 + review.json](visuals/dev-027/3d-pipeline-trial/README.md) | GitHub | REPO_VERIFIED, 레포 코드 재렌더 픽셀 동일 18/18 | 실험, Gate A 시각 FAIL/NOT_RUN, 사용자 판정 대기. v2(머리 1.15배·대각선 얼굴 35도 보정) 추가, v1 보존. 사용자 제공 라인업·장면 참고 그림은 권리 미확인으로 미보관(해시만 README) |
+| DEV-027 3D→픽셀 실험 (캐릭터·펫·함선) | [시트·GIF·장면·반복 과정·코드·CC0 모캡 클립 + review.json](visuals/dev-027/3d-pipeline-trial/README.md) | GitHub | REPO_VERIFIED, 레포 코드 재렌더 픽셀 동일 18/18 | 실험, Gate A 시각 FAIL/NOT_RUN, 사용자 판정 대기. v2(머리 1.15배·대각선 얼굴 35도 보정) 추가, v1 보존. PixelSprite FX 비교(같은 GLB, 사이트 출력·비교판·실행 스크립트, 출력 약관 미확인) 추가. 사용자 제공 라인업·장면 참고 그림은 권리 미확인으로 미보관(해시만 README) |
 
 ## 우주 배달원 원화 · 2026-12-03
 

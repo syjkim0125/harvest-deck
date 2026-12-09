@@ -69,6 +69,10 @@ for s in (1, -1):
     o = G.ellipsoid("jet_%d" % s, "jet", Vector((0, 0, 0)), (0.2, 0.12, 0.16), seg=(8, 6))
     o.location = (ex, ey + 0.47, 0.82); parent(o); jets.append(o)
 
+if os.environ.get("VC_EXPORT"):
+    bpy.context.scene.frame_start, bpy.context.scene.frame_end = 0, 0
+    C.export_glb(os.environ["VC_EXPORT"], [root] + G.PARTS); sys.exit(0)
+
 sc, cam, R = C.blender_setup(W, H, PIV)
 idm = C.id_material(); ids = C.tag_parts(G.PARTS)
 os.makedirs(OUT, exist_ok=True)
