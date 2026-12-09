@@ -1,0 +1,66 @@
+{
+  "task_id": "DEV027-3D-TRIAL-01",
+  "target": "실험: 3D 로우폴리 + Mesh2Motion CC0 모캡 → 고정 그리드 픽셀 스프라이트 (캐릭터 걷기/달리기, 펫 걷기/달리기, 함선) — 캐릭터 게이트 후보 아님",
+  "gate": "A",
+  "revision": "d618d545aea3e00d5920408d7d71b95f4483bab7",
+  "read_files": [
+    "AGENTS.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/development/steps/04-ship-selection.md",
+    "docs/design-system/pixel-by-code/pet_64.png",
+    "game/art/courier.svg"
+  ],
+  "approved_reference": {
+    "locator": "승인 원본 아님. 사용자 제공 참고 그림 6인 라인업 (2026-12-09 대화 첨부 IMG_6736.png, 2720x1530, 저장소 미보관: 출처·권리 미확인, 공개 저장소). 이 중 3번(검은 삐친 머리·황동 고글·빨간 스카프·검은 재킷·크림 바지)을 실험 대상으로 사용",
+    "sha256": "95a50f180fa2687493b99e664a9072891facc81c61e266559ba636e1dae561c2"
+  },
+  "target_record": "docs/design-system/visuals/dev-027/3d-pipeline-trial/README.md",
+  "intent": "도깨비트 3D→픽셀 엔진을 써서 참고 화면 크기(640x360에서 키 약 45px) 캐릭터의 걷기·달리기, 펫 걷기·달리기, 함선을 같은 픽셀 크기(PPM 40, SS 4)로 시험",
+  "latest_feedback": "2026-12-09 사용자 \"여기 캐릭터들로 해... 저 캡틴 이미지는 너무 뭉개졌어\" (6인 라인업 첨부). 앞선 목표: \"도깨비트에서 쓴거 한 번 써서 이 정도의 크기 캐릭터로 한 번 시험해보자. 걷기와 달리기 모션으로 부탁해. 그리고 펫이랑 함선도 이렇게 3개 실험해보자 ... 픽셀 크기 들쑥날쑥하지 않게 잘 고정해서 작업해\"",
+  "method": "Blender 5.3.1(pip bpy) Cycles 1샘플 무광 렌더 4패스(색/부위 ID/깊이/조명), 직교 카메라 고도 20도 고정, 대상만 45도씩 회전(조명은 화면 고정). 리그·동작은 Mesh2Motion CC0 human/fox 스켈레톤과 walk/jog/walk/run 클립(포즈 직접 작성 없음, 뼈 길이만 SD 비율로 단축, 척추·목·머리 회전 0.5배 필터). 모양은 코드로 만든 강체 로우폴리 부품. 후처리는 도깨비트 엔진 post.py(4x4 블록 다수결 → 1x, 재질 램프 3단 명암, 1px 외곽선). 방법 표기: 3D 렌더 자동 축소(DEV-027), 수작업 픽셀 아님(M12)",
+  "change_hypothesis": "모캡이 동작을, 고정 PPM·고정 카메라·블록 다수결이 픽셀 크기를 책임지면, 손으로 포즈를 만들다 실패한 도깨비트 1차 방식의 문제(포즈 수치 작성)를 피하면서 8방향 걷기/달리기를 같은 픽셀 크기로 얻을 수 있다",
+  "rules": ["M01", "M06", "M08", "M09", "M10", "M11", "M12", "M13", "M15", "S08", "O01"],
+  "prior_approvals": {},
+  "dev_authorization": "",
+  "artifact_sha256": "8aa2a3ea14f189a35dd2460ae1ebea5d6b86734ddd47ec47e447c5a5d8fbd319",
+  "evidence": {
+    "walk_sheet": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/character/walk_sheet_1x.png", "sha256": "8aa2a3ea14f189a35dd2460ae1ebea5d6b86734ddd47ec47e447c5a5d8fbd319"},
+    "jog_sheet": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/character/jog_sheet_1x.png", "sha256": "d61e19817a19db1e4a82f5109e5036a1c6c6487dfa6fecf83866080fac9a70bb"},
+    "char_board": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/character/walk_jog_8dir_2x.png", "sha256": "38aec108a33a54a11e6e310d714b789b3963bbee02c61b302b1363c4502e29c9"},
+    "face_iter": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/iterations/i5_face_eyes_sidehair_7x.png", "sha256": "479f0a2980683762db55211467f0011cbb6dc2ce37398f7cbe36f322b441d1f8"},
+    "prop_iter": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/iterations/i2_front_walk_proportion_6x.png", "sha256": "819d6c6ebfc9028e2b9cadb474a2ffe421ad68b0443e41e386f67e24784f09f3"},
+    "run_damp": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/iterations/run_damped_vs_undamped_and_walk_4x.png", "sha256": "5382e24e8662e2c2aaf8dbe16b28a9496bfac230dfbf9a52defc596044bc575f"},
+    "scene_1x": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/scene/scene_1x.png", "sha256": "241202f9e12b714ebe0a27cf85eb24cdcd70d958c9d00b0c859d25252534eae2"},
+    "pet_sheet": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/pet/petwalk_sheet_1x.png", "sha256": "47da900c4251058c2d89b1c28d84e5ebf749aa9377d90c4614232ff283071b97"},
+    "ship_sheet": {"locator": "docs/design-system/visuals/dev-027/3d-pipeline-trial/ship/ship_sheet_1x.png", "sha256": "68b2472f64e92cbde40d47940f6bcec8bcecbff67db8df0faf79289484383963"}
+  },
+  "checks": {
+    "landmarks": {"status": "NOT_RUN", "observation": "참고 그림 위 두상·어깨·골반·무릎·접지점 기준점 오버레이 보드를 만들지 않았다. 참고 3번 옆에 같은 높이로 놓고 눈으로만 비교.", "evidence": ["face_iter"]},
+    "proportion": {"status": "FAIL", "observation": "1x 전체 키는 41-48px로 참고(약 45px)와 맞음. 그러나 머리 폭 약 15px로 참고 17-18px보다 작고, 다리가 상대적으로 길며 몸통·팔이 가늘다. 참고의 큰 머리·짧고 굵은 하체 SD 비율에 못 미침.", "evidence": ["face_iter", "prop_iter", "scene_1x"]},
+    "direction_weight": {"status": "FAIL", "observation": "S/E/W/N은 방향이 읽힘. SE/SW 3/4에서는 머리가 기하학적으로 45도 돌아 얼굴이 측면으로 밀리고 눈이 1-2px만 보여 참고 그림식 '얼굴은 정면 쪽으로 치트한 3/4'이 안 됨. 달리기는 모캡 상체 숙임을 0.5배로 줄여야 큰 머리가 땅을 보지 않았다.", "evidence": ["char_board", "run_damp"]},
+    "contour_rhythm": {"status": "NOT_RUN", "observation": "확대 외곽선 계단 분석은 하지 않음. 보기에는 1px 외곽선이 연속이고 머리카락 뾰족 부분에서 1px 돌출이 생김.", "evidence": ["char_board"]},
+    "identity_silhouette": {"status": "FAIL", "observation": "검은 삐친 머리, 황동 고글, 빨간 스카프, 검은 재킷, 크림 바지·주황 무릎대, 배낭은 읽힘. 참고의 촘촘한 의상 디테일(어깨 엠블럼, 벨트 장비, 장갑, 다층 옷 주름)과 명암 군집은 없음: 부품 몇 개짜리 장난감처럼 단순함.", "evidence": ["face_iter", "char_board"]},
+    "native_comparison": {"status": "FAIL", "observation": "같은 640x360 1x 화면에서 크기와 픽셀 단위는 참고 캐릭터와 같음(장면 비교는 세션에서만 표시, 참고 그림은 미보관). 마감 밀도는 참고보다 확연히 낮음.", "evidence": ["scene_1x", "walk_sheet", "jog_sheet"]}
+  },
+  "reviewer": "Claude (제작자 본인)",
+  "review_mode": "SELF",
+  "review_summary": "파이프라인 실험으로서: 고정 그리드(스프라이트 272장 전부 알파 0/255, 107색 팔레트 밖 색 0), 코드 재실행 시 픽셀 동일(18/18), 캐릭터·펫·함선이 같은 픽셀 크기로 한 장면에 놓임, 8방향 걷기/달리기가 사람 손 포즈 없이 나옴. 캐릭터 디자인 후보로서: 비율·3/4 얼굴·의상 밀도가 참고 3번에 못 미쳐 Gate A 시각 체크 FAIL/NOT_RUN. 게이트 진행 없음.",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}
