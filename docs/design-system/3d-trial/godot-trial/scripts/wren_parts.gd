@@ -2,7 +2,7 @@
 # placed from the model's own rest-pose bones/AABBs, then attached with BoneAttachment3D.
 extends RefCounted
 
-const HAIR := Color(0.86, 0.87, 0.90)
+const HAIR := Color(0.88, 0.89, 0.93)
 const FUR := Color(0.86, 0.76, 0.58)
 const OLIVE := Color(0.46, 0.47, 0.26)
 
@@ -61,35 +61,37 @@ static func build(model: Node3D, opts: Dictionary) -> String:
 	if opts.get("hair", true):
 		var mat := _toon(HAIR)
 		# crown tufts: (azimuth deg around Y, 0=front +Z; polar deg from up; radius; height)
+		# short messy tufts (azimuth deg, 0=front +Z; polar deg from up; radius; length).
+		# Small and swept back/out so they read as strands, not spikes.
 		var tufts := [
-			[0, 20, 0.15, 0.36], [60, 28, 0.14, 0.34], [-60, 28, 0.14, 0.34],
-			[120, 35, 0.15, 0.36], [-120, 35, 0.15, 0.36], [180, 40, 0.16, 0.36],
-			[90, 55, 0.13, 0.30], [-90, 55, 0.13, 0.30], [150, 65, 0.13, 0.28], [-150, 65, 0.13, 0.28],
-			# front fringe pointing forward-down, below the goggles
-			[0, 72, 0.11, 0.26], [28, 74, 0.10, 0.24], [-28, 74, 0.10, 0.24],
+			[0, 28, 0.10, 0.26], [140, 40, 0.10, 0.26], [-140, 40, 0.10, 0.26], [180, 55, 0.10, 0.26],
+			[90, 70, 0.10, 0.26], [-90, 70, 0.10, 0.26], [120, 82, 0.09, 0.24], [-120, 82, 0.09, 0.24],
+			[55, 62, 0.09, 0.22], [-55, 62, 0.09, 0.22],
+			# fringe: forward-down over the forehead
+			[0, 76, 0.08, 0.18], [24, 78, 0.08, 0.17], [-24, 78, 0.08, 0.17],
 		]
 		var i := 0
 		for t in tufts:
 			var az := deg_to_rad(t[0]); var po := deg_to_rad(t[1])
 			var n := Vector3(sin(po) * sin(az), cos(po), sin(po) * cos(az))
 			var surf := c + Vector3(n.x * e.x, n.y * e.y, n.z * e.z) * 0.92
-			var dir := (n + Vector3(0, 0.35 if t[1] < 70 else -0.6, 0)).normalized()
+			var dir := (n + Vector3(0, -0.15 if t[1] < 70 else -0.7, 0)).normalized()
 			var cone := _cone(t[2], t[3], mat, "tuft%d" % i)
-			_attach(skel, "head", cone, Transform3D(_basis_y_to(dir), surf + dir * t[3] * 0.35))
+			_attach(skel, "head", cone, Transform3D(_basis_y_to(dir), surf + dir * t[3] * 0.32))
 			i += 1
 	if opts.get("collar", true):
 		var hd := skel.get_bone_global_rest(skel.find_bone("head")).origin
 		var tm := TorusMesh.new()
 		var half_w := body_box.size.x * 0.5
-		tm.inner_radius = half_w * 0.42
-		tm.outer_radius = half_w * 0.92
+		tm.inner_radius = half_w * 0.60
+		tm.outer_radius = half_w * 1.15
 		tm.rings = 12
 		tm.ring_segments = 6
 		var mi := MeshInstance3D.new()
 		mi.mesh = tm
 		mi.material_override = _toon(FUR)
 		mi.name = "fur_collar"
-		var xf := Transform3D(Basis.from_scale(Vector3(1.0, 0.75, 0.9)), Vector3(0, hd.y + 0.02, body_box.get_center().z))
+		var xf := Transform3D(Basis.from_scale(Vector3(1.0, 0.9, 0.95)), Vector3(0, hd.y - 0.07, body_box.get_center().z - 0.06))
 		_attach(skel, "chest", mi, xf)
 		log += "collar r=%.3f..%.3f at y=%.3f\n" % [tm.inner_radius, tm.outer_radius, hd.y]
 	if opts.get("camo", true):

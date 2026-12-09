@@ -1,8 +1,8 @@
 # E9 capture: renders Wren in-engine at low internal resolution (SubViewport), 3-band toon,
 # 1px outline post pass, nearest-only, orthographic camera; rotates 8 directions and saves frames.
 # Usage (user args after --):
-#   --out=<abs dir> --w=72 --h=88 --views=quarter:35,top:70 --clips=Walking_A,Unarmed_Melee_Attack_Punch_A
-#   --frames=8 --parts=hair,collar,camo|none --ortho=2.9 --look_y=1.05 --preview=3 --probe
+#   --out=<abs dir> --w=80 --h=96 --views=quarter:35,top:70 --clips=Walking_A,Unarmed_Melee_Attack_Punch_A
+#   --frames=8 --parts=hair,collar,camo|none --ortho=3.164 --look_y=1.15 --preview=3 --probe
 extends Node
 
 const PartsLib := preload("res://scripts/wren_parts.gd")
@@ -20,7 +20,7 @@ func _ready() -> void:
 		A[kv[0]] = kv[1] if kv.size() > 1 else "1"
 	var out := _arg("out", "/tmp/e9")
 	DirAccess.make_dir_recursive_absolute(out)
-	var w := int(_arg("w", "72")); var h := int(_arg("h", "88"))
+	var w := int(_arg("w", "80")); var h := int(_arg("h", "96"))
 
 	# --- pass 1: 3D at native pixel resolution
 	var vp3 := SubViewport.new()
@@ -37,13 +37,14 @@ func _ready() -> void:
 	var model: Node3D = load("res://models/wren.glb").instantiate()
 	pivot.add_child(model)
 	_apply_toon(model)
+	print(_fix_goggles(model))
 	var parts := _arg("parts", "hair,collar,camo")
 	if parts != "none":
 		var opts := {"hair": "hair" in parts, "collar": "collar" in parts, "camo": "camo" in parts}
 		print(PartsLib.build(model, opts))
 	var cam := Camera3D.new()
 	cam.projection = Camera3D.PROJECTION_ORTHOGONAL
-	cam.size = float(_arg("ortho", "2.9"))
+	cam.size = float(_arg("ortho", "3.164"))
 	cam.keep_aspect = Camera3D.KEEP_HEIGHT
 	cam.near = 0.05; cam.far = 50.0
 	vp3.add_child(cam)
@@ -77,7 +78,7 @@ func _ready() -> void:
 	add_child(show)
 
 	var ap: AnimationPlayer = model.find_children("*", "AnimationPlayer", true, false)[0]
-	var look_y := float(_arg("look_y", "1.05"))
+	var look_y := float(_arg("look_y", "1.15"))
 	var frames := int(_arg("frames", "8"))
 	var clips := _arg("clips", "Walking_A,Unarmed_Melee_Attack_Punch_A").split(",")
 	var views := _arg("views", "quarter:35,top:70").split(",")
@@ -111,11 +112,31 @@ func _ready() -> void:
 	print("E9 done -> ", out)
 	get_tree().quit()
 
+# The goggles were assembled by FormFrame as a *skinned* mesh; Godot's importer binds it so it
+# renders at the feet. Re-parent an unskinned copy under the existing `head` BoneAttachment3D.
+func _fix_goggles(model: Node) -> String:
+	for mi in model.find_children("Goggles_geometry_0", "MeshInstance3D", true, false):
+		var holder: Node3D = model.find_child("Goggles", true, false)
+		var g := MeshInstance3D.new()
+		g.name = "GogglesFixed"
+		g.mesh = mi.mesh
+		var m := ShaderMaterial.new()
+		m.shader = load("res://shaders/toon3.gdshader")
+		m.set_shader_parameter("use_vcol", true)
+		g.material_override = m
+		holder.add_child(g)
+		# pushed up onto the forehead (concept), tilted back
+		holder.position += Vector3(0, float(_arg("gog_up", "0.0")), float(_arg("gog_back", "-0.06")))
+		holder.rotate_x(-deg_to_rad(float(_arg("gog_tilt", "12"))))
+		mi.visible = false
+		return "goggles: mesh aabb=%s holder=%s" % [mi.mesh.get_aabb(), holder.transform.origin]
+	return "goggles: not found"
+
 func _apply_toon(root: Node) -> void:
 	var sh: Shader = load("res://shaders/toon3.gdshader")
 	for mi in root.find_children("*", "MeshInstance3D", true, false):
 		for s in mi.mesh.get_surface_count():
-			var src := mi.get_active_material(s)
+			var src: Material = mi.get_active_material(s)
 			var m := ShaderMaterial.new()
 			m.shader = sh
 			if src is BaseMaterial3D:
