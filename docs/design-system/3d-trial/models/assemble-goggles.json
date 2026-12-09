@@ -1,0 +1,1 @@
+{"op":"assemble","model":"/tmp/claude-0/s/977271333194/scratchpad/kk/wren-rogue2.glb","output":"/tmp/claude-0/s/977271333194/scratchpad/kk/wren-goggles.glb","attach":[{"model":"/tmp/claude-0/s/977271333194/scratchpad/kk/goggles.glb","name":"Goggles","parent_bone":"head","offset":[0,0.84,0],"mode":"rigid"}]}
