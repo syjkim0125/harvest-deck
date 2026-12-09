@@ -35,4 +35,4 @@ REF-39~46은 신규 검색에서 실제 이미지가 표시되고 URL이 반환�
 
 
 
-2026-12-01 정합성: P1/P2/P3는 검증 영역 명칭이며 실제 개발은 DEV-POLICY-01 STEP01–11과 명시적 승인 범위만. CR-01 전투는 STEP09 이후. 귀환/전투 강제 없음. [감사](AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md) · [추가 연구](BOBTHIEF_GAMEDEV_RESEARCH.md).
+2026-12-01 정합성: P1/P2/P3는 검증 영역 명칭이며 실제 개발은 DEV-POLICY-01 STEP01–11과 명시적 승인 범위만. CR-01 전투는 STEP09 이후. 귀환/전투 강제 없음. 감사 (삭제됨) · [추가 연구](BOBTHIEF_GAMEDEV_RESEARCH.md).

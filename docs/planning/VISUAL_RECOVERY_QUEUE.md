@@ -2,7 +2,7 @@
 
 > 승인 158건 / 미결 없음. 생성 기준: [manifest](reference-images/manifest.json) + [결정 이력](DECISION_HISTORY.md). 기준 수정 후 재생성. 원본·설명 도식·검색 기록 구분.
 
-[재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · [분류 감사](AUDIT_20261130_REFERENCE_INVENTORY.md).
+[재검색 후보 갤러리](RECOVERY_CANDIDATE_GALLERY.md) · 분류 감사 (삭제됨).
 
 **연결 완료 ≠ 이미지 확보.** 정확한 채팅 원본/URL 미확보 429건. D01–D18 전체 목록 미복구. D31 사용자 캡처 저장 및 채팅 직접 캡처 성공 미확인. 외부 원격 이미지 파일/권리/렌더링 미검증. 비공개 사용자 제공 원본 1건은 [갤러리](REFERENCE_GALLERY.md)에서 별도 관리하며 개별 표시 이미지 원본 복구로 계산하지 않는다.
 

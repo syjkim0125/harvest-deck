@@ -3,7 +3,7 @@
 # VOID CARAVAN — New Game Design & Art Video Discovery Log
 
 > **Independent hourly-review research cache** · established 2026-11-25.  
-> [Verified creator-provided videos U-001–U-006](VIDEO_RESEARCH_INBOX.md) · [Game design theory and acceptance tests](GAME_DESIGN_THEORY.md) · [Vision gap review](SF_VISION_GAP_REVIEW.md) · [Gameplay references](REFERENCE_ROUTER.md) · [Art references](DESIGN_REFERENCE_ROUTER.md).
+> [Verified creator-provided videos U-001–U-006](VIDEO_RESEARCH_INBOX.md) · [Game design theory and acceptance tests](GAME_DESIGN_THEORY.md) · Vision gap review (삭제됨) · [Gameplay references](REFERENCE_ROUTER.md) · [Art references](DESIGN_REFERENCE_ROUTER.md).
 >
 > **Historical goal:** proactive discovery of design/art lessons through vidIQ. Current planning uses approved decisions only; automatic research/design/development loops remain stopped. Search results are not an instruction to blindly increase features. Verified videos are references, not reusable audiovisual assets.
 

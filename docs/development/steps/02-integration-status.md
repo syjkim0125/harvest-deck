@@ -1,2 +1,0 @@
-# Title + opening integration candidate
-Based on main cf0317438e6b26a33c8008657cb3ed3d16bfb8a6, title d92848dd57a29a98e9661aece05580063e37a005, opening 71067a888f1b15c94ce1c39a77e4e2408642d759. Prior title CI timed out awaiting HQ ready; opening CI failed on missing artwork 404. Overlapping code/workflow integrated without resetting main. Added HQ diagnostic state and browser decoder fallback; timeout root cause remains to be confirmed in CI. Six exact WebP plates still required; no release gate bypass. Existing saves protected.

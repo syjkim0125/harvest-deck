@@ -39,7 +39,7 @@
 
 
 ## 2026-12-02 시각 자료 추가 회수 감사
-[회수·전수 목록 감사](design-system/VISUAL_RECOVERY_AUDIT_20261202.md): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
+회수·전수 목록 감사 (삭제됨): GDD SVG 160/160 경로 확인, 기존 DS 보드 5·타이틀/로고 7 확인, 이전 오프닝 미리보기 HTML 내장 WebP 6개 및 자체 콘셉트/초기 목업 3개 실제 Library 추가 보존. 외부 URL 직접 시도 8건 실패, D 검색 문구 429건은 원본 미확보 기록 유지. 전체 과거 이미지 전수 회수 완료 아님. 기존 예시/역사/승인 상태, 게임 코드/배포 및 DS07 미결 유지.
 
 [DS-08](design-system/DS-08.md) C 승인 방향, [시각 자료](design-system/VISUAL_ARCHIVE_INDEX.md). D92–95/D118 및 BOB-21, WCAG/Godot 참고, 실제 구현 미승인.
 
@@ -47,7 +47,7 @@
 
 
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
+[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
 
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)

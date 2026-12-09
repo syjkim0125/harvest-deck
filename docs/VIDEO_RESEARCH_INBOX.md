@@ -4,7 +4,7 @@
 
 > **Last audit: 2026-11-25 KST.** The original six user-supplied YouTube videos are now resolved via **vidIQ**. **All six original Korean/English caption tracks actually retrieved** (timed transcripts); **all six visually analyzed** via timestamped vidIQ walkthroughs. Every video now has both original-caption and automated scene-analysis evidence; **gameplay implementation itself remains unverified**. The old statement "YouTube could not be accessed" is now superseded.
 >
-> **Work split:** [Playable-vision review](SF_VISION_GAP_REVIEW.md) → [Theory & acceptance tests](GAME_DESIGN_THEORY.md) → [mechanic routing](REFERENCE_ROUTER.md) or [design routing](DESIGN_REFERENCE_ROUTER.md) → development/design PR. No copying of original game footage or artwork. Public YouTube presenter claims are **not independently proven scientific/market facts**.
+> **Work split:** Playable-vision review (삭제됨) → [Theory & acceptance tests](GAME_DESIGN_THEORY.md) → [mechanic routing](REFERENCE_ROUTER.md) or [design routing](DESIGN_REFERENCE_ROUTER.md) → development/design PR. No copying of original game footage or artwork. Public YouTube presenter claims are **not independently proven scientific/market facts**.
 
 ## 1. Video registry / evidence status
 

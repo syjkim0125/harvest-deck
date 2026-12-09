@@ -31,7 +31,7 @@
 
 | 여성 64 원본 | 여성 96 원본 | 남성 64 원본 | 남성 96 원본 |
 |---|---|---|---|
-| ![여성 64](starter/char01-v06/captain_female_64.png) | ![여성 96](starter/char01-v06/captain_female_96.png) | ![남성 64](starter/char01-v06/captain_male_64.png) | ![남성 96](starter/char01-v06/captain_male_96.png) |
+|  |  |  |  |
 
 V06은 포니테일과 흩어진 짧은 머리로 두 인물을 구별한다. 얼굴 안쪽에서는 가까운 눈 위의 짙은 앞머리 끝과 눈 윗선이 좁은 공간에 모이고, 그 위로 밝은 황동 테와 회색 렌즈가 반복된다. 작은 전신을 보면 어디까지가 눈썹이고 어디부터가 머리인지 바로 짚기 어렵다. 다음 캡틴에서 먼저 시도할 수정은 가까운 눈 위에 피부 면을 열고 먼 렌즈의 밝은 테를 줄이는 것이다. 이후 표정을 다시 읽고 렌즈 반사의 양을 결정한다. [동일 표시 높이 비교 보드](https://chatgpt.com/library?file_id=libfile_d6018851c9388191b058a3bdc5d2beb5&account_id=personal)
 

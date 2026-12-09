@@ -23,7 +23,7 @@
 2026-11-30 CR-01 적용: 지상은 파티 턴제 덱빌딩, 함선은 D141–158 별도 턴제 카드 전술. 과거 액션 연출 연구는 명중 피드백 원리만 참고하고 실시간 공격/회피 조작 및 HUD는 사용하지 않는다.
 
 > 2026-11-25 · **사용자가 선택한 핵심 아트 DNA**: **바닐라웨어 계열의 풍부한 회화적 2D 표현 원리 × Lorenz의 Kindchenschema(유아 도식)를 활용한 사랑스러운 캐릭터/외계 생물**.  
-> **통합 개발 내 디자인 제작 병행 — [실행 계약](DEV_EXECUTION_CONTRACT.md)**. [디자인 작업 라우터](DESIGN_REFERENCE_ROUTER.md) · [디자인 PR 협업 계약](DESIGN_HANDOFF.md) · [게임 비전](LIVING_GALAXY_VISION.md) · [현재 비주얼 참고 기준](VISUAL_REFERENCE_BOARD.md) · [통합 갤러리](planning/REFERENCE_GALLERY.md).
+> **통합 개발 내 디자인 제작 병행 — [실행 계약](DEV_EXECUTION_CONTRACT.md)**. [디자인 작업 라우터](DESIGN_REFERENCE_ROUTER.md) · 디자인 PR 협업 계약 (삭제됨) · [게임 비전](LIVING_GALAXY_VISION.md) · [현재 비주얼 참고 기준](VISUAL_REFERENCE_BOARD.md) · [통합 갤러리](planning/REFERENCE_GALLERY.md).
 >
 > 이 문서는 명시된 두 방향을 **승인된 상위 원칙**으로 기록하지만, 아래의 예시 픽셀 크기/비율/팔레트는 **검증할 작업 가설**, 최종 확정 수치가 아니다. 기존 임시 Alpha UI/기존 128px 픽셀 스프라이트는 스타일의 기준으로 고정하지 않는다.
 
@@ -168,7 +168,7 @@ CR-01 함선 턴제 전투 화면은 회화적 2D 우주 전장과 명확한 함
 
 
 ## 2026-12-01 승인 시각 기준
-[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03–09 C 승인, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. [정합성 감사](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md).
+[디자인 시스템](design-system/DESIGN_SYSTEM.md): DS-01 B-3/DEV-003 원본 기반 The Warmth of a Distant Star, DS-02 원본 팔레트/서체 역할/간격 승인 방향. 외부 참고작은 원리만, 초기 일반 SF UI 비교안은 역사. DS-03–09 C 승인, 최종 폰트/토큰/컴포넌트/코드는 별도 검증·승인. 정합성 감사 (삭제됨).
 
 
 ## PIXEL-ART-01 — 코드 기반 픽셀 제작 (2026-12-02)
@@ -186,4 +186,4 @@ CR-01 함선 턴제 전투 화면은 회화적 2D 우주 전장과 명확한 함
 
 
 ## Design System v1.0 — 승인 방향 확정 (2026-12-02)
-[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · [정합성 감사](design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.
+[통합 실행 지침](design-system/DESIGN_SYSTEM_V1_EXECUTION.md) · [개발 인계](development/DESIGN_SYSTEM_V1_HANDOFF.md) · 정합성 감사 (삭제됨) · [시각 자료 인덱스](design-system/VISUAL_ARCHIVE_INDEX.md). DS01/02 방향 및 DS03~09 C 승인(9/9); 현재 명시적 DEV 게이트 우선. 최종 폰트/토큰/아트/실제 코드·엔진·다음 단계·배포 승인 아님. 과거 날짜의 상태 기록은 역사. 제작 시 ART-POLICY-01, PIXEL-ART-01, VISUAL-ARCHIVE-01 준수. 실제 확인/검증/사용자 수용 구분.

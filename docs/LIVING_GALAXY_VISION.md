@@ -457,4 +457,4 @@ IR-05 C 승인(2026-12-01): D01–D158 및 IR-01–05를 VOID CARAVAN GDD v1.0 �
 
 
 ## 2026-12-01 통합 기준선 정합성 재점검
-[감사 및 연구 범위 정리](planning/AUDIT_GDD_V1_DS_BOBTHIEF_20261201.md). D01–D158/IR-01–05/CR-01 유지. [밥따뚜 24개 연구](planning/BOBTHIEF_GAMEDEV_RESEARCH.md)는 해당 단계 참조 가설이며 새 기능 백로그 아님. D12 실시간 조우는 발견/접근 흐름, 전투는 별도 턴제. [DS-01/02](design-system/DESIGN_SYSTEM.md) 승인 방향 및 DS-03 미결 유지.
+감사 및 연구 범위 정리 (삭제됨). D01–D158/IR-01–05/CR-01 유지. [밥따뚜 24개 연구](planning/BOBTHIEF_GAMEDEV_RESEARCH.md)는 해당 단계 참조 가설이며 새 기능 백로그 아님. D12 실시간 조우는 발견/접근 흐름, 전투는 별도 턴제. [DS-01/02](design-system/DESIGN_SYSTEM.md) 승인 방향 및 DS-03 미결 유지.

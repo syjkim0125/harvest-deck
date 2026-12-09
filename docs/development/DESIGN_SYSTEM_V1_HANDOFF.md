@@ -7,7 +7,7 @@
 ## 캐릭터 작업 필수 확인 (2026-12-03)
 [CHAR-DESIGN-GATE-01](../design-system/CHARACTER_DESIGN_GUIDELINES.md)에서 최신 연구 편입 상태, 승인 원본, 사용자 피드백 및 세션 확인표를 먼저 확인한다. V06 시각 불합격; V04 SD 승인 유지. 연구 규범 편입 완료(RESEARCH_INTEGRATED); 원본/참고 이미지 Library 재다운로드 및 SHA-256 검증 완료(SOURCE_ARCHIVE_VERIFIED). 기존 DS/DEV 게이트 유지.
 
-2026-12-02 · DESIGN_BASELINE_APPROVED (DS01~09). [통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) / [상세 승인 인덱스](../design-system/DESIGN_SYSTEM.md) / [정합성 감사](../design-system/DS_V1_CONSISTENCY_AUDIT_20261202.md).
+2026-12-02 · DESIGN_BASELINE_APPROVED (DS01~09). [통합 실행 지침](../design-system/DESIGN_SYSTEM_V1_EXECUTION.md) / [상세 승인 인덱스](../design-system/DESIGN_SYSTEM.md) / 정합성 감사 (삭제됨).
 **이 문서는 개발 실행 승인/새 단계 잠금 해제/PR merge/공개 배포 승인 아님.** [SESSION_RESUME](SESSION_RESUME.md), [DEV 결정 이력](DECISION_HISTORY.md), [DEV 계약](../DEV_EXECUTION_CONTRACT.md) 최신 지시가 실행 권한. [GDD 인계](GDD_V1_HANDOFF.md) 및 [GDD](../LIVING_GALAXY_VISION.md) 게임 규칙 우선. 현재 main 기록의 STEP01/DEV010 STEP02 제한 예외는 역사적 스냅샷과 실제 PR/배포 상태를 재확인; 이 인계로 변경 없음.
 ## 신규 개발 세션 시작 순서
 1. 저장소 main/현재 작업 브랜치/PR, 최신 DEV 승인 및 실제 실행 상태·CI·배포 SHA, 기존 변경 중복 확인. 사용자 수용 대기면 unrelated 코드 변경 금지.
@@ -43,7 +43,7 @@ VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs
 [CHAR-01](../design-system/starter/CHAR-01.md) 사용자 B 모듈형 외형 방향 승인, 남녀 원화 검토 대기. 원본 Library와 해시/생성 ID, 후속 모델시트 및 파츠 검증 경계 기록. STEP03 구현 착수/원화 채택/펫·함선 상세·배포 승인 아님.
 
 
-[CHAR-01 네이티브 남주 픽셀 연구](../design-system/starter/char01-native-male/README.md): 승인 원화/픽셀풍 참고 보드 Library 보존; 코드 기반 32/48px 비교, 4방향/6포즈/6레이어, PNG/JSON/소스/검증 전체 ZIP GitHub 보존. 실제 런타임·여주·교체 파츠·해상도 미승인; STEP03 잠금 유지.
+CHAR-01 네이티브 남주 픽셀 연구 (삭제됨): 승인 원화/픽셀풍 참고 보드 Library 보존; 코드 기반 32/48px 비교, 4방향/6포즈/6레이어, PNG/JSON/소스/검증 전체 ZIP GitHub 보존. 실제 런타임·여주·교체 파츠·해상도 미승인; STEP03 잠금 유지.
 
 
 ## CHAR-PIPELINE-01 — 캐릭터 기본 제작 순서 (2026-12-02 승인)
@@ -53,6 +53,6 @@ VOID CARAVAN 개발을 이어서 진행해. syjkim0125/harvest-deck main의 docs
 [CHAR01-V04 SD 시안](../design-system/starter/CHAR-01-SD-v1.md) 제작·원본 보존 완료, 외형 검토 대기. 64/96px 및 실제 STEP03 구현 미승인.
 
 
-CHAR01-V04 SD 사용자 승인, [CHAR01-V05 64/96px 네이티브 남녀 정지 포즈](../design-system/starter/char01-sd-native/README.md) 원본/코드/검증 보존, 시각 및 해상도 검토 대기. 실제 STEP03/게임 적용 미승인.
+CHAR01-V04 SD 사용자 승인, CHAR01-V05 64/96px 네이티브 남녀 정지 포즈 (삭제됨) 원본/코드/검증 보존, 시각 및 해상도 검토 대기. 실제 STEP03/게임 적용 미승인.
 
-CHAR01-V06 [Work 지침 참조 재설계](../design-system/starter/char01-v06/README.md): 64/96 남녀 정지 포즈, 코드/검증/원본 보존. 시각 검토 대기, 실제 모션/피벗/게임 배경·기기 검증 미실행. 기존 DEV 게이트 유지.
+CHAR01-V06 Work 지침 참조 재설계 (삭제됨): 64/96 남녀 정지 포즈, 코드/검증/원본 보존. 시각 검토 대기, 실제 모션/피벗/게임 배경·기기 검증 미실행. 기존 DEV 게이트 유지.
