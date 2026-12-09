@@ -1,7 +1,7 @@
 // DEV-019: the pixel screens must show every native pixel as an exact k x k block of physical pixels.
 // Opens the profile questions directly (?profileqa=1) at several phone/desktop sizes and device pixel ratios,
 // reads the stage report (k, native size, offset), checks the question and record screenshots block by block,
-// and walks the flow by touch (tap to select, tap again to confirm, hold to sign, then the first companion of DEV-023:
+// and walks the flow by touch (one tap answers, hold to sign, then the first companion of DEV-023:
 // half the cases take card 1 straight to the ship, half take the white-haired card 0 through its meeting screen).
 // DEV-023 screens are the user's reference pictures shrunk to native size: they are checked block by block too.
 // Body text (dialogue, answers) is smooth by design (DEV-019 option C): blocks inside the stage's reported
@@ -54,7 +54,7 @@ for(const c of cases){
   await page.waitForTimeout(600);
   const report=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
   const q=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-question.png`,scale:'device'})),report);
-  for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);await page.waitForTimeout(100);await tap(i%4);}
+  for(let i=0;i<5;i++){await state('profile:question:'+(i+1));await page.waitForTimeout(120);await tap(i%4);}
   await state('profile:summary:');
   await page.waitForTimeout(1000);
   const recReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
@@ -64,11 +64,14 @@ for(const c of cases){
   await page.waitForTimeout(1400);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   await state('profile:companion:');
-  await page.waitForTimeout(700);
+  await page.waitForTimeout(2800);
   const cpReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
   const cp=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-companion.png`,scale:'device'})),cpReport);
   const card=cases.indexOf(c)%2===0?1:0;
-  await tap(card);await page.waitForTimeout(900);await tap(card);
+  await tap(card);await page.waitForTimeout(1000);
+  const holoReport=JSON.parse(await page.locator('html').getAttribute('data-pixel-stage'));
+  const holo=uneven(PNG.sync.read(await page.screenshot({path:`${out}/${c.name}-hologram.png`,scale:'device'})),holoReport);
+  await tap(-1);
   let meet={blocks:0,bad:0,skipped:0};
   if(card===0){
     await state('profile:meet:');
@@ -79,10 +82,10 @@ for(const c of cases){
   }
   await state('profile:ship:');
   const expectK=Math.max(1,Math.floor(Math.min(c.width*c.dpr/240,c.height*c.dpr/427)));
-  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&cp.bad===0&&meet.bad===0&&q.coverage>0.95&&report.k===expectK&&q.skipped>0&&q.skipped<(q.blocks+q.skipped)*0.35&&rec.skipped===0;
+  const ok=errors.length===0&&q.bad===0&&rec.bad===0&&cp.bad===0&&holo.bad===0&&meet.bad===0&&q.coverage>0.95&&report.k===expectK&&q.skipped>0&&q.skipped<(q.blocks+q.skipped)*0.35&&rec.skipped===0;
   if(!ok)failed++;
-  results.push({...c,report,question:q,record:rec,companion:cp,meet,errors});
-  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} smooth=${q.skipped} record uneven=${rec.bad}/${rec.blocks} companion uneven=${cp.bad}/${cp.blocks}${card===0?` meet uneven=${meet.bad}/${meet.blocks}`:''} card${card}->ship`);
+  results.push({...c,report,question:q,record:rec,companion:cp,hologram:holo,meet,errors});
+  console.log(`${ok?'PASS':'FAIL'} ${c.name} k=${report.k} native=${report.native.join('x')} question uneven=${q.bad}/${q.blocks} smooth=${q.skipped} record uneven=${rec.bad}/${rec.blocks} companion uneven=${cp.bad}/${cp.blocks} hologram uneven=${holo.bad}/${holo.blocks}${card===0?` meet uneven=${meet.bad}/${meet.blocks}`:''} card${card}->ship`);
   await ctx.close();
 }
 await browser.close();

@@ -20,6 +20,7 @@
 | 배경 방향 (미결) | [L 시안 3: 3·4번 그림만으로 질문·등록부 + l3_only_refs.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 장면은 자동 축소 미리보기, 아래 UI는 코드 픽셀 |
 | 배경 방향 (미결) | [시안 4: 참고 1–4를 화면 자체로 (선장 등록 1·2, 첫 동료 3·4) + refs_as_screens.py](visuals/bg-direction/README.md) | GitHub | REPO_VERIFIED | 자동 축소 미리보기. 2026-12-08 DEV-023으로 게임 반영 |
 | DEV-023 게임 화면 (임시 아트) | [참고 1–4 화면용 그림 + 마스크](../../game/art/ref-screens/) · [준비 도구](../../game/tools/prepare_ref_screens.py) · [칸 비율](../../game/src/ui/ref_screen_spec.gd) | GitHub (사용자 제공 그림, PIXEL-ART-01·CHAR 게이트 예외) | REPO_VERIFIED, 도구 재실행으로 재생성 | 게임 사용 중(임시), 인물은 캐릭터 승인 아님 |
+| DEV-026 점원 머리 넘기기 (임시 아트) | [키포즈 정지 3장 v6 + 실패 시안 v1–v5 + paint_v1–v6.py + review.json](visuals/dev-026/hair-tuck/README.md) | GitHub | REPO_VERIFIED, paint_v6.py 재생성 동일 확인 | v6 사용자 승인 2026-12-08 "그대로 승인", v1–v5 보존 (Gate A–F 없음, 참고 그림 예외) |
 
 ## 우주 배달원 원화 · 2026-12-03
 

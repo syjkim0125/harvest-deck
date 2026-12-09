@@ -10,7 +10,7 @@ async function passProfile(page,state,shot){
     const r=await page.locator('canvas').boundingBox();
     await page.touchscreen.tap(r.x+hits[n][0]*r.width/480,r.y+hits[n][1]*r.height/854);
   };
-  // DEV-019/020 pixel screens: the first tap selects, the second confirms; the record is signed by holding.
+  // DEV-019/020 pixel screens: one tap answers (the row lights, then the next question); the record is signed by holding.
   const holdTarget=async(i,ms)=>{
     const hits=JSON.parse(await page.locator('html').getAttribute('data-profile-taps')||'[]');
     const n=i<0?hits.length+i:i; assert(hits[n],'missing profile hold target '+i);
@@ -30,17 +30,16 @@ async function passProfile(page,state,shot){
     await tapTarget(picks[i]);
     await page.waitForTimeout(120);
     if(shot&&i===0)await page.locator('canvas').screenshot({path:shot+'-question.png'});
-    await tapTarget(picks[i]);
   }
   await state('profile:summary:envoy');
   await page.waitForTimeout(1000);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-summary.png'});
   await holdTarget(-1,1400);
-  // DEV-023: the first companion. Card 1 is on screen at the start: tap to select, tap again to sign on.
+  // DEV-026: the view starts on the clerk and slides to the cards; a card slides to the hologram; "sign on" is last.
   await state('profile:companion:');
-  await page.waitForTimeout(700);
+  await page.waitForTimeout(2800);
   if(shot)await page.locator('canvas').screenshot({path:shot+'-companion.png'});
-  await tapTarget(1);await page.waitForTimeout(900);await tapTarget(1);
+  await tapTarget(1);await page.waitForTimeout(1000);await tapTarget(-1);
   await state('profile:ship:');
   await page.waitForTimeout(150);
   await tapTarget(3);

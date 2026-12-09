@@ -113,7 +113,8 @@ jobs:
           path: ~/.cache/ms-playwright
           key: vc-playwright-1.56.1-${{ runner.os }}-${{ runner.arch }}-v1
       - name: Title and all six opening scenes
-        timeout-minutes: 8
+        # 12: the pixel stage suite also walks the companion hologram at six sizes (DEV-026); 6:44 and 8:13 seen on CI.
+        timeout-minutes: 12
         run: |
           set -euo pipefail
           python3 -m http.server 8765 --directory build/web >/tmp/void-web.log 2>&1 &

@@ -28,7 +28,7 @@ var qa := false
 var screen := "question"
 var q := 0
 var answers: Array = []
-var choice := {"main":"","support":"","origin":"","ship":"","gear":"","companion":""}
+var choice := {"main":"","support":"","origin":"","ship":"","gear":"","companion":"","companion_job":""}
 var ship_chosen := false
 var launching := false
 var launched_profile := {}
@@ -258,8 +258,11 @@ func _render_ship() -> void:
 func _answer(option: int) -> void:
 	if screen != "question" or option < 0 or option >= P.QUESTIONS[q].size():
 		return
-	answers.resize(q)
-	answers.append(option)
+	# Later answers stay (shown again on the way forward) until they are answered again.
+	if q < answers.size():
+		answers[q] = option
+	else:
+		answers.append(option)
 	if q < P.QUESTIONS.size()-1:
 		q += 1
 	else:
@@ -270,6 +273,7 @@ func _answer(option: int) -> void:
 		choice.ship = ""
 		choice.gear = ""
 		choice.companion = ""
+		choice.companion_job = ""
 		ship_chosen = false
 		screen = "summary"
 	_render()
@@ -280,10 +284,13 @@ func _to_companion() -> void:
 	_render()
 
 ## Card 0, the white-haired companion of reference 4, has a meeting screen first; the others go straight to the ship.
-func _pick_companion(i: int) -> void:
+## job is the index into the companion's own classes, picked on the hologram (DEV-026).
+func _pick_companion(i: int, job: int = 0) -> void:
 	if screen != "companion" or i < 0 or i >= P.COMPANIONS.size():
 		return
 	choice.companion = P.COMPANIONS[i]
+	var jobs: Array = P.COMPANION_JOBS[choice.companion]
+	choice.companion_job = jobs[clampi(job,0,jobs.size()-1)]
 	if i == 0 and REF.status("meet") != "failed":
 		screen = "meet"
 		_render()
@@ -312,9 +319,9 @@ func _back() -> void:
 			if q > 0:
 				q -= 1
 		"summary":
+			# "Answer again" returns to the last question with every answer kept; back goes further (2026-12-08).
 			screen = "question"
-			q = 0
-			answers.clear()
+			q = P.QUESTIONS.size()-1
 		"companion":
 			screen = "summary"
 		"meet", "ship":
@@ -322,7 +329,7 @@ func _back() -> void:
 	_render()
 
 func profile() -> Dictionary:
-	return P.make_profile(answers,choice.main,choice.support,choice.origin,choice.ship,choice.gear,choice.companion)
+	return P.make_profile(answers,choice.main,choice.support,choice.origin,choice.ship,choice.gear,choice.companion,choice.companion_job)
 
 func _launch() -> void:
 	if launching:
@@ -440,7 +447,8 @@ func _find_button(node: Node, pos: Vector2) -> Button:
 			return hit
 	return null
 
-## Keyboard (desktop/QA): 1-4 answer; 1-5 companion card (twice to confirm), arrows look around; on the ship screen
+## Keyboard (desktop/QA): 1-4 answer; 1-5 companion card, arrows change its class (look around before a card is
+## chosen), Enter signs it on; on the ship screen
 ## 1-3 ship and 4-7 module; Enter confirms; Esc goes back.
 func _unhandled_input(event: InputEvent) -> void:
 	if not (event is InputEventKey) or not event.pressed or event.echo or launching:
@@ -452,13 +460,18 @@ func _unhandled_input(event: InputEvent) -> void:
 		if screen == "summary":
 			pixel.sign_now()
 		elif screen == "companion" and pixel.selected >= 0:
-			_pick_companion(pixel.selected)
+			pixel.activate("join")
 		elif screen == "meet":
 			_to_ship()
 		elif screen == "ship":
 			_launch()
 	elif (event.keycode == KEY_LEFT or event.keycode == KEY_RIGHT) and screen in ["companion","meet"]:
-		pixel.activate("prev" if event.keycode == KEY_LEFT else "next")
+		# With a companion chosen the arrows change its class on the hologram (DEV-026); otherwise they look around.
+		var left: bool = event.keycode == KEY_LEFT
+		if screen == "companion" and pixel.selected >= 0:
+			pixel.activate("jprev" if left else "jnext")
+		else:
+			pixel.activate("prev" if left else "next")
 	elif n >= 0 and n <= 6:
 		if screen == "question" and n < 4:
 			_answer(n)

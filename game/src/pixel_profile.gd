@@ -6,12 +6,19 @@ extends Control
 ## into the pictures' own boxes, plus the light motion. If a picture cannot load, the DEV-019 code-drawn X1 monitor
 ## and X2 registry (mocks in docs/design-system/visuals/dev-019/pixel-mock/draw.py) and a plain companion list remain.
 ## Answers never show which skill they raise (DEV-020), and the result cannot be edited: only "answer again" (V1).
+## 2026-12-08 (DEV-025): one tap answers (the chosen row lights for a moment, then the next question comes; back undoes it), and
+## the top sign of every screen shows the registration steps (question, record, companion; launch is the ship screen).
+## DEV-026: the first companion's own classes are picked on the hologram (panel over the silhouette, swipe or arrows,
+## sign-on plate); the clerk breathes and the screen starts on her.
 const K = preload("res://src/ui/pixel_kit.gd")
 const P = preload("res://src/start_profile.gd")
 const REF = preload("res://src/ui/ref_screen.gd")
 const COLUMN := 240
 const STAMP_AT := 0.6
 const SIGN_SECONDS := 1.0
+## One tap answers: the chosen row stays lit this long before the next question.
+const ADVANCE_AFTER := 0.35
+const STEPS := ["st_0","st_1","st_2","st_3"]
 const LEAVE_AFTER := 0.45
 const SLOP := 7.0
 const KEYS := ["A","B","C","D"]
@@ -25,6 +32,15 @@ const Q_PROGRESS := Color("#e8bea8")
 const Q_CAPTION := Color("#78e696")
 const Q_HINT := Color("#d2aaaa")
 const Q_TITLE := Color("#f0dcc4")
+const Q_INK_DIM := Color("#7c8784")
+## Step words on the question's red sign, the registry's green sign, and the wide screens' dark plate.
+const Q_STEP_DONE := Color("#c99888")
+const Q_STEP_OFF := Color("#94616a")
+const R_STEP_ON := Color("#a6f7c0")
+const R_STEP_DONE := Color("#4c936c")
+const R_STEP_OFF := Color("#335f4c")
+const STEP_DONE := Color("#b08a58")
+const STEP_OFF := Color("#6c6478")
 const R_INK := Color("#342824")
 const R_RED := Color("#a8302c")
 const R_CELL := Color("#ded4be")
@@ -36,6 +52,9 @@ const R_LIGHT := Color("#f3e6d0")
 var host
 var mode := "question"
 var selected := -1
+## The answer being taken (-1 when none) and how long its row has been lit.
+var advancing := -1
+var advance_t := 0.0
 var hits: Array = []
 ## Layout cache (native pixels), rebuilt by _layout().
 var lay := {}
@@ -64,6 +83,24 @@ var pan_speed := 0.0
 var pan_for := Vector2i.ZERO
 var press_pan := 0.0
 var auto_wait := 0.0
+## DEV-026 hologram: the chosen companion's class (index into P.COMPANION_JOBS), the slide of a class change, and
+## whether the current press began on the hologram (a sideways swipe there changes the class instead of panning).
+var job := 0
+var job_dir := 1
+var job_t := 1.0
+var press_holo := false
+const JOB_SLIDE := 0.18
+const SWIPE := 12.0
+const HOLO_INK := Color("#a6f4f2")
+const HOLO_MUTE := Color("#5fb3b5")
+const HOLO_WHITE := Color("#eafffe")
+const HOLO_FILL := Color(0.03,0.12,0.16,0.93)
+const HOLO_LINE := Color("#6ee0e0")
+const HOLO_INNER := Color("#2a7f88")
+## The vanguard's station (not in the picture): a shield on a disc, one block per letter at 633 px tall.
+const SHIELD := [".OOOOOOOO.","OLLLLMMMMO","OLMMMMMMSO","OLMMAAMMSO","OLMAAAAMSO","OLMMAAMMSO","OLMMAAMMSO",
+	".OLMMMMSO.",".OLMMMMSO.","..OLMMSO..","...OMSO...","....OO...."]
+const SHIELD_C := {"O":Color("#2c2236"),"L":Color("#efeaf5"),"M":Color("#c3bdd2"),"S":Color("#8a82a0"),"A":Color("#f2b65c")}
 ## Light motion (8 frames a second); off with reduced motion.
 var motion := true
 var anim := 0.0
@@ -82,7 +119,9 @@ func t(key: String) -> String:
 
 func show_question() -> void:
 	mode = "question"
-	selected = -1
+	# Back on an answered question shows the answer given.
+	selected = int(host.answers[host.q]) if host.q < host.answers.size() else -1
+	advancing = -1
 	_reset_press()
 	refresh()
 	_update_process()
@@ -90,6 +129,8 @@ func show_question() -> void:
 func show_companion() -> void:
 	mode = "companion"
 	selected = P.COMPANIONS.find(str(host.choice.get("companion","")))
+	job = maxi(0,P.COMPANION_JOBS[P.COMPANIONS[selected]].find(str(host.choice.get("companion_job","")))) if selected >= 0 else 0
+	job_t = 1.0
 	pan_for = Vector2i.ZERO
 	_reset_press()
 	refresh()
@@ -132,8 +173,19 @@ func _process(dt: float) -> void:
 			_update_process()
 			host._report()
 		return
+	if advancing >= 0:
+		advance_t += dt
+		if advance_t >= ADVANCE_AFTER:
+			var a := advancing
+			advancing = -1
+			host._answer(a)
+			return
+		queue_redraw()
 	clock += dt
 	var redraw := false
+	if job_t < 1.0:
+		job_t = minf(1.0,job_t+dt/JOB_SLIDE)
+		redraw = true
 	if mode == "record":
 		if not revealed and clock >= STAMP_AT:
 			revealed = true
@@ -166,11 +218,11 @@ func _process(dt: float) -> void:
 	_update_process()
 
 func _update_process() -> void:
-	var busy := loading or (motion and ref)
+	var busy := loading or (motion and ref) or advancing >= 0
 	if mode == "record":
 		busy = busy or not revealed or clock <= STAMP_AT+0.2 or holding or signed
 	if mode == "companion" or mode == "meet":
-		busy = busy or not is_equal_approx(pan,pan_target)
+		busy = busy or not is_equal_approx(pan,pan_target) or job_t < 1.0
 	set_process(busy)
 
 ## Wall-clock time since the hold began, so a slow frame (or a press and release handled in the same frame)
@@ -244,7 +296,6 @@ func _layout_classic(W: int, H: int) -> void:
 		lay = {"options":options,"hint_y":hint_y,"text":text_lines,"wy":wy,"wh":wh,"mb":mb,"top":top}
 		if host.q > 0:
 			hits.append([Rect2(ox+170,12+top,66,34),"back"])
-		hits.append([Rect2(ox+8,hint_y,224,27),"confirm"])
 	else:
 		var ph := mini(H-59,PAPER_MAX)
 		var py := 20+(H-59-ph)/2
@@ -320,7 +371,6 @@ func _layout_question_ref(W: int, H: int) -> void:
 		hits.append([Rect2(_box("optbox%d" % i)),"opt%d" % i])
 	if host.q > 0:
 		hits.append([Rect2(_box("signal")).grow(3),"back"])
-	hits.append([Rect2(_box("confirmbox")),"confirm"])
 	lay = {"ref":true,"lines":lines,"size_t":size_t,"opts":opts}
 
 func _layout_record_ref(W: int, H: int) -> void:
@@ -337,11 +387,15 @@ func _layout_wide_ref(W: int, H: int) -> void:
 		pan_for = Vector2i(W,H)
 		auto_wait = 0.0
 		if mode == "companion":
-			# Start on the first two cards (and the clerk's desk), or on the chosen card.
+			# Start on the clerk, then slide to the first two cards (DEV-026); coming back, on the hologram.
 			var c0 := REF.box(mode,"card0",Vector2i.ZERO,Vector2i(art.w,art.h))
-			var focus: float = c0.end.x if selected < 0 else REF.box(mode,"card%d" % selected,Vector2i.ZERO,Vector2i(art.w,art.h)).get_center().x
+			var focus: float = c0.end.x if selected < 0 else REF.box(mode,"holo",Vector2i.ZERO,Vector2i(art.w,art.h)).get_center().x
 			pan = W/2.0-focus
 			pan_target = pan
+			if selected < 0 and motion and art.w > W:
+				pan = 0.0
+				pan_speed = absf(pan_target)/1.2
+				auto_wait = 1.0
 		else:
 			# Meeting: start on the companion at the left, then slide to the forward button.
 			pan = 0.0
@@ -361,11 +415,32 @@ func _layout_wide_ref(W: int, H: int) -> void:
 			hits.append([Rect2(_box("card%d" % i)),"card%d" % i])
 		hits.append([Rect2(_box("prev")).grow(6),"prev"])
 		hits.append([Rect2(_box("next")).grow(6),"next"])
+		if selected >= 0:
+			var hl := _holo_layout()
+			hits.append([Rect2(hl.left),"jprev"])
+			hits.append([Rect2(hl.right),"jnext"])
+			var jobs: Array = P.COMPANION_JOBS[P.COMPANIONS[selected]]
+			for k in range(jobs.size()):
+				hits.append([Rect2(_box("st_"+str(jobs[k]))),"job%d" % k])
+			hits.append([Rect2(hl.join),"join"])
 	else:
 		hits.append([Rect2(_box("go")),"go"])
 	lay = {"ref":true}
 
-## No picture: the five companions as a plain list (the meeting screen is skipped by the view).
+## The hologram panel over the silhouette: the panel, its sign-on plate, and the two arrows beside it.
+func _holo_layout() -> Dictionary:
+	var r := _box("holo")
+	var big := r.size.y >= 170
+	var fj := "f11" if big else "f9"
+	var jh := K.size_of(fj)+8
+	var join := Rect2i(r.position.x+8,r.end.y-6-jh,r.size.x-16,jh)
+	var aw := 14 if big else 10
+	var ah := maxi(24,r.size.y/4)
+	var cy := r.position.y+r.size.y/2
+	return {"r":r,"big":big,"fj":fj,"join":join,"left":Rect2i(r.position.x-aw-1,cy-ah/2,aw,ah),"right":Rect2i(r.end.x+1,cy-ah/2,aw,ah)}
+
+## No picture: the five companions as a plain list (the meeting screen is skipped by the view), the chosen one's
+## class between arrows, and a sign-on button.
 func _layout_companion_list(W: int, H: int) -> void:
 	var ox := _ox()
 	var y := 40
@@ -374,10 +449,14 @@ func _layout_companion_list(W: int, H: int) -> void:
 		rows.append(y)
 		hits.append([Rect2(ox+8,y,224,30),"card%d" % i])
 		y += 36
+	if mode == "companion" and selected >= 0:
+		hits.append([Rect2(ox+8,y+4,40,28),"jprev"])
+		hits.append([Rect2(ox+192,y+4,40,28),"jnext"])
+		hits.append([Rect2(ox+8,H-40,224,28),"join"])
 	if mode == "meet":
 		hits.clear()
 		hits.append([Rect2(ox+8,H-40,224,28),"go"])
-	lay = {"rows":rows}
+	lay = {"rows":rows,"job_y":y+4}
 
 func hit_at(pos: Vector2) -> String:
 	for h in hits:
@@ -398,6 +477,7 @@ func press(pos: Vector2) -> void:
 	moved = false
 	press_at = pos
 	press_pan = pan
+	press_holo = ref and mode == "companion" and selected >= 0 and _box("holozone").has_point(Vector2i(pos))
 	if mode == "record" and not signed and hit_at(pos) == "sign":
 		holding = true
 		hold = 0.0
@@ -410,7 +490,7 @@ func drag(pos: Vector2) -> void:
 	if pos.distance_to(press_at) > SLOP:
 		moved = true
 	# Wide pictures pan with the finger (a sideways swipe on a portrait phone).
-	if moved and ref and (mode == "companion" or mode == "meet") and art.w > int(size.x):
+	if moved and not press_holo and ref and (mode == "companion" or mode == "meet") and art.w > int(size.x):
 		pan = clampf(press_pan+pos.x-press_at.x,float(int(size.x)-art.w),0.0)
 		pan_target = pan
 		auto_wait = 0.0
@@ -436,37 +516,72 @@ func release(pos: Vector2) -> void:
 		return
 	if not moved:
 		activate(hit_at(pos))
+	elif press_holo:
+		# A sideways swipe on the hologram turns to the next class (swipe left) or the one before.
+		var dx := pos.x-press_at.x
+		if absf(dx) >= SWIPE and absf(dx) > absf(pos.y-press_at.y):
+			_change_job(-1 if dx > 0 else 1)
 	elif mode == "companion" or mode == "meet":
 		host._report()
 
 func activate(id: String) -> void:
-	if id.is_empty() or (signed and mode == "record"):
+	if id.is_empty() or (signed and mode == "record") or advancing >= 0:
 		return
 	if id.begins_with("card"):
+		# DEV-026: a card chooses the companion and the view slides to the hologram, where its classes are picked;
+		# "sign on" there confirms.
 		var c := int(id.substr(4))
-		if selected == c:
-			host._pick_companion(c)
-		else:
+		if selected != c:
 			selected = c
-			_show_card(c)
-			queue_redraw()
+			var saved := str(host.choice.get("companion_job",""))
+			job = maxi(0,P.COMPANION_JOBS[P.COMPANIONS[c]].find(saved)) if host.choice.get("companion","") == P.COMPANIONS[c] else 0
+			job_t = 1.0
+		_layout()
+		_show_holo()
+		queue_redraw()
+		host._report()
+	elif id == "jprev" or id == "jnext":
+		_change_job(-1 if id == "jprev" else 1)
+	elif id.begins_with("job"):
+		var k := int(id.substr(3))
+		if k != job:
+			_change_job(k-job)
+	elif id == "join":
+		if selected >= 0:
+			host._pick_companion(selected,job)
 	elif id == "prev" or id == "next":
 		_step_pan(-1 if id == "prev" else 1)
 	elif id == "go":
 		host._to_ship()
 	elif id.begins_with("opt"):
-		var i := int(id.substr(3))
-		if selected == i:
-			host._answer(i)
-		else:
-			selected = i
-			queue_redraw()
-	elif id == "confirm" and selected >= 0:
-		host._answer(selected)
+		selected = int(id.substr(3))
+		advancing = selected
+		advance_t = 0.0
+		queue_redraw()
+		_update_process()
 	elif id == "back":
 		host._back()
 	elif id == "again":
 		host._back()
+
+## Turns the hologram to another of the chosen companion's classes (wraps around).
+func _change_job(d: int) -> void:
+	if selected < 0 or d == 0:
+		return
+	var n: int = P.COMPANION_JOBS[P.COMPANIONS[selected]].size()
+	job = posmod(job+d,n)
+	job_dir = 1 if d > 0 else -1
+	job_t = 0.0 if motion else 1.0
+	_layout()
+	queue_redraw()
+	_update_process()
+
+## Slides the wide picture so the hologram panel is in the middle of the screen.
+func _show_holo() -> void:
+	if not ref or art.w <= int(size.x):
+		return
+	var r := REF.box(mode,"holo",Vector2i.ZERO,Vector2i(art.w,art.h))
+	_glide(size.x/2.0-r.get_center().x)
 
 ## Slides the wide picture so a card is fully on screen.
 func _show_card(c: int) -> void:
@@ -617,23 +732,67 @@ func _draw_question_ref() -> void:
 	var lh: float = lay.size_t*1.4
 	for i in range(lines.size()):
 		body_items.append([tb.position.x+4,tb.position.y+tb.size.y/2.0-(lines.size()-1)*lh/2.0+i*lh,lines[i],lay.size_t,Q_INK])
+	_steps_in(_box("sign"),0,Q_TITLE,Q_STEP_DONE,Q_STEP_OFF)
 	for i in range(lay.opts.size()):
 		var o: Dictionary = lay.opts[i]
 		var ob := _box("opt%d" % i)
 		var sel := i == selected
+		var ink: Color = Q_INK
 		if sel:
 			var bb := _box("optbox%d" % i)
-			var dim := motion and (frame/2) % 2 == 1
+			# Taking the answer: the row fills with light, brightest at first; an earlier answer (after back) blinks.
+			if advancing >= 0:
+				draw_rect(Rect2(bb),Color(K.C.amber,0.34 if motion and advance_t < 0.12 else 0.18))
+			var dim := advancing < 0 and motion and (frame/2) % 2 == 1
 			K.rect(self,bb.position.x,bb.position.y,bb.end.x-1,bb.end.y-1,null,"amber")
 			K.rect(self,bb.position.x-1,bb.position.y-1,bb.end.x,bb.end.y,null,Color("#96642a") if dim else K.C.amber)
-		body_items.append([ob.position.x+2,ob.position.y+ob.size.y/2.0,o.text,o.size,"amber" if sel else Q_INK])
-	_text_in(_box("confirm"),t("px_again") if selected >= 0 else t("px_pick"),"amber" if selected >= 0 else Q_HINT)
+			ink = K.C.amber
+		elif advancing >= 0:
+			ink = Q_INK_DIM
+		body_items.append([ob.position.x+2,ob.position.y+ob.size.y/2.0,o.text,o.size,ink])
 	_steam("steam")
+
+## The registration steps on a sign: done steps half lit, this one lit (bold where the face has a bold), later ones
+## dim, joined by dots.
+func _steps_in(r: Rect2i, current: int, on: Color, done: Color, off: Color) -> void:
+	var words := []
+	for k in STEPS:
+		words.append(t(k))
+	var sep := " · "
+	var f := _face_for(sep.join(words),r.size.x-12,r.size.y)
+	var fb := "f11b" if f == "f11" else f
+	var w := K.width(sep,f)*(words.size()-1)
+	for i in range(words.size()):
+		w += K.width(words[i],fb if i == current else f)
+	var x := r.position.x+(r.size.x-w)/2
+	var y := r.position.y+r.size.y/2
+	for i in range(words.size()):
+		var face := fb if i == current else f
+		K.text(self,x,y,words[i],face,on if i == current else (done if i < current else off),"lm")
+		x += K.width(words[i],face)
+		if i < words.size()-1:
+			K.text(self,x,y,sep,f,off,"lm")
+			x += K.width(sep,f)
+
+## Wide pictures: a plate fixed to the top of the screen with the steps over the screen's title.
+func _top_plate(current: int, title: String) -> void:
+	var W := int(size.x)
+	var words := []
+	for k in STEPS:
+		words.append(t(k))
+	var steps := " · ".join(words)
+	var f := "f9" if maxi(K.width(steps,"f9"),K.width(title,"f9")) <= W-36 else "f7"
+	var w := maxi(K.width(steps,f)+12,K.width(title,f))+16
+	var r := Rect2i(W/2-w/2,4,w,K.size_of(f)*2+13)
+	K.rect(self,r.position.x,r.position.y,r.end.x-1,r.end.y-1,Color(0.08,0.07,0.12,0.9),Color("#8a6a3a"))
+	_steps_in(Rect2i(r.position.x,r.position.y+3,r.size.x,K.size_of(f)+2),current,K.C.amber,STEP_DONE,STEP_OFF)
+	K.text(self,W/2,r.end.y-4-K.size_of(f)/2,title,f,"amber","mm")
 
 func _draw_record_ref() -> void:
 	var c: Dictionary = host.choice
 	var ko: bool = host.locale == "ko"
 	var labels: Dictionary = REF.spec(mode).labels
+	_steps_in(_box("sign"),1,R_STEP_ON,R_STEP_DONE,R_STEP_OFF)
 	# Skill names: the picture's own Korean names, or this language's names in the same column; a longer name pushes
 	# the bars right rather than running under them.
 	var name_end := 0
@@ -738,36 +897,172 @@ func _plate(y: int, lines: Array, colors: Array) -> Rect2i:
 		K.text(self,W/2,r.position.y+3+lh/2+i*lh,lines[i],f,colors[i],"mm")
 	return r
 
+## "Name · class": the class on the hologram for the chosen companion, else the first it offers.
 func _companion_line(i: int) -> String:
 	var id: String = P.COMPANIONS[i]
-	return t("cp_line") % [t(id+"_n"),t(P.COMPANION_ROLE[id])]
+	var jobs: Array = P.COMPANION_JOBS[id]
+	return t("cp_line") % [t(id+"_n"),t(str(jobs[job if i == selected else 0]))]
 
 func _draw_companion_ref() -> void:
+	_draw_clerk()
+	_draw_stations()
+	_draw_holo()
 	if selected >= 0:
 		var r := _box("card%d" % selected)
 		var dim := motion and (frame/3) % 2 == 1
 		K.rect(self,r.position.x-1,r.position.y-1,r.end.x,r.end.y,null,"amber")
 		K.rect(self,r.position.x-2,r.position.y-2,r.end.x+1,r.end.y+1,null,Color("#fff0b0") if dim else K.C.amber)
-	_plate(4,[t("cp_title")],["amber"])
+	_top_plate(2,t("cp_title"))
 	var bottom := 0
 	for i in range(P.COMPANIONS.size()):
 		bottom = maxi(bottom,_box("card%d" % i).end.y)
-	var lines := [_companion_line(selected),t("cp_again")] if selected >= 0 else [t("cp_hint")]
+	var lines := [_companion_line(selected)] if selected >= 0 else [t("cp_hint")]
 	var y := mini(bottom+4,int(size.y)-lines.size()*13-8)
-	_plate(y,lines,["amber","mute"] if selected >= 0 else ["ink"])
+	_plate(y,lines,["amber"] if selected >= 0 else ["ink"])
+
+## DEV-026 clerk idle (stage 1, only the picture's own pixels moved): her head and shoulders rise one pixel on the
+## in-breath, the sleeping cat's back more slowly, and steam leaves her mug. Off with reduced motion.
+func _draw_clerk() -> void:
+	if not motion:
+		return
+	for part in [["breath",24,10],["cat",32,14]]:
+		var ph: int = frame % int(part[1])
+		if ph >= int(part[2]):
+			continue
+		var b := _box(str(part[0]))
+		var src := Rect2(b.position.x-origin.x,b.position.y-origin.y,b.size.x,b.size.y)
+		draw_texture_rect_region(art.art,Rect2(b.position.x,b.position.y-1,b.size.x,b.size.y),src)
+	_steam("steam")
+
+## A pixel ellipse inside a box: outline only, or filled.
+func _ellipse(r: Rect2i, c: Color, fill: bool = false) -> void:
+	var cx := r.position.x+(r.size.x-1)/2.0
+	var cy := r.position.y+(r.size.y-1)/2.0
+	var rx := maxf(1.0,(r.size.x-1)/2.0)
+	var ry := maxf(1.0,(r.size.y-1)/2.0)
+	for x in range(r.position.x,r.end.x):
+		var u := (x-cx)/rx
+		var dy := ry*sqrt(maxf(0.0,1.0-u*u))
+		var y0 := roundi(cy-dy)
+		var y1 := roundi(cy+dy)
+		if fill:
+			draw_rect(Rect2(x,y0,1,y1-y0+1),c)
+		else:
+			draw_rect(Rect2(x,y0,1,1),c)
+			draw_rect(Rect2(x,y1,1,1),c)
+	if not fill:
+		for y in range(r.position.y,r.end.y):
+			var v := (y-cy)/ry
+			var dx := rx*sqrt(maxf(0.0,1.0-v*v))
+			draw_rect(Rect2(roundi(cx-dx),y,1,1),c)
+			draw_rect(Rect2(roundi(cx+dx),y,1,1),c)
+
+## The ring's stations: the vanguard's drawn one (the picture has no icon for it), then a light on the chosen
+## companion's classes: amber on the one shown, cyan on the other.
+func _draw_stations() -> void:
+	var d := _box("d_vanguard")
+	_ellipse(d,Color("#3b3550"),true)
+	_ellipse(Rect2i(d.position.x,d.position.y,d.size.x,d.size.y-1),Color("#e0a36a"))
+	var st := _box("st_vanguard")
+	var bk := maxi(1,roundi(2.0*art.h/MEASURE_H))
+	var sx := st.position.x+(st.size.x-10*bk)/2
+	var sy := d.position.y+d.size.y/2-12*bk
+	for row in range(SHIELD.size()):
+		var line: String = SHIELD[row]
+		for col in range(line.length()):
+			var ch := line[col]
+			if ch != ".":
+				draw_rect(Rect2(sx+col*bk,sy+row*bk,bk,bk),SHIELD_C[ch])
+	if selected < 0:
+		return
+	var jobs: Array = P.COMPANION_JOBS[P.COMPANIONS[selected]]
+	for k in range(jobs.size()):
+		var r := _box("d_"+str(jobs[k])).grow(2)
+		if k == job:
+			var lit := not motion or (frame/2) % 3 != 2
+			_ellipse(r,K.C.amber if lit else Color("#9a6a2a"))
+			_ellipse(r.grow(1),Color(K.C.amber,0.45))
+		else:
+			_ellipse(r,Color(HOLO_LINE,0.7))
+
+## The hologram panel over the silhouette: before a card, a hint; then the class shown (slides in from the side of
+## the swipe), what it does in a fight and out of one, the skill it trains and its row, and the sign-on plate.
+func _draw_holo() -> void:
+	var hl := _holo_layout()
+	var r: Rect2i = hl.r
+	draw_rect(Rect2(r),HOLO_FILL)
+	K.rect(self,r.position.x,r.position.y,r.end.x-1,r.end.y-1,null,HOLO_LINE)
+	K.rect(self,r.position.x+2,r.position.y+2,r.end.x-3,r.end.y-3,null,HOLO_INNER)
+	var cx := r.position.x+r.size.x/2
+	var big: bool = hl.big
+	var fd := "f9" if big else "f7"
+	if selected < 0:
+		var hint := K.wrap(t("cp_pick"),fd,r.size.x-16)
+		var lh := K.size_of(fd)+3
+		for i in range(hint.size()):
+			K.text(self,cx,r.position.y+r.size.y/2-(hint.size()-1)*lh/2+i*lh,hint[i],fd,HOLO_INK,"mm")
+		return
+	var id: String = P.COMPANIONS[selected]
+	var jobs: Array = P.COMPANION_JOBS[id]
+	var jn: String = jobs[job]
+	var e := 1.0-pow(1.0-job_t,2.0)
+	var off := roundi((1.0-e)*10.0*job_dir)
+	var fh := "f9" if big else "f7"
+	var fn := "f11b" if big else "f9"
+	var join: Rect2i = hl.join
+	var avail := join.position.y-6-(r.position.y+6)
+	var head := K.size_of(fh)+4+K.size_of(fn)+6
+	var skill := K.wrap(t("cp_skill") % t(P.JOB_SKILL[jn])+" · "+t("row_"+P.ROW[jn]),fd,r.size.x-14)
+	var body := K.wrap(t(jn+"_c"),fd,r.size.x-14)+K.wrap(t(jn+"_f"),fd,r.size.x-14)
+	var lh := K.size_of(fd)+2
+	if head+(body.size()+skill.size())*lh+6 > avail:
+		body = K.wrap(t(jn+"_c"),fd,r.size.x-14)
+	if head+(body.size()+skill.size())*lh+6 > avail:
+		fd = "f7"
+		lh = K.size_of(fd)+2
+		body = K.wrap(t(jn+"_c"),fd,r.size.x-14)
+		skill = K.wrap(t("cp_skill") % t(P.JOB_SKILL[jn])+" · "+t("row_"+P.ROW[jn]),fd,r.size.x-14)
+	# The block sits in the middle of the space above the sign-on plate.
+	var block := head+body.size()*lh+7+skill.size()*lh
+	var y := r.position.y+6+maxi(0,(avail-block)/2)
+	K.text(self,cx,y+K.size_of(fh)/2,t("cp_jobs") % [t(id+"_n"),job+1,jobs.size()],fh,HOLO_MUTE,"mm")
+	y += K.size_of(fh)+4
+	K.text(self,cx+off,y+K.size_of(fn)/2,t(jn),fn,HOLO_WHITE,"mm")
+	y += K.size_of(fn)+6
+	for l in body:
+		K.text(self,cx+off,y+lh/2,l,fd,HOLO_INK,"mm")
+		y += lh
+	y += 3
+	K.line(self,r.position.x+10,y,r.end.x-11,y,HOLO_INNER)
+	y += 4
+	for l in skill:
+		K.text(self,cx+off,y+lh/2,l,fd,HOLO_INK,"mm")
+		y += lh
+	var lit := not motion or (frame/3) % 2 == 0
+	K.rect(self,join.position.x,join.position.y,join.end.x-1,join.end.y-1,Color("#3a2a12"),K.C.amber if lit else Color("#9a6a2a"))
+	K.text(self,cx,join.position.y+join.size.y/2,t("cp_join"),hl.fj,"amber","mm")
+	for side in [[hl.left,"◀"],[hl.right,"▶"]]:
+		var a: Rect2i = side[0]
+		K.text(self,a.position.x+a.size.x/2,a.position.y+a.size.y/2,str(side[1]),"f9",HOLO_WHITE,"mm")
 
 func _draw_meet_ref() -> void:
-	_plate(4,[t("cp_joined") % t(P.COMPANIONS[0]+"_n")],["amber"])
+	_top_plate(2,t("cp_joined") % _joined_name())
 	if motion and (frame/3) % 2 == 0:
 		var g := _box("go")
 		K.rect(self,g.position.x-1,g.position.y-1,g.end.x,g.end.y,null,"amber")
+
+## "Name · class" of the companion who signed on (meeting screen).
+func _joined_name() -> String:
+	var id := str(host.choice.get("companion",P.COMPANIONS[0]))
+	var jn := str(host.choice.get("companion_job",""))
+	return t(id+"_n")+(" · "+t(jn) if not jn.is_empty() else "")
 
 ## Without the pictures: the five companions as a plain list, or the meeting as one line and a button.
 func _draw_companion_list() -> void:
 	var ox := _ox()
 	var H := int(size.y)
 	if mode == "meet":
-		K.text(self,ox+120,H/2,t("cp_joined") % t(P.COMPANIONS[0]+"_n"),"f11b","amber","mm")
+		K.text(self,ox+120,H/2,t("cp_joined") % _joined_name(),"f11b","amber","mm")
 		K.rect(self,ox+8,H-40,ox+231,H-13,"teald","tealb")
 		K.text(self,ox+120,H-27,t("cp_go"),"f11","ink","mm")
 		return
@@ -777,7 +1072,16 @@ func _draw_companion_list() -> void:
 		var sel := i == selected
 		K.rect(self,ox+8,y,ox+231,y+29,"amberbg" if sel else "panel","amber" if sel else "pline")
 		K.text(self,ox+16,y+15,_companion_line(i),"f11","amber" if sel else "ink","lm")
-	K.text(self,ox+120,H-20,t("cp_again") if selected >= 0 else t("cp_hint"),"f9","mute","mm")
+	if selected < 0:
+		K.text(self,ox+120,H-20,t("cp_hint"),"f9","mute","mm")
+		return
+	var jy: int = lay.job_y
+	var jobs: Array = P.COMPANION_JOBS[P.COMPANIONS[selected]]
+	K.text(self,ox+28,jy+14,"◀","f11","ink","mm")
+	K.text(self,ox+212,jy+14,"▶","f11","ink","mm")
+	K.text(self,ox+120,jy+14,"%s  %d / %d" % [t(str(jobs[job])),job+1,jobs.size()],"f11","amber","mm")
+	K.rect(self,ox+8,H-40,ox+231,H-13,"teald","tealb")
+	K.text(self,ox+120,H-27,t("cp_join"),"f11","ink","mm")
 
 func _draw_question() -> void:
 	var ox := _ox()
@@ -825,8 +1129,8 @@ func _draw_question() -> void:
 		for j in range(n):
 			body_items.append([ox+32,y+o.h/2-(n-1)*7+j*14,o.lines[j],o.font,"amber" if sel else "ink"])
 	var hy: int = lay.hint_y
-	K.rect(self,ox+8,hy,ox+231,hy+26,"well","amber" if selected >= 0 else "teald")
-	K.text(self,ox+120,hy+13,t("px_again") if selected >= 0 else t("px_pick"),"f9","amber" if selected >= 0 else "mute","mm")
+	K.rect(self,ox+8,hy,ox+231,hy+26,"well","teald")
+	K.text(self,ox+120,hy+13,t("px_pick"),"f9","mute","mm")
 
 ## Smooth body text, drawn by the PixelStage above the pixels at screen resolution (DEV-019 option C).
 func draw_overlay(ci: CanvasItem, stage) -> void:
