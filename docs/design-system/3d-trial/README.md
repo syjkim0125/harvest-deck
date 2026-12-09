@@ -60,3 +60,29 @@
 - RobotExpressive — Tomás Laulhé(Quaternius), CC0 1.0, three.js 저장소 examples/models/gltf.
 - Fox — 모델 PixelMannequin(CC0), 리깅·애니 tomkranis(CC-BY 4.0), glTF 변환 AsoboStudio·scurest(CC-BY 4.0), KhronosGroup/glTF-Sample-Assets.
 - 도구: TripoSR(MIT), FormFrame(GPL-3.0, 외부 도구로만), AnimatedDrawings(MIT), Blender bpy 5.3.1(GPL, 외부 도구로만).
+
+## 3차 시험: 무료 리깅 팩(KayKit) + FormFrame, Blender 없이 (2026-12-09, 사용자 "응 진행해")
+- 자료: KayKit Character Pack Adventures 1.0 (Kay Lousberg, CC0, 공식 GitHub `KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0`). 캐릭터마다 동작 76개 내장(걷기·달리기·공격·피격·회피·점프·앉기 등).
+- 흐름(이번엔 Blender 미사용):
+  1. `kaykit_restyle.py` — 팔레트 아틀라스(8×4 칸) 색칸만 렌 색으로 교체(명암 그라데이션 유지), 무기·망토 숨김. 순수 파이썬.
+  2. `make_goggles.py` — 고글 소품(.glb) 생성. FormFrame `forma` 모델러는 리눅스용 바이너리가 없어 trimesh로 대신.
+  3. FormFrame `assemble` — 고글을 `head` 뼈에 고정 부착(애니메이션 따라 움직임 확인).
+  4. FormFrame `sheet` — 질감·툰 음영, `front` 회전으로 8방향, 동작 클립 1개당 약 0.1초.
+  5. `ffsheet2pixel.py` — 배경 제거 → 2 px 블록 다수결 → 공용 24색 → 1 px 외곽선. 모든 방향·프레임이 같은 기준점.
+- 결과: `results/e8-kaykit-knight-walk-8dir.png`(원본 기사), `e8-wren-kaykit-walk-8dir.png`, `e8-wren-kaykit-punch-8dir.png`, `compare-board-2.png`.
+- 판정(자체): **기술 합격 — 지금까지 실험 중 유일하게 8방향·동작이 모두 선명하고 얼굴이 읽힘.** 흐림·깨짐 없음.
+  **렌 닮음은 부분**: 머리 모양(로그의 긴 생머리 ↔ 렌의 짧은 뻗친 머리), 재킷(남색 단색 ↔ 올리브 위장무늬+털 깃), 바지(크림색이 거의 안 보임), 2.5등신 KayKit 체형이 다름. 고글·노란 스카프·은발·장갑은 반영.
+  → 렌답게 하려면 머리·재킷 깃 등 '부품 교체 모델링'이 필요(Blender 또는 Forma). 색 교체만으로는 한계.
+- 현재 pixel-roster 그림과 비교: 원화 닮음은 pixel-roster가 낫고, 동작·방향 확장성은 이 방식이 압도적.
+
+### FormFrame 실사용 평가 (Blender 대신)
+| 기능 | 결과 |
+|---|---|
+| `sheet` (스프라이트 시트 렌더) | 아주 좋음. CPU로 클립당 ~0.1초, 질감·툰·배경색 지정, `front`로 방향 회전. 다만 프레임 라벨 글자가 박혀 나와 잘라내야 함, 카메라는 `game`/`front`/`side` 고정 |
+| `inspect` | 좋음. 클립 76개·메시·뼈 목록, 메시 건강 경고 |
+| `assemble` (뼈에 소품 부착·메시 숨김) | 좋음. 고글이 머리를 따라 움직임. 오프셋은 몇 번 맞춰 봐야 함 |
+| `rig` (자동 뼈대) | 동작은 함. 단 AI 메시(TripoSR)에선 다리 간섭·부피 붕괴 경고, 결과도 약함 |
+| `retarget` | 영상 추적 데이터용이라 이번 용도(동작 옮기기)엔 안 맞음 |
+| `forma` (절차 모델링) | 리눅스에선 별도 설치 필요(저장소엔 윈도 exe만) → 이번엔 못 씀 |
+| 정점색 | 선형값으로 해석 → sRGB 색을 미리 변환해야 의도한 색이 나옴 |
+- 결론: **"모델이 이미 있을 때 렌더·부착·검사"는 Blender 대신 충분.** 모델을 새로 만들거나 크게 고치는 일(머리 교체 등)은 Forma 설치 또는 Blender가 여전히 필요.
