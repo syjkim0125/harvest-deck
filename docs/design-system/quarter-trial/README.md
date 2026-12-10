@@ -28,3 +28,15 @@
 - Luma(SVG)·Thornback(기존 리그)은 옛 그림체 그대로라 섞여 보임.
 - 바닥 이어붙이기 자국, 능선 바위 줄이 반복적. 우주선 모듈 아랫면이 직선으로 잘림.
 - 모듈·소품에 충돌 없음(뒤로 지나가면 반투명).
+
+## 2차 (2026-12-10): 소품 충돌 + 휴대폰용 웹 빌드
+- 충돌: `build_map.py`가 소품 바닥 원(BLOCKERS)을 `veyra_q_layout.gd`에 함께 생성, `surface.gd`의 `obstacles()`가 기존 바위에
+  더해 이동·회피 경로 판정에 사용. 능선·가장자리 줄(벽이 막음), 상호작용 지점(우주선 입구, 프리즘, 관측소, 루멘, Luma)
+  근처 소품은 제외. 우주선 모듈은 시작점 서쪽(x −280)으로 옮겨 북쪽·동쪽 길을 비움(기존 이동 테스트 경로 유지).
+- 테스트 16종 통과(surface, combat_journey, combat, regions, practice, landing_input, feel, earned_evasion, rhythm,
+  tactical_link, pattern_variation, deck_edit, tactical_rhythm, world, cabin, tactics).
+- 웹: 게임 폴더 사본에서 `web/trial_boot.tscn`을 시작 장면으로(타이틀·오프닝·비행 건너뛰고 Veyra 지상 바로 진입) Web
+  내보내기(스레드 없음). `make_web_artifact.py`로 엔진 wasm(37.7MB)을 12MB 조각으로 나누고 페이지의 fetch 래퍼가 다시
+  합쳐 비공개 claude.ai 아티팩트로 게시. 저장소의 game/ 시작 장면과 배포(Pages)는 바꾸지 않음.
+- 확인: 로컬 Chromium 모바일 에뮬레이션에서 엔진 기동·이동 화면 확인. 아티팩트 뷰어 안 확인은 그 검사 환경에 WebGL이 없어
+  엔진 화면까지는 못 봄(페이지 스크립트는 실행됨). 실제 휴대폰 미확인.

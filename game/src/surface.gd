@@ -11,6 +11,10 @@ const WALLS := [Rect2(-820 if QUARTER_TRIAL else -410,-680,542 if QUARTER_TRIAL 
 const GROVE := Vector2(-220,-240)
 const CRYSTAL := Vector2(245,-330)
 const OBSTACLES := [Vector3(0,-80,72),Vector3(-310,-20,38),Vector3(307,-120,44),Vector3(-75,-420,44)]
+const QV_LAYOUT=preload("res://src/veyra_q_layout.gd")
+# rocks, plus the quarter-view trial's prop footprints (ship module, crystals, consoles, boulders)
+func obstacles()->Array:
+	return OBSTACLES+QV_LAYOUT.BLOCKERS if QUARTER_TRIAL else OBSTACLES
 var pos := START
 var moving := false
 var time := 0.0
@@ -223,7 +227,7 @@ func evade(axis:Vector2)->bool:
 	return true
 
 func clear_path(a:Vector2,b:Vector2)->bool:
-	for r in OBSTACLES:
+	for r in obstacles():
 		if Geometry2D.get_closest_point_to_segment(Vector2(r.x,r.y),a,b).distance_to(Vector2(r.x,r.y))<r.z: return false
 	return true
 
@@ -416,7 +420,7 @@ func move(offset: Vector2) -> void:
 	var count:=maxi(1,ceili(offset.length()/6.0))
 	for i in range(count):
 		var next:=(pos+offset/float(count)).clamp(LIMIT.position,LIMIT.end)
-		for rock in OBSTACLES:
+		for rock in obstacles():
 			var center:=Vector2(rock.x,rock.y)
 			var v:=next-center
 			if v.length()<rock.z+10:

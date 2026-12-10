@@ -19,7 +19,7 @@ const TEX := {
 	"spire": preload("res://art/trial/veyra-q/props/spire.png"),
 }
 const PROPS := [
-	["module",Vector2(-15,176),false],
+	["module",Vector2(-280,176),false],
 	["crystals_a",Vector2(245,-312),false],
 	["spire",Vector2(10,-62),false],
 	["boulder",Vector2(-52,-70),false],
@@ -135,3 +135,5 @@ const PROPS := [
 	["spire",Vector2(776,476),true],
 ]
 const LANTERNS := [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]
+# ground footprints that block walking: Vector3(world x, world y, radius)
+const BLOCKERS := [Vector3(-367,140,80),Vector3(-167,110,80),Vector3(-67,60,45),Vector3(360,-214,36),Vector3(-420,-274,41),Vector3(330,-1194,41),Vector3(-520,-1300,48),Vector3(600,-90,48),Vector3(520,136,41),Vector3(680,-424,41),Vector3(470,-494,32),Vector3(700,108,35),Vector3(-600,16,41),Vector3(-650,-470,48),Vector3(-520,226,36),Vector3(-700,-164,32),Vector3(-470,-532,35)]

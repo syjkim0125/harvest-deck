@@ -9,7 +9,8 @@ Lantern Hollow with RELIC and LUMEN) and adds decorated ground east and west.
  2. a darker ridge band with the passage left open; decals (plants, pebbles) painted in with feathered edges and
     soft glow pools under crystals;
  3. props are NOT baked: they are listed in game/src/veyra_q_layout.gd (texture, world foot point) so the game
-    y-sorts them with the hero.
+    y-sorts them with the hero;
+ 4. collision circles for prop footprints (BLOCKERS in the same layout file).
 Deterministic (seeded). usage: python -I build_map.py PARTS_DIR GAME_DIR
 """
 import json
@@ -158,7 +159,7 @@ for p in LANTERNS:
 
 # 3. props: (texture, world foot x, world foot y, flip) ---------------------------------------------
 PROPS = [
-    ("module", -15, 176, False),             # the landed ship; its door steps face START (0,220)
+    ("module", -280, 176, False),            # the landed ship west of START (0,220): north and east paths stay free
     ("crystals_a", 245, -312, False),       # PRISM BLOOM
     ("spire", 10, -62, False), ("boulder", -52, -70, False),       # rock (0,-80,r72)
     ("boulder", -310, -12, True),           # rock (-310,-20,r38)
@@ -175,6 +176,7 @@ PROPS = [
     ("crystals_b", -600, 60, False), ("crystals_a", -650, -420, True), ("console_b", -520, 250, False),
     ("spire", -700, -150, True), ("boulder", -470, -520, False),
 ]
+RIDGE = set()  # indices of ridge / edge props: the walls and the world limit already block there
 # the ridge: spires and boulders along the wall rows, the passage stays open; the same rows mark the
 # north and south edges of the walkable area
 for x0, y0, x1, y1 in WALLS + [(-800, -1500, 800, -1420), (-800, 400, 800, 470)]:
@@ -182,12 +184,34 @@ for x0, y0, x1, y1 in WALLS + [(-800, -1500, 800, -1420), (-800, 400, 800, 470)]
     k = 0
     while x < x1 - 20:
         PROPS.append(("spire" if k % 3 == 1 else "boulder", x, y1 - 4 + (k % 2) * 10, bool(k % 2)))
+        RIDGE.add(len(PROPS) - 1)
         x += 58 if k % 3 == 1 else 46
         k += 1
 for name, fx, fy, flip in PROPS:
     if name.startswith("crystals"):
         m = to_map([fx, fy])
         glow(m[0], m[1] - 10, 46, (90, 150, 255) if name == "crystals_b" else (220, 100, 230), 0.32)
+
+# 4. collision: ground footprints of props as circles (world x, y, radius), like the old rocks (OBSTACLES).
+# Not for ridge/edge rows (walls block), props on an old rock, or props next to a place the player must reach.
+FOOT = {"boulder": (12, 0.40), "spire": (14, 0.30), "console_a": (24, 0.30), "console_b": (24, 0.30),
+        "crystals_a": (50, 0.22), "crystals_b": (44, 0.25)}
+REACH = [(0, 220), (245, -330), (48, -1100), (-265, -1215), (-220, -240)]
+OLD_ROCKS = [(0, -80), (-310, -20), (307, -120), (-75, -420)]
+BLOCKERS = []
+for i, (name, fx, fy, flip) in enumerate(PROPS):
+    if i in RIDGE:
+        continue
+    if name == "module":  # cab, door section, rear unit (module px -> world), door steps face START
+        for lx, ly, r in ((85, 110, 80), (185, 95, 80), (235, 70, 45)):
+            if flip:
+                lx = meta["module"]["size"][0] - lx
+            BLOCKERS.append((round(fx + (lx - meta["module"]["size"][0] / 2) / SCALE), round(fy + (ly - meta["module"]["size"][1]) / SCALE), r))
+        continue
+    if any(np.hypot(fx - a, fy - b) < 110 for a, b in REACH) or any(np.hypot(fx - a, fy - b) < 70 for a, b in OLD_ROCKS):
+        continue
+    up, k = FOOT[name]
+    BLOCKERS.append((fx, fy - up, round(k * meta[name]["size"][0] / SCALE)))
 
 Image.fromarray(np.clip(ground, 0, 255).astype(np.uint8)).save(ART + "/ground.png")
 used = sorted({p[0] for p in PROPS})
@@ -219,5 +243,7 @@ L += [f'\t"{n}": preload("res://art/trial/veyra-q/props/{n}.png"),' for n in use
 L += ["}", "const PROPS := ["]
 L += [f'\t["{n}",Vector2({x},{y}),{str(f).lower()}],' for n, x, y, f in PROPS]
 L += ["]", "const LANTERNS := [" + ",".join(f"Vector2({x},{y})" for x, y in LANTERNS) + "]"]
+L += ["# ground footprints that block walking: Vector3(world x, world y, radius)",
+      "const BLOCKERS := [" + ",".join(f"Vector3({x},{y},{r})" for x, y, r in BLOCKERS) + "]"]
 open(os.path.join(GAME, "src/veyra_q_layout.gd"), "w").write("\n".join(L) + "\n")
-print("ground", ground.shape, "props", len(PROPS), "decals", placed, "hero foot", hx, foot)
+print("ground", ground.shape, "props", len(PROPS), "decals", placed, "hero foot", hx, foot, "blockers", len(BLOCKERS))
