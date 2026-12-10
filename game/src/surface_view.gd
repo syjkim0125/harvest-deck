@@ -19,6 +19,11 @@ const CAPTAIN=preload("res://art/veyra-captain.svg")
 # 3 rows (front / back / side-right) x 8 frames, 34x50 cells, drawn at 2x with nearest filtering. Combat poses
 # still use the old rig. Set PILOT_TRIAL=false to restore the SVG captain.
 const PILOT_TRIAL:=true
+# TRIAL (2026-12-10, user request): quarter-view Veyra built from the user's reference scene
+# (docs/design-system/quarter-trial). Switch: MODEL.QUARTER_TRIAL. Hero = the scene's idle character, 30 frames.
+const QV=preload("res://src/veyra_q_layout.gd")
+const Q_ZOOM:=1.5 # screen px per map px
+var q_hero:CanvasTexture
 const PILOT_SHEET=preload("res://art/trial/pilot-walk-3dir.png")
 const PILOT_CELL:=Vector2(34,50)
 const PILOT_SCALE:=2.0
@@ -33,6 +38,7 @@ const GOLD:=Color("#efd6a6")
 const WHITE:=Color("#f3eee1")
 func proj(p:Vector2,cam:Vector2,sz:Vector2)->Vector2:
 	var v:=p-cam
+	if MODEL.QUARTER_TRIAL: return sz*Vector2(0.5,0.55)+v*QV.MAP_SCALE*Q_ZOOM
 	return sz*Vector2(0.5,0.53)+Vector2(v.x,v.y*0.73)
 func ground_ring(n:Node2D,p:Vector2,r:float,color:Color)->void:
 	var points:=PackedVector2Array()
@@ -58,25 +64,63 @@ func paint_pilot(n:Node2D,g:MODEL,foot:Vector2)->void:
 	if flip: dest.size.x=-dest.size.x  # Godot mirrors a negative-width rect in place
 	var tint:=Color(1,1,1,0.65 if g.invuln>0 and int(g.invuln*18)%2==0 else 1.0)
 	n.draw_texture_rect_region(pilot_tex,dest,Rect2(Vector2(frame,row)*PILOT_CELL,PILOT_CELL),tint)
+func glow_ellipse(n:Node2D,c:Vector2,r:float,color:Color)->void:
+	var pts:=PackedVector2Array()
+	for j in range(24):
+		var a:=TAU*float(j)/24
+		pts.append(c+Vector2(cos(a)*r,sin(a)*r*0.55))
+	n.draw_colored_polygon(pts,color)
+func paint_q_hero(n:Node2D,g:MODEL,foot:Vector2)->void:
+	if q_hero==null:
+		q_hero=CanvasTexture.new()
+		q_hero.diffuse_texture=QV.HERO
+		q_hero.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	var frame:=int(g.time*1000.0/QV.HERO_MS)%QV.HERO_FRAMES
+	var k:=Q_ZOOM
+	var bob:=sin(g.time*18)*1.5 if g.moving else 0.0
+	var dest:=Rect2((foot-QV.HERO_FOOT*k+Vector2(0,bob)).round(),QV.HERO_CELL*k)
+	if g.facing.x< -0.2: # mirror around the hero's own centre line, not the cell's
+		dest.position.x=roundf(foot.x-(QV.HERO_CELL.x-QV.HERO_FOOT.x)*k)
+		dest.size.x=-dest.size.x
+	if g.dodge_left>0: dest=Rect2(dest.position+Vector2(0,dest.size.y*0.15),dest.size*Vector2(1,0.85))
+	var tint:=Color(1,1,1,0.65 if g.invuln>0 and int(g.invuln*18)%2==0 else 1.0)
+	if g.fx=="hurt" and g.fx_left>0: tint=Color(1.6,0.8,0.8,tint.a)
+	glow_ellipse(n,foot+Vector2(0,1),15,Color(0,0,0,0.28))
+	n.draw_texture_rect_region(q_hero,dest,Rect2(Vector2(frame*QV.HERO_CELL.x,0),QV.HERO_CELL),tint)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
 		var direction:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73).normalized()
 		cam+=direction*sin((1-g.fx_left/0.32)*TAU*2)*minf(3,g.fx_left*16)
 	visible_rect=Rect2(Vector2.ZERO,sz).grow(12)
-	var origin:=proj(Vector2(-800,-1270),cam,sz)
-	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
-	var ground_rect:=Rect2(origin,Vector2(1600,1679))
-	if ground_rect.intersects(visible_rect):n.draw_texture_rect(GROUND,ground_rect,false)
-	var north:=proj(Vector2(-600,-2135),cam,sz)
-	var north_rect:=Rect2(north,Vector2(1200,1095))
-	if north_rect.intersects(visible_rect):n.draw_texture_rect(HOLLOW,north_rect,false)
+	if MODEL.QUARTER_TRIAL:
+		var s:=QV.MAP_SCALE*Q_ZOOM
+		var lo:=QV.WORLD.position+sz*Vector2(0.5,0.55)/s
+		var hi:=QV.WORLD.end-sz*Vector2(0.5,0.45)/s
+		cam=Vector2(clampf(cam.x,lo.x,hi.x) if lo.x<hi.x else QV.WORLD.get_center().x,clampf(cam.y,lo.y,hi.y) if lo.y<hi.y else QV.WORLD.get_center().y)
+		n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#101a2a"))
+		n.draw_texture_rect(QV.GROUND,Rect2(proj(QV.WORLD.position,cam,sz),QV.WORLD.size*s),false)
+		for i in range(QV.LANTERNS.size()):
+			glow_ellipse(n,proj(QV.LANTERNS[i],cam,sz)+Vector2(0,-14),26+sin(g.time*2.2+i)*4,Color("#e27bff",0.10+0.05*sin(g.time*2.2+i)))
+		for pr in QV.PROPS:
+			if String(pr[0]).begins_with("crystals"):
+				var c:Color=Color("#7fb6ff") if pr[0]=="crystals_b" else Color("#f08cff")
+				c.a=0.10+0.06*sin(g.time*1.6+pr[1].x*0.01)
+				glow_ellipse(n,proj(pr[1],cam,sz)+Vector2(0,-30),70,c)
+	else:
+		var origin:=proj(Vector2(-800,-1270),cam,sz)
+		n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
+		var ground_rect:=Rect2(origin,Vector2(1600,1679))
+		if ground_rect.intersects(visible_rect):n.draw_texture_rect(GROUND,ground_rect,false)
+		var north:=proj(Vector2(-600,-2135),cam,sz)
+		var north_rect:=Rect2(north,Vector2(1200,1095))
+		if north_rect.intersects(visible_rect):n.draw_texture_rect(HOLLOW,north_rect,false)
 	if g.danger():
 		ground_ring(n,proj(g.pos,cam,sz),22,MINT)
 		ground_ring(n,proj(g.hostile,cam,sz),29,Color("#f5bf86"))
 	var objects:Array[Dictionary]=[]
 	# Stone cliff physically blocks both sides of the opening.
-	for wall in MODEL.WALLS:
+	for wall in ([] if MODEL.QUARTER_TRIAL else MODEL.WALLS):
 		var a:=proj(wall.position,cam,sz)
 		var b:=proj(wall.end,cam,sz)
 		n.draw_rect(Rect2(a,b-a),Color("#435766"))
@@ -84,12 +128,21 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		for j in range(ceili(wall.size.x/74.0)):
 			var x:float=wall.position.x+minf(37+j*74,wall.size.x-20)
 			objects.append({"p":Vector2(x,-610),"t":ROCK,"s":Vector2(99,91)})
-	objects.append({"p":MODEL.PASSAGE,"t":ARCH,"s":Vector2(192,176),"fade":true})
-	objects.append({"p":MODEL.RELIC,"t":OBSERVATORY,"s":Vector2(210,186),"fade":true})
-	for p in [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]:
-		objects.append({"p":p,"t":LANTERN,"s":Vector2(57,69),"fade":true})
-	if not g.lumen_taken:
-		objects.append({"p":MODEL.LUMEN,"t":LANTERN,"s":Vector2(103,124),"fade":true})
+	if MODEL.QUARTER_TRIAL:
+		for pr in QV.PROPS:
+			if g.sampled and pr[0]=="crystals_a" and pr[1].distance_to(MODEL.CRYSTAL)<40: continue
+			var t:Texture2D=QV.TEX[pr[0]]
+			objects.append({"p":pr[1],"qt":t,"s":t.get_size()*Q_ZOOM,"flip":pr[2]})
+		if not g.lumen_taken:
+			var t:Texture2D=QV.TEX["crystals_b"]
+			objects.append({"p":MODEL.LUMEN,"qt":t,"s":t.get_size()*Q_ZOOM*0.7,"flip":false})
+	else:
+		objects.append({"p":MODEL.PASSAGE,"t":ARCH,"s":Vector2(192,176),"fade":true})
+		objects.append({"p":MODEL.RELIC,"t":OBSERVATORY,"s":Vector2(210,186),"fade":true})
+		for p in [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]:
+			objects.append({"p":p,"t":LANTERN,"s":Vector2(57,69),"fade":true})
+		if not g.lumen_taken:
+			objects.append({"p":MODEL.LUMEN,"t":LANTERN,"s":Vector2(103,124),"fade":true})
 	if g.phase=="warn" or g.phase=="lunge":
 		var a:=proj(g.hostile,cam,sz)
 		var b:=proj(g.lock,cam,sz)
@@ -112,12 +165,13 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			n.draw_line(a,b,Color("#ffd19a",0.9),2,true)
 			if g.phase=="warn":
 				n.draw_arc(b,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffe2a9"),4,true)
-	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
-		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
-	for r in MODEL.OBSTACLES:
-		objects.append({"p":Vector2(r.x,r.y),"t":ROCK,"s":Vector2(r.z*2.5,r.z*1.9)})
-	objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
-	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
+	if not MODEL.QUARTER_TRIAL:
+		for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
+			objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
+		for r in MODEL.OBSTACLES:
+			objects.append({"p":Vector2(r.x,r.y),"t":ROCK,"s":Vector2(r.z*2.5,r.z*1.9)})
+		objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
+		if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
 	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(65,65),"luma":true})
 	if g.enemy_hp>0 or (g.fx=="hit" and g.fx_left>0):
 		objects.append({"p":g.hostile,"t":THORN,"s":Vector2(110,92),"hostile":true})
@@ -129,6 +183,16 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var size:Vector2=o["s"]
 		# Never submit distant actors/large transparent sprites to the mobile GPU.
 		if not Rect2(p-Vector2(size.x*0.5,size.y),size*Vector2(1,1.25)).grow(32).intersects(visible_rect):continue
+		if MODEL.QUARTER_TRIAL and is_hero:
+			paint_q_hero(n,g,p)
+			continue
+		if o.has("qt"):
+			var r:=Rect2((p-Vector2(size.x*0.5,size.y)).round(),size)
+			var hs:=proj(g.pos,cam,sz)+Vector2(0,-30)
+			var a:=0.35 if o["p"].y>g.pos.y and r.grow(-6).has_point(hs) else 1.0
+			if o["flip"]: r.size.x=-r.size.x
+			n.draw_texture_rect(o["qt"],r,false,Color(1,1,1,a))
+			continue
 		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
 			if n.test_mode and n.has_meta("cycle06_baseline"):
 				if old_rig==null:old_rig=load("res://tests/cycle05_pose.gd").new()

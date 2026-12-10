@@ -76,3 +76,5 @@ CHAR-PIXEL-02 M01/M12상 AI 래스터는 네이티브 원본이 아니므로, �
 - 전투(위험 구역 진입·공격·회피)는 기존 캡틴 리그 그대로 → 전투 시 옛 캡틴으로 바뀌어 보임(공격·피격 시트 필요).
 - 확인: Godot 4.6.3 GL Compatibility 실제 렌더 캡처(Xvfb) `results/game-trial/`, test_surface/combat/feel/landing_input/
   regions/practice 통과. 실제 기기·웹 빌드 미확인.
+
+## 6차: 쿼터뷰 Veyra 지상 전체 교체 시험 → `../quarter-trial/README.md`

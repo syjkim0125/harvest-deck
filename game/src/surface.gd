@@ -1,11 +1,13 @@
 extends RefCounted
 const START := Vector2(0,220)
-const LIMIT := Rect2(-390,-1410,780,1780)
+# TRIAL (2026-12-10, user request): quarter-view Veyra, widened east/west. false restores the old surface.
+const QUARTER_TRIAL := true
+const LIMIT := Rect2(-800,-1410,1600,1800) if QUARTER_TRIAL else Rect2(-390,-1410,780,1780)
 const PASSAGE := Vector2(-190,-635)
 const RELIC := Vector2(48,-1100)
 const LUMEN := Vector2(-265,-1215)
 # The ridge has one actual passage. The north region shares world coordinates.
-const WALLS := [Rect2(-410,-680,132,90),Rect2(-102,-680,512,90)]
+const WALLS := [Rect2(-820 if QUARTER_TRIAL else -410,-680,542 if QUARTER_TRIAL else 132,90),Rect2(-102,-680,922 if QUARTER_TRIAL else 512,90)]
 const GROVE := Vector2(-220,-240)
 const CRYSTAL := Vector2(245,-330)
 const OBSTACLES := [Vector3(0,-80,72),Vector3(-310,-20,38),Vector3(307,-120,44),Vector3(-75,-420,44)]
