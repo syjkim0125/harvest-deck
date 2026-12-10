@@ -21,6 +21,7 @@ ap.add_argument("--neck_x", type=int, default=35, help="x of Wren's neck in the 
 ap.add_argument("--pack", default="0,46,20,84", help="backpack box in the Wren sprite (x0,y0,x1,y1)")
 ap.add_argument("--flip", action="store_true", help="mirror the base frames (if the base faces left)")
 ap.add_argument("--stretch", type=float, default=1.5, help="widen the base body (chibi Wren is chunkier)")
+ap.add_argument("--bands", default="", help="override clothes bands: 'f0:f1:#rrggbb,...' (fractions of neck->ground)")
 a = ap.parse_args()
 
 B = np.asarray(Image.open(a.base).convert("RGBA")).astype(float)
@@ -50,6 +51,12 @@ BANDS = [  # (from, to) as a fraction of neck->ground; colours sampled from Wren
     (0.85, 1.01, (0x50, 0x41, 0x49)),   # boots
 ]
 hex_ = lambda c: np.array(c, float)
+if a.bands:
+    BANDS = []
+    for item in a.bands.split(","):
+        f0, f1, hx = item.split(":")
+        BANDS.append((float(f0), float(f1), tuple(int(hx[i:i + 2], 16) for i in (1, 3, 5))))
+    BANDS[-1] = (BANDS[-1][0], 1.01, BANDS[-1][2])
 
 
 def snap(rgb):
@@ -100,15 +107,15 @@ for fi in [int(v) for v in a.frames.split(",")]:
                 nat[yy, xx, :3] = u[cnt.argmax()]
             nat[yy, xx, 3] = 255
     # compose: head on the neck, backpack behind
-    CW, CH = 72, Wn.shape[0] + 6
+    CW, CH = max(72, 2 * max(a.neck_x, Wn.shape[1] - a.neck_x) + 8), Wn.shape[0] + 6
     C = np.zeros((CH, CW, 4), np.uint8)
     nx = np.nonzero(nat[0, :, 3])[0]; neck_cx = int(round(nx.mean())) if len(nx) else Wd // 2
     ox = CW // 2 - a.neck_x            # head left edge so that Wren's neck sits at canvas centre
     bx = CW // 2 - neck_cx              # body left edge so that the base neck sits at canvas centre
     by = CH - Hd - 1                    # feet on the floor
     hy = by - HR + 2                    # head overlaps the neck by 2 px
-    px0, py0, px1, py1 = [int(v) for v in a.pack.split(",")]
-    pack = Wn[py0:py1, px0:px1]
+    px0, py0, px1, py1 = [int(v) for v in a.pack.split(",")] if a.pack != "none" else (0, 0, 1, 1)
+    pack = Wn[py0:py1, px0:px1] if a.pack != "none" else np.zeros((1, 1, 4), np.uint8)
     def put(img, X, Y):
         m = img[..., 3] > 0; ys, xs_ = np.nonzero(m)
         ok = (ys + Y >= 0) & (ys + Y < CH) & (xs_ + X >= 0) & (xs_ + X < CW)

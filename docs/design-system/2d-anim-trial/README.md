@@ -32,3 +32,16 @@
 - 결과: `results/wren-reskin-side-walk.gif`(+`.png`, `-x4.png`), 비교 `results/compare-partmove-vs-reskin.gif`(왼쪽: 조각 이동, 오른쪽: 리스킨).
 - 판정(자체): **머리가 정체성을 거의 다 실어 날라서 렌으로 읽힘. 다리는 진짜 걷는 동작(조각 이동보다 자연스러움).** 한계: 몸이 단순(재킷 끈·주머니·털 깃 같은 원화 디테일 없음), 바지가 맨다리처럼 보임(렌 바지색이 살색과 비슷), 4번째 프레임 다리 모양이 다른 프레임과 어긋남. 앞·뒤 방향은 렌 정면·뒷머리 픽셀이 없어 미시험.
 - 다음 후보: 몸 위에 렌 옷 디테일(끈·주머니·깃)을 프레임마다 같은 자리에 찍는 '옷 스티커' 추가, 바지 무늬/명암으로 맨다리 느낌 제거, 앞·뒤용 렌 머리 확보.
+
+## 3차: 새 캐릭터(파일럿, 2026-12-10 시트) 걷기·달리기
+사용자: "Sprite-gen이랑 2dimagetomotion … 두 개 오픈소스로 이 캐릭터 픽셀로 걷기 모션이랑 달리기 모션 뽑아봐"
+- 원화 보관: `input/pilot-sheet-20261210.png` (sha256 앞 16자 `1360f5f436dc2f88`).
+- **두 도구 실행 불가(이 세션)**:
+  - [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) (Apache-2.0): 그림·동작을 ChatGPT(Codex 로그인)·Grok·OpenAI API(호출당 과금)·자체 유료 클라우드 크레딧 중 하나로 생성. 이 클라우드 세션은 사용자 ChatGPT 계정에 로그인할 수 없음.
+  - [WU-HAOTIAN34/2dimg2motion](https://github.com/WU-HAOTIAN34/2dimg2motion) (MIT): 핵심 규칙이 "키포즈·중간 프레임은 반드시 Codex 내장 `image_gen`으로 다시 그림, 스크립트 변형·조각 이동 금지". Claude Code에는 그 그림 생성 도구가 없음.
+  - 둘 다 사용자 맥에서 Codex(ChatGPT 유료 요금제 로그인)가 있으면 돌릴 수 있음 — 그 결과는 AI 생성 그림이므로 저장소 규칙상 예외 결정이 필요.
+- **대신 무료 방식으로 만든 것**:
+  - 포즈: 시트 아래 SD 꼬마 3개(서기·걷기 옆모습·환호)를 렌과 같은 파이프라인·같은 크기 기준으로 (`build_pilot_poses.py`) → `results/pilot-stand/walk/cheer.png`, `pilot-poses-x4.png`.
+  - 걷기: CC0 걷기 바탕(옆) + 파일럿 걷기 포즈의 머리(0~56행) + 파일럿 색(재킷 #f3864c, 반바지·부츠 렌 팔레트 어두운색) (`reskin_base.py`, 몸 가로 2.3배) → `results/pilot-walk-reskin.gif`.
+  - 달리기: 걷기 프레임에서 정수 픽셀 이동만으로 — 허리 위 앞으로 3 px 기울임, 지나가기 프레임 2 px 튀기, 프레임 95 ms (`make_run.py`) → `results/pilot-run.gif`.
+- 판정(자체): 머리·헬멧이 원화 그대로라 같은 캐릭터로 읽힘, 흐림 없음. 한계: 꼬마 머리에 비해 몸이 작고 단순(재킷 디테일 없음), 달리기는 걷기를 빠르게·기울인 '유사 달리기'(진짜 달리기 다리 동작 아님), 옆 방향 하나뿐.
