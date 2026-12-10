@@ -65,3 +65,14 @@
 
 한계: AI 원본의 흐릿한 경계 때문에 얼굴·손 주변 색 점이 남음. 픽셀 사람이 손으로 다듬기 전에는 시각 승인 후보일 뿐.
 CHAR-PIXEL-02 M01/M12상 AI 래스터는 네이티브 원본이 아니므로, 게임 사용은 사용자 예외 결정 + DEV 승인이 별도로 필요.
+
+## 5차: 실제 게임에 시험 적용 (2026-12-10, 사용자 요청 "게임에 한 번 적용해줘볼래?")
+
+- 브랜치 `claude/companion-wren-gate-a`에서만. main 병합·배포·DEV/STEP 승인 아님. 최종 아트 승인 아님.
+- `game/art/trial/pilot-walk-3dir.png` (= results/ai-clean/pilot-ai-walk-3dir-native.png, sha256 0382b73c…).
+- `game/src/surface_view.gd`: `PILOT_TRIAL:=true`일 때 행성 지상(Veyra)에서 SVG 캡틴 대신 파일럿 시트를 그림.
+  2배 정수 배율, CanvasTexture로 nearest 필터(다른 SVG는 그대로), facing으로 정면/뒷면/옆면 선택, 왼쪽은 좌우 반전,
+  이동 중 11fps 8프레임 순환, 정지 시 1프레임. `false`로 바꾸면 원래 캡틴.
+- 전투(위험 구역 진입·공격·회피)는 기존 캡틴 리그 그대로 → 전투 시 옛 캡틴으로 바뀌어 보임(공격·피격 시트 필요).
+- 확인: Godot 4.6.3 GL Compatibility 실제 렌더 캡처(Xvfb) `results/game-trial/`, test_surface/combat/feel/landing_input/
+  regions/practice 통과. 실제 기기·웹 빌드 미확인.

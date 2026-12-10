@@ -15,6 +15,15 @@ const ROCK=preload("res://art/veyra-ridge.svg")
 const LUMA=preload("res://art/veyra-luma.svg")
 const PRISM=preload("res://art/veyra-prism.svg")
 const CAPTAIN=preload("res://art/veyra-captain.svg")
+# TRIAL (2026-12-10, user request, not approved art): pilot pixel walk sheet from docs/design-system/2d-anim-trial.
+# 3 rows (front / back / side-right) x 8 frames, 34x50 cells, drawn at 2x with nearest filtering. Combat poses
+# still use the old rig. Set PILOT_TRIAL=false to restore the SVG captain.
+const PILOT_TRIAL:=true
+const PILOT_SHEET=preload("res://art/trial/pilot-walk-3dir.png")
+const PILOT_CELL:=Vector2(34,50)
+const PILOT_SCALE:=2.0
+const PILOT_FPS:=11.0
+var pilot_tex:CanvasTexture
 const THORN=preload("res://art/veyra-thornback.svg")
 const BLADE=preload("res://art/veyra-blade.svg")
 const SHIP=preload("res://art/courier.svg")
@@ -33,6 +42,22 @@ func ground_ring(n:Node2D,p:Vector2,r:float,color:Color)->void:
 	n.draw_colored_polygon(points,Color("#122b33",0.42))
 	n.draw_polyline(points,color,2.5,true)
 
+func paint_pilot(n:Node2D,g:MODEL,foot:Vector2)->void:
+	if pilot_tex==null:
+		pilot_tex=CanvasTexture.new()
+		pilot_tex.diffuse_texture=PILOT_SHEET
+		pilot_tex.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	var f:=g.facing
+	var row:=2
+	var flip:=false
+	if absf(f.y)*0.73>=absf(f.x): row=1 if f.y<0 else 0
+	else: flip=f.x<0
+	var frame:=int(g.time*PILOT_FPS)%8 if g.moving else 0
+	var size:=PILOT_CELL*PILOT_SCALE
+	var dest:=Rect2((foot-Vector2(size.x*0.5,size.y-PILOT_SCALE)).round(),size)
+	if flip: dest.size.x=-dest.size.x  # Godot mirrors a negative-width rect in place
+	var tint:=Color(1,1,1,0.65 if g.invuln>0 and int(g.invuln*18)%2==0 else 1.0)
+	n.draw_texture_rect_region(pilot_tex,dest,Rect2(Vector2(frame,row)*PILOT_CELL,PILOT_CELL),tint)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
@@ -109,6 +134,9 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				if old_rig==null:old_rig=load("res://tests/cycle05_pose.gd").new()
 				old_rig.paint(n,g,p)
 			else: rig.paint(n,g,p)
+			continue
+		if is_hero and PILOT_TRIAL:
+			paint_pilot(n,g,p)
 			continue
 		if is_hero and g.moving:
 			p.y+=sin(g.time*22)*2.5
