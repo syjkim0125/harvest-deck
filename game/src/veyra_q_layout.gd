@@ -9,6 +9,9 @@ const HERO_CELL := Vector2(34,48)
 const HERO_FRAMES := 30
 const HERO_FOOT := Vector2(16.5,43)
 const HERO_MS := 100
+const HERO_WALK := preload("res://art/trial/veyra-q/hero-walk.png")
+const HERO_WALK_FRAMES := 6
+const HERO_WALK_MS := 110
 const TEX := {
 	"boulder": preload("res://art/trial/veyra-q/props/boulder.png"),
 	"console_a": preload("res://art/trial/veyra-q/props/console_a.png"),

@@ -83,9 +83,14 @@ func paint_q_hero(n:Node2D,g:MODEL,foot:Vector2)->void:
 		q_hero=CanvasTexture.new()
 		q_hero.diffuse_texture=QV.HERO
 		q_hero.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	var walking:bool=g.moving and g.dodge_left<=0 and QV.HERO_WALK!=null
+	var sheet:CanvasTexture=q_hero
 	var frame:=int(g.time*1000.0/QV.HERO_MS)%QV.HERO_FRAMES
+	if walking: # 6-frame walk (make_walk.py); its own 1 px body drop replaces the old bob
+		sheet=q_nearest(QV.HERO_WALK)
+		frame=int(g.time*1000.0/QV.HERO_WALK_MS)%QV.HERO_WALK_FRAMES
 	var k:=Q_ZOOM
-	var bob:=sin(g.time*18)*1.5 if g.moving else 0.0
+	var bob:=sin(g.time*18)*1.5 if g.moving and not walking else 0.0
 	var dest:=Rect2((foot-QV.HERO_FOOT*k+Vector2(0,bob)).round(),QV.HERO_CELL*k)
 	if g.facing.x< -0.2: # mirror around the hero's own centre line, not the cell's
 		dest.position.x=roundf(foot.x-(QV.HERO_CELL.x-QV.HERO_FOOT.x)*k)
@@ -94,7 +99,7 @@ func paint_q_hero(n:Node2D,g:MODEL,foot:Vector2)->void:
 	var tint:=Color(1,1,1,0.65 if g.invuln>0 and int(g.invuln*18)%2==0 else 1.0)
 	if g.fx=="hurt" and g.fx_left>0: tint=Color(1.6,0.8,0.8,tint.a)
 	glow_ellipse(n,foot+Vector2(0,1),15,Color(0,0,0,0.28))
-	n.draw_texture_rect_region(q_hero,dest,Rect2(Vector2(frame*QV.HERO_CELL.x,0),QV.HERO_CELL),tint)
+	n.draw_texture_rect_region(sheet,dest,Rect2(Vector2(frame*QV.HERO_CELL.x,0),QV.HERO_CELL),tint)
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	var cam:=g.pos
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
