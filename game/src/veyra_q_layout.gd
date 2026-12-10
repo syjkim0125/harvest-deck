@@ -2,12 +2,12 @@
 # Quarter-view Veyra trial layout: world rect, map scale, props (texture, world foot point, flip).
 extends RefCounted
 const WORLD := Rect2(-800,-1910,1600,2800)
-const MAP_SCALE := 0.5
+const MAP_SCALE := 0.375
 const GROUND := preload("res://art/trial/veyra-q/ground.png")
 const HERO := preload("res://art/trial/veyra-q/hero-idle.png")
-const HERO_CELL := Vector2(56,72)
+const HERO_CELL := Vector2(34,48)
 const HERO_FRAMES := 30
-const HERO_FOOT := Vector2(28.0,63)
+const HERO_FOOT := Vector2(16.5,43)
 const HERO_MS := 100
 const TEX := {
 	"boulder": preload("res://art/trial/veyra-q/props/boulder.png"),
@@ -136,4 +136,4 @@ const PROPS := [
 ]
 const LANTERNS := [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]
 # ground footprints that block walking: Vector3(world x, world y, radius)
-const BLOCKERS := [Vector3(-367,140,80),Vector3(-167,110,80),Vector3(-67,60,45),Vector3(360,-214,36),Vector3(-420,-274,41),Vector3(330,-1194,41),Vector3(-520,-1300,48),Vector3(600,-90,48),Vector3(520,136,41),Vector3(680,-424,41),Vector3(470,-494,32),Vector3(700,108,35),Vector3(-600,16,41),Vector3(-650,-470,48),Vector3(-520,226,36),Vector3(-700,-164,32),Vector3(-470,-532,35)]
+const BLOCKERS := [Vector3(-361,136,80),Vector3(-175,103,80),Vector3(-84,49,45),Vector3(360,-214,51),Vector3(-420,-274,51),Vector3(330,-1194,51),Vector3(-520,-1300,65),Vector3(600,-90,65),Vector3(520,136,51),Vector3(680,-424,42),Vector3(470,-494,29),Vector3(700,108,39),Vector3(-600,16,51),Vector3(-650,-470,65),Vector3(-520,226,51),Vector3(-700,-164,29),Vector3(-470,-532,39)]

@@ -22,8 +22,16 @@ const PILOT_TRIAL:=true
 # TRIAL (2026-12-10, user request): quarter-view Veyra built from the user's reference scene
 # (docs/design-system/quarter-trial). Switch: MODEL.QUARTER_TRIAL. Hero = the scene's idle character, 30 frames.
 const QV=preload("res://src/veyra_q_layout.gd")
-const Q_ZOOM:=1.5 # screen px per map px
+const Q_ZOOM:=2.0 # screen px per map px (map px = native art px of the HQ reference): whole-number scale
 var q_hero:CanvasTexture
+var q_tex:={} # nearest-filtered wrappers for the map and props, so art pixels stay square and sharp
+func q_nearest(t:Texture2D)->CanvasTexture:
+	if not q_tex.has(t):
+		var c:=CanvasTexture.new()
+		c.diffuse_texture=t
+		c.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+		q_tex[t]=c
+	return q_tex[t]
 const PILOT_SHEET=preload("res://art/trial/pilot-walk-3dir.png")
 const PILOT_CELL:=Vector2(34,50)
 const PILOT_SCALE:=2.0
@@ -99,7 +107,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var hi:=QV.WORLD.end-sz*Vector2(0.5,0.45)/s
 		cam=Vector2(clampf(cam.x,lo.x,hi.x) if lo.x<hi.x else QV.WORLD.get_center().x,clampf(cam.y,lo.y,hi.y) if lo.y<hi.y else QV.WORLD.get_center().y)
 		n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#101a2a"))
-		n.draw_texture_rect(QV.GROUND,Rect2(proj(QV.WORLD.position,cam,sz),QV.WORLD.size*s),false)
+		n.draw_texture_rect(q_nearest(QV.GROUND),Rect2(proj(QV.WORLD.position,cam,sz).round(),QV.WORLD.size*s),false)
 		for i in range(QV.LANTERNS.size()):
 			glow_ellipse(n,proj(QV.LANTERNS[i],cam,sz)+Vector2(0,-14),26+sin(g.time*2.2+i)*4,Color("#e27bff",0.10+0.05*sin(g.time*2.2+i)))
 		for pr in QV.PROPS:
@@ -191,7 +199,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			var hs:=proj(g.pos,cam,sz)+Vector2(0,-30)
 			var a:=0.35 if o["p"].y>g.pos.y and r.grow(-6).has_point(hs) else 1.0
 			if o["flip"]: r.size.x=-r.size.x
-			n.draw_texture_rect(o["qt"],r,false,Color(1,1,1,a))
+			n.draw_texture_rect(q_nearest(o["qt"]),r,false,Color(1,1,1,a))
 			continue
 		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
 			if n.test_mode and n.has_meta("cycle06_baseline"):

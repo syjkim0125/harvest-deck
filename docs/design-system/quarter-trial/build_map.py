@@ -21,13 +21,15 @@ import numpy as np
 from PIL import Image
 
 PARTS, GAME = sys.argv[1], sys.argv[2]
+HQ = len(sys.argv) > 3 and sys.argv[3] == "hq"  # v2: parts from cut_parts_hq.py (native px of the HQ reference)
 ART = os.path.join(GAME, "art/trial/veyra-q")
 os.makedirs(ART + "/props", exist_ok=True)
 rng = np.random.default_rng(20261210)
 
 ORIGIN = np.array([-800.0, -1910.0])  # 500 world units of scenery above and below the walkable area,
-SCALE = 0.5                           # so the camera can keep the hero centred at the edges
-MW, MH = 800, 1400
+SCALE = 0.375 if HQ else 0.5          # so the camera can keep the hero centred at the edges
+MW, MH = int(1600 * SCALE), int(2800 * SCALE)
+K = SCALE / 0.5                       # map-px sizes below were tuned at 0.5
 base = np.asarray(Image.open(PARTS + "/base.png").convert("RGB")).astype(np.float32)
 meta = json.load(open(PARTS + "/parts.json"))
 
@@ -44,6 +46,14 @@ POOLS = {
     "blue": [(410, 262, 470, 288), (520, 196, 560, 240)],
 }
 P, O = 24, 8
+if HQ:  # clean ground in the native HQ scene (478 x 266)
+    POOLS = {
+        "green": [(256, 110, 308, 140), (180, 140, 226, 172), (288, 164, 332, 196)],
+        "teal": [(178, 158, 228, 190), (314, 166, 354, 198)],
+        "purple": [(340, 124, 392, 154), (118, 98, 178, 128)],
+        "blue": [(300, 192, 356, 222), (388, 146, 420, 180)],
+    }
+    P, O = 28, 6  # large patches keep the moss shapes whole; small ones read as noise
 step = P - O
 
 
@@ -60,7 +70,7 @@ def value_noise(h, w, cell, seed):
     return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy
 
 
-n1 = value_noise(MH, MW, 90, 1) * 0.7 + value_noise(MH, MW, 35, 2) * 0.3
+n1 = value_noise(MH, MW, int(90 * K), 1) * 0.7 + value_noise(MH, MW, int(35 * K), 2) * 0.3
 hollow_y = int(to_map([0, -680])[1])
 
 
@@ -95,7 +105,7 @@ WALLS = [(-800, -680, -278, -590), (-102, -680, 800, -590)]
 yy, xx = np.mgrid[0:MH, 0:MW]
 for x0, y0, x1, y1 in WALLS:
     a, b = to_map([x0, y0]), to_map([x1, y1])
-    wob = (value_noise(MH, MW, 14, 5) - 0.5) * 10
+    wob = (value_noise(MH, MW, int(14 * K), 5) - 0.5) * 10 * K
     top, bot = a[1] - 4 + wob, b[1] + 2 + wob
     inside = (xx >= a[0] - 6) & (xx < b[0] + 6) & (yy >= top) & (yy < bot)
     edge = np.clip(np.minimum(yy - top, bot - yy) / 10.0, 0, 1) * np.clip(np.minimum(xx - (a[0] - 6), (b[0] + 6) - xx) / 8.0, 0, 1)
@@ -129,7 +139,7 @@ def stamp(name, cx, cy, flip=False):
 KEEP_CLEAR = [(0, 220), (-220, -240), (245, -330), (200, -145), (-190, -635), (48, -1100), (-265, -1215)]
 
 
-def clear(m, r=55):
+def clear(m, r=55 * K):
     return all(np.hypot(*(to_map(k) - m)) > r for k in KEEP_CLEAR)
 
 
@@ -138,10 +148,10 @@ placed = 0
 tries = 0
 while placed < 40 and tries < 3000:
     tries += 1
-    m = np.array([rng.uniform(20, MW - 20), rng.uniform(20, MH - 20)])
+    m = np.array([rng.uniform(20 * K, MW - 20 * K), rng.uniform(20 * K, MH - 20 * K)])
     if not clear(m):
         continue
-    if any(to_map([x0, y0])[1] - 30 < m[1] < to_map([x1, y1])[1] + 30 for x0, y0, x1, y1 in WALLS) and \
+    if any(to_map([x0, y0])[1] - 30 * K < m[1] < to_map([x1, y1])[1] + 30 * K for x0, y0, x1, y1 in WALLS) and \
             not (to_map([-278, 0])[0] < m[0] < to_map([-102, 0])[0]):
         continue
     name = decal_names[rng.integers(len(decal_names))]
@@ -154,8 +164,8 @@ while placed < 40 and tries < 3000:
 LANTERNS = [(-280, -500), (-203, -555), (-173, -755), (-155, -865), (-40, -955), (225, -1240), (280, -820), (-330, -1000)]
 for p in LANTERNS:
     m = to_map(p)
-    glow(m[0], m[1], 26, (214, 92, 210), 0.35)
-    stamp("pink_stalks", m[0], m[1] - 14)
+    glow(m[0], m[1], 26 * K, (214, 92, 210), 0.35)
+    stamp("pink_stalks", m[0], m[1] - 14 * K)
 
 # 3. props: (texture, world foot x, world foot y, flip) ---------------------------------------------
 PROPS = [
@@ -190,7 +200,7 @@ for x0, y0, x1, y1 in WALLS + [(-800, -1500, 800, -1420), (-800, 400, 800, 470)]
 for name, fx, fy, flip in PROPS:
     if name.startswith("crystals"):
         m = to_map([fx, fy])
-        glow(m[0], m[1] - 10, 46, (90, 150, 255) if name == "crystals_b" else (220, 100, 230), 0.32)
+        glow(m[0], m[1] - 10 * K, 46 * K, (90, 150, 255) if name == "crystals_b" else (220, 100, 230), 0.32)
 
 # 4. collision: ground footprints of props as circles (world x, y, radius), like the old rocks (OBSTACLES).
 # Not for ridge/edge rows (walls block), props on an old rock, or props next to a place the player must reach.
@@ -203,9 +213,11 @@ for i, (name, fx, fy, flip) in enumerate(PROPS):
     if i in RIDGE:
         continue
     if name == "module":  # cab, door section, rear unit (module px -> world), door steps face START
-        for lx, ly, r in ((85, 110, 80), (185, 95, 80), (235, 70, 45)):
+        mw_, mh_ = meta["module"]["size"]
+        for fxr, fyr, r in ((0.33, 0.86, 80), (0.72, 0.74, 80), (0.91, 0.55, 45)):  # fractions of the module sprite
+            lx, ly = fxr * mw_, fyr * mh_
             if flip:
-                lx = meta["module"]["size"][0] - lx
+                lx = mw_ - lx
             BLOCKERS.append((round(fx + (lx - meta["module"]["size"][0] / 2) / SCALE), round(fy + (ly - meta["module"]["size"][1]) / SCALE), r))
         continue
     if any(np.hypot(fx - a, fy - b) < 110 for a, b in REACH) or any(np.hypot(fx - a, fy - b) < 70 for a, b in OLD_ROCKS):
@@ -213,6 +225,13 @@ for i, (name, fx, fy, flip) in enumerate(PROPS):
     up, k = FOOT[name]
     BLOCKERS.append((fx, fy - up, round(k * meta[name]["size"][0] / SCALE)))
 
+if HQ:  # blends and glows made in-between colours: snap the ground back onto the scene's own palette
+    import cv2
+    pal = np.unique(base.reshape(-1, 3), axis=0).astype(np.uint8)
+    pl = cv2.cvtColor(pal[None], cv2.COLOR_RGB2LAB)[0].astype(np.float32)
+    gl = cv2.cvtColor(np.clip(ground, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32).reshape(-1, 3)
+    idx = np.concatenate([np.argmin(((gl[i:i + 20000, None] - pl[None]) ** 2).sum(-1), 1) for i in range(0, len(gl), 20000)])
+    ground = pal[idx].reshape(MH, MW, 3).astype(np.float32)
 Image.fromarray(np.clip(ground, 0, 255).astype(np.uint8)).save(ART + "/ground.png")
 used = sorted({p[0] for p in PROPS})
 for name in used:
