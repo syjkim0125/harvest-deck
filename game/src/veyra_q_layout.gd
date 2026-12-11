@@ -12,8 +12,10 @@ const HERO_FOOT_W := 12
 const HERO_MS := 220
 const HERO_ZOOM := 1.0 # screen px per hero px; 0 = same as the map
 const HERO_WALK := preload("res://art/trial/veyra-q/hero-walk.png")
-const HERO_WALK_FRAMES := 6
-const HERO_WALK_MS := 110
+const HERO_WALK_FRAMES := 4
+const HERO_WALK_MS := 150
+const HERO_WALK_CELL := Vector2(68,116)
+const HERO_WALK_FOOT := Vector2(34.0,114)
 const TEX := {
 	"boulder": preload("res://art/trial/veyra-q/props/boulder.png"),
 	"console_a": preload("res://art/trial/veyra-q/props/console_a.png"),
