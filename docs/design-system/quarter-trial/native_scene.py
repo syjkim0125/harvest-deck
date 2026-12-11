@@ -13,12 +13,16 @@ from PIL import Image
 ap = argparse.ArgumentParser()
 ap.add_argument("image"); ap.add_argument("out")
 ap.add_argument("--colors", type=int, default=96)
+ap.add_argument("--pitch", default="3.5,5.0", help="search range of the art-pixel size in image px")
 a = ap.parse_args()
 im = np.asarray(Image.open(a.image).convert("RGB")).astype(np.float32)
 H, W = im.shape[:2]
 
 
-def fit(axis, lo=3.5, hi=5.0):
+LO, HI = map(float, a.pitch.split(","))
+
+
+def fit(axis, lo=LO, hi=HI):
     s = np.abs(np.diff(im, axis=axis)).sum(2).sum(0 if axis == 1 else 1)
     idx = np.arange(len(s)) + 1.0
     best = (-1, 0, 0)
