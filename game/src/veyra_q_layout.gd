@@ -5,10 +5,12 @@ const WORLD := Rect2(-800,-1910,1600,2800)
 const MAP_SCALE := 0.375
 const GROUND := preload("res://art/trial/veyra-q/ground.png")
 const HERO := preload("res://art/trial/veyra-q/hero-idle.png")
-const HERO_CELL := Vector2(34,48)
-const HERO_FRAMES := 30
-const HERO_FOOT := Vector2(16.5,43)
-const HERO_MS := 100
+const HERO_CELL := Vector2(67,113)
+const HERO_FRAMES := 4
+const HERO_FOOT := Vector2(34.8,111)
+const HERO_FOOT_W := 12
+const HERO_MS := 220
+const HERO_ZOOM := 1.0 # screen px per hero px; 0 = same as the map
 const HERO_WALK := preload("res://art/trial/veyra-q/hero-walk.png")
 const HERO_WALK_FRAMES := 6
 const HERO_WALK_MS := 110
