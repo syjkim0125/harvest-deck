@@ -1,14 +1,16 @@
 extends RefCounted
+const TERRAIN = preload("res://src/veyra_terrain.gd")
 const START := Vector2(0,220)
+const LANDER := START + Vector2(-91, -11)
 const LIMIT := Rect2(-390,-1410,780,1780)
 const PASSAGE := Vector2(-190,-635)
-const RELIC := Vector2(48,-1100)
+const RELIC := Vector2(103,-1100)
 const LUMEN := Vector2(-265,-1215)
 # The ridge has one actual passage. The north region shares world coordinates.
 const WALLS := [Rect2(-410,-680,132,90),Rect2(-102,-680,512,90)]
 const GROVE := Vector2(-220,-240)
 const CRYSTAL := Vector2(245,-330)
-const OBSTACLES := [Vector3(0,-80,72),Vector3(-310,-20,38),Vector3(307,-120,44),Vector3(-75,-420,44)]
+const OBSTACLES := [Vector3(0,-80,72)]
 var pos := START
 var moving := false
 var time := 0.0
@@ -174,6 +176,7 @@ func region() -> String:
 	return "hollow" if pos.y < -680 else "mistwood"
 
 func traversable(p:Vector2)->bool:
+	if not TERRAIN.constrain(p).is_equal_approx(p): return false
 	for wall in WALLS:
 		if wall.grow(12).has_point(p): return false
 	return true
@@ -420,6 +423,9 @@ func move(offset: Vector2) -> void:
 			if v.length()<rock.z+10:
 				if v.length()<0.01: v=Vector2.DOWN
 				next=center+v.normalized()*(rock.z+10)
+		# Follow the bank without snapping across the cliff at the mouth of the pass.
+		var bounded := TERRAIN.constrain(next)
+		if bounded.distance_to(next) <= 6.0: next = bounded
 		if traversable(next):
 			pos=next
 		else:
@@ -429,7 +435,7 @@ func move(offset: Vector2) -> void:
 			elif traversable(slide_y): pos=slide_y
 
 func action() -> String:
-	if pos.distance_to(START)<62: return "return"
+	if pos.distance_to(START)<62 or pos.distance_to(LANDER)<64: return "return"
 	if region()=="hollow":
 		if not relic_seen and pos.distance_to(RELIC)<75: return "survey"
 		if lumen_seen and not lumen_taken and pos.distance_to(LUMEN)<58: return "lumen"
@@ -471,6 +477,8 @@ func restore(d: Dictionary) -> void:
 	relic_seen=bool(d.get("relic_seen",false))
 	lumen_seen=bool(d.get("lumen_seen",false))
 	lumen_taken=bool(d.get("lumen_taken",false))
+	# Migrate older saves at a bank to the closest walkable shoreline.
+	pos = TERRAIN.constrain(pos)
 	if not traversable(pos): pos=PASSAGE
 	creature=Vector2(float(d.get("cx",GROVE.x)),float(d.get("cy",GROVE.y)))
 	trust=clampf(float(d.get("trust",0)),0,1.5)

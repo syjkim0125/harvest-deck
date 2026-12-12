@@ -1,0 +1,133 @@
+{
+  "task_id": "VEYRA-FIELD-01",
+  "target": "In-session existing FieldPilot 8-way sheet. Separate from CHAR01-V07.",
+  "gate": "A",
+  "revision": "2dfe3134e9df711a2523e282c07508630fab1661",
+  "read_files": [
+    "AGENTS.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/planning/SESSION_RESUME.md",
+    "docs/DEV_EXECUTION_CONTRACT.md",
+    "docs/ART_DIRECTION.md",
+    "docs/development/GDD_V1_HANDOFF.md",
+    "docs/LIVING_GALAXY_VISION.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/design-system/DESIGN_SYSTEM.md",
+    "docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-06.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/PIXEL_FACE_READABILITY.md",
+    "docs/design-system/VISUAL_ARCHIVE_INDEX.md",
+    "docs/design-system/starter/CHAR-01.md",
+    "docs/design-system/starter/char01-v07/README.md"
+  ],
+  "approved_reference": {
+    "locator": "User-selected source for this edit only: docs/design-system/visuals/veyra-field/before.png, not approval of the leg silhouette",
+    "sha256": "0047558d0ed1bf51e67603eab0fc94e22fae8999de519caac04cacddf5ee944f"
+  },
+  "target_record": "docs/design-system/visuals/veyra-field/README.md",
+  "intent": "Same pilot and foot pivots, lighter trouser cuffs and shoes on an existing walking cycle.",
+  "latest_feedback": "다리가 너무 뚱뚱한 것 같은데",
+  "method": "Edit pixel clusters in existing JS rig; same source head layers and motion.",
+  "change_hypothesis": "Trim outer knee by 1 logical pixel per side, bring out ankles, separate soles and keep helmet scale.",
+  "rules": [
+    "M01",
+    "M03",
+    "M04",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15"
+  ],
+  "prior_approvals": {},
+  "dev_authorization": "User requested Veyra map and character integration in this session; reversible feature candidate only.",
+  "artifact_sha256": "489b1c0a8c0eb4f5b588df11c57cd337a1740d10f516100387713d6e640a1065",
+  "evidence": {
+    "overlay": {
+      "locator": "docs/design-system/visuals/veyra-field/comparison.png",
+      "sha256": "1788e4427bad70396f1a81ae09f89f738822b2c430c43c22959cd86626886450"
+    },
+    "contact": {
+      "locator": "docs/design-system/visuals/veyra-field/contact.png",
+      "sha256": "1c519857b69b305889df420f34649918917ed183f985f7fc5362c73fa4f0ae53"
+    },
+    "route": {
+      "locator": "docs/design-system/visuals/veyra-field/route.jpg",
+      "sha256": "7d7fdf842d4631a2b0c7975ed18f115cdc935a98a809fee7cbf62927e366d59f"
+    }
+  },
+  "checks": {
+    "landmarks": {
+      "status": "PASS",
+      "observation": "In the southeast idle, the helmet tips, eye line, near glove and sole baseline register at the same heights. The outside of the near knee recedes.",
+      "evidence": [
+        "overlay",
+        "contact"
+      ]
+    },
+    "proportion": {
+      "status": "PASS",
+      "observation": "On the 48 x 56 body grid the nominal leg widths taper from 7 to 5 across knee and cuff, previously 9 to 7. The helmet still dominates the figure.",
+      "evidence": [
+        "overlay",
+        "contact"
+      ]
+    },
+    "direction_weight": {
+      "status": "PASS",
+      "observation": "The reaching boot leads in profile and the raised rear foot exposes its sole. The forward and rearward contacts have distinct lengths on diagonals.",
+      "evidence": [
+        "overlay",
+        "contact"
+      ]
+    },
+    "contour_rhythm": {
+      "status": "PASS",
+      "observation": "The white trouser mass now steps inward before the dark ankle. A short heel and toe remain visible. The side view still overlaps at passing poses.",
+      "evidence": [
+        "overlay",
+        "contact"
+      ]
+    },
+    "identity_silhouette": {
+      "status": "PASS",
+      "observation": "The twin points, swept forelock and wide sleeves still read in silhouette. Daylight between the feet increases at contact.",
+      "evidence": [
+        "overlay",
+        "contact"
+      ]
+    },
+    "native_comparison": {
+      "status": "PASS",
+      "observation": "Compared the 192 x 224 contact and idle cells, solid silhouettes and a reduced 72 x 84 approximation. The smile is small at field scale. All 128 cells retain identical RGBA in their first 124 rows.",
+      "evidence": [
+        "overlay",
+        "contact",
+        "route"
+      ]
+    }
+  },
+  "reviewer": "Codex",
+  "review_mode": "SELF",
+  "review_summary": "Narrower cuffs and boot edges break the former rectangular trouser outline. Profile foreshortening is still visible. Self-assessment of this revision only. On-device legibility and human review are pending.",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}

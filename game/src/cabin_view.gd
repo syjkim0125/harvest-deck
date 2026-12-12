@@ -7,7 +7,8 @@ const CRATE=preload("res://art/courier-crate.svg")
 const BUNK=preload("res://art/courier-bunk.svg")
 const PLANT=preload("res://art/courier-planter.svg")
 const ENGINEER=preload("res://art/courier-engineer.svg")
-const CAPTAIN=preload("res://art/veyra-captain.svg")
+const PILOT = preload("res://src/field_pilot.gd")
+var pilot := PILOT.new()
 const MINT:=Color("#b8e4cf")
 const GOLD:=Color("#e6c58d")
 const WHITE:=Color("#ebeadc")
@@ -40,7 +41,7 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 		{"p":Vector2(122,-17),"t":PLANT,"s":Vector2(58,70)},
 		{"p":Vector2(123,65),"t":BUNK,"s":Vector2(55,78)},
 		{"p":g.crew_pos,"t":ENGINEER,"s":Vector2(60,60),"crew":true},
-		{"p":g.pos,"t":CAPTAIN,"s":Vector2(64,64),"hero":true}
+		{"p":g.pos,"t":PILOT.SHEET,"s":Vector2(64,64),"hero":true}
 	]
 	items.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
 	for item in items:
@@ -50,7 +51,9 @@ func paint(n:Node2D,w:WORLD,sz:Vector2)->void:
 		var q:=proj(p,sz)
 		var bounds:=Rect2(q-Vector2(size.x/2,size.y*0.82),size)
 		var alpha:=0.32 if not hero and p.y>g.pos.y and bounds.grow(10).has_point(proj(g.pos,sz)+Vector2(0,-24)) else 1.0
-		if hero and g.moving: p.y+=sin(g.time*20)*2.2
+		if hero:
+			pilot.paint(n,q,pilot.pose(g.pos,g.time,g.moving),Color.WHITE,0.3125)
+			continue
 		if item.get("crew",false) and g.crew_moving: p.y+=sin(g.crew_clock*18)*2.0
 		prop(n,item["t"],p,size,sz,Color(1,1,1,alpha))
 	var crew_screen:=proj(g.crew_pos,sz)

@@ -4,20 +4,16 @@ var thorn_pose:=THORN_POSE.new()
 const RIG=preload("res://src/combat_pose.gd")
 var old_rig:RefCounted
 var visible_rect:=Rect2()
-var rig:=RIG.new()
-const GROUND=preload("res://art/veyra-ground.svg")
-const HOLLOW=preload("res://art/veyra-hollow-ground.svg")
-const ARCH=preload("res://art/veyra-hollow-arch.svg")
-const OBSERVATORY=preload("res://art/veyra-observatory.svg")
-const LANTERN=preload("res://art/veyra-lantern.svg")
-const TREE=preload("res://art/veyra-tree.svg")
-const ROCK=preload("res://art/veyra-ridge.svg")
-const LUMA=preload("res://art/veyra-luma.svg")
-const PRISM=preload("res://art/veyra-prism.svg")
-const CAPTAIN=preload("res://art/veyra-captain.svg")
+const PILOT = preload("res://src/field_pilot.gd")
+const LAND = preload("res://src/veyra_terrain.gd")
+const GROUND = preload("res://art/veyra/basin.webp")
+const LANTERN = preload("res://art/veyra/pod.png")
+const LUMA = preload("res://art/veyra/luma.png")
+const PRISM = preload("res://art/veyra/prism.png")
+var pilot := PILOT.new()
 const THORN=preload("res://art/veyra-thornback.svg")
 const BLADE=preload("res://art/veyra-blade.svg")
-const SHIP=preload("res://art/courier.svg")
+const SHIP=preload("res://art/veyra/courier.png")
 const MODEL=preload("res://src/surface.gd")
 const MINT:=Color("#c0eed4")
 const GOLD:=Color("#efd6a6")
@@ -33,38 +29,86 @@ func ground_ring(n:Node2D,p:Vector2,r:float,color:Color)->void:
 	n.draw_colored_polygon(points,Color("#122b33",0.42))
 	n.draw_polyline(points,color,2.5,true)
 
+# Keep labels legible against lit plants and stones.
+func caption(n: Node2D, title: String, rect: Rect2, color: Color) -> void:
+	n.draw_rect(rect, Color("#100f25",0.79))
+	n.center_txt(title,rect,13,color)
+
+# The tiny sources of light are registered to individual flowers and bronze sockets.
+const PETALS := [Vector2(306,938), Vector2(359,891), Vector2(393,856),
+	Vector2(335,829), Vector2(291,793), Vector2(308,744), Vector2(347,703),
+	Vector2(363,643), Vector2(347,586), Vector2(328,532), Vector2(377,480)]
+const SOCKETS := [Vector2(451,312), Vector2(594,246), Vector2(699,288),
+	Vector2(689,333), Vector2(619,397), Vector2(495,333), Vector2(448,357)]
+
+func light(n: Node2D, point: Vector2, hue: Color, power: float) -> void:
+	if not visible_rect.has_point(point): return
+	n.draw_circle(point, 13 * power, Color(hue, 0.08))
+	n.draw_circle(point, 6 * power, Color(hue, 0.20))
+	n.draw_circle(point, 2 * power, hue)
+
+func ecology(n: Node2D, g: MODEL, origin: Vector2) -> void:
+	var t := 0.0 if n.reduce_motion else g.time
+	var spring := origin + Vector2(232,874) / LAND.SCALE
+	if visible_rect.grow(70).has_point(spring):
+		n.draw_set_transform(spring, 0, Vector2(1,0.49))
+		for phase in [0.0,0.5]:
+			var f := fposmod(phase + t * 0.34, 1.0)
+			n.draw_arc(Vector2.ZERO, 12+46*f, 0.1, 2.83, 22, Color(0.53,1,1,0.7*(1-f)), 1.5,true)
+		n.draw_set_transform(Vector2.ZERO)
+	for i in PETALS.size():
+		var bulb: Vector2 = origin + PETALS[i] / LAND.SCALE
+		var pulse := 0.5 + 0.5 * cos(t * 2.2 - i * 0.78)
+		light(n, bulb, Color("#ffe294"), 0.64 + pulse * (1.15 if g.observed else 0.43))
+		if g.observed:
+			light(n, bulb + Vector2(7*sin(i+t),-8-pulse*10), MINT, 0.63)
+	var dial := origin + Vector2(590,333) / LAND.SCALE
+	if not visible_rect.grow(215).has_point(dial): return
+	if g.relic_seen:
+		var last := dial
+		for socket in SOCKETS:
+			var next: Vector2 = origin + socket / LAND.SCALE
+			n.draw_line(last,next,Color("#98fae0",0.65),1.4,true)
+			light(n,next,Color("#bdfff0"),1.6)
+			last = next
+		n.draw_line(last,dial,Color("#98fae0",0.65),1.4,true)
+	else:
+		light(n,dial,GOLD,2.6 + 0.5*sin(t*2.0))
+
+func draw_pilot(n: Node2D, g: MODEL, foot: Vector2) -> void:
+	var aim := g.strike_dir if g.attack_left>0 else (g.dodge_dir if g.dodge_left>0 else Vector2.ZERO)
+	var cell := pilot.pose(g.pos,g.time,g.moving,aim)
+	var tint := Color("#fff4de") if g.region()=="hollow" else Color("#e6eeff")
+	if g.invuln>0 and int(g.invuln*18)%2==0: tint.a=0.65
+	var shift := Vector2.ZERO
+	if not n.reduce_motion:
+		if g.fx=="hurt" and g.fx_left>0: shift += g.fx_dir * 6 * pow(g.fx_left/0.32,2)
+		if g.dodge_left>0: shift.y += 6*sin(PI*g.dodge_left/0.2)
+		if g.attack_left>0: shift += aim * (6 if g.attack_resolved else -3)
+	pilot.paint(n,foot,cell,tint,0.375,shift)
+	if g.attack_left>0:
+		var angle := Vector2(aim.x,aim.y*LAND.DEPTH).angle()
+		var arc := (smoothstep(0.0,0.18,0.24-g.attack_left)*1.8-0.85)*RIG.swing_sign(g)
+		n.draw_set_transform(foot+shift+Vector2(0,-29)+aim*13,angle+arc)
+		n.draw_texture_rect(BLADE,Rect2(-6,-9,52,18),false)
+		n.draw_set_transform(Vector2.ZERO)
+
 func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
-	var cam:=g.pos
+	var cam:=LAND.camera(g.pos,sz)
 	if g.fx_left>0 and g.fx in ["hit","hurt"] and not n.reduce_motion:
 		var direction:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73).normalized()
 		cam+=direction*sin((1-g.fx_left/0.32)*TAU*2)*minf(3,g.fx_left*16)
 	visible_rect=Rect2(Vector2.ZERO,sz).grow(12)
-	var origin:=proj(Vector2(-800,-1270),cam,sz)
-	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#30494b"))
-	var ground_rect:=Rect2(origin,Vector2(1600,1679))
-	if ground_rect.intersects(visible_rect):n.draw_texture_rect(GROUND,ground_rect,false)
-	var north:=proj(Vector2(-600,-2135),cam,sz)
-	var north_rect:=Rect2(north,Vector2(1200,1095))
-	if north_rect.intersects(visible_rect):n.draw_texture_rect(HOLLOW,north_rect,false)
+	var origin := proj(LAND.world(Vector2.ZERO),cam,sz)
+	n.draw_rect(Rect2(Vector2.ZERO,sz),Color("#0d1028"))
+	n.draw_texture_rect(GROUND,Rect2(origin,LAND.SIZE/LAND.SCALE),false)
+	ecology(n,g,origin)
 	if g.danger():
 		ground_ring(n,proj(g.pos,cam,sz),22,MINT)
 		ground_ring(n,proj(g.hostile,cam,sz),29,Color("#f5bf86"))
 	var objects:Array[Dictionary]=[]
-	# Stone cliff physically blocks both sides of the opening.
-	for wall in MODEL.WALLS:
-		var a:=proj(wall.position,cam,sz)
-		var b:=proj(wall.end,cam,sz)
-		n.draw_rect(Rect2(a,b-a),Color("#435766"))
-		n.draw_line(a,Vector2(b.x,a.y),Color("#a0aeb0"),4,true)
-		for j in range(ceili(wall.size.x/74.0)):
-			var x:float=wall.position.x+minf(37+j*74,wall.size.x-20)
-			objects.append({"p":Vector2(x,-610),"t":ROCK,"s":Vector2(99,91)})
-	objects.append({"p":MODEL.PASSAGE,"t":ARCH,"s":Vector2(192,176),"fade":true})
-	objects.append({"p":MODEL.RELIC,"t":OBSERVATORY,"s":Vector2(210,186),"fade":true})
-	for p in [Vector2(-280,-500),Vector2(-203,-555),Vector2(-173,-755),Vector2(-155,-865),Vector2(-40,-955),Vector2(225,-1240),Vector2(280,-820),Vector2(-330,-1000)]:
-		objects.append({"p":p,"t":LANTERN,"s":Vector2(57,69),"fade":true})
 	if not g.lumen_taken:
-		objects.append({"p":MODEL.LUMEN,"t":LANTERN,"s":Vector2(103,124),"fade":true})
+		objects.append({"p":MODEL.LUMEN,"t":LANTERN,"s":Vector2(54,50),"fade":true})
 	if g.phase=="warn" or g.phase=="lunge":
 		var a:=proj(g.hostile,cam,sz)
 		var b:=proj(g.lock,cam,sz)
@@ -87,16 +131,12 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			n.draw_line(a,b,Color("#ffd19a",0.9),2,true)
 			if g.phase=="warn":
 				n.draw_arc(b,30,-PI/2,-PI/2+TAU*progress,40,Color("#ffe2a9"),4,true)
-	for p in [Vector2(-350,260),Vector2(350,200),Vector2(-350,-100),Vector2(330,-270),Vector2(-295,-470),Vector2(70,-520),Vector2(310,-520),Vector2(-100,95),Vector2(160,70),Vector2(-300,-350),Vector2(300,-400)]:
-		objects.append({"p":p,"t":TREE,"s":Vector2(128,158)})
-	for r in MODEL.OBSTACLES:
-		objects.append({"p":Vector2(r.x,r.y),"t":ROCK,"s":Vector2(r.z*2.5,r.z*1.9)})
-	objects.append({"p":MODEL.START+Vector2(-105,-20),"t":SHIP,"s":Vector2(150,150)})
-	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(88,94)})
-	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(65,65),"luma":true})
+	objects.append({"p":MODEL.LANDER,"t":SHIP,"s":Vector2(140,150),"fade":true})
+	if not g.sampled: objects.append({"p":MODEL.CRYSTAL,"t":PRISM,"s":Vector2(48,58),"fade":true})
+	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(47,46),"luma":true,"fade":true})
 	if g.enemy_hp>0 or (g.fx=="hit" and g.fx_left>0):
 		objects.append({"p":g.hostile,"t":THORN,"s":Vector2(110,92),"hostile":true})
-	objects.append({"p":g.pos,"t":CAPTAIN,"s":Vector2(76,76),"hero":true})
+	objects.append({"p":g.pos,"t":PILOT.SHEET,"s":Vector2(76,76),"hero":true})
 	objects.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
 	for o in objects:
 		var p:=proj(o["p"],cam,sz)
@@ -104,16 +144,14 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		var size:Vector2=o["s"]
 		# Never submit distant actors/large transparent sprites to the mobile GPU.
 		if not Rect2(p-Vector2(size.x*0.5,size.y),size*Vector2(1,1.25)).grow(32).intersects(visible_rect):continue
-		if is_hero and (g.danger() or g.attack_left>0 or g.dodge_left>0 or (g.fx=="hurt" and g.fx_left>0)):
-			if n.test_mode and n.has_meta("cycle06_baseline"):
+		if is_hero:
+			if n.test_mode and n.has_meta("cycle06_baseline") and (g.danger() or g.attack_left>0 or g.dodge_left>0):
 				if old_rig==null:old_rig=load("res://tests/cycle05_pose.gd").new()
 				old_rig.paint(n,g,p)
-			else: rig.paint(n,g,p)
+			else:
+				draw_pilot(n,g,p)
 			continue
-		if is_hero and g.moving:
-			p.y+=sin(g.time*22)*2.5
-			size.y+=sin(g.time*22)*2
-		if o.get("luma",false):
+		if o.get("luma",false) and not n.reduce_motion:
 			p.y+=sin(g.time*4)*2
 			size.y+=sin(g.time*4)*2
 		if o.get("hostile",false) and not (n.test_mode and n.has_meta("cycle10_baseline")):
@@ -128,18 +166,20 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				var recoil:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73)
 				p=proj(g.fx_target,cam,sz)+recoil*23*smoothstep(0.0,0.38,progress)
 				size*=Vector2(1.0-0.16*sin(progress*PI),1.0+0.13*sin(progress*PI))
-		if is_hero and g.dodge_left>0: size*=Vector2(1.12,0.8)
 		var hero_screen:=proj(g.pos,cam,sz)+Vector2(0,-28)
 		var bounds:=Rect2(p-Vector2(size.x*0.5,size.y*0.82),size)
-		var occludes:bool=not is_hero and o["p"].y>g.pos.y and bounds.grow(12).has_point(hero_screen) and (o["t"]==TREE or o["t"]==ROCK or o.get("fade",false))
+		var occludes:bool=not is_hero and o["p"].y>g.pos.y and bounds.grow(12).has_point(hero_screen) and o.get("fade",false)
 		var enemy_screen:=proj(g.hostile,cam,sz)+Vector2(0,-28)
-		if g.danger() and not is_hero and not o.get("hostile",false) and bounds.grow(12).has_point(enemy_screen) and (o["t"]==TREE or o["t"]==ROCK or o.get("fade",false)):
+		if g.danger() and not is_hero and not o.get("hostile",false) and bounds.grow(12).has_point(enemy_screen) and o.get("fade",false):
 			occludes=true
 		var tint:=Color(1,1,1,0.25 if occludes else 1.0)
 		if o.get("hostile",false) and g.enemy_hp==0: tint.a=clampf(g.fx_left/0.22,0,1)
 		if o.get("hostile",false) and g.phase=="stagger": tint=Color(1.5,1.25,1.05)
-		if is_hero and g.invuln>0 and int(g.invuln*18)%2==0: tint.a=0.65
-		n.draw_texture_rect(o["t"],Rect2(p-Vector2(size.x*0.5,size.y*0.82),size),false,tint)
+		if o.get("fade",false):
+			n.draw_set_transform(p + Vector2(0, size.y * 0.08),0,Vector2(1,0.29))
+			n.draw_circle(Vector2.ZERO, size.x * 0.49, Color("#110c27",0.48*tint.a))
+			n.draw_set_transform(Vector2.ZERO)
+		n.draw_texture_rect(o["t"],bounds,false,tint)
 	if g.attack_left>0 and g.attack_resolved:
 		var p:=proj(g.pos,cam,sz)+Vector2(0,-33)
 		var angle:=Vector2(g.strike_dir.x,g.strike_dir.y*0.73).angle()
@@ -191,37 +231,37 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 			n.draw_rect(Rect2(p+Vector2(-29+j*20,-86),Vector2(18,5)),Color("#e5a06b") if j<g.enemy_hp else Color("#496068"))
 		if g.armored():
 			n.draw_arc(p,32,0,TAU,40,Color("#f2bf82",0.65),2,true)
-	for i in range(22):
+	for i in range(0 if n.reduce_motion else 22):
 		var p:=proj(Vector2(-360+float((i*151)%720),-590+float((i*97)%840)),cam,sz)
 		p+=Vector2(sin(g.time*0.7+i)*8,cos(g.time*0.8+i)*6)
 		n.draw_circle(p,1.3+sin(g.time+i)*0.4,Color("#e8e7b8",0.5))
-	if g.pos.distance_to(MODEL.PASSAGE)<200:
+	if g.pos.distance_to(MODEL.PASSAGE)<200 and g.pos.y>MODEL.PASSAGE.y-25:
 		var p:=proj(MODEL.PASSAGE,cam,sz)
-		n.center_txt("LANTERN PASS",Rect2(p+Vector2(-90,-151),Vector2(180,24)),13,MINT)
+		caption(n,"LANTERN PASS",Rect2(p+Vector2(-65,-103),Vector2(130,24)),MINT)
 	if g.region()=="hollow":
-		for i in range(18):
+		for i in range(0 if n.reduce_motion else 18):
 			var p:=proj(Vector2(-340+float((i*137)%680),-1330+float((i*83)%560)),cam,sz)
 			p+=Vector2(sin(g.time*0.8+i)*10,cos(g.time*0.55+i)*12)
 			n.draw_circle(p,2.1+sin(g.time+i)*0.6,Color("#b7f5d4",0.65))
 		if g.pos.distance_to(MODEL.RELIC)<170:
 			var p:=proj(MODEL.RELIC,cam,sz)
-			n.center_txt("ANCIENT OBSERVATORY" if not g.relic_seen else "SURVEY RECORDED",Rect2(p+Vector2(-110,-165),Vector2(220,24)),13,GOLD)
+			caption(n,"ANCIENT OBSERVATORY" if not g.relic_seen else "SURVEY RECORDED",Rect2(p+Vector2(-100,-111),Vector2(200,24)),GOLD)
 		if not g.lumen_taken and g.lumen_seen:
 			var p:=proj(MODEL.LUMEN,cam,sz)
-			n.center_txt("LUMEN POD",Rect2(p+Vector2(-65,-115),Vector2(130,24)),13,MINT)
+			caption(n,"LUMEN POD",Rect2(p+Vector2(-50,-76),Vector2(100,24)),MINT)
 	var grove:=proj(MODEL.GROVE,cam,sz)
 	var crystal:=proj(MODEL.CRYSTAL,cam,sz)
 	if g.grove_seen and not g.observed and g.pos.distance_to(g.creature)<115:
-		n.center_txt("LUMA / move gently",Rect2(grove+Vector2(-90,-85),Vector2(180,22)),13,MINT)
-	if g.crystal_seen and not g.sampled:
-		n.center_txt("PRISM BLOOM",Rect2(crystal+Vector2(-85,-104),Vector2(170,24)),13,GOLD)
-	var ship:=proj(MODEL.START+Vector2(-105,-20),cam,sz)
+		caption(n,"LUMA" if g.trust>=0.75 else "LUMA / move gently",Rect2(grove+Vector2(-80,-90),Vector2(160,24)),MINT)
+	if g.crystal_seen and not g.sampled and g.pos.distance_to(MODEL.CRYSTAL)<160:
+		caption(n,"PRISM BLOOM",Rect2(crystal+Vector2(-60,-96),Vector2(120,24)),GOLD)
+	var ship:=proj(MODEL.LANDER,cam,sz)
 	if Rect2(60,140,sz.x-120,sz.y-310).has_point(ship):
-		n.center_txt("YOUR SHIP",Rect2(ship+Vector2(-65,10),Vector2(130,24)),13,GOLD)
+		caption(n,"YOUR SHIP",Rect2(ship+Vector2(-47,34),Vector2(94,24)),GOLD)
 	else:
 		var v:=ship-sz*0.5
 		var q:=sz*0.5+v*minf((sz.x*0.5-55)/maxf(absf(v.x),0.1),(sz.y*0.5-155)/maxf(absf(v.y),0.1))
-		n.center_txt("SHIP",Rect2(q-Vector2(40,12),Vector2(80,24)),12,GOLD)
+		caption(n,"SHIP",Rect2(q-Vector2(24,12),Vector2(48,24)),GOLD)
 	n.panel(Rect2(16,18,sz.x-140,66),Color("#132b31",0.94))
 	n.txt("V E Y R A   /   01",Vector2(29,40),12,MINT)
 	n.txt("LANTERN HOLLOW" if g.region()=="hollow" else "MISTWOOD",Vector2(29,66),22,WHITE)
@@ -237,14 +277,13 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		n.panel(Rect2(22,142,sz.x-44,37),Color("#193c40",0.92))
 		n.center_txt(n.message,Rect2(22,142,sz.x-44,37),13,WHITE)
 	var action:="" if n.practice_active else g.action()
-	if g.pos.distance_to(MODEL.START)<62 and g.time<12:
-		n.center_txt("Drag to explore the two paths",Rect2(0,sz.y-180,sz.x,25),15,WHITE)
+
 	if not action.is_empty():
 		n.panel(n.action_rect(),Color("#28585a"))
 		n.center_txt({"return":"BOARD SHIP","observe":"OBSERVE LUMA","sample":"COLLECT PRISM","survey":"SURVEY OBSERVATORY","lumen":"COLLECT LUMEN POD"}[action],n.action_rect(),16,MINT)
-	elif g.time<24 and not g.danger():
-		n.center_txt("Drag to explore / follow the light",Rect2(0,sz.y-105,sz.x,34),15,WHITE)
-	if g.pos.distance_to(g.creature)<100 and not g.observed and g.trust<0.75:
+	elif g.time<24 and not g.danger() and not g.hollow_seen and not g.observed and not g.grove_seen:
+		caption(n,"Follow the amber flowers north",Rect2(sz.x/2-132,sz.y-105,264,30),WHITE)
+	if g.pos.distance_to(g.creature)<95 and not g.observed and g.trust<0.75:
 		n.center_txt("Stand still. It is watching you.",Rect2(0,sz.y-73,sz.x,24),13,MINT)
 	if g.danger():
 		var hr:=Rect2(16,142,sz.x-32,50)
@@ -316,10 +355,10 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 		if g.enemy_hp<=0:
 			n.center_txt("Thornback defeated / Pause > COMBAT TEST",Rect2(12,sz.y-275,sz.x-24,34),13,GOLD)
 		else:
-			n.center_txt("Thornback / follow the east path",Rect2(12,sz.y-275,sz.x-24,34),13,GOLD)
+			caption(n,"West  ·  Luma spring      /      East  ·  Prism rift",Rect2(sz.x/2-163,sz.y-271,326,30),GOLD)
 		n.panel(n.deck_rect(),Color("#263d48"))
 		n.center_txt("DECK / "+g.tactics.preset.to_upper(),n.deck_rect(),12,MINT)
 	if g.hp<=0:
 		n.center_txt("Suit damaged / retreat to your ship",Rect2(0,sz.y-245,sz.x,30),15,GOLD)
-	n.txt("FIRST LIGHT / MISTWOOD",Vector2(25,sz.y-19),11,WHITE)
+	n.txt("FIRST LIGHT / VEYRA",Vector2(25,sz.y-19),11,WHITE)
 	n.txt("v0.17.2",Vector2(sz.x-53,sz.y-19),11,GOLD)
