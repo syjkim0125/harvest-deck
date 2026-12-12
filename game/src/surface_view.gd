@@ -136,7 +136,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 	objects.append({"p":g.creature,"t":LUMA,"s":Vector2(47,46),"luma":true,"fade":true})
 	if g.enemy_hp>0 or (g.fx=="hit" and g.fx_left>0):
 		objects.append({"p":g.hostile,"t":THORN,"s":Vector2(110,92),"hostile":true})
-	objects.append({"p":g.pos,"t":PILOT.SHEET,"s":Vector2(76,76),"hero":true})
+	objects.append({"p":g.pos,"t":PILOT.SHEET,"s":PILOT.CELL*0.375,"hero":true})
 	objects.sort_custom(func(a:Dictionary,b:Dictionary)->bool:return a["p"].y<b["p"].y)
 	for o in objects:
 		var p:=proj(o["p"],cam,sz)
@@ -166,7 +166,7 @@ func paint(n:Node2D,g:MODEL,sz:Vector2,cargo:int)->void:
 				var recoil:=Vector2(g.fx_dir.x,g.fx_dir.y*0.73)
 				p=proj(g.fx_target,cam,sz)+recoil*23*smoothstep(0.0,0.38,progress)
 				size*=Vector2(1.0-0.16*sin(progress*PI),1.0+0.13*sin(progress*PI))
-		var hero_screen:=proj(g.pos,cam,sz)+Vector2(0,-28)
+		var hero_screen:=proj(g.pos,cam,sz)+Vector2(0,-40)
 		var bounds:=Rect2(p-Vector2(size.x*0.5,size.y*0.82),size)
 		var occludes:bool=not is_hero and o["p"].y>g.pos.y and bounds.grow(12).has_point(hero_screen) and o.get("fade",false)
 		var enemy_screen:=proj(g.hostile,cam,sz)+Vector2(0,-28)

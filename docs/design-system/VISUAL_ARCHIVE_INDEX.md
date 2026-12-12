@@ -122,3 +122,6 @@ CHAR01-V04 SD 사용자 승인. CHAR01-V05 [네이티브 64/96px 남녀 PNG, 코
 
 ## VEYRA-FIELD-01 (2026-12-12)
 [Veyra 지형과 필드 파일럿](visuals/veyra-field/README.md) · [보행 비교](visuals/veyra-field/contact.png) · [탐험 동선](visuals/veyra-field/route.jpg) · [검토](visuals/veyra-field/review.json). 기존 8방향 시트 수정 및 적용 후보. Gate A / SELF / TECHNICAL_PASS / HUMAN_PENDING.
+
+## VEYRA-FIELD-02 (2026-12-12)
+[사용자 제공 파일럿 게임 적용](visuals/veyra-pilot-02/README.md) · [대기 비교](visuals/veyra-pilot-02/comparison.png) · [필드](visuals/veyra-pilot-02/infield.jpg). 앞뒤 사선 대기·걷기·달리기. Gate A / SELF / TECHNICAL_PASS / HUMAN_PENDING.

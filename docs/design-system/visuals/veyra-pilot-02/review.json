@@ -1,0 +1,140 @@
+{
+  "task_id": "VEYRA-FIELD-02",
+  "target": "Use submitted native-size 6 × 6 poses on Veyra and in the cabin.",
+  "gate": "A",
+  "revision": "e0e45412a55800d615e803ab6753399ba7bb22ef",
+  "read_files": [
+    "AGENTS.md",
+    "docs/development/SESSION_RESUME.md",
+    "docs/planning/SESSION_RESUME.md",
+    "docs/DEV_EXECUTION_CONTRACT.md",
+    "docs/ART_DIRECTION.md",
+    "docs/development/GDD_V1_HANDOFF.md",
+    "docs/LIVING_GALAXY_VISION.md",
+    "docs/development/ART_ASSET_PIPELINE.md",
+    "docs/design-system/DESIGN_SYSTEM.md",
+    "docs/design-system/DESIGN_SYSTEM_V1_EXECUTION.md",
+    "docs/design-system/VISUAL_ARCHIVE_POLICY.md",
+    "docs/design-system/CHARACTER_DESIGN_GUIDELINES.md",
+    "docs/design-system/CHARACTER_VISUAL_REVIEW_PROTOCOL.md",
+    "docs/design-system/NATIVE_PIXEL_CHARACTER_STANDARD.md",
+    "docs/design-system/CHARACTER_PRODUCTION_FLOW.md",
+    "docs/design-system/PIXEL_RESEARCH_SOURCES.md",
+    "docs/design-system/CHARACTER_PIXEL_QA_TEMPLATE.md",
+    "docs/design-system/DS-05.md",
+    "docs/design-system/DS-06.md",
+    "docs/design-system/DS-07.md",
+    "docs/design-system/PIXEL_BY_CODE.md",
+    "docs/design-system/PIXEL_FACE_READABILITY.md",
+    "docs/design-system/VISUAL_ARCHIVE_INDEX.md",
+    "docs/design-system/starter/CHAR-01.md",
+    "docs/design-system/starter/char01-v07/README.md",
+    "docs/design-system/visuals/veyra-field/README.md",
+    "docs/design-system/PIXEL_RESEARCH_ARCHIVE.md"
+  ],
+  "approved_reference": {
+    "locator": "User-supplied IMG_6754.jpeg, 1536 × 1536, selected as the larger aligned version of IMG_6753.webp",
+    "sha256": "f7a7a236064a07f81db5f056d86283152fc0e22ce94b16faac75a6de18245cd4"
+  },
+  "target_record": "docs/design-system/visuals/veyra-pilot-02/README.md",
+  "intent": "Preserve the submitted pilot and pose artwork exactly at source resolution, including the gold eyes and flight gear.",
+  "latest_feedback": "캐릭터는 이걸로 다시해… 픽셀화 시켜야돼?",
+  "method": "Register the 36 source cells without quantizing. Use fixed facial artwork in the walk cycle, articulate existing sprite layers and use supplied sprint poses.",
+  "change_hypothesis": "The existing sheet carries the requested proportions and facial detail. Register foot and helmet anchors, omit repeated keys and avoid a second pixelation pass.",
+  "rules": [
+    "M01",
+    "M03",
+    "M04",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15"
+  ],
+  "prior_approvals": {},
+  "dev_authorization": "Follow-up to the Veyra and pilot integration request. Feature branch only.",
+  "artifact_sha256": "1041462e6b534106fca196b59c8768e738262a605d90ea54664c169421f0adc0",
+  "evidence": {
+    "overlay": {
+      "locator": "docs/design-system/visuals/veyra-pilot-02/comparison.png",
+      "sha256": "bfbf82409f354d7c852c4299241049039b31a016da6242f1a55c45458227c5ca"
+    },
+    "poses": {
+      "locator": "docs/design-system/visuals/veyra-pilot-02/motion.png",
+      "sha256": "c6a45fc859a93429f2a44c46fa15dae29cd0d985133ba87bce85c6496082ce38"
+    },
+    "route": {
+      "locator": "docs/design-system/visuals/veyra-pilot-02/infield.jpg",
+      "sha256": "46572f568a4c863b5aa41dde460d8013f047bfe1a5fef6c980b5517b570fcce1"
+    }
+  },
+  "checks": {
+    "landmarks": {
+      "status": "PASS",
+      "observation": "Same ear tips, chin, eye line, wrists, belt, knees and boot contacts in source idle and first runtime idle after horizontal normalization.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    },
+    "proportion": {
+      "status": "PASS",
+      "observation": "The first idle stands about 242 pixels high, with the near boot lower and screen left when looking right. The waist remains below the short flight jacket.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    },
+    "direction_weight": {
+      "status": "PASS",
+      "observation": "The rear views expose the jacket emblem. In front walk keys 1 and 5 the lead leg changes from the pouch leg to the strapped leg. The feet overlap in the foreshortened pass.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    },
+    "contour_rhythm": {
+      "status": "PASS",
+      "observation": "The idle outer edge retains the pointed forelock and helmet silhouette. Small seams on articulated sleeves are more visible at full size than at field scale.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    },
+    "identity_silhouette": {
+      "status": "PASS",
+      "observation": "Twin ear points, pronounced forelock and lateral helmet discs persist. Gold irises are visible in the front views. Buckle detail is small at 72 × 102.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    },
+    "native_comparison": {
+      "status": "PASS",
+      "observation": "Compared the masked reference and runtime first idle at 192 × 272, including a solid silhouette and 72 × 102 reduction. Verified all six rows and sample gameplay commands against foliage.",
+      "evidence": [
+        "overlay",
+        "poses",
+        "route"
+      ]
+    }
+  },
+  "reviewer": "Codex",
+  "review_mode": "SELF",
+  "review_summary": "The submitted character replaces the earlier simplified pilot. Freely moving in eight directions with four three-quarter facings is a compromise. No independent device review or visual approval.",
+  "technical_status": "PASS",
+  "user_approval": {
+    "status": "PENDING",
+    "reference": "",
+    "quote": "",
+    "artifact_sha256": ""
+  }
+}

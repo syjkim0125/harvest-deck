@@ -1,43 +1,55 @@
-## Render-only pose state shared by the surface and the cabin. One cycle per pair of steps.
+## Presentation only. Four three-quarter views follow the eight travel directions.
 extends RefCounted
 
 const SHEET = preload("res://art/veyra/pilot.png")
-const CELL := Vector2(192, 224)
-const SOLES := Vector2(96, 196)
-const IDLE_ENDS := [0.6, 0.9, 1.2, 1.5, 1.8, 2.2, 2.3, 2.4]
+const CELL := Vector2(192, 272)
+const SOLES := Vector2(96, 251)
+const WALK_CYCLE := 48.0
+const RUN_CYCLE := 80.0
+const IDLE_TIME := 2.4
 var previous := Vector2.INF
 var last_time := -1.0
-var travelled := 0.0
+var phase := 0.0
 var direction := 0
+var flip := true
 var walking := false
+var running := false
+
+func face(v: Vector2) -> void:
+	direction = posmod(roundi(atan2(v.x, v.y) * 4.0 / PI), 8)
+	# Keep the last horizontal facing when traveling straight up or down.
+	if direction != 0 and direction != 4:
+		flip = direction > 4
 
 func pose(position: Vector2, clock: float, moving: bool, aim := Vector2.ZERO) -> Vector2i:
 	if clock != last_time or position != previous:
 		var delta := position - previous
 		var distance := delta.length()
-		walking = moving and distance > 0.001 and distance < 48 and clock >= last_time
+		var elapsed := clock - last_time
+		walking = moving and distance > 0.001 and distance < 48 and elapsed > 0.0
 		if walking:
-			direction = row_for(delta)
-			travelled = fposmod(travelled + distance, 56.0)
+			face(delta)
+			# A partial drag walks. Hysteresis avoids flicker on the boundary.
+			running = distance / elapsed > (125.0 if running else 148.0)
+			var period := RUN_CYCLE if running else WALK_CYCLE
+			phase = fposmod(phase + distance / period, 1.0)
 		else:
-			travelled = 0.0
+			running = false
+			phase = 0.0
 		previous = position
 		last_time = clock
 	if aim.length_squared() > 0.01:
-		direction = row_for(aim)
+		face(aim)
+	var row := 3 if direction in [3, 4, 5] else 0
 	if walking:
-		return Vector2i(roundi(travelled / 7.0) % 8, direction + 8)
-	var index := 0
-	while index < 7 and fposmod(clock, 2.4) >= IDLE_ENDS[index]:
-		index += 1
-	return Vector2i(index, direction)
-
-static func row_for(v: Vector2) -> int:
-	return posmod(roundi(atan2(v.x, v.y) * 4.0 / PI), 8)
+		return Vector2i(roundi(phase * 8.0) % 8, row + (2 if running else 1))
+	return Vector2i(int(fposmod(clock, IDLE_TIME) * 8.0 / IDLE_TIME) % 8, row)
 
 func paint(n: Node2D, foot: Vector2, cell: Vector2i, tint: Color, zoom := 0.375, offset := Vector2.ZERO) -> void:
 	n.draw_set_transform(foot, 0, Vector2(1, 0.30))
 	n.draw_circle(Vector2.ZERO, 51 * zoom, Color("#100e29", 0.46))
-	n.draw_set_transform(Vector2.ZERO)
-	var dest := Rect2((foot + offset - SOLES * zoom).round(), CELL * zoom)
+	var pivot := (foot + offset).round()
+	n.draw_set_transform(pivot, 0, Vector2(-1 if flip else 1, 1))
+	var dest := Rect2((-SOLES * zoom).round(), CELL * zoom)
 	n.draw_texture_rect_region(SHEET, dest, Rect2(Vector2(cell) * CELL, CELL), tint)
+	n.draw_set_transform(Vector2.ZERO)

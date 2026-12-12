@@ -20,19 +20,36 @@ func _initialize() -> void:
 	var g := G.new()
 	var view := VIEW.new()
 	check(VIEW.GROUND.get_size()==LAND.SIZE, "terrain registration")
-	check(PILOT.SHEET.get_size()==PILOT.CELL*Vector2(8,16), "eight directions x two actions")
+	check(PILOT.SHEET.get_size()==PILOT.CELL*Vector2(8,6), "eight keys for two views and three actions")
 	for d in 8:
 		var pilot := PILOT.new()
 		var angle := d*TAU/8
 		var axis := Vector2(sin(angle),cos(angle))
+		var view_row := 3 if d in [3,4,5] else 0
 		var seen := {}
 		pilot.pose(Vector2.ZERO,0,false)
 		for i in range(1,9):
-			var cell := pilot.pose(axis*7*i,i*0.1,true)
+			var cell := pilot.pose(axis*6*i,i*0.075,true)
 			seen[cell.x] = true
-			check(cell.y==d+8, "direction %d" % d)
+			check(pilot.direction==d and cell.y==view_row+1, "walk direction %d" % d)
+			if d!=0 and d!=4:
+				check(pilot.flip==(d>4), "horizontal facing %d" % d)
 		check(seen.size()==8, "all walking frames")
-		check(pilot.pose(axis*56,1,true).y==d, "blocked movement returns to facing idle")
+		seen.clear()
+		for i in range(1,9):
+			var cell := pilot.pose(axis*(48+10*i),0.6+i*0.0625,true)
+			seen[cell.x] = true
+			check(pilot.direction==d and cell.y==view_row+2, "run direction %d" % d)
+		check(seen.size()==8, "all running frames")
+		check(pilot.pose(axis*128,1.2,true).y==view_row, "blocked movement returns to facing idle")
+	var steady := PILOT.new()
+	steady.pose(Vector2.ZERO,0,false)
+	steady.pose(Vector2(16,0),0.1,true)
+	check(steady.pose(Vector2(30,0),0.2,true).y==2, "maintain run just below entry threshold")
+	check(steady.pose(Vector2(41,0),0.3,true).y==1, "return to walk")
+	check(steady.pose(Vector2(41,0),0.4,false,Vector2.UP).y==3 and not steady.flip, "keep last side on vertical aim")
+	check(steady.pose(Vector2(41,0),0.5,false,Vector2.LEFT).y==0 and steady.flip, "face left on aim")
+	check(steady.pose(Vector2(41,0),0.6,false,Vector2.UP).y==3 and steady.flip, "still face left on vertical aim")
 	for p in [G.START, G.GROVE, G.CRYSTAL, G.PASSAGE, G.RELIC, G.LUMEN, G.LANDER]:
 		check(g.traversable(p), "accessible landmark %s" % p)
 		var size := Vector2(480,854)

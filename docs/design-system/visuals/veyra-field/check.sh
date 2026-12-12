@@ -14,4 +14,4 @@ for f in before.png "$tmp/atlas.png"; do
   magick "$tmp/$n-c.png" "$tmp/$n-s.png" "$tmp/$n-m.png" "$tmp/$n-view.png" -gravity center -background '#a5c4bd' +append "$tmp/$n-row.png"
 done
 magick "$tmp/before-crop-row.png" "$tmp/atlas-crop-row.png" -append comparison.png
-magick compare -metric AE "$tmp/atlas.png" ../../../../game/art/veyra/pilot.png null:
+magick compare -metric AE "$tmp/atlas.png" pilot-01.png null:
